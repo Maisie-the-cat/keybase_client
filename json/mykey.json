@@ -80,8 +80,11 @@
         "name" : "subkeyBits",
         "type" : "int"
       }, {
-        "name" : "identity",
-        "type" : "PgpIdentity"
+        "name" : "ids",
+        "type" : {
+          "type" : "array",
+          "items" : "PgpIdentity"
+        }
       }, {
         "name" : "noPassphrase",
         "type" : "boolean"

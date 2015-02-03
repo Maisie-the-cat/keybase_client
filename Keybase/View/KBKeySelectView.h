@@ -8,6 +8,9 @@
 
 #import <Foundation/Foundation.h>
 
-@interface KBKeySelectView : NSObject
+#import "KBUIDefines.h"
+#import "KBRPC.h"
+
+@interface KBKeySelectView : KBView
 
 @end

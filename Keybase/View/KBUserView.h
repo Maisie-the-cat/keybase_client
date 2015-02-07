@@ -9,11 +9,11 @@
 #import <Foundation/Foundation.h>
 #import <AppKit/AppKit.h>
 
-#import "KBView.h"
-#import <KBKeybase/KBUser.h>
+#import <YOLayout/YOLayout.h>
+#import "KBRPC.h"
 
-@interface KBUserView : KBView
+@interface KBUserView : YONSView
 
-- (void)setUser:(KBUser *)user;
+- (void)setUser:(KBRUser *)user;
 
 @end

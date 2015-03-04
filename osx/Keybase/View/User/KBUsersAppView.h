@@ -10,8 +10,9 @@
 
 #import "KBAppKit.h"
 #import "KBRPC.h"
+#import "KBSearchControl.h"
 
-@interface KBUsersAppView : YONSView <NSTextFieldDelegate>
+@interface KBUsersAppView : YONSView <KBSearchControlDelegate>
 
 - (void)setUser:(KBRUser *)user;
 

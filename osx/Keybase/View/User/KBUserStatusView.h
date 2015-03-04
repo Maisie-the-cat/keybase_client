@@ -13,6 +13,9 @@
 
 @interface KBUserStatusView : YONSView
 
+@property KBButton *button;
+
 - (void)setStatus:(KBRGetCurrentStatusRes *)status;
+- (void)setConnected:(BOOL)connected;
 
 @end

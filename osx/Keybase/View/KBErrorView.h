@@ -2,7 +2,7 @@
 //  KBErrorView.h
 //  Keybase
 //
-//  Created by Gabriel on 1/26/15.
+//  Created by Gabriel on 3/6/15.
 //  Copyright (c) 2015 Gabriel Handford. All rights reserved.
 //
 
@@ -10,10 +10,10 @@
 
 #import "KBAppKit.h"
 
-@interface KBErrorView : YONSView
+@interface KBErrorView : KBView
+
+@property (readonly) KBButton *closeButton;
 
 - (void)setError:(NSError *)error;
-
-- (void)openInWindow;
 
 @end

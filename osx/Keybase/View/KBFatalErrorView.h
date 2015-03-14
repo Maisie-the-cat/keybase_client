@@ -14,6 +14,4 @@
 
 - (void)setError:(NSError *)error;
 
-- (void)openInWindow:(NSView *)sender;
-
 @end

@@ -12,6 +12,7 @@
 #import "KBStream.h"
 #import "KBPGPOutputView.h"
 #import "KBPGPDecrypt.h"
+#import "KBPGPDecryptFooterView.h"
 
 @interface KBPGPDecryptView ()
 @property KBTextView *textView;
@@ -25,16 +26,14 @@
 
   _textView = [[KBTextView alloc] init];
   _textView.view.editable = YES;
-  _textView.borderType = NSBezelBorder;
+  _textView.view.textContainerInset = CGSizeMake(10, 10);
   [self addSubview:_textView];
 
-  YOHBox *footerView = [YOHBox box:@{@"spacing": @"10", @"minSize": @"130,0", @"horizontalAlignment": @"right"}];
-  KBButton *button = [KBButton buttonWithText:@"Decrypt" style:KBButtonStylePrimary];
-  button.targetBlock = ^{ [self decrypt]; };
-  [footerView addSubview:button];
+  KBPGPDecryptFooterView *footerView = [[KBPGPDecryptFooterView alloc] init];
+  footerView.decryptButton.targetBlock = ^{ [self decrypt]; };
   [self addSubview:footerView];
 
-  self.viewLayout = [YOLayout layoutWithLayoutBlock:[KBLayouts borderLayoutWithCenterView:_textView topView:nil bottomView:footerView insets:UIEdgeInsetsMake(20, 20, 20, 20) spacing:20 maxSize:CGSizeMake(800, 400)]];
+  self.viewLayout = [YOLayout layoutWithLayoutBlock:[KBLayouts borderLayoutWithCenterView:_textView topView:nil bottomView:footerView insets:UIEdgeInsetsZero spacing:0 maxSize:CGSizeMake(800, 400)]];
 }
 
 - (void)setASCIIData:(NSData *)data {

@@ -13,6 +13,8 @@
 
 @interface KBPGPOutputView : KBContentView
 
-- (void)setArmoredData:(NSData *)data;
+- (void)setASCIIData:(NSData *)data;
+
+- (void)setText:(NSString *)text;
 
 @end

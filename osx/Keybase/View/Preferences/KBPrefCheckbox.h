@@ -8,10 +8,15 @@
 
 #import <Foundation/Foundation.h>
 
-#import "KBPrefView.h"
+#import "KBAppKit.h"
+#import "KBPreferences.h"
 
-@interface KBPrefCheckbox : KBPrefView
+@interface KBPrefCheckbox : YOView
 
-- (void)setLabelText:(NSString *)labelText identifier:(NSString *)identifier;
+@property CGFloat inset;
+
+- (void)setCategory:(NSString *)category;
+
+- (void)setLabelText:(NSString *)labelText identifier:(NSString *)identifier preferences:(id<KBPreferences>)preferences;
 
 @end

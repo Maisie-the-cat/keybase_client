@@ -11,8 +11,7 @@ import (
 )
 
 type CmdRevoke struct {
-	id       string
-	isDevice bool
+	id string
 }
 
 func (c *CmdRevoke) ParseArgv(ctx *cli.Context) error {
@@ -20,8 +19,6 @@ func (c *CmdRevoke) ParseArgv(ctx *cli.Context) error {
 		return fmt.Errorf("revoke takes exactly one key or device ID")
 	}
 	c.id = ctx.Args()[0]
-	c.isDevice = ctx.Bool("device")
-
 	return nil
 }
 
@@ -39,14 +36,13 @@ func (c *CmdRevoke) RunClient() (err error) {
 		return err
 	}
 
-	return cli.Revoke(keybase_1.RevokeArg{
-		Id:       c.id,
-		IsDevice: c.isDevice,
+	return cli.RevokeKey(keybase_1.RevokeKeyArg{
+		Id: c.id,
 	})
 }
 
 func (c *CmdRevoke) Run() error {
-	eng := engine.NewRevokeEngine(c.id, c.isDevice)
+	eng := engine.NewRevokeEngine(c.id, engine.REVOKE_KEY)
 	ctx := engine.Context{
 		LogUI:    G_UI.GetLogUI(),
 		SecretUI: G_UI.GetSecretUI(),
@@ -58,13 +54,8 @@ func NewCmdRevoke(cl *libcmdline.CommandLine) cli.Command {
 	return cli.Command{
 		Name:        "revoke",
 		Usage:       "keybase revoke",
-		Description: "revoke a key or a device",
-		Flags: []cli.Flag{
-			cli.BoolFlag{
-				Name:  "device",
-				Usage: "interpret the argument as a device ID, and revoke that device and its keys",
-			},
-		},
+		Description: "revoke a key",
+		Flags:       []cli.Flag{},
 		Action: func(c *cli.Context) {
 			cl.ChooseCommand(&CmdRevoke{}, "revoke", c)
 		},

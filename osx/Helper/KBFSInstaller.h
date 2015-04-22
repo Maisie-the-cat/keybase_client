@@ -10,6 +10,6 @@
 
 @interface KBFSInstaller : NSObject
 
-- (BOOL)install:(NSError **)error;
+- (BOOL)install:(NSString *)path error:(NSError **)error;
 
 @end

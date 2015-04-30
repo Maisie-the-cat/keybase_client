@@ -14,6 +14,6 @@
 
 @interface KBKeyView : KBContentView
 
-- (void)setKey:(KBRFOKID *)key editable:(BOOL)editable;
+- (void)setKeyId:(KBRFOKID *)keyId editable:(BOOL)editable;
 
 @end

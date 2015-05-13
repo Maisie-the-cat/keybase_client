@@ -8,7 +8,6 @@
 
 #import <Foundation/Foundation.h>
 
-#import "KBAppKit.h"
 #import "KBContentView.h"
 
 @interface KBPGPOutputFileView : KBContentView

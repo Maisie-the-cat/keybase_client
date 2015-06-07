@@ -19,7 +19,6 @@
 
 @interface KBPGPVerifyView ()
 @property KBPGPTextView *textView;
-@property KBFileSelectView *fileSelectView;
 @property KBPGPVerifyFooterView *footerView;
 @property KBPGPVerify *verifier;
 @end
@@ -29,30 +28,18 @@
 - (void)viewInit {
   [super viewInit];
 
-  YOVBox *topView = [YOVBox box];
-  [self addSubview:topView];
-
-  KBLabel *labelView = [KBLabel labelWithText:@"Paste the signature message here. For detached signatures, you'll need to specify the file to verify against." style:KBTextStyleDefault];
-  labelView.insets = UIEdgeInsetsMake(20, 20, 20, 20);
-  [topView addSubview:labelView];
-  [topView addSubview:[KBBox horizontalLine]];
-
+  GHWeakSelf gself = self;
   _textView = [[KBPGPTextView alloc] init];
+  _textView.onChange = ^(KBTextView *textView) {
+    gself.onVerify(gself, nil);
+  };
   [self addSubview:_textView];
 
-  YOVBox *bottomView = [YOVBox box];
-  [self addSubview:bottomView];
-  [bottomView addSubview:[KBBox horizontalLine]];
-  _fileSelectView = [[KBFileSelectView alloc] init];
-  [_fileSelectView setLabelText:@"File:"];
-  [bottomView addSubview:_fileSelectView];
-
-  GHWeakSelf gself = self;
   _footerView = [[KBPGPVerifyFooterView alloc] init];
   _footerView.verifyButton.targetBlock = ^{ [gself verify]; };
-  [bottomView addSubview:_footerView];
+  [self addSubview:_footerView];
 
-  self.viewLayout = [YOBorderLayout layoutWithCenter:_textView top:@[topView] bottom:@[bottomView] insets:UIEdgeInsetsZero spacing:0];
+  self.viewLayout = [YOBorderLayout layoutWithCenter:_textView top:nil bottom:@[_footerView] insets:UIEdgeInsetsZero spacing:0];
 }
 
 - (void)setData:(NSData *)data armored:(BOOL)armored {
@@ -67,24 +54,16 @@
   _verifier = [[KBPGPVerify alloc] init];
   KBRPgpVerifyOptions *options = [[KBRPgpVerifyOptions alloc] init];
 
-  NSData *signatureData = [_textView.text dataUsingEncoding:NSASCIIStringEncoding];
-  NSString *filePath = [_fileSelectView path];
+  NSData *signatureData = [_textView.text dataUsingEncoding:NSUTF8StringEncoding];
 
-  if (!filePath && signatureData.length == 0) {
-    [self.navigation setError:KBErrorAlert(@"Nothing to verify.") sender:_textView];
+  if (signatureData.length == 0) {
+    [KBActivity setError:KBErrorAlert(@"Nothing to verify.") sender:_textView];
     return;
   }
 
   KBStream *stream = nil;
-  if (filePath) {
-    KBFileReader *fileReader = [KBFileReader fileReaderWithPath:filePath];
-    stream = [KBStream streamWithReader:fileReader writer:nil label:arc4random()];
-    options.signature = signatureData;
-  } else {
-    KBReader *reader = [KBReader readerWithData:signatureData];
-    stream = [KBStream streamWithReader:reader writer:nil label:arc4random()];
-    //options.signature = signatureData;
-  }
+  KBReader *reader = [KBReader readerWithData:signatureData];
+  stream = [KBStream streamWithReader:reader writer:nil label:arc4random()];
 
   [KBActivity setProgressEnabled:YES sender:self];
   [_verifier verifyWithOptions:options stream:stream client:self.client sender:self completion:^(NSError *error, KBStream *stream, KBRPgpSigVerification *pgpSigVerification) {
@@ -92,7 +71,7 @@
     if ([KBActivity setError:error sender:self]) return;
 
     if (self.onVerify) {
-      self.onVerify(self);
+      self.onVerify(self, pgpSigVerification);
     } else {
       [self _verified:pgpSigVerification];
     }
@@ -105,7 +84,7 @@
     NSString *description = NSStringWithFormat(@"Verified from %@ with PGP key fingerprint %@", pgpSigVerification.signer.username, pgpSigVerification.signKey.PGPFingerprint);
     [KBAlert promptWithTitle:title description:description style:NSInformationalAlertStyle buttonTitles:@[@"OK"] view:self completion:^(NSModalResponse returnCode) { }];
   } else {
-    [self.navigation setError:KBMakeError(-1, @"Unable to verify") sender:self];
+    [KBActivity setError:KBMakeError(-1, @"Unable to verify") sender:self];
   }
 }
 

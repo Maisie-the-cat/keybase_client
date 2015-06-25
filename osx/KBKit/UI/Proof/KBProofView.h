@@ -10,20 +10,12 @@
 
 #import "KBRPC.h"
 #import <KBAppKit/KBAppKit.h>
-#import "KBRPC.h"
 #import "KBProofResult.h"
-#import <KBAppKit/KBAppKit.h>
+#import "KBDefines.h"
 
-typedef NS_ENUM (NSInteger, KBProofViewAction) {
-  KBProofViewActionClose,
-  KBProofViewActionRevoked = 1,
-  KBProofViewActionWantsReplace,
-  KBProofViewActionOpen
-};
+typedef void (^KBProofViewCompletion)(id sender, KBProofAction action);
 
-typedef void (^KBProofViewCompletion)(id sender, KBProofViewAction action);
-
-@interface KBProofView : YOVBox
+@interface KBProofView : YOView
 
 @property KBRPClient *client;
 @property (nonatomic) KBProofResult *proofResult;

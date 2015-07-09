@@ -8,10 +8,8 @@
 
 #import <Foundation/Foundation.h>
 
-
 #import "KBRPC.h"
 #import <KBAppKit/KBAppKit.h>
-#import "KBRPC.h"
 
 @interface KBKeyView : YOView
 
@@ -20,6 +18,6 @@
 
 @property KBButton *cancelButton;
 
-- (void)setKey:(KBRIdentifyKey *)key editable:(BOOL)editable;
+- (void)setIdentifyKey:(KBRIdentifyKey *)identifyKey;
 
 @end

@@ -1,3 +1,5 @@
+import BrowserWindow from 'browser-window'
+
 export default {
   'keybase.1.secretUi.getPassphrase': (payload, response) => {
     console.log('Asked for passphrase')
@@ -26,6 +28,16 @@ export default {
     var props = payload.pinentry
     // Here's where we should spawn a BrowserWindow with the Pinentry component,
     // passing in props.  For now, it's stubbed out.
+
+    var pinentryWindow = new BrowserWindow({
+      width: 500, height: 300,
+      //resizable: false,
+      fullscreen: false
+    })
+    console.log(pinentryWindow)
+    pinentryWindow.loadUrl(`file://${__dirname}/pinentry.wrapper.html`)
+    pinentryWindow.show()
+
     const reply = {
       'passphrase': 'fooBARbaz',
       'storeSecret': false

@@ -15,7 +15,10 @@ echo "Loading release tool"
 go install github.com/keybase/client/go/tools/release
 release_bin="$GOPATH/bin/release"
 
-version=`$release_bin version`
+version=$VERSION
+if [ "$version" = "" ]; then
+  version=`$release_bin --repo=client latest-version`
+fi
 tag="v$version"
 tgz="keybase-$version.tgz"
 token="${GITHUB_TOKEN:-}"
@@ -27,7 +30,7 @@ fi
 
 check_release() {
   echo "Checking for existing release: $version"
-  api_url=`$release_bin url`
+  api_url=`$release_bin --repo=client --version=$version url`
   if [ ! "$api_url" = "" ]; then
     echo "Release already exists"
     exit 0
@@ -56,14 +59,6 @@ build() {
   echo "Building keybase"
   GO15VENDOREXPERIMENT=1 GOPATH=$go_dir go build -a -tags "production" -o keybase github.com/keybase/client/go/keybase
 
-  echo "Checking version"
-  version_build=`GO15VENDOREXPERIMENT=1 go run $go_dir/src/github.com/keybase/client/go/tools/release/release.go version`
-  echo "Version build: $version_build"
-  if [ ! "$version" = "$version_build" ]; then
-    echo "Version mismatch: $version != $version_build"
-    exit 2
-  fi
-
   echo "Packaging"
   rm -rf "$tgz"
   tar zcpf "$tgz" keybase
@@ -73,9 +68,9 @@ create_release() {
   cd "$build_dir"
   osname=`$release_bin os-name`
   echo "Creating release"
-  $release_bin create
+  $release_bin -version "$version" -repo "client" create
   echo "Uploading release"
-  $release_bin --src="$tgz" --dest="keybase-$version-$osname.tgz" upload
+  $release_bin --src="$tgz" --dest="keybase-$version-$osname.tgz" -version "$version" -repo "client" upload
 }
 
 check_release

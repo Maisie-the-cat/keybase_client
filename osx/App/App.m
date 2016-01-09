@@ -80,6 +80,7 @@
    */
 
   NSString *runMode = NSBundle.mainBundle.infoDictionary[@"KBRunMode"];
+  NSAssert(runMode, @"No run mode");
   [menu addItemWithTitle:NSStringWithFormat(@"Status (%@)", runMode) action:@selector(showInstallStatus:) keyEquivalent:@""];
   [menu addItem:[NSMenuItem separatorItem]];
   [menu addItemWithTitle:@"Quit" action:@selector(quit:) keyEquivalent:@""];

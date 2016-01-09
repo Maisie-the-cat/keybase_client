@@ -42,6 +42,14 @@
 
 @end
 
+@implementation KBLogPlainFormatter
+
+- (NSString *)formatLogMessage:(DDLogMessage *)logMessage {
+  return logMessage.message;
+}
+
+@end
+
 
 @interface KBLogConsoleFormatter ()
 @property NSDateFormatter *dateFormatter;

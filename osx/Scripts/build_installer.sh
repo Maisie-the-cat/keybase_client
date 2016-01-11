@@ -10,15 +10,12 @@ bin_src=$dir/bin
 build_dest=$dir/build
 mkdir -p $build_dest
 
-# Update versions
-sh versions.sh
-
 # Flirting with custom configuration but xcodebuild archive will only do Release
 # configuration.
 xcode_configuration="Release"
 code_sign_identity="Developer ID Application: Keybase, Inc. (99229SGT5K)"
 
-plist=$dir/../Keybase/Info.plist
+plist=$dir/../Installer/Info.plist
 echo "Plist: $plist"
 #run_mode="`/usr/libexec/plistBuddy -c "Print :KBRunMode" $plist`"
 app_version="`/usr/libexec/plistBuddy -c "Print :CFBundleShortVersionString" $plist`"
@@ -54,7 +51,7 @@ app_path="$build_dest/$app_name.app"
 rm -rf $archive_path
 
 echo "Archiving..."
-set -o pipefail && xcodebuild archive -scheme Keybase -workspace $dir/../Keybase.xcworkspace -configuration $xcode_configuration -archivePath $archive_path | xcpretty -c
+set -o pipefail && xcodebuild archive -scheme Installer -workspace $dir/../Keybase.xcworkspace -configuration $xcode_configuration -archivePath $archive_path | xcpretty -c
 
 # echo "Copying to archive"
 # archive_hold_path="/Users/gabe/Library/Developer/Xcode/Archives/$archive_dir_day/$app_name $archive_postfix.xcarchive"

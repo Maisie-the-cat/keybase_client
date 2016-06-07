@@ -1,16 +1,22 @@
 import React, {Component} from 'react'
-import Search from '../search/index.desktop'
+import {Box, ComingSoon} from '../common-adapters'
 
 export default class PeopleRender extends Component {
-  render () {
-    return (
-      <div>
-        <Search />
+  _renderComingSoon () {
+    return <ComingSoon />
+  }
 
+  render () {
+    if (this.props.showComingSoon) {
+      return this._renderComingSoon()
+    }
+
+    return (
+      <Box>
         <p> People goes here </p>
         <p> Count: 0</p>
         <p> I mean, it’s one banana, Michael. What could it cost? Ten dollars? </p>
-      </div>
+      </Box>
     )
   }
 }

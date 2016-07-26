@@ -1,0 +1,16 @@
+// @flow
+
+import {Component} from 'react'
+import type {Platforms} from '../constants/types/more'
+import type {IconType} from '../common-adapters/icon'
+
+export type Props = {
+  platform: Platforms | 'btc', // bitcoin isn't a real proof
+  platformHandle: string,
+  isHttps: boolean,
+  onCancel: () => void,
+  onRevoke: () => void,
+}
+
+export default class Render extends Component<void, Props, void> {
+}

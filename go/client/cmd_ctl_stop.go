@@ -1,7 +1,7 @@
 // Copyright 2015 Keybase, Inc. All rights reserved. Use of
 // this source code is governed by the included BSD license.
 
-// +build !darwin
+// +build !darwin,!windows
 
 package client
 
@@ -15,6 +15,7 @@ func NewCmdCtlStop(cl *libcmdline.CommandLine, g *libkb.GlobalContext) cli.Comma
 	return cli.Command{
 		Name:  "stop",
 		Usage: "Stop the background keybase service",
+
 		Action: func(c *cli.Context) {
 			cl.ChooseCommand(newCmdCtlStop(g), "stop", c)
 			cl.SetForkCmd(libcmdline.NoFork)
@@ -39,6 +40,7 @@ func (s *CmdCtlStop) ParseArgv(ctx *cli.Context) error {
 
 func (s *CmdCtlStop) Run() (err error) {
 	return CtlServiceStop(s.G())
+
 }
 
 func (s *CmdCtlStop) GetUsage() libkb.Usage {

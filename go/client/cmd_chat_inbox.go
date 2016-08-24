@@ -7,7 +7,6 @@ import (
 	"encoding/hex"
 	"errors"
 	"fmt"
-	"strconv"
 	"strings"
 	"time"
 
@@ -21,32 +20,6 @@ import (
 	"github.com/keybase/client/go/protocol/gregor1"
 )
 
-type uidUsernameMapper map[keybase1.UID]string
-
-func (m uidUsernameMapper) getUsername(ctx context.Context, g *libkb.GlobalContext, uid keybase1.UID) (string, error) {
-	if m == nil {
-		m = make(uidUsernameMapper)
-	}
-
-	if username, ok := m[uid]; ok {
-		return username, nil
-	}
-
-	userClient, err := GetUserClient(g)
-	if err != nil {
-		return "", err
-	}
-	var ret keybase1.User
-	if ret, err = userClient.LoadUser(ctx, keybase1.LoadUserArg{
-		Uid: uid,
-	}); err != nil {
-		return "", err
-	}
-
-	m[uid] = ret.Username
-	return ret.Username, err
-}
-
 type cmdChatInbox struct {
 	libkb.Contextified
 	chatLocalClient keybase1.ChatLocalInterface // for testing only
@@ -58,6 +31,7 @@ func newCmdChatInbox(cl *libcmdline.CommandLine, g *libkb.GlobalContext) cli.Com
 	return cli.Command{
 		Name:         "inbox",
 		Usage:        "Show new messages in inbox.",
+		Aliases:      []string{"list", "ls"},
 		ArgumentHelp: "",
 		Action: func(c *cli.Context) {
 			cl.ChooseCommand(&cmdChatInbox{Contextified: libkb.NewContextified(g)}, "inbox", c)
@@ -73,7 +47,8 @@ func newCmdChatInbox(cl *libcmdline.CommandLine, g *libkb.GlobalContext) cli.Com
 			},
 			cli.IntFlag{
 				Name:  "limit,n",
-				Usage: `Limit the number of messages shown. Only effective when > 0.`,
+				Usage: `Limit the number of messages shown per conversation. Only effective when > 0.`,
+				Value: 5,
 			},
 		},
 		Description: `"keybase chat inbox" display an inbox view of chat messages. --since/--after and --before can be used to specify a time range of messages displayed. Duration (e.g. "2d" meaning 2 days ago) and RFC3339 Time (e.g. "2006-01-02T15:04:05Z07:00") are both supported. Using --before requires a --since/--after to pair with.  Using --since/--after alone implies "--before 0s". If none of time range flags are specified, this command only shows new messages.`,
@@ -90,12 +65,16 @@ func (c *cmdChatInbox) getMessagesFlattened(ctx context.Context) (messages cliCh
 	}
 
 	var mapper uidUsernameMapper
-	msgs, err := chatClient.GetMessagesLocal(ctx, c.selector)
+	conversations, err := chatClient.GetMessagesLocal(ctx, c.selector)
 	if err != nil {
 		return nil, fmt.Errorf("GetMessagesLocal error: %s", err)
 	}
 
-	for _, m := range msgs {
+	for _, conv := range conversations {
+		if len(conv.Messages) == 0 {
+			continue
+		}
+		m := conv.Messages[0]
 		var body string
 		switch t := m.MessagePlaintext.MessageBodies[0].Type; t {
 		case chat1.MessageType_TEXT:
@@ -113,7 +92,7 @@ func (c *cmdChatInbox) getMessagesFlattened(ctx context.Context) (messages cliCh
 		}
 
 		messages = append(messages, cliChatMessage{
-			isNew:         true, // TODO: pupulate this properly after we implement message new/read
+			isNew:         m.IsNew,
 			with:          strings.Split(m.MessagePlaintext.ClientHeader.TlfName, ","),
 			topic:         hex.EncodeToString([]byte(m.MessagePlaintext.ClientHeader.Conv.TopicID)[:4]), // TODO: populate this properly after we implement topic names
 			author:        string(username),
@@ -135,52 +114,6 @@ func (c *cmdChatInbox) Run() error {
 	return nil
 }
 
-// parseDurationExtended is like time.ParseDuration, but adds "d" unit. "1d" is
-// one day, defined as 24*time.Hour. Only whole days are supported for "d"
-// unit, but it can be followed by smaller units, e.g., "1d1h".
-func parseDurationExtended(s string) (d time.Duration, err error) {
-	p := strings.Index(s, "d")
-	if p == -1 {
-		// no "d" suffix
-		return time.ParseDuration(s)
-	}
-
-	var days int
-	if days, err = strconv.Atoi(s[:p]); err != nil {
-		return time.Duration(0), err
-	}
-	d = time.Duration(days) * 24 * time.Hour
-
-	if p < len(s) {
-		var dur time.Duration
-		if dur, err = time.ParseDuration(s[p+1:]); err != nil {
-			return time.Duration(0), err
-		}
-		d += dur
-	}
-
-	return d, nil
-}
-
-func parseTimeFromRFC3339OrDurationFromPast(s string) (t time.Time, err error) {
-	var errt, errd error
-	var d time.Duration
-
-	if s == "" {
-		return
-	}
-
-	if t, errt = time.Parse(time.RFC3339, s); errt == nil {
-		return t, nil
-	}
-	if d, errd = parseDurationExtended(s); errd == nil {
-		return time.Now().Add(-d), nil
-	}
-
-	return time.Time{}, fmt.Errorf("given string is neither a valid time (%s) nor a valid duration (%v)", errt, errd)
-
-}
-
 func (c *cmdChatInbox) ParseArgv(ctx *cli.Context) (err error) {
 	var before, after time.Time
 	if before, err = parseTimeFromRFC3339OrDurationFromPast(ctx.String("before")); err != nil {
@@ -193,8 +126,8 @@ func (c *cmdChatInbox) ParseArgv(ctx *cli.Context) (err error) {
 	}
 
 	c.selector = keybase1.MessageSelector{
-		MessageTypes: []chat1.MessageType{chat1.MessageType_TEXT, chat1.MessageType_ATTACHMENT},
-		LimitNumber:  ctx.Int("limit"),
+		MessageTypes:         []chat1.MessageType{chat1.MessageType_TEXT, chat1.MessageType_ATTACHMENT},
+		LimitPerConversation: ctx.Int("limit"),
 	}
 
 	switch {

@@ -38,7 +38,7 @@ const codeSnippetBlockStyle = {
   paddingTop: globalMargins.xtiny,
 }
 
-const neutralStyle = {...wrapStyle, color: undefined, fontWeight: undefined}
+const textBlockStyle = {display: 'block', ...wrapStyle, color: undefined, fontWeight: undefined}
 const linkStyle = {...wrapStyle, fontWeight: undefined}
 const neutralPreviewStyle = {color: undefined, fontWeight: undefined}
 const boldStyle = {...wrapStyle, color: undefined}
@@ -59,14 +59,16 @@ function previewCreateComponent (type, key, children, options) {
 
 function messageCreateComponent (type, key, children, options) {
   switch (type) {
+    case 'markup':
+      return <Box key={key}>{children}</Box>
     case 'inline-code':
       return <Text type='Body' key={key} style={codeSnippetStyle}>{children}</Text>
     case 'code-block':
       return <Text type='Body' key={key} style={codeSnippetBlockStyle}>{children}</Text>
     case 'link':
       return <Text type='BodyPrimaryLink' key={key} style={linkStyle} onClickURL={options.href}>{children}</Text>
-    case 'text':
-      return <Text type='Body' key={key} style={neutralStyle}>{children}</Text>
+    case 'text-block':
+      return <Text type='Body' key={key} style={textBlockStyle}>{children}</Text>
     case 'bold':
       return <Text type='BodySemibold' key={key} style={boldStyle}>{children}</Text>
     case 'italic':
@@ -74,7 +76,7 @@ function messageCreateComponent (type, key, children, options) {
     case 'strike':
       return <Text type='Body' key={key} style={strikeStyle}>{children}</Text>
     case 'emoji':
-      return <EmojiIfExists size={16} key={key} style={neutralStyle}>{children}</EmojiIfExists>
+      return <EmojiIfExists size={16} key={key}>{children}</EmojiIfExists>
     case 'native-emoji':
       return <Emoji size={16} key={key}>{children}</Emoji>
     case 'quote-block':

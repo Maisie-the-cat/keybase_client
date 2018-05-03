@@ -38974,19 +38974,6 @@ exports[`Storyshots Common Meta 1`] = `
   display: block;
 }
 
-.css-1,
-[data-css-1] {
-  font-size: 14px;
-  line-height: 18px;
-  color: #ffffff;
-  -webkit-font-smoothing: antialiased;
-  text-rendering: optimizeLegibility;
-  font-family: OpenSans;
-  font-weight: 600;
-  text-align: center;
-  white-space: pre;
-}
-
 <div
   style={
     Object {
@@ -41684,285 +41671,55 @@ exports[`Storyshots Common/Input Auto cap characters 1`] = `
           "alignItems": "center",
           "display": "flex",
           "flexDirection": "column",
-          "width": 420,
+          "marginBottom": 16,
+          "marginTop": 16,
         }
       }
     >
-      <div
-        style={
-          Object {
-            "alignItems": "center",
-            "display": "flex",
-            "flexDirection": "column",
-            "marginBottom": 16,
-            "marginTop": 16,
-          }
-        }
-      >
-        <style>
-          ::-webkit-input-placeholder { color: rgba(0,0,0,.2); }
-        </style>
-        <span
-          className="css-0"
-          onClick={undefined}
-          title={undefined}
-        />
-        <textarea
-          autoFocus={undefined}
-          className={undefined}
-          onBlur={[Function]}
-          onChange={[Function]}
-          onClick={[Function]}
-          onCompositionEnd={[Function]}
-          onCompositionStart={[Function]}
-          onFocus={[Function]}
-          onKeyDown={[Function]}
-          onKeyUp={[Function]}
-          placeholder={undefined}
-          readOnly={undefined}
-          rows={2}
-          style={
-            Object {
-              "WebkitFontSmoothing": "antialiased",
-              "backgroundColor": "rgba(0, 0, 0, 0)",
-              "border": "none",
-              "borderBottom": "1px solid rgba(0, 0, 0, 0.10)",
-              "color": "rgba(0, 0, 0, 0.75)",
-              "flex": 1,
-              "fontFamily": "OpenSans",
-              "fontSize": 16,
-              "fontWeight": 600,
-              "height": "initial",
-              "lineHeight": "20px",
-              "minHeight": 41,
-              "minWidth": 333,
-              "outlineWidth": 0,
-              "overflowY": "hidden",
-              "paddingBottom": 0,
-              "paddingTop": 0,
-              "resize": "none",
-              "textAlign": "center",
-              "textRendering": "optimizeLegibility",
-              "width": "100%",
-              "wrap": "off",
-            }
-          }
-        />
-      </div>
-      <div
+      <style>
+        ::-webkit-input-placeholder { color: rgba(0,0,0,.2); }
+      </style>
+      <span
+        className="css-0"
+        onClick={undefined}
+        title={undefined}
+      />
+      <input
+        autoFocus={undefined}
+        className={undefined}
+        onBlur={[Function]}
+        onChange={[Function]}
         onClick={[Function]}
-        onMouseDown={[Function]}
-        onMouseEnter={undefined}
-        onMouseLeave={undefined}
-        onMouseUp={[Function]}
+        onCompositionEnd={[Function]}
+        onCompositionStart={[Function]}
+        onFocus={[Function]}
+        onKeyDown={[Function]}
+        onKeyUp={[Function]}
+        placeholder={undefined}
+        readOnly={undefined}
         style={
           Object {
-            "alignItems": "center",
-            "alignSelf": "center",
-            "backgroundColor": "#4C8EFF",
-            "borderRadius": 50,
-            "cursor": "pointer",
-            "display": "inline-block",
-            "flexDirection": "column",
-            "height": 32,
-            "justifyContent": "center",
-            "lineHeight": "inherit",
-            "minWidth": undefined,
-            "paddingLeft": 24,
-            "paddingRight": 24,
-            "position": "relative",
-            "textAlign": "left",
-            "transform": "none",
-            "transition": "none",
+            "WebkitFontSmoothing": "antialiased",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "border": "none",
+            "borderBottom": "1px solid rgba(0, 0, 0, 0.10)",
+            "color": "rgba(0, 0, 0, 0.75)",
+            "flex": 1,
+            "fontFamily": "OpenSans",
+            "fontSize": 16,
+            "fontWeight": 600,
+            "height": 28,
+            "lineHeight": "20px",
+            "maxWidth": 460,
+            "minWidth": 333,
+            "outlineWidth": 0,
+            "textAlign": "center",
+            "textRendering": "optimizeLegibility",
           }
         }
-      >
-        <div
-          style={
-            Object {
-              "alignItems": "center",
-              "display": "flex",
-              "flexDirection": "row",
-              "height": "100%",
-              "justifyContent": "center",
-              "position": "relative",
-            }
-          }
-        >
-          <span
-            className="css-1"
-            onClick={undefined}
-            title={undefined}
-          >
-            Insert "foo" (enter)
-          </span>
-        </div>
-      </div>
-    </div>
-    <div
-      id="modal-root"
-    />
-  </div>
-</div>
-`;
-
-exports[`Storyshots Common/Input Empty (uncontrolled) 1`] = `
-.css-0,
-[data-css-0] {
-  font-size: 11px;
-  line-height: 15px;
-  color: #4C8EFF;
-  -webkit-font-smoothing: antialiased;
-  text-rendering: optimizeLegibility;
-  font-family: OpenSans;
-  font-weight: 600;
-  text-align: center;
-  min-height: 15px;
-  display: block;
-}
-
-.css-1,
-[data-css-1] {
-  font-size: 14px;
-  line-height: 18px;
-  color: #ffffff;
-  -webkit-font-smoothing: antialiased;
-  text-rendering: optimizeLegibility;
-  font-family: OpenSans;
-  font-weight: 600;
-  text-align: center;
-  white-space: pre;
-}
-
-<div
-  style={
-    Object {
-      "flex": 1,
-      "overflow": "auto",
-    }
-  }
->
-  <div
-    style={
-      Object {
-        "height": "100%",
-      }
-    }
-  >
-    <div
-      style={
-        Object {
-          "alignItems": "center",
-          "display": "flex",
-          "flexDirection": "column",
-          "width": 420,
-        }
-      }
-    >
-      <div
-        style={
-          Object {
-            "alignItems": "center",
-            "display": "flex",
-            "flexDirection": "column",
-            "marginBottom": 16,
-            "marginTop": 16,
-          }
-        }
-      >
-        <style>
-          ::-webkit-input-placeholder { color: rgba(0,0,0,.2); }
-        </style>
-        <span
-          className="css-0"
-          onClick={undefined}
-          title={undefined}
-        />
-        <input
-          autoFocus={undefined}
-          className={undefined}
-          onBlur={[Function]}
-          onChange={[Function]}
-          onClick={[Function]}
-          onCompositionEnd={[Function]}
-          onCompositionStart={[Function]}
-          onFocus={[Function]}
-          onKeyDown={[Function]}
-          onKeyUp={[Function]}
-          placeholder={undefined}
-          readOnly={undefined}
-          style={
-            Object {
-              "WebkitFontSmoothing": "antialiased",
-              "backgroundColor": "rgba(0, 0, 0, 0)",
-              "border": "none",
-              "borderBottom": "1px solid rgba(0, 0, 0, 0.10)",
-              "color": "rgba(0, 0, 0, 0.75)",
-              "flex": 1,
-              "fontFamily": "OpenSans",
-              "fontSize": 16,
-              "fontWeight": 600,
-              "height": 28,
-              "lineHeight": "20px",
-              "maxWidth": 460,
-              "minWidth": 333,
-              "outlineWidth": 0,
-              "textAlign": "center",
-              "textRendering": "optimizeLegibility",
-            }
-          }
-          type="text"
-        />
-      </div>
-      <div
-        onClick={[Function]}
-        onMouseDown={[Function]}
-        onMouseEnter={undefined}
-        onMouseLeave={undefined}
-        onMouseUp={[Function]}
-        style={
-          Object {
-            "alignItems": "center",
-            "alignSelf": "center",
-            "backgroundColor": "#4C8EFF",
-            "borderRadius": 50,
-            "cursor": "pointer",
-            "display": "inline-block",
-            "flexDirection": "column",
-            "height": 32,
-            "justifyContent": "center",
-            "lineHeight": "inherit",
-            "minWidth": undefined,
-            "paddingLeft": 24,
-            "paddingRight": 24,
-            "position": "relative",
-            "textAlign": "left",
-            "transform": "none",
-            "transition": "none",
-          }
-        }
-      >
-        <div
-          style={
-            Object {
-              "alignItems": "center",
-              "display": "flex",
-              "flexDirection": "row",
-              "height": "100%",
-              "justifyContent": "center",
-              "position": "relative",
-            }
-          }
-        >
-          <span
-            className="css-1"
-            onClick={undefined}
-            title={undefined}
-          >
-            Insert "foo" (enter)
-          </span>
-        </div>
-      </div>
+        type="text"
+        value=""
+      />
     </div>
     <div
       id="modal-root"
@@ -42358,6 +42115,19 @@ exports[`Storyshots Common/Input Empty (multiline) (uncontrolled) 1`] = `
   display: block;
 }
 
+.css-1,
+[data-css-1] {
+  font-size: 14px;
+  line-height: 18px;
+  color: #ffffff;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  font-family: OpenSans;
+  font-weight: 600;
+  text-align: center;
+  white-space: pre;
+}
+
 <div
   style={
     Object {
@@ -42379,55 +42149,285 @@ exports[`Storyshots Common/Input Empty (multiline) (uncontrolled) 1`] = `
           "alignItems": "center",
           "display": "flex",
           "flexDirection": "column",
-          "marginBottom": 16,
-          "marginTop": 16,
+          "width": 420,
         }
       }
     >
-      <style>
-        ::-webkit-input-placeholder { color: rgba(0,0,0,.2); }
-      </style>
-      <span
-        className="css-0"
-        onClick={undefined}
-        title={undefined}
-      />
-      <input
-        autoFocus={undefined}
-        className={undefined}
-        onBlur={[Function]}
-        onChange={[Function]}
-        onClick={[Function]}
-        onCompositionEnd={[Function]}
-        onCompositionStart={[Function]}
-        onFocus={[Function]}
-        onKeyDown={[Function]}
-        onKeyUp={[Function]}
-        placeholder={undefined}
-        readOnly={undefined}
+      <div
         style={
           Object {
-            "WebkitFontSmoothing": "antialiased",
-            "backgroundColor": "rgba(0, 0, 0, 0)",
-            "border": "none",
-            "borderBottom": "1px solid rgba(0, 0, 0, 0.10)",
-            "color": "rgba(0, 0, 0, 0.75)",
-            "flex": 1,
-            "fontFamily": "OpenSans",
-            "fontSize": 16,
-            "fontWeight": 600,
-            "height": 28,
-            "lineHeight": "20px",
-            "maxWidth": 460,
-            "minWidth": 333,
-            "outlineWidth": 0,
-            "textAlign": "center",
-            "textRendering": "optimizeLegibility",
+            "alignItems": "center",
+            "display": "flex",
+            "flexDirection": "column",
+            "marginBottom": 16,
+            "marginTop": 16,
           }
         }
-        type="text"
-        value=""
-      />
+      >
+        <style>
+          ::-webkit-input-placeholder { color: rgba(0,0,0,.2); }
+        </style>
+        <span
+          className="css-0"
+          onClick={undefined}
+          title={undefined}
+        />
+        <textarea
+          autoFocus={undefined}
+          className={undefined}
+          onBlur={[Function]}
+          onChange={[Function]}
+          onClick={[Function]}
+          onCompositionEnd={[Function]}
+          onCompositionStart={[Function]}
+          onFocus={[Function]}
+          onKeyDown={[Function]}
+          onKeyUp={[Function]}
+          placeholder={undefined}
+          readOnly={undefined}
+          rows={2}
+          style={
+            Object {
+              "WebkitFontSmoothing": "antialiased",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "border": "none",
+              "borderBottom": "1px solid rgba(0, 0, 0, 0.10)",
+              "color": "rgba(0, 0, 0, 0.75)",
+              "flex": 1,
+              "fontFamily": "OpenSans",
+              "fontSize": 16,
+              "fontWeight": 600,
+              "height": "initial",
+              "lineHeight": "20px",
+              "minHeight": 41,
+              "minWidth": 333,
+              "outlineWidth": 0,
+              "overflowY": "hidden",
+              "paddingBottom": 0,
+              "paddingTop": 0,
+              "resize": "none",
+              "textAlign": "center",
+              "textRendering": "optimizeLegibility",
+              "width": "100%",
+              "wrap": "off",
+            }
+          }
+        />
+      </div>
+      <div
+        onClick={[Function]}
+        onMouseDown={[Function]}
+        onMouseEnter={undefined}
+        onMouseLeave={undefined}
+        onMouseUp={[Function]}
+        style={
+          Object {
+            "alignItems": "center",
+            "alignSelf": "center",
+            "backgroundColor": "#4C8EFF",
+            "borderRadius": 50,
+            "cursor": "pointer",
+            "display": "inline-block",
+            "flexDirection": "column",
+            "height": 32,
+            "justifyContent": "center",
+            "lineHeight": "inherit",
+            "minWidth": undefined,
+            "paddingLeft": 24,
+            "paddingRight": 24,
+            "position": "relative",
+            "textAlign": "left",
+            "transform": "none",
+            "transition": "none",
+          }
+        }
+      >
+        <div
+          style={
+            Object {
+              "alignItems": "center",
+              "display": "flex",
+              "flexDirection": "row",
+              "height": "100%",
+              "justifyContent": "center",
+              "position": "relative",
+            }
+          }
+        >
+          <span
+            className="css-1"
+            onClick={undefined}
+            title={undefined}
+          >
+            Insert "foo" (enter)
+          </span>
+        </div>
+      </div>
+    </div>
+    <div
+      id="modal-root"
+    />
+  </div>
+</div>
+`;
+
+exports[`Storyshots Common/Input Empty (uncontrolled) 1`] = `
+.css-0,
+[data-css-0] {
+  font-size: 11px;
+  line-height: 15px;
+  color: #4C8EFF;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  font-family: OpenSans;
+  font-weight: 600;
+  text-align: center;
+  min-height: 15px;
+  display: block;
+}
+
+.css-1,
+[data-css-1] {
+  font-size: 14px;
+  line-height: 18px;
+  color: #ffffff;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  font-family: OpenSans;
+  font-weight: 600;
+  text-align: center;
+  white-space: pre;
+}
+
+<div
+  style={
+    Object {
+      "flex": 1,
+      "overflow": "auto",
+    }
+  }
+>
+  <div
+    style={
+      Object {
+        "height": "100%",
+      }
+    }
+  >
+    <div
+      style={
+        Object {
+          "alignItems": "center",
+          "display": "flex",
+          "flexDirection": "column",
+          "width": 420,
+        }
+      }
+    >
+      <div
+        style={
+          Object {
+            "alignItems": "center",
+            "display": "flex",
+            "flexDirection": "column",
+            "marginBottom": 16,
+            "marginTop": 16,
+          }
+        }
+      >
+        <style>
+          ::-webkit-input-placeholder { color: rgba(0,0,0,.2); }
+        </style>
+        <span
+          className="css-0"
+          onClick={undefined}
+          title={undefined}
+        />
+        <input
+          autoFocus={undefined}
+          className={undefined}
+          onBlur={[Function]}
+          onChange={[Function]}
+          onClick={[Function]}
+          onCompositionEnd={[Function]}
+          onCompositionStart={[Function]}
+          onFocus={[Function]}
+          onKeyDown={[Function]}
+          onKeyUp={[Function]}
+          placeholder={undefined}
+          readOnly={undefined}
+          style={
+            Object {
+              "WebkitFontSmoothing": "antialiased",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "border": "none",
+              "borderBottom": "1px solid rgba(0, 0, 0, 0.10)",
+              "color": "rgba(0, 0, 0, 0.75)",
+              "flex": 1,
+              "fontFamily": "OpenSans",
+              "fontSize": 16,
+              "fontWeight": 600,
+              "height": 28,
+              "lineHeight": "20px",
+              "maxWidth": 460,
+              "minWidth": 333,
+              "outlineWidth": 0,
+              "textAlign": "center",
+              "textRendering": "optimizeLegibility",
+            }
+          }
+          type="text"
+        />
+      </div>
+      <div
+        onClick={[Function]}
+        onMouseDown={[Function]}
+        onMouseEnter={undefined}
+        onMouseLeave={undefined}
+        onMouseUp={[Function]}
+        style={
+          Object {
+            "alignItems": "center",
+            "alignSelf": "center",
+            "backgroundColor": "#4C8EFF",
+            "borderRadius": 50,
+            "cursor": "pointer",
+            "display": "inline-block",
+            "flexDirection": "column",
+            "height": 32,
+            "justifyContent": "center",
+            "lineHeight": "inherit",
+            "minWidth": undefined,
+            "paddingLeft": 24,
+            "paddingRight": 24,
+            "position": "relative",
+            "textAlign": "left",
+            "transform": "none",
+            "transition": "none",
+          }
+        }
+      >
+        <div
+          style={
+            Object {
+              "alignItems": "center",
+              "display": "flex",
+              "flexDirection": "row",
+              "height": "100%",
+              "justifyContent": "center",
+              "position": "relative",
+            }
+          }
+        >
+          <span
+            className="css-1"
+            onClick={undefined}
+            title={undefined}
+          >
+            Insert "foo" (enter)
+          </span>
+        </div>
+      </div>
     </div>
     <div
       id="modal-root"

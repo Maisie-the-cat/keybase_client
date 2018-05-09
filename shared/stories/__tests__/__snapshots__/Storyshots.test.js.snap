@@ -36383,6 +36383,47 @@ exports[`Storyshots Common Icon 1`] = `
               className={undefined}
               draggable="false"
               onClick={[Function]}
+              srcSet="icons/icon-stellar-coins-flying-48.png 1x, icons/icon-stellar-coins-flying-48@2x.png 2x"
+              style={
+                Object {
+                  "cursor": "pointer",
+                  "userSelect": "none",
+                }
+              }
+              title="hint text"
+            />
+          </span>
+        </div>
+        <div>
+          <span
+            className="css-1"
+            onClick={[Function]}
+            onMouseEnter={[Function]}
+            onMouseLeave={[Function]}
+            style={
+              Object {
+                "WebkitFontSmoothing": "antialiased",
+                "borderColor": "rgba(0, 0, 0, 0.05)",
+                "borderStyle": "solid",
+                "borderWidth": 1,
+                "cursor": "pointer",
+                "fontFamily": "kb",
+                "fontSize": 16,
+                "fontStyle": "normal",
+                "fontVariant": "normal",
+                "fontWeight": "normal",
+                "lineHeight": 1,
+                "margin": 5,
+                "speak": "none",
+                "textTransform": "none",
+                "userSelect": "none",
+              }
+            }
+          >
+            <img
+              className={undefined}
+              draggable="false"
+              onClick={[Function]}
               srcSet="icons/icon-team-placeholder-avatar-48.png 1x, icons/icon-team-placeholder-avatar-48@2x.png 2x"
               style={
                 Object {
@@ -217089,6 +217130,7 @@ exports[`Storyshots Wallets/SendForm Send 1`] = `
           "display": "flex",
           "flexDirection": "column",
           "justifyContent": "flex-start",
+          "maxWidth": 360,
         }
       }
     >
@@ -217096,20 +217138,44 @@ exports[`Storyshots Wallets/SendForm Send 1`] = `
         style={
           Object {
             "alignItems": "stretch",
-            "alignSelf": "center",
             "display": "flex",
-            "flexDirection": "column",
+            "flexDirection": "row",
+            "height": 60,
             "justifyContent": "flex-start",
+            "width": "100%",
           }
         }
       >
-        <span
-          className="css-0"
-          onClick={undefined}
-          title={undefined}
+        <div
+          style={
+            Object {
+              "alignItems": "stretch",
+              "alignSelf": "flex-end",
+              "backgroundColor": "#704eba",
+              "borderRadius": "4px 4px 0 0",
+              "display": "flex",
+              "flexDirection": "row",
+              "height": 48,
+              "justifyContent": "center",
+              "width": "100%",
+            }
+          }
         >
-          Header
-        </span>
+          <img
+            className={undefined}
+            draggable="false"
+            onClick={null}
+            srcSet="icons/icon-stellar-coins-flying-48.png 1x, icons/icon-stellar-coins-flying-48@2x.png 2x"
+            style={
+              Object {
+                "position": "relative",
+                "top": -9,
+                "userSelect": "none",
+              }
+            }
+            title={undefined}
+          />
+        </div>
       </div>
       <div
         style={

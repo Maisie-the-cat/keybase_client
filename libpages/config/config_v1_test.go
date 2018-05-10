@@ -9,7 +9,6 @@ import (
 	"testing"
 
 	"github.com/stretchr/testify/require"
-	"golang.org/x/crypto/bcrypt"
 )
 
 func TestConfigV1Default(t *testing.T) {
@@ -85,17 +84,6 @@ func TestConfigV1Invalid(t *testing.T) {
 	}).EnsureInit()
 	require.Error(t, err)
 	require.IsType(t, ErrInvalidPermissions{}, err)
-}
-
-func generatePasswordHashForTestOrBust(t *testing.T, password string) []byte {
-	passwordHash, err := bcrypt.GenerateFromPassword(
-		[]byte(password), bcrypt.MinCost)
-	require.NoError(t, err)
-	return passwordHash
-}
-
-func stringPtr(str string) *string {
-	return &str
 }
 
 func TestConfigV1Full(t *testing.T) {

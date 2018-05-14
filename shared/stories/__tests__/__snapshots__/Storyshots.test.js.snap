@@ -78172,11 +78172,25 @@ exports[`Storyshots Profile/PGP Finished Generated Pgp 1`] = `
 
 .css-2,
 [data-css-2] {
-  color: #ffffff;
+  font-size: 13px;
+  line-height: 17px;
+  color: rgba(0, 0, 0, 0.75);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  font-family: OpenSans;
+  font-weight: 400;
+  margin-bottom: 24px;
+  padding-left: 40px;
+  padding-right: 40px;
 }
 
 .css-3,
 [data-css-3] {
+  color: #ffffff;
+}
+
+.css-4,
+[data-css-4] {
   font-size: 13px;
   line-height: 17px;
   color: rgba(0, 0, 0, 0.75);
@@ -78186,8 +78200,8 @@ exports[`Storyshots Profile/PGP Finished Generated Pgp 1`] = `
   font-weight: 400;
 }
 
-.css-4,
-[data-css-4] {
+.css-5,
+[data-css-5] {
   font-size: 11px;
   line-height: 15px;
   color: rgba(0, 0, 0, 0.40);
@@ -78198,8 +78212,8 @@ exports[`Storyshots Profile/PGP Finished Generated Pgp 1`] = `
   margin-left: 21px;
 }
 
-.css-5,
-[data-css-5] {
+.css-6,
+[data-css-6] {
   font-size: 14px;
   line-height: 18px;
   color: #ffffff;
@@ -78298,7 +78312,7 @@ exports[`Storyshots Profile/PGP Finished Generated Pgp 1`] = `
               onClick={undefined}
               title={undefined}
             >
-              Your PGP key was generated!
+              Success!
             </span>
           </div>
         </div>
@@ -78371,6 +78385,13 @@ exports[`Storyshots Profile/PGP Finished Generated Pgp 1`] = `
             >
               Here is your unique public key!
             </span>
+            <span
+              className="css-2"
+              onClick={undefined}
+              title={undefined}
+            >
+              Your private key has been written to Keybase’s local keychain. You can learn to use it with \`keybase pgp help\` from your terminal. If you have GPG installed, it has also been written to GPG’s keychain.
+            </span>
             <div
               style={
                 Object {
@@ -78399,6 +78420,7 @@ exports[`Storyshots Profile/PGP Finished Generated Pgp 1`] = `
                     "padding": 10,
                     "textAlign": "left",
                     "textRendering": "optimizeLegibility",
+                    "userSelect": "all",
                     "whiteSpace": "pre-wrap",
                     "wordWrap": "break-word",
                   }
@@ -78457,7 +78479,7 @@ SeCBEOremB3gZG24OIVncpr0U6qITaFIe6iHmx53sID9JAKwfxAIwcktXe+aGtWp
                 >
                   <div>
                     <span
-                      className="css-2"
+                      className="css-3"
                       onClick={null}
                       onMouseEnter={undefined}
                       onMouseLeave={undefined}
@@ -78486,15 +78508,15 @@ SeCBEOremB3gZG24OIVncpr0U6qITaFIe6iHmx53sID9JAKwfxAIwcktXe+aGtWp
                   </div>
                 </div>
                 <span
-                  className="css-3"
+                  className="css-4"
                   onClick={undefined}
                   title={undefined}
                 >
-                  Store encrypted private key on Keybase's server (recommended)
+                  Store encrypted private key on Keybase's server
                 </span>
               </div>
               <span
-                className="css-4"
+                className="css-5"
                 onClick={undefined}
                 title={undefined}
               >
@@ -78543,7 +78565,7 @@ SeCBEOremB3gZG24OIVncpr0U6qITaFIe6iHmx53sID9JAKwfxAIwcktXe+aGtWp
                 }
               >
                 <span
-                  className="css-5"
+                  className="css-6"
                   onClick={undefined}
                   title={undefined}
                 >

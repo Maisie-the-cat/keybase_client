@@ -52556,7 +52556,6 @@ exports[`Storyshots Common/New input Multiline 1`] = `
               "resize": "none",
               "textRendering": "optimizeLegibility",
               "width": "100%",
-              "wrap": "off",
             }
           }
         />
@@ -53368,7 +53367,6 @@ exports[`Storyshots Common/Plain input Multiline 1`] = `
             "resize": "none",
             "textRendering": "optimizeLegibility",
             "width": "100%",
-            "wrap": "off",
           }
         }
       />
@@ -53440,7 +53438,6 @@ exports[`Storyshots Common/Plain input Multiline with row constraints 1`] = `
             "resize": "none",
             "textRendering": "optimizeLegibility",
             "width": "100%",
-            "wrap": "off",
           }
         }
       />
@@ -221360,7 +221357,8 @@ exports[`Storyshots Wallets/SendForm Send 1`] = `
               "alignItems": "stretch",
               "alignSelf": "flex-end",
               "backgroundColor": "#704eba",
-              "borderRadius": "4px 4px 0 0",
+              "borderTopLeftRadius": 4,
+              "borderTopRightRadius": 4,
               "display": "flex",
               "flexDirection": "row",
               "height": 48,

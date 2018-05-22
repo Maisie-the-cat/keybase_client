@@ -3146,8 +3146,13 @@ exports[`Storyshots Chat/Conversation/Input Pending waiting 1`] = `
   color: rgba(0, 0, 0, 0.40);
 }
 
-.css-1,
-[data-css-1] {
+.css-0:hover,
+[data-css-0]:hover {
+  color: rgba(0, 0, 0, 0.75);
+}
+
+.css-2,
+[data-css-2] {
   font-size: 11px;
   line-height: 15px;
   color: rgba(0, 0, 0, 0.40);
@@ -3162,8 +3167,8 @@ exports[`Storyshots Chat/Conversation/Input Pending waiting 1`] = `
   -webkit-flex-grow: 1;
 }
 
-.css-2,
-[data-css-2] {
+.css-3,
+[data-css-3] {
   font-size: 11px;
   line-height: 15px;
   color: rgba(0, 0, 0, 0.20);
@@ -3276,8 +3281,8 @@ exports[`Storyshots Chat/Conversation/Input Pending waiting 1`] = `
                 onFocus={[Function]}
                 onKeyDown={[Function]}
                 onKeyUp={[Function]}
-                placeholder="Creating conversation..."
-                readOnly="readonly"
+                placeholder="Write a message"
+                readOnly={undefined}
                 rows={1}
                 style={
                   Object {
@@ -3308,12 +3313,13 @@ exports[`Storyshots Chat/Conversation/Input Pending waiting 1`] = `
             <div>
               <span
                 className="css-0"
-                onClick={null}
+                onClick={[Function]}
                 onMouseEnter={undefined}
                 onMouseLeave={undefined}
                 style={
                   Object {
                     "WebkitFontSmoothing": "antialiased",
+                    "cursor": "pointer",
                     "fontFamily": "kb",
                     "fontSize": 16,
                     "fontStyle": "normal",
@@ -3334,12 +3340,13 @@ exports[`Storyshots Chat/Conversation/Input Pending waiting 1`] = `
             <div>
               <span
                 className="css-0"
-                onClick={null}
+                onClick={[Function]}
                 onMouseEnter={undefined}
                 onMouseLeave={undefined}
                 style={
                   Object {
                     "WebkitFontSmoothing": "antialiased",
+                    "cursor": "pointer",
                     "fontFamily": "kb",
                     "fontSize": 16,
                     "fontStyle": "normal",
@@ -3368,14 +3375,14 @@ exports[`Storyshots Chat/Conversation/Input Pending waiting 1`] = `
             }
           >
             <span
-              className="css-1"
+              className="css-2"
               onClick={undefined}
               title={undefined}
             >
               
             </span>
             <span
-              className="css-2"
+              className="css-3"
               onClick={[Function]}
               title={undefined}
             >
@@ -7953,6 +7960,559 @@ exports[`Storyshots Chat/Conversation/Set explode time Selected 1`] = `
           </div>
         </div>
       </div>
+    </div>
+    <div
+      id="modal-root"
+    />
+  </div>
+</div>
+`;
+
+exports[`Storyshots Chat/Conversation/StartConversation Add more 1`] = `
+.css-0,
+[data-css-0] {
+  font-size: 11px;
+  line-height: 15px;
+  color: rgba(0, 0, 0, 0.40);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  font-family: OpenSans;
+  font-weight: 400;
+  margin-left: 24px;
+  margin-right: 24px;
+  text-align: center;
+}
+
+.css-1,
+[data-css-1] {
+  color: #ffffff;
+}
+
+.css-2,
+[data-css-2] {
+  font-size: 14px;
+  line-height: 18px;
+  color: #ffffff;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  font-family: OpenSans;
+  font-weight: 600;
+  text-align: center;
+  white-space: pre;
+}
+
+.css-3,
+[data-css-3] {
+  font-size: 11px;
+  line-height: 15px;
+  color: rgba(0, 0, 0, 0.40);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  font-family: OpenSans;
+  font-weight: 400;
+}
+
+<div
+  style={
+    Object {
+      "flex": 1,
+      "overflow": "auto",
+    }
+  }
+>
+  <div
+    style={
+      Object {
+        "height": "100%",
+      }
+    }
+  >
+    <div
+      style={
+        Object {
+          "alignItems": "center",
+          "alignSelf": "center",
+          "backgroundColor": "#ffffff",
+          "display": "flex",
+          "flex": 1,
+          "flexDirection": "column",
+          "justifyContent": "center",
+          "padding": 8,
+          "width": "100%",
+        }
+      }
+    >
+      <div
+        style={
+          Object {
+            "height": 16,
+          }
+        }
+      />
+      <span
+        className="css-0"
+        onClick={undefined}
+        title={undefined}
+      >
+        You haven't chatted with 
+        chris,max
+         yet.
+      </span>
+      <div
+        style={
+          Object {
+            "height": 16,
+          }
+        }
+      />
+      <div
+        onClick={[Function]}
+        onMouseDown={[Function]}
+        onMouseEnter={undefined}
+        onMouseLeave={undefined}
+        onMouseUp={[Function]}
+        style={
+          Object {
+            "alignItems": "center",
+            "alignSelf": "center",
+            "backgroundColor": "#4C8EFF",
+            "borderRadius": 50,
+            "cursor": "pointer",
+            "display": "inline-block",
+            "flexDirection": "column",
+            "height": 32,
+            "justifyContent": "center",
+            "lineHeight": "inherit",
+            "minWidth": undefined,
+            "paddingLeft": 24,
+            "paddingRight": 24,
+            "position": "relative",
+            "textAlign": "left",
+            "transform": "none",
+            "transition": "none",
+          }
+        }
+      >
+        <div
+          style={
+            Object {
+              "alignItems": "center",
+              "display": "flex",
+              "flexDirection": "row",
+              "height": "100%",
+              "justifyContent": "center",
+              "position": "relative",
+            }
+          }
+        >
+          <div>
+            <span
+              className="css-1"
+              onClick={null}
+              onMouseEnter={undefined}
+              onMouseLeave={undefined}
+              style={
+                Object {
+                  "WebkitFontSmoothing": "antialiased",
+                  "fontFamily": "kb",
+                  "fontSize": 16,
+                  "fontStyle": "normal",
+                  "fontVariant": "normal",
+                  "fontWeight": "normal",
+                  "lineHeight": 1,
+                  "marginRight": 8,
+                  "speak": "none",
+                  "textTransform": "none",
+                  "userSelect": "none",
+                }
+              }
+            >
+              
+            </span>
+          </div>
+          <span
+            className="css-2"
+            onClick={undefined}
+            title={undefined}
+          >
+            Start chatting
+          </span>
+        </div>
+      </div>
+      <div
+        style={
+          Object {
+            "height": 16,
+          }
+        }
+      />
+      <span
+        className="css-3"
+        onClick={undefined}
+        title={undefined}
+      >
+        or add more participants.
+      </span>
+      <div
+        style={
+          Object {
+            "height": 16,
+          }
+        }
+      />
+    </div>
+    <div
+      id="modal-root"
+    />
+  </div>
+</div>
+`;
+
+exports[`Storyshots Chat/Conversation/StartConversation Loading 1`] = `
+.css-0,
+[data-css-0] {
+  font-size: 11px;
+  line-height: 15px;
+  color: rgba(0, 0, 0, 0.40);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  font-family: OpenSans;
+  font-weight: 400;
+  margin-left: 24px;
+  margin-right: 24px;
+  text-align: center;
+}
+
+.css-1,
+[data-css-1] {
+  font-size: 11px;
+  line-height: 15px;
+  color: rgba(0, 0, 0, 0.40);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  font-family: OpenSans;
+  font-weight: 400;
+}
+
+<div
+  style={
+    Object {
+      "flex": 1,
+      "overflow": "auto",
+    }
+  }
+>
+  <div
+    style={
+      Object {
+        "height": "100%",
+      }
+    }
+  >
+    <div
+      style={
+        Object {
+          "alignItems": "center",
+          "alignSelf": "center",
+          "backgroundColor": "#ffffff",
+          "display": "flex",
+          "flex": 1,
+          "flexDirection": "column",
+          "justifyContent": "center",
+          "padding": 8,
+          "width": "100%",
+        }
+      }
+    >
+      <div
+        style={
+          Object {
+            "height": 16,
+          }
+        }
+      />
+      <span
+        className="css-0"
+        onClick={undefined}
+        title={undefined}
+      >
+        You haven't chatted with 
+        chris,max
+         yet.
+      </span>
+      <div
+        style={
+          Object {
+            "height": 16,
+          }
+        }
+      />
+      <div
+        onClick={null}
+        onMouseDown={[Function]}
+        onMouseEnter={undefined}
+        onMouseLeave={undefined}
+        onMouseUp={[Function]}
+        style={
+          Object {
+            "alignItems": "center",
+            "alignSelf": "center",
+            "backgroundColor": "#4C8EFF",
+            "borderRadius": 50,
+            "display": "inline-block",
+            "flexDirection": "column",
+            "height": 32,
+            "justifyContent": "center",
+            "lineHeight": "inherit",
+            "minWidth": undefined,
+            "opacity": 0.3,
+            "paddingLeft": 24,
+            "paddingRight": 24,
+            "position": "relative",
+            "textAlign": "left",
+            "transform": "none",
+            "transition": "none",
+          }
+        }
+      >
+        <div
+          style={
+            Object {
+              "alignItems": "center",
+              "display": "flex",
+              "flexDirection": "row",
+              "height": "100%",
+              "justifyContent": "center",
+              "position": "relative",
+            }
+          }
+        >
+          <div
+            style={
+              Object {
+                "alignItems": "center",
+                "bottom": 0,
+                "display": "flex",
+                "justifyContent": "center",
+                "left": 0,
+                "position": "absolute",
+                "right": 0,
+                "top": 0,
+              }
+            }
+          >
+            <img
+              className={undefined}
+              draggable="false"
+              onClick={null}
+              srcSet="icons/icon-progress-white-static.png 1x, icons/icon-progress-white-static@2x.png 2x"
+              style={
+                Object {
+                  "height": 20,
+                  "userSelect": "none",
+                }
+              }
+              title={undefined}
+            />
+          </div>
+        </div>
+      </div>
+      <div
+        style={
+          Object {
+            "height": 16,
+          }
+        }
+      />
+      <span
+        className="css-1"
+        onClick={undefined}
+        title={undefined}
+      >
+        or add more participants.
+      </span>
+      <div
+        style={
+          Object {
+            "height": 16,
+          }
+        }
+      />
+    </div>
+    <div
+      id="modal-root"
+    />
+  </div>
+</div>
+`;
+
+exports[`Storyshots Chat/Conversation/StartConversation No add more 1`] = `
+.css-0,
+[data-css-0] {
+  font-size: 11px;
+  line-height: 15px;
+  color: rgba(0, 0, 0, 0.40);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  font-family: OpenSans;
+  font-weight: 400;
+  margin-left: 24px;
+  margin-right: 24px;
+  text-align: center;
+}
+
+.css-1,
+[data-css-1] {
+  color: #ffffff;
+}
+
+.css-2,
+[data-css-2] {
+  font-size: 14px;
+  line-height: 18px;
+  color: #ffffff;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  font-family: OpenSans;
+  font-weight: 600;
+  text-align: center;
+  white-space: pre;
+}
+
+<div
+  style={
+    Object {
+      "flex": 1,
+      "overflow": "auto",
+    }
+  }
+>
+  <div
+    style={
+      Object {
+        "height": "100%",
+      }
+    }
+  >
+    <div
+      style={
+        Object {
+          "alignItems": "center",
+          "alignSelf": "center",
+          "backgroundColor": "#ffffff",
+          "display": "flex",
+          "flex": 1,
+          "flexDirection": "column",
+          "justifyContent": "center",
+          "padding": 8,
+          "width": "100%",
+        }
+      }
+    >
+      <div
+        style={
+          Object {
+            "height": 16,
+          }
+        }
+      />
+      <span
+        className="css-0"
+        onClick={undefined}
+        title={undefined}
+      >
+        You haven't chatted with 
+        chris,max
+         yet.
+      </span>
+      <div
+        style={
+          Object {
+            "height": 16,
+          }
+        }
+      />
+      <div
+        onClick={[Function]}
+        onMouseDown={[Function]}
+        onMouseEnter={undefined}
+        onMouseLeave={undefined}
+        onMouseUp={[Function]}
+        style={
+          Object {
+            "alignItems": "center",
+            "alignSelf": "center",
+            "backgroundColor": "#4C8EFF",
+            "borderRadius": 50,
+            "cursor": "pointer",
+            "display": "inline-block",
+            "flexDirection": "column",
+            "height": 32,
+            "justifyContent": "center",
+            "lineHeight": "inherit",
+            "minWidth": undefined,
+            "paddingLeft": 24,
+            "paddingRight": 24,
+            "position": "relative",
+            "textAlign": "left",
+            "transform": "none",
+            "transition": "none",
+          }
+        }
+      >
+        <div
+          style={
+            Object {
+              "alignItems": "center",
+              "display": "flex",
+              "flexDirection": "row",
+              "height": "100%",
+              "justifyContent": "center",
+              "position": "relative",
+            }
+          }
+        >
+          <div>
+            <span
+              className="css-1"
+              onClick={null}
+              onMouseEnter={undefined}
+              onMouseLeave={undefined}
+              style={
+                Object {
+                  "WebkitFontSmoothing": "antialiased",
+                  "fontFamily": "kb",
+                  "fontSize": 16,
+                  "fontStyle": "normal",
+                  "fontVariant": "normal",
+                  "fontWeight": "normal",
+                  "lineHeight": 1,
+                  "marginRight": 8,
+                  "speak": "none",
+                  "textTransform": "none",
+                  "userSelect": "none",
+                }
+              }
+            >
+              
+            </span>
+          </div>
+          <span
+            className="css-2"
+            onClick={undefined}
+            title={undefined}
+          >
+            Start chatting
+          </span>
+        </div>
+      </div>
+      <div
+        style={
+          Object {
+            "height": 16,
+          }
+        }
+      />
     </div>
     <div
       id="modal-root"

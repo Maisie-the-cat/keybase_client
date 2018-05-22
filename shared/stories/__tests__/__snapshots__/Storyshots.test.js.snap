@@ -4258,12 +4258,11 @@ exports[`Storyshots Chat/Conversation/Message popup Attachment 1`] = `
 [data-css-2] {
   font-size: 11px;
   line-height: 15px;
-  color: rgba(0, 0, 0, 0.60);
+  color: rgba(0, 0, 0, 0.40);
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
   font-family: OpenSans;
-  font-weight: 400;
-  font-style: italic;
+  font-weight: 600;
 }
 
 .css-3,
@@ -4330,6 +4329,8 @@ exports[`Storyshots Chat/Conversation/Message popup Attachment 1`] = `
                 "alignItems": "center",
                 "display": "flex",
                 "flexDirection": "column",
+                "maxWidth": 240,
+                "textAlign": "center",
                 "width": "100%",
               }
             }
@@ -4342,7 +4343,7 @@ exports[`Storyshots Chat/Conversation/Message popup Attachment 1`] = `
               style={
                 Object {
                   "marginBottom": 8,
-                  "marginTop": -8,
+                  "marginTop": 16,
                   "userSelect": "none",
                 }
               }
@@ -4353,6 +4354,8 @@ exports[`Storyshots Chat/Conversation/Message popup Attachment 1`] = `
                 Object {
                   "display": "flex",
                   "flexDirection": "row",
+                  "paddingLeft": 16,
+                  "paddingRight": 16,
                 }
               }
             >
@@ -4384,15 +4387,22 @@ exports[`Storyshots Chat/Conversation/Message popup Attachment 1`] = `
                 onClick={undefined}
                 title={undefined}
               >
-                by
-              </span>
-              <span
-                className="css-2"
-                onClick={undefined}
-                title={undefined}
-              >
-                 
-                myDevice
+                by 
+                <span
+                  className="css-2"
+                  onClick={undefined}
+                  title={undefined}
+                >
+                  cjb
+                </span>
+                 using device 
+                <span
+                  className="css-2"
+                  onClick={undefined}
+                  title={undefined}
+                >
+                  myDevice
+                </span>
               </span>
             </div>
             <span
@@ -5347,12 +5357,11 @@ exports[`Storyshots Chat/Conversation/Message popup Text 1`] = `
 [data-css-2] {
   font-size: 11px;
   line-height: 15px;
-  color: rgba(0, 0, 0, 0.60);
+  color: rgba(0, 0, 0, 0.40);
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
   font-family: OpenSans;
-  font-weight: 400;
-  font-style: italic;
+  font-weight: 600;
 }
 
 .css-3,
@@ -5419,6 +5428,8 @@ exports[`Storyshots Chat/Conversation/Message popup Text 1`] = `
                 "alignItems": "center",
                 "display": "flex",
                 "flexDirection": "column",
+                "maxWidth": 240,
+                "textAlign": "center",
                 "width": "100%",
               }
             }
@@ -5431,7 +5442,7 @@ exports[`Storyshots Chat/Conversation/Message popup Text 1`] = `
               style={
                 Object {
                   "marginBottom": 8,
-                  "marginTop": -8,
+                  "marginTop": 16,
                   "userSelect": "none",
                 }
               }
@@ -5442,6 +5453,8 @@ exports[`Storyshots Chat/Conversation/Message popup Text 1`] = `
                 Object {
                   "display": "flex",
                   "flexDirection": "row",
+                  "paddingLeft": 16,
+                  "paddingRight": 16,
                 }
               }
             >
@@ -5473,15 +5486,22 @@ exports[`Storyshots Chat/Conversation/Message popup Text 1`] = `
                 onClick={undefined}
                 title={undefined}
               >
-                by
-              </span>
-              <span
-                className="css-2"
-                onClick={undefined}
-                title={undefined}
-              >
-                 
-                myDevice
+                by 
+                <span
+                  className="css-2"
+                  onClick={undefined}
+                  title={undefined}
+                >
+                  cjb
+                </span>
+                 using device 
+                <span
+                  className="css-2"
+                  onClick={undefined}
+                  title={undefined}
+                >
+                  myDevice
+                </span>
               </span>
             </div>
             <span
@@ -5619,7 +5639,7 @@ exports[`Storyshots Chat/Conversation/Message popup Text 1`] = `
                 onClick={undefined}
                 title={undefined}
               >
-                Copy Text
+                Copy text
               </span>
             </div>
             <div
@@ -5665,7 +5685,7 @@ exports[`Storyshots Chat/Conversation/Message popup Text 1`] = `
                 onClick={undefined}
                 title={undefined}
               >
-                Reply Privately
+                Reply privately
               </span>
             </div>
             <div
@@ -5688,7 +5708,7 @@ exports[`Storyshots Chat/Conversation/Message popup Text 1`] = `
                 onClick={undefined}
                 title={undefined}
               >
-                View Profile
+                View profile
               </span>
             </div>
           </div>

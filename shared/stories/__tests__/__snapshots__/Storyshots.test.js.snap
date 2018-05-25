@@ -2420,7 +2420,7 @@ exports[`Storyshots Chat/Conversation/Input Editing 1`] = `
           <div
             style={
               Object {
-                "alignItems": "center",
+                "alignItems": "flex-end",
                 "display": "flex",
                 "flexDirection": "row",
               }
@@ -2689,7 +2689,7 @@ exports[`Storyshots Chat/Conversation/Input Exploding 1`] = `
           <div
             style={
               Object {
-                "alignItems": "center",
+                "alignItems": "flex-end",
                 "display": "flex",
                 "flexDirection": "row",
               }
@@ -2976,7 +2976,7 @@ exports[`Storyshots Chat/Conversation/Input Normal 1`] = `
           <div
             style={
               Object {
-                "alignItems": "center",
+                "alignItems": "flex-end",
                 "display": "flex",
                 "flexDirection": "row",
               }
@@ -3146,8 +3146,13 @@ exports[`Storyshots Chat/Conversation/Input Pending waiting 1`] = `
   color: rgba(0, 0, 0, 0.40);
 }
 
-.css-1,
-[data-css-1] {
+.css-0:hover,
+[data-css-0]:hover {
+  color: rgba(0, 0, 0, 0.75);
+}
+
+.css-2,
+[data-css-2] {
   font-size: 11px;
   line-height: 15px;
   color: rgba(0, 0, 0, 0.40);
@@ -3162,8 +3167,8 @@ exports[`Storyshots Chat/Conversation/Input Pending waiting 1`] = `
   -webkit-flex-grow: 1;
 }
 
-.css-2,
-[data-css-2] {
+.css-3,
+[data-css-3] {
   font-size: 11px;
   line-height: 15px;
   color: rgba(0, 0, 0, 0.20);
@@ -3230,7 +3235,7 @@ exports[`Storyshots Chat/Conversation/Input Pending waiting 1`] = `
           <div
             style={
               Object {
-                "alignItems": "center",
+                "alignItems": "flex-end",
                 "display": "flex",
                 "flexDirection": "row",
               }
@@ -3276,8 +3281,8 @@ exports[`Storyshots Chat/Conversation/Input Pending waiting 1`] = `
                 onFocus={[Function]}
                 onKeyDown={[Function]}
                 onKeyUp={[Function]}
-                placeholder="Creating conversation..."
-                readOnly="readonly"
+                placeholder="Write a message"
+                readOnly={undefined}
                 rows={1}
                 style={
                   Object {
@@ -3308,12 +3313,13 @@ exports[`Storyshots Chat/Conversation/Input Pending waiting 1`] = `
             <div>
               <span
                 className="css-0"
-                onClick={null}
+                onClick={[Function]}
                 onMouseEnter={undefined}
                 onMouseLeave={undefined}
                 style={
                   Object {
                     "WebkitFontSmoothing": "antialiased",
+                    "cursor": "pointer",
                     "fontFamily": "kb",
                     "fontSize": 16,
                     "fontStyle": "normal",
@@ -3334,12 +3340,13 @@ exports[`Storyshots Chat/Conversation/Input Pending waiting 1`] = `
             <div>
               <span
                 className="css-0"
-                onClick={null}
+                onClick={[Function]}
                 onMouseEnter={undefined}
                 onMouseLeave={undefined}
                 style={
                   Object {
                     "WebkitFontSmoothing": "antialiased",
+                    "cursor": "pointer",
                     "fontFamily": "kb",
                     "fontSize": 16,
                     "fontStyle": "normal",
@@ -3368,14 +3375,14 @@ exports[`Storyshots Chat/Conversation/Input Pending waiting 1`] = `
             }
           >
             <span
-              className="css-1"
+              className="css-2"
               onClick={undefined}
               title={undefined}
             >
               
             </span>
             <span
-              className="css-2"
+              className="css-3"
               onClick={[Function]}
               title={undefined}
             >
@@ -3498,7 +3505,7 @@ exports[`Storyshots Chat/Conversation/Input Typing 1 1`] = `
           <div
             style={
               Object {
-                "alignItems": "center",
+                "alignItems": "flex-end",
                 "display": "flex",
                 "flexDirection": "row",
               }
@@ -3775,7 +3782,7 @@ exports[`Storyshots Chat/Conversation/Input Typing 2 1`] = `
           <div
             style={
               Object {
-                "alignItems": "center",
+                "alignItems": "flex-end",
                 "display": "flex",
                 "flexDirection": "row",
               }
@@ -4060,7 +4067,7 @@ exports[`Storyshots Chat/Conversation/Input Typing 3 1`] = `
           <div
             style={
               Object {
-                "alignItems": "center",
+                "alignItems": "flex-end",
                 "display": "flex",
                 "flexDirection": "row",
               }
@@ -4258,12 +4265,11 @@ exports[`Storyshots Chat/Conversation/Message popup Attachment 1`] = `
 [data-css-2] {
   font-size: 11px;
   line-height: 15px;
-  color: rgba(0, 0, 0, 0.60);
+  color: rgba(0, 0, 0, 0.40);
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
   font-family: OpenSans;
-  font-weight: 400;
-  font-style: italic;
+  font-weight: 600;
 }
 
 .css-3,
@@ -4330,6 +4336,8 @@ exports[`Storyshots Chat/Conversation/Message popup Attachment 1`] = `
                 "alignItems": "center",
                 "display": "flex",
                 "flexDirection": "column",
+                "maxWidth": 240,
+                "textAlign": "center",
                 "width": "100%",
               }
             }
@@ -4342,7 +4350,7 @@ exports[`Storyshots Chat/Conversation/Message popup Attachment 1`] = `
               style={
                 Object {
                   "marginBottom": 8,
-                  "marginTop": -8,
+                  "marginTop": 16,
                   "userSelect": "none",
                 }
               }
@@ -4376,6 +4384,8 @@ exports[`Storyshots Chat/Conversation/Message popup Attachment 1`] = `
                 Object {
                   "display": "flex",
                   "flexDirection": "row",
+                  "paddingLeft": 16,
+                  "paddingRight": 16,
                 }
               }
             >
@@ -4384,15 +4394,22 @@ exports[`Storyshots Chat/Conversation/Message popup Attachment 1`] = `
                 onClick={undefined}
                 title={undefined}
               >
-                by
-              </span>
-              <span
-                className="css-2"
-                onClick={undefined}
-                title={undefined}
-              >
-                 
-                myDevice
+                by 
+                <span
+                  className="css-2"
+                  onClick={undefined}
+                  title={undefined}
+                >
+                  cjb
+                </span>
+                 using device 
+                <span
+                  className="css-2"
+                  onClick={undefined}
+                  title={undefined}
+                >
+                  myDevice
+                </span>
               </span>
             </div>
             <span
@@ -4855,7 +4872,7 @@ exports[`Storyshots Chat/Conversation/Message popup Exploding later 1`] = `
               style={
                 Object {
                   "alignItems": "stretch",
-                  "backgroundColor": "#000000",
+                  "backgroundColor": "rgba(0, 0, 0, 0.75)",
                   "display": "flex",
                   "flexDirection": "column",
                   "justifyContent": "flex-start",
@@ -5220,7 +5237,7 @@ exports[`Storyshots Chat/Conversation/Message popup Exploding soon 1`] = `
               style={
                 Object {
                   "alignItems": "stretch",
-                  "backgroundColor": "#ff4d61",
+                  "backgroundColor": "rgba(0, 0, 0, 0.75)",
                   "display": "flex",
                   "flexDirection": "column",
                   "justifyContent": "flex-start",
@@ -5347,12 +5364,11 @@ exports[`Storyshots Chat/Conversation/Message popup Text 1`] = `
 [data-css-2] {
   font-size: 11px;
   line-height: 15px;
-  color: rgba(0, 0, 0, 0.60);
+  color: rgba(0, 0, 0, 0.40);
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
   font-family: OpenSans;
-  font-weight: 400;
-  font-style: italic;
+  font-weight: 600;
 }
 
 .css-3,
@@ -5419,6 +5435,8 @@ exports[`Storyshots Chat/Conversation/Message popup Text 1`] = `
                 "alignItems": "center",
                 "display": "flex",
                 "flexDirection": "column",
+                "maxWidth": 240,
+                "textAlign": "center",
                 "width": "100%",
               }
             }
@@ -5431,7 +5449,7 @@ exports[`Storyshots Chat/Conversation/Message popup Text 1`] = `
               style={
                 Object {
                   "marginBottom": 8,
-                  "marginTop": -8,
+                  "marginTop": 16,
                   "userSelect": "none",
                 }
               }
@@ -5465,6 +5483,8 @@ exports[`Storyshots Chat/Conversation/Message popup Text 1`] = `
                 Object {
                   "display": "flex",
                   "flexDirection": "row",
+                  "paddingLeft": 16,
+                  "paddingRight": 16,
                 }
               }
             >
@@ -5473,15 +5493,22 @@ exports[`Storyshots Chat/Conversation/Message popup Text 1`] = `
                 onClick={undefined}
                 title={undefined}
               >
-                by
-              </span>
-              <span
-                className="css-2"
-                onClick={undefined}
-                title={undefined}
-              >
-                 
-                myDevice
+                by 
+                <span
+                  className="css-2"
+                  onClick={undefined}
+                  title={undefined}
+                >
+                  cjb
+                </span>
+                 using device 
+                <span
+                  className="css-2"
+                  onClick={undefined}
+                  title={undefined}
+                >
+                  myDevice
+                </span>
               </span>
             </div>
             <span
@@ -5619,7 +5646,7 @@ exports[`Storyshots Chat/Conversation/Message popup Text 1`] = `
                 onClick={undefined}
                 title={undefined}
               >
-                Copy Text
+                Copy text
               </span>
             </div>
             <div
@@ -5665,7 +5692,7 @@ exports[`Storyshots Chat/Conversation/Message popup Text 1`] = `
                 onClick={undefined}
                 title={undefined}
               >
-                Reply Privately
+                Reply privately
               </span>
             </div>
             <div
@@ -5688,7 +5715,7 @@ exports[`Storyshots Chat/Conversation/Message popup Text 1`] = `
                 onClick={undefined}
                 title={undefined}
               >
-                View Profile
+                View profile
               </span>
             </div>
           </div>
@@ -7941,6 +7968,559 @@ exports[`Storyshots Chat/Conversation/Set explode time Selected 1`] = `
 </div>
 `;
 
+exports[`Storyshots Chat/Conversation/StartConversation Add more 1`] = `
+.css-0,
+[data-css-0] {
+  font-size: 11px;
+  line-height: 15px;
+  color: rgba(0, 0, 0, 0.40);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  font-family: OpenSans;
+  font-weight: 400;
+  margin-left: 24px;
+  margin-right: 24px;
+  text-align: center;
+}
+
+.css-1,
+[data-css-1] {
+  color: #ffffff;
+}
+
+.css-2,
+[data-css-2] {
+  font-size: 14px;
+  line-height: 18px;
+  color: #ffffff;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  font-family: OpenSans;
+  font-weight: 600;
+  text-align: center;
+  white-space: pre;
+}
+
+.css-3,
+[data-css-3] {
+  font-size: 11px;
+  line-height: 15px;
+  color: rgba(0, 0, 0, 0.40);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  font-family: OpenSans;
+  font-weight: 400;
+}
+
+<div
+  style={
+    Object {
+      "flex": 1,
+      "overflow": "auto",
+    }
+  }
+>
+  <div
+    style={
+      Object {
+        "height": "100%",
+      }
+    }
+  >
+    <div
+      style={
+        Object {
+          "alignItems": "center",
+          "alignSelf": "center",
+          "backgroundColor": "#ffffff",
+          "display": "flex",
+          "flex": 1,
+          "flexDirection": "column",
+          "justifyContent": "center",
+          "padding": 8,
+          "width": "100%",
+        }
+      }
+    >
+      <div
+        style={
+          Object {
+            "height": 16,
+          }
+        }
+      />
+      <span
+        className="css-0"
+        onClick={undefined}
+        title={undefined}
+      >
+        You haven't chatted with 
+        chris,max
+         yet.
+      </span>
+      <div
+        style={
+          Object {
+            "height": 16,
+          }
+        }
+      />
+      <div
+        onClick={[Function]}
+        onMouseDown={[Function]}
+        onMouseEnter={undefined}
+        onMouseLeave={undefined}
+        onMouseUp={[Function]}
+        style={
+          Object {
+            "alignItems": "center",
+            "alignSelf": "center",
+            "backgroundColor": "#4C8EFF",
+            "borderRadius": 50,
+            "cursor": "pointer",
+            "display": "inline-block",
+            "flexDirection": "column",
+            "height": 32,
+            "justifyContent": "center",
+            "lineHeight": "inherit",
+            "minWidth": undefined,
+            "paddingLeft": 24,
+            "paddingRight": 24,
+            "position": "relative",
+            "textAlign": "left",
+            "transform": "none",
+            "transition": "none",
+          }
+        }
+      >
+        <div
+          style={
+            Object {
+              "alignItems": "center",
+              "display": "flex",
+              "flexDirection": "row",
+              "height": "100%",
+              "justifyContent": "center",
+              "position": "relative",
+            }
+          }
+        >
+          <div>
+            <span
+              className="css-1"
+              onClick={null}
+              onMouseEnter={undefined}
+              onMouseLeave={undefined}
+              style={
+                Object {
+                  "WebkitFontSmoothing": "antialiased",
+                  "fontFamily": "kb",
+                  "fontSize": 16,
+                  "fontStyle": "normal",
+                  "fontVariant": "normal",
+                  "fontWeight": "normal",
+                  "lineHeight": 1,
+                  "marginRight": 8,
+                  "speak": "none",
+                  "textTransform": "none",
+                  "userSelect": "none",
+                }
+              }
+            >
+              
+            </span>
+          </div>
+          <span
+            className="css-2"
+            onClick={undefined}
+            title={undefined}
+          >
+            Start chatting
+          </span>
+        </div>
+      </div>
+      <div
+        style={
+          Object {
+            "height": 16,
+          }
+        }
+      />
+      <span
+        className="css-3"
+        onClick={undefined}
+        title={undefined}
+      >
+        or add more participants.
+      </span>
+      <div
+        style={
+          Object {
+            "height": 16,
+          }
+        }
+      />
+    </div>
+    <div
+      id="modal-root"
+    />
+  </div>
+</div>
+`;
+
+exports[`Storyshots Chat/Conversation/StartConversation Loading 1`] = `
+.css-0,
+[data-css-0] {
+  font-size: 11px;
+  line-height: 15px;
+  color: rgba(0, 0, 0, 0.40);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  font-family: OpenSans;
+  font-weight: 400;
+  margin-left: 24px;
+  margin-right: 24px;
+  text-align: center;
+}
+
+.css-1,
+[data-css-1] {
+  font-size: 11px;
+  line-height: 15px;
+  color: rgba(0, 0, 0, 0.40);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  font-family: OpenSans;
+  font-weight: 400;
+}
+
+<div
+  style={
+    Object {
+      "flex": 1,
+      "overflow": "auto",
+    }
+  }
+>
+  <div
+    style={
+      Object {
+        "height": "100%",
+      }
+    }
+  >
+    <div
+      style={
+        Object {
+          "alignItems": "center",
+          "alignSelf": "center",
+          "backgroundColor": "#ffffff",
+          "display": "flex",
+          "flex": 1,
+          "flexDirection": "column",
+          "justifyContent": "center",
+          "padding": 8,
+          "width": "100%",
+        }
+      }
+    >
+      <div
+        style={
+          Object {
+            "height": 16,
+          }
+        }
+      />
+      <span
+        className="css-0"
+        onClick={undefined}
+        title={undefined}
+      >
+        You haven't chatted with 
+        chris,max
+         yet.
+      </span>
+      <div
+        style={
+          Object {
+            "height": 16,
+          }
+        }
+      />
+      <div
+        onClick={null}
+        onMouseDown={[Function]}
+        onMouseEnter={undefined}
+        onMouseLeave={undefined}
+        onMouseUp={[Function]}
+        style={
+          Object {
+            "alignItems": "center",
+            "alignSelf": "center",
+            "backgroundColor": "#4C8EFF",
+            "borderRadius": 50,
+            "display": "inline-block",
+            "flexDirection": "column",
+            "height": 32,
+            "justifyContent": "center",
+            "lineHeight": "inherit",
+            "minWidth": undefined,
+            "opacity": 0.3,
+            "paddingLeft": 24,
+            "paddingRight": 24,
+            "position": "relative",
+            "textAlign": "left",
+            "transform": "none",
+            "transition": "none",
+          }
+        }
+      >
+        <div
+          style={
+            Object {
+              "alignItems": "center",
+              "display": "flex",
+              "flexDirection": "row",
+              "height": "100%",
+              "justifyContent": "center",
+              "position": "relative",
+            }
+          }
+        >
+          <div
+            style={
+              Object {
+                "alignItems": "center",
+                "bottom": 0,
+                "display": "flex",
+                "justifyContent": "center",
+                "left": 0,
+                "position": "absolute",
+                "right": 0,
+                "top": 0,
+              }
+            }
+          >
+            <img
+              className={undefined}
+              draggable="false"
+              onClick={null}
+              srcSet="icons/icon-progress-white-static.png 1x, icons/icon-progress-white-static@2x.png 2x"
+              style={
+                Object {
+                  "height": 20,
+                  "userSelect": "none",
+                }
+              }
+              title={undefined}
+            />
+          </div>
+        </div>
+      </div>
+      <div
+        style={
+          Object {
+            "height": 16,
+          }
+        }
+      />
+      <span
+        className="css-1"
+        onClick={undefined}
+        title={undefined}
+      >
+        or add more participants.
+      </span>
+      <div
+        style={
+          Object {
+            "height": 16,
+          }
+        }
+      />
+    </div>
+    <div
+      id="modal-root"
+    />
+  </div>
+</div>
+`;
+
+exports[`Storyshots Chat/Conversation/StartConversation No add more 1`] = `
+.css-0,
+[data-css-0] {
+  font-size: 11px;
+  line-height: 15px;
+  color: rgba(0, 0, 0, 0.40);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  font-family: OpenSans;
+  font-weight: 400;
+  margin-left: 24px;
+  margin-right: 24px;
+  text-align: center;
+}
+
+.css-1,
+[data-css-1] {
+  color: #ffffff;
+}
+
+.css-2,
+[data-css-2] {
+  font-size: 14px;
+  line-height: 18px;
+  color: #ffffff;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  font-family: OpenSans;
+  font-weight: 600;
+  text-align: center;
+  white-space: pre;
+}
+
+<div
+  style={
+    Object {
+      "flex": 1,
+      "overflow": "auto",
+    }
+  }
+>
+  <div
+    style={
+      Object {
+        "height": "100%",
+      }
+    }
+  >
+    <div
+      style={
+        Object {
+          "alignItems": "center",
+          "alignSelf": "center",
+          "backgroundColor": "#ffffff",
+          "display": "flex",
+          "flex": 1,
+          "flexDirection": "column",
+          "justifyContent": "center",
+          "padding": 8,
+          "width": "100%",
+        }
+      }
+    >
+      <div
+        style={
+          Object {
+            "height": 16,
+          }
+        }
+      />
+      <span
+        className="css-0"
+        onClick={undefined}
+        title={undefined}
+      >
+        You haven't chatted with 
+        chris,max
+         yet.
+      </span>
+      <div
+        style={
+          Object {
+            "height": 16,
+          }
+        }
+      />
+      <div
+        onClick={[Function]}
+        onMouseDown={[Function]}
+        onMouseEnter={undefined}
+        onMouseLeave={undefined}
+        onMouseUp={[Function]}
+        style={
+          Object {
+            "alignItems": "center",
+            "alignSelf": "center",
+            "backgroundColor": "#4C8EFF",
+            "borderRadius": 50,
+            "cursor": "pointer",
+            "display": "inline-block",
+            "flexDirection": "column",
+            "height": 32,
+            "justifyContent": "center",
+            "lineHeight": "inherit",
+            "minWidth": undefined,
+            "paddingLeft": 24,
+            "paddingRight": 24,
+            "position": "relative",
+            "textAlign": "left",
+            "transform": "none",
+            "transition": "none",
+          }
+        }
+      >
+        <div
+          style={
+            Object {
+              "alignItems": "center",
+              "display": "flex",
+              "flexDirection": "row",
+              "height": "100%",
+              "justifyContent": "center",
+              "position": "relative",
+            }
+          }
+        >
+          <div>
+            <span
+              className="css-1"
+              onClick={null}
+              onMouseEnter={undefined}
+              onMouseLeave={undefined}
+              style={
+                Object {
+                  "WebkitFontSmoothing": "antialiased",
+                  "fontFamily": "kb",
+                  "fontSize": 16,
+                  "fontStyle": "normal",
+                  "fontVariant": "normal",
+                  "fontWeight": "normal",
+                  "lineHeight": 1,
+                  "marginRight": 8,
+                  "speak": "none",
+                  "textTransform": "none",
+                  "userSelect": "none",
+                }
+              }
+            >
+              
+            </span>
+          </div>
+          <span
+            className="css-2"
+            onClick={undefined}
+            title={undefined}
+          >
+            Start chatting
+          </span>
+        </div>
+      </div>
+      <div
+        style={
+          Object {
+            "height": 16,
+          }
+        }
+      />
+    </div>
+    <div
+      id="modal-root"
+    />
+  </div>
+</div>
+`;
+
 exports[`Storyshots Chat/Conversation/Wallet payments Sending 1`] = `
 .css-0,
 [data-css-0] {
@@ -9946,7 +10526,7 @@ exports[`Storyshots Chat/Inbox Filtered 1`] = `
   right: 1px;
   top: 1px;
   background-color: #f0f0f0;
-  border-radius: 6px;
+  border-radius: 8px;
 }
 
 .css-5,
@@ -9958,7 +10538,7 @@ exports[`Storyshots Chat/Inbox Filtered 1`] = `
   right: 0;
   top: 0;
   background-image: -webkit-image-set(url('icons/icon-team-placeholder-avatar-192.png') 1x, url('icons/icon-team-placeholder-avatar-192.png') 2x, url('icons/icon-team-placeholder-avatar-960.png') 3x);
-  border-radius: 6px;
+  border-radius: 8px;
   flex-shrink: 0;
   height: 48px;
   opacity: 1;
@@ -10874,7 +11454,7 @@ exports[`Storyshots Chat/Inbox Simple 1`] = `
   right: 1px;
   top: 1px;
   background-color: #f0f0f0;
-  border-radius: 6px;
+  border-radius: 8px;
 }
 
 .css-3,
@@ -10886,7 +11466,7 @@ exports[`Storyshots Chat/Inbox Simple 1`] = `
   right: 0;
   top: 0;
   background-image: -webkit-image-set(url('icons/icon-team-placeholder-avatar-192.png') 1x, url('icons/icon-team-placeholder-avatar-192.png') 2x, url('icons/icon-team-placeholder-avatar-960.png') 3x);
-  border-radius: 6px;
+  border-radius: 8px;
   flex-shrink: 0;
   height: 48px;
   opacity: 1;
@@ -12304,7 +12884,7 @@ exports[`Storyshots Chat/Inbox Team 1`] = `
   right: 1px;
   top: 1px;
   background-color: #f0f0f0;
-  border-radius: 5px;
+  border-radius: 6px;
 }
 
 .css-1,
@@ -12316,7 +12896,7 @@ exports[`Storyshots Chat/Inbox Team 1`] = `
   right: 0;
   top: 0;
   background-image: -webkit-image-set(url('icons/icon-team-placeholder-avatar-256.png') 1x, url('icons/icon-team-placeholder-avatar-256.png') 2x, url('icons/icon-team-placeholder-avatar-192.png') 3x);
-  border-radius: 5px;
+  border-radius: 6px;
   flex-shrink: 0;
   height: 32px;
   opacity: 1;
@@ -13172,7 +13752,7 @@ exports[`Storyshots Chat/Teams CreateChannel 1`] = `
   right: 1px;
   top: 1px;
   background-color: #f0f0f0;
-  border-radius: 5px;
+  border-radius: 6px;
 }
 
 .css-2,
@@ -13184,7 +13764,7 @@ exports[`Storyshots Chat/Teams CreateChannel 1`] = `
   right: 0;
   top: 0;
   background-image: -webkit-image-set(url('icons/icon-team-placeholder-avatar-256.png') 1x, url('icons/icon-team-placeholder-avatar-256.png') 2x, url('icons/icon-team-placeholder-avatar-192.png') 3x);
-  border-radius: 5px;
+  border-radius: 6px;
   flex-shrink: 0;
   height: 32px;
   opacity: 1;
@@ -13756,7 +14336,7 @@ exports[`Storyshots Chat/Teams EditChannel - general 1`] = `
   right: 1px;
   top: 1px;
   background-color: #f0f0f0;
-  border-radius: 5px;
+  border-radius: 6px;
 }
 
 .css-1,
@@ -13768,7 +14348,7 @@ exports[`Storyshots Chat/Teams EditChannel - general 1`] = `
   right: 0;
   top: 0;
   background-image: -webkit-image-set(url('icons/icon-team-placeholder-avatar-256.png') 1x, url('icons/icon-team-placeholder-avatar-256.png') 2x, url('icons/icon-team-placeholder-avatar-192.png') 3x);
-  border-radius: 5px;
+  border-radius: 6px;
   flex-shrink: 0;
   height: 32px;
   opacity: 1;
@@ -14271,7 +14851,7 @@ exports[`Storyshots Chat/Teams EditChannel - loading 1`] = `
   right: 1px;
   top: 1px;
   background-color: #f0f0f0;
-  border-radius: 5px;
+  border-radius: 6px;
 }
 
 .css-1,
@@ -14283,7 +14863,7 @@ exports[`Storyshots Chat/Teams EditChannel - loading 1`] = `
   right: 0;
   top: 0;
   background-image: -webkit-image-set(url('icons/icon-team-placeholder-avatar-256.png') 1x, url('icons/icon-team-placeholder-avatar-256.png') 2x, url('icons/icon-team-placeholder-avatar-192.png') 3x);
-  border-radius: 5px;
+  border-radius: 6px;
   flex-shrink: 0;
   height: 32px;
   opacity: 1;
@@ -14755,7 +15335,7 @@ exports[`Storyshots Chat/Teams EditChannel 1`] = `
   right: 1px;
   top: 1px;
   background-color: #f0f0f0;
-  border-radius: 5px;
+  border-radius: 6px;
 }
 
 .css-1,
@@ -14767,7 +15347,7 @@ exports[`Storyshots Chat/Teams EditChannel 1`] = `
   right: 0;
   top: 0;
   background-image: -webkit-image-set(url('icons/icon-team-placeholder-avatar-256.png') 1x, url('icons/icon-team-placeholder-avatar-256.png') 2x, url('icons/icon-team-placeholder-avatar-192.png') 3x);
-  border-radius: 5px;
+  border-radius: 6px;
   flex-shrink: 0;
   height: 32px;
   opacity: 1;
@@ -15252,7 +15832,7 @@ exports[`Storyshots Chat/Teams ManageChannels - Unsaved Subscription 1`] = `
   right: 1px;
   top: 1px;
   background-color: #f0f0f0;
-  border-radius: 5px;
+  border-radius: 6px;
 }
 
 .css-2,
@@ -15264,7 +15844,7 @@ exports[`Storyshots Chat/Teams ManageChannels - Unsaved Subscription 1`] = `
   right: 0;
   top: 0;
   background-image: -webkit-image-set(url('icons/icon-team-placeholder-avatar-256.png') 1x, url('icons/icon-team-placeholder-avatar-256.png') 2x, url('icons/icon-team-placeholder-avatar-192.png') 3x);
-  border-radius: 5px;
+  border-radius: 6px;
   flex-shrink: 0;
   height: 32px;
   opacity: 1;
@@ -16660,7 +17240,7 @@ exports[`Storyshots Chat/Teams ManageChannels - no channels 1`] = `
   right: 1px;
   top: 1px;
   background-color: #f0f0f0;
-  border-radius: 5px;
+  border-radius: 6px;
 }
 
 .css-2,
@@ -16672,7 +17252,7 @@ exports[`Storyshots Chat/Teams ManageChannels - no channels 1`] = `
   right: 0;
   top: 0;
   background-image: -webkit-image-set(url('icons/icon-team-placeholder-avatar-256.png') 1x, url('icons/icon-team-placeholder-avatar-256.png') 2x, url('icons/icon-team-placeholder-avatar-192.png') 3x);
-  border-radius: 5px;
+  border-radius: 6px;
   flex-shrink: 0;
   height: 32px;
   opacity: 1;
@@ -17111,7 +17691,7 @@ exports[`Storyshots Chat/Teams ManageChannels 1`] = `
   right: 1px;
   top: 1px;
   background-color: #f0f0f0;
-  border-radius: 5px;
+  border-radius: 6px;
 }
 
 .css-2,
@@ -17123,7 +17703,7 @@ exports[`Storyshots Chat/Teams ManageChannels 1`] = `
   right: 0;
   top: 0;
   background-image: -webkit-image-set(url('icons/icon-team-placeholder-avatar-256.png') 1x, url('icons/icon-team-placeholder-avatar-256.png') 2x, url('icons/icon-team-placeholder-avatar-192.png') 3x);
-  border-radius: 5px;
+  border-radius: 6px;
   flex-shrink: 0;
   height: 32px;
   opacity: 1;
@@ -18971,7 +19551,7 @@ exports[`Storyshots Common Avatar 1`] = `
   right: 1px;
   top: 1px;
   background-color: #f0f0f0;
-  border-radius: 12px;
+  border-radius: 16px;
 }
 
 .css-4,
@@ -18983,7 +19563,7 @@ exports[`Storyshots Common Avatar 1`] = `
   right: 0;
   top: 0;
   background-image: -webkit-image-set(url('icons/icon-team-placeholder-avatar-256.png') 1x, url('icons/icon-team-placeholder-avatar-256.png') 2x, url('icons/icon-team-placeholder-avatar-960.png') 3x);
-  border-radius: 12px;
+  border-radius: 16px;
   flex-shrink: 0;
   height: 128px;
   opacity: 1;
@@ -19016,7 +19596,7 @@ exports[`Storyshots Common Avatar 1`] = `
   right: 1px;
   top: 1px;
   background-color: #f0f0f0;
-  border-radius: 10px;
+  border-radius: 12px;
 }
 
 .css-7,
@@ -19028,7 +19608,7 @@ exports[`Storyshots Common Avatar 1`] = `
   right: 0;
   top: 0;
   background-image: -webkit-image-set(url('icons/icon-team-placeholder-avatar-192.png') 1x, url('icons/icon-team-placeholder-avatar-192.png') 2x, url('icons/icon-team-placeholder-avatar-960.png') 3x);
-  border-radius: 10px;
+  border-radius: 12px;
   flex-shrink: 0;
   height: 96px;
   opacity: 1;
@@ -19061,7 +19641,7 @@ exports[`Storyshots Common Avatar 1`] = `
   right: 1px;
   top: 1px;
   background-color: #f0f0f0;
-  border-radius: 8px;
+  border-radius: 10px;
 }
 
 .css-10,
@@ -19073,7 +19653,7 @@ exports[`Storyshots Common Avatar 1`] = `
   right: 0;
   top: 0;
   background-image: -webkit-image-set(url('icons/icon-team-placeholder-avatar-256.png') 1x, url('icons/icon-team-placeholder-avatar-256.png') 2x, url('icons/icon-team-placeholder-avatar-192.png') 3x);
-  border-radius: 8px;
+  border-radius: 10px;
   flex-shrink: 0;
   height: 64px;
   opacity: 1;
@@ -19106,7 +19686,7 @@ exports[`Storyshots Common Avatar 1`] = `
   right: 1px;
   top: 1px;
   background-color: #f0f0f0;
-  border-radius: 6px;
+  border-radius: 8px;
 }
 
 .css-13,
@@ -19118,7 +19698,7 @@ exports[`Storyshots Common Avatar 1`] = `
   right: 0;
   top: 0;
   background-image: -webkit-image-set(url('icons/icon-team-placeholder-avatar-192.png') 1x, url('icons/icon-team-placeholder-avatar-192.png') 2x, url('icons/icon-team-placeholder-avatar-960.png') 3x);
-  border-radius: 6px;
+  border-radius: 8px;
   flex-shrink: 0;
   height: 48px;
   opacity: 1;
@@ -19151,7 +19731,7 @@ exports[`Storyshots Common Avatar 1`] = `
   right: 1px;
   top: 1px;
   background-color: #f0f0f0;
-  border-radius: 5px;
+  border-radius: 6px;
 }
 
 .css-16,
@@ -19163,7 +19743,7 @@ exports[`Storyshots Common Avatar 1`] = `
   right: 0;
   top: 0;
   background-image: -webkit-image-set(url('icons/icon-team-placeholder-avatar-256.png') 1x, url('icons/icon-team-placeholder-avatar-256.png') 2x, url('icons/icon-team-placeholder-avatar-192.png') 3x);
-  border-radius: 5px;
+  border-radius: 6px;
   flex-shrink: 0;
   height: 32px;
   opacity: 1;
@@ -41433,7 +42013,6 @@ exports[`Storyshots Common Text 1`] = `
   font-size: 11px;
   line-height: 15px;
   color: rgba(0, 0, 0, 0.40);
-  cursor: pointer;
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
   font-family: OpenSans;
@@ -41450,7 +42029,7 @@ exports[`Storyshots Common Text 1`] = `
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
   font-family: OpenSans;
-  font-weight: 400;
+  font-weight: 600;
   display: block;
 }
 
@@ -41458,7 +42037,7 @@ exports[`Storyshots Common Text 1`] = `
 [data-css-18] {
   font-size: 11px;
   line-height: 15px;
-  color: rgba(0, 0, 0, 0.60);
+  color: #4C8EFF;
   cursor: pointer;
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
@@ -41476,12 +42055,25 @@ exports[`Storyshots Common Text 1`] = `
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
   font-family: OpenSans;
-  font-weight: 800;
+  font-weight: 400;
   display: block;
 }
 
 .css-20,
 [data-css-20] {
+  font-size: 11px;
+  line-height: 15px;
+  color: rgba(0, 0, 0, 0.60);
+  cursor: pointer;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  font-family: OpenSans;
+  font-weight: 800;
+  display: block;
+}
+
+.css-21,
+[data-css-21] {
   font-size: 11px;
   line-height: 15px;
   color: #ff4d61;
@@ -41492,8 +42084,8 @@ exports[`Storyshots Common Text 1`] = `
   display: block;
 }
 
-.css-21,
-[data-css-21] {
+.css-22,
+[data-css-22] {
   font-size: 11px;
   line-height: 15px;
   color: #34ad79;
@@ -41504,8 +42096,20 @@ exports[`Storyshots Common Text 1`] = `
   display: block;
 }
 
-.css-22,
-[data-css-22] {
+.css-23,
+[data-css-23] {
+  font-size: 11px;
+  line-height: 15px;
+  color: #845cdb;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  font-family: OpenSans;
+  font-weight: 400;
+  display: block;
+}
+
+.css-24,
+[data-css-24] {
   font-size: 24px;
   line-height: 28px;
   color: #ffffff;
@@ -41516,34 +42120,10 @@ exports[`Storyshots Common Text 1`] = `
   display: block;
 }
 
-.css-23,
-[data-css-23] {
-  font-size: 24px;
-  line-height: 28px;
-  color: #ffffff;
-  -webkit-font-smoothing: antialiased;
-  text-rendering: optimizeLegibility;
-  font-family: OpenSans;
-  font-weight: 800;
-  display: block;
-}
-
-.css-24,
-[data-css-24] {
-  font-size: 16px;
-  line-height: 20px;
-  color: #ffffff;
-  -webkit-font-smoothing: antialiased;
-  text-rendering: optimizeLegibility;
-  font-family: OpenSans;
-  font-weight: 600;
-  display: block;
-}
-
 .css-25,
 [data-css-25] {
-  font-size: 16px;
-  line-height: 20px;
+  font-size: 24px;
+  line-height: 28px;
   color: #ffffff;
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
@@ -41557,20 +42137,6 @@ exports[`Storyshots Common Text 1`] = `
   font-size: 16px;
   line-height: 20px;
   color: #ffffff;
-  cursor: pointer;
-  text-decoration: underline;
-  -webkit-font-smoothing: antialiased;
-  text-rendering: optimizeLegibility;
-  font-family: OpenSans;
-  font-weight: 600;
-  opacity: 0;
-}
-
-.css-27,
-[data-css-27] {
-  font-size: 14px;
-  line-height: 18px;
-  color: #ffffff;
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
   font-family: OpenSans;
@@ -41578,10 +42144,22 @@ exports[`Storyshots Common Text 1`] = `
   display: block;
 }
 
+.css-27,
+[data-css-27] {
+  font-size: 16px;
+  line-height: 20px;
+  color: #ffffff;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  font-family: OpenSans;
+  font-weight: 800;
+  display: block;
+}
+
 .css-28,
 [data-css-28] {
-  font-size: 14px;
-  line-height: 18px;
+  font-size: 16px;
+  line-height: 20px;
   color: #ffffff;
   cursor: pointer;
   text-decoration: underline;
@@ -41594,26 +42172,28 @@ exports[`Storyshots Common Text 1`] = `
 
 .css-29,
 [data-css-29] {
-  font-size: 13px;
-  line-height: 17px;
-  color: #ffffff;
-  -webkit-font-smoothing: antialiased;
-  text-rendering: optimizeLegibility;
-  font-family: OpenSans;
-  font-weight: 400;
-  display: block;
-}
-
-.css-30,
-[data-css-30] {
-  font-size: 13px;
-  line-height: 17px;
+  font-size: 14px;
+  line-height: 18px;
   color: #ffffff;
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
   font-family: OpenSans;
   font-weight: 600;
   display: block;
+}
+
+.css-30,
+[data-css-30] {
+  font-size: 14px;
+  line-height: 18px;
+  color: #ffffff;
+  cursor: pointer;
+  text-decoration: underline;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  font-family: OpenSans;
+  font-weight: 600;
+  opacity: 0;
 }
 
 .css-31,
@@ -41624,7 +42204,7 @@ exports[`Storyshots Common Text 1`] = `
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
   font-family: OpenSans;
-  font-weight: 800;
+  font-weight: 400;
   display: block;
 }
 
@@ -41633,6 +42213,30 @@ exports[`Storyshots Common Text 1`] = `
   font-size: 13px;
   line-height: 17px;
   color: #ffffff;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  font-family: OpenSans;
+  font-weight: 600;
+  display: block;
+}
+
+.css-33,
+[data-css-33] {
+  font-size: 13px;
+  line-height: 17px;
+  color: #ffffff;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  font-family: OpenSans;
+  font-weight: 800;
+  display: block;
+}
+
+.css-34,
+[data-css-34] {
+  font-size: 13px;
+  line-height: 17px;
+  color: #ffffff;
   cursor: pointer;
   text-decoration: underline;
   -webkit-font-smoothing: antialiased;
@@ -41642,8 +42246,8 @@ exports[`Storyshots Common Text 1`] = `
   display: block;
 }
 
-.css-33,
-[data-css-33] {
+.css-35,
+[data-css-35] {
   font-size: 13px;
   line-height: 17px;
   color: #ffffff;
@@ -41656,8 +42260,8 @@ exports[`Storyshots Common Text 1`] = `
   opacity: 0;
 }
 
-.css-34,
-[data-css-34] {
+.css-36,
+[data-css-36] {
   font-size: 13px;
   line-height: 17px;
   color: #ffffff;
@@ -41668,8 +42272,8 @@ exports[`Storyshots Common Text 1`] = `
   opacity: 0;
 }
 
-.css-35,
-[data-css-35] {
+.css-37,
+[data-css-37] {
   font-size: 11px;
   line-height: 15px;
   color: rgba(255, 255, 255, 0.40);
@@ -41680,8 +42284,8 @@ exports[`Storyshots Common Text 1`] = `
   display: block;
 }
 
-.css-36,
-[data-css-36] {
+.css-38,
+[data-css-38] {
   font-size: 11px;
   line-height: 15px;
   color: rgba(255, 255, 255, 0.40);
@@ -41692,45 +42296,16 @@ exports[`Storyshots Common Text 1`] = `
   display: block;
 }
 
-.css-37,
-[data-css-37] {
+.css-39,
+[data-css-39] {
   font-size: 11px;
   line-height: 15px;
   color: rgba(255, 255, 255, 0.40);
-  cursor: pointer;
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
   font-family: OpenSans;
   font-weight: 600;
   display: block;
-}
-
-.css-38,
-[data-css-38] {
-  font-size: 11px;
-  line-height: 15px;
-  color: #ffffff;
-  cursor: pointer;
-  text-decoration: underline;
-  -webkit-font-smoothing: antialiased;
-  text-rendering: optimizeLegibility;
-  font-family: OpenSans;
-  font-weight: 400;
-  display: block;
-}
-
-.css-39,
-[data-css-39] {
-  font-size: 11px;
-  line-height: 15px;
-  color: #ffffff;
-  cursor: pointer;
-  text-decoration: underline;
-  -webkit-font-smoothing: antialiased;
-  text-rendering: optimizeLegibility;
-  font-family: OpenSans;
-  font-weight: 400;
-  opacity: 0;
 }
 
 .css-40,
@@ -41743,12 +42318,54 @@ exports[`Storyshots Common Text 1`] = `
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
   font-family: OpenSans;
-  font-weight: 800;
-  opacity: 0;
+  font-weight: 600;
+  display: block;
 }
 
 .css-41,
 [data-css-41] {
+  font-size: 11px;
+  line-height: 15px;
+  color: #ffffff;
+  cursor: pointer;
+  text-decoration: underline;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  font-family: OpenSans;
+  font-weight: 400;
+  display: block;
+}
+
+.css-42,
+[data-css-42] {
+  font-size: 11px;
+  line-height: 15px;
+  color: #ffffff;
+  cursor: pointer;
+  text-decoration: underline;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  font-family: OpenSans;
+  font-weight: 400;
+  opacity: 0;
+}
+
+.css-43,
+[data-css-43] {
+  font-size: 11px;
+  line-height: 15px;
+  color: #ffffff;
+  cursor: pointer;
+  text-decoration: underline;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  font-family: OpenSans;
+  font-weight: 800;
+  opacity: 0;
+}
+
+.css-44,
+[data-css-44] {
   font-size: 11px;
   line-height: 15px;
   color: #ffffff;
@@ -42166,14 +42783,14 @@ exports[`Storyshots Common Text 1`] = `
         />
         <span
           className="css-16"
-          onClick={[Function]}
+          onClick={undefined}
           title={undefined}
         >
           Body small semibold
         </span>
         <span
           className="css-16"
-          onClick={[Function]}
+          onClick={undefined}
           title={undefined}
         >
           Body small semibold
@@ -42190,13 +42807,34 @@ exports[`Storyshots Common Text 1`] = `
           onClick={[Function]}
           title={undefined}
         >
-          Body small primary link
+          Body small primary link semibold
         </span>
         <span
           className="css-17 hover-underline"
           onClick={[Function]}
           title={undefined}
         >
+          Body small primary link semibold
+        </span>
+        <div
+          style={
+            Object {
+              "minHeight": 24,
+            }
+          }
+        />
+        <span
+          className="css-18 hover-underline"
+          onClick={[Function]}
+          title={undefined}
+        >
+          Body small primary link
+        </span>
+        <span
+          className="css-18 hover-underline"
+          onClick={[Function]}
+          title={undefined}
+        >
           Body small primary link
         </span>
         <div
@@ -42207,14 +42845,14 @@ exports[`Storyshots Common Text 1`] = `
           }
         />
         <span
-          className="css-18 hover-underline"
+          className="css-19 hover-underline"
           onClick={[Function]}
           title={undefined}
         >
           Body small secondary link
         </span>
         <span
-          className="css-18 hover-underline"
+          className="css-19 hover-underline"
           onClick={[Function]}
           title={undefined}
         >
@@ -42228,39 +42866,18 @@ exports[`Storyshots Common Text 1`] = `
           }
         />
         <span
-          className="css-19 hover-underline"
+          className="css-20 hover-underline"
           onClick={[Function]}
           title={undefined}
         >
           Body small secondary link extrabold
         </span>
         <span
-          className="css-19 hover-underline"
+          className="css-20 hover-underline"
           onClick={[Function]}
           title={undefined}
         >
           Body small secondary link extrabold
-        </span>
-        <div
-          style={
-            Object {
-              "minHeight": 24,
-            }
-          }
-        />
-        <span
-          className="css-20"
-          onClick={undefined}
-          title={undefined}
-        >
-          Body small error Body small error
-        </span>
-        <span
-          className="css-20"
-          onClick={undefined}
-          title={undefined}
-        >
-          Body small error Body small error
         </span>
         <div
           style={
@@ -42274,14 +42891,56 @@ exports[`Storyshots Common Text 1`] = `
           onClick={undefined}
           title={undefined}
         >
-          Body small success Body small success
+          Body small error Body small error
         </span>
         <span
           className="css-21"
           onClick={undefined}
           title={undefined}
         >
+          Body small error Body small error
+        </span>
+        <div
+          style={
+            Object {
+              "minHeight": 24,
+            }
+          }
+        />
+        <span
+          className="css-22"
+          onClick={undefined}
+          title={undefined}
+        >
           Body small success Body small success
+        </span>
+        <span
+          className="css-22"
+          onClick={undefined}
+          title={undefined}
+        >
+          Body small success Body small success
+        </span>
+        <div
+          style={
+            Object {
+              "minHeight": 24,
+            }
+          }
+        />
+        <span
+          className="css-23"
+          onClick={undefined}
+          title={undefined}
+        >
+          Body small wallet Body small wallet
+        </span>
+        <span
+          className="css-23"
+          onClick={undefined}
+          title={undefined}
+        >
+          Body small wallet Body small wallet
         </span>
         <div
           style={
@@ -42364,14 +43023,14 @@ exports[`Storyshots Common Text 1`] = `
           />
         </div>
         <span
-          className="css-22"
+          className="css-24"
           onClick={undefined}
           title={undefined}
         >
           Header big Header big
         </span>
         <span
-          className="css-22"
+          className="css-24"
           onClick={undefined}
           title={undefined}
         >
@@ -42388,55 +43047,6 @@ exports[`Storyshots Common Text 1`] = `
           style={
             Object {
               "minHeight": 36,
-            }
-          }
-        />
-        <span
-          className="css-23"
-          onClick={undefined}
-          title={undefined}
-        >
-          Header big extrabold
-        </span>
-        <span
-          className="css-23"
-          onClick={undefined}
-          title={undefined}
-        >
-          Header big extrabold
-        </span>
-        <div
-          style={
-            Object {
-              "minHeight": 24,
-            }
-          }
-        />
-        <div
-          style={
-            Object {
-              "minHeight": 36,
-            }
-          }
-        />
-        <span
-          className="css-24"
-          onClick={undefined}
-          title={undefined}
-        >
-          Header Header
-        </span>
-        <span
-          className="css-24"
-          onClick={undefined}
-          title={undefined}
-        >
-          Header Header
-        </span>
-        <div
-          style={
-            Object {
-              "minHeight": 24,
             }
           }
         />
@@ -42445,35 +43055,14 @@ exports[`Storyshots Common Text 1`] = `
           onClick={undefined}
           title={undefined}
         >
-          Header Extrabold
+          Header big extrabold
         </span>
         <span
           className="css-25"
           onClick={undefined}
           title={undefined}
         >
-          Header Extrabold
-        </span>
-        <div
-          style={
-            Object {
-              "minHeight": 24,
-            }
-          }
-        />
-        <span
-          className="css-26"
-          onClick={[Function]}
-          title={undefined}
-        >
-          Header link Header link
-        </span>
-        <span
-          className="css-26"
-          onClick={[Function]}
-          title={undefined}
-        >
-          Header link Header link
+          Header big extrabold
         </span>
         <div
           style={
@@ -42490,18 +43079,39 @@ exports[`Storyshots Common Text 1`] = `
           }
         />
         <span
+          className="css-26"
+          onClick={undefined}
+          title={undefined}
+        >
+          Header Header
+        </span>
+        <span
+          className="css-26"
+          onClick={undefined}
+          title={undefined}
+        >
+          Header Header
+        </span>
+        <div
+          style={
+            Object {
+              "minHeight": 24,
+            }
+          }
+        />
+        <span
           className="css-27"
           onClick={undefined}
           title={undefined}
         >
-          Body big Body big
+          Header Extrabold
         </span>
         <span
           className="css-27"
           onClick={undefined}
           title={undefined}
         >
-          Body big Body big
+          Header Extrabold
         </span>
         <div
           style={
@@ -42515,14 +43125,14 @@ exports[`Storyshots Common Text 1`] = `
           onClick={[Function]}
           title={undefined}
         >
-          Body big link Body big link
+          Header link Header link
         </span>
         <span
           className="css-28"
           onClick={[Function]}
           title={undefined}
         >
-          Body big link Body big link
+          Header link Header link
         </span>
         <div
           style={
@@ -42543,13 +43153,62 @@ exports[`Storyshots Common Text 1`] = `
           onClick={undefined}
           title={undefined}
         >
-          Body text Body text Body text
+          Body big Body big
         </span>
         <span
           className="css-29"
           onClick={undefined}
           title={undefined}
         >
+          Body big Body big
+        </span>
+        <div
+          style={
+            Object {
+              "minHeight": 24,
+            }
+          }
+        />
+        <span
+          className="css-30"
+          onClick={[Function]}
+          title={undefined}
+        >
+          Body big link Body big link
+        </span>
+        <span
+          className="css-30"
+          onClick={[Function]}
+          title={undefined}
+        >
+          Body big link Body big link
+        </span>
+        <div
+          style={
+            Object {
+              "minHeight": 24,
+            }
+          }
+        />
+        <div
+          style={
+            Object {
+              "minHeight": 36,
+            }
+          }
+        />
+        <span
+          className="css-31"
+          onClick={undefined}
+          title={undefined}
+        >
+          Body text Body text Body text
+        </span>
+        <span
+          className="css-31"
+          onClick={undefined}
+          title={undefined}
+        >
           Body text Body text Body text
         </span>
         <div
@@ -42560,60 +43219,18 @@ exports[`Storyshots Common Text 1`] = `
           }
         />
         <span
-          className="css-30"
+          className="css-32"
           onClick={undefined}
           title={undefined}
         >
           Body semibold Body semibold
         </span>
         <span
-          className="css-30"
+          className="css-32"
           onClick={undefined}
           title={undefined}
         >
           Body semibold Body semibold
-        </span>
-        <div
-          style={
-            Object {
-              "minHeight": 24,
-            }
-          }
-        />
-        <span
-          className="css-31"
-          onClick={undefined}
-          title={undefined}
-        >
-          Body extrabold Body extrabold
-        </span>
-        <span
-          className="css-31"
-          onClick={undefined}
-          title={undefined}
-        >
-          Body extrabold Body extrabold
-        </span>
-        <div
-          style={
-            Object {
-              "minHeight": 24,
-            }
-          }
-        />
-        <span
-          className="css-32"
-          onClick={[Function]}
-          title={undefined}
-        >
-          Body primary link
-        </span>
-        <span
-          className="css-32"
-          onClick={[Function]}
-          title={undefined}
-        >
-          Body primary link
         </span>
         <div
           style={
@@ -42624,13 +43241,55 @@ exports[`Storyshots Common Text 1`] = `
         />
         <span
           className="css-33"
-          onClick={[Function]}
+          onClick={undefined}
           title={undefined}
         >
-          Body secondary link
+          Body extrabold Body extrabold
         </span>
         <span
           className="css-33"
+          onClick={undefined}
+          title={undefined}
+        >
+          Body extrabold Body extrabold
+        </span>
+        <div
+          style={
+            Object {
+              "minHeight": 24,
+            }
+          }
+        />
+        <span
+          className="css-34"
+          onClick={[Function]}
+          title={undefined}
+        >
+          Body primary link
+        </span>
+        <span
+          className="css-34"
+          onClick={[Function]}
+          title={undefined}
+        >
+          Body primary link
+        </span>
+        <div
+          style={
+            Object {
+              "minHeight": 24,
+            }
+          }
+        />
+        <span
+          className="css-35"
+          onClick={[Function]}
+          title={undefined}
+        >
+          Body secondary link
+        </span>
+        <span
+          className="css-35"
           onClick={[Function]}
           title={undefined}
         >
@@ -42644,14 +43303,14 @@ exports[`Storyshots Common Text 1`] = `
           }
         />
         <span
-          className="css-34"
+          className="css-36"
           onClick={undefined}
           title={undefined}
         >
           Body error Body error
         </span>
         <span
-          className="css-34"
+          className="css-36"
           onClick={undefined}
           title={undefined}
         >
@@ -42665,14 +43324,14 @@ exports[`Storyshots Common Text 1`] = `
           }
         />
         <span
-          className="css-34"
+          className="css-36"
           onClick={undefined}
           title={undefined}
         >
           Body success Body success
         </span>
         <span
-          className="css-34"
+          className="css-36"
           onClick={undefined}
           title={undefined}
         >
@@ -42693,60 +43352,18 @@ exports[`Storyshots Common Text 1`] = `
           }
         />
         <span
-          className="css-35"
+          className="css-37"
           onClick={undefined}
           title={undefined}
         >
           Body small Body small
         </span>
         <span
-          className="css-35"
+          className="css-37"
           onClick={undefined}
           title={undefined}
         >
           Body small Body small
-        </span>
-        <div
-          style={
-            Object {
-              "minHeight": 24,
-            }
-          }
-        />
-        <span
-          className="css-36"
-          onClick={undefined}
-          title={undefined}
-        >
-          Body small extrabold Body small extrabold
-        </span>
-        <span
-          className="css-36"
-          onClick={undefined}
-          title={undefined}
-        >
-          Body small extrabold Body small extrabold
-        </span>
-        <div
-          style={
-            Object {
-              "minHeight": 24,
-            }
-          }
-        />
-        <span
-          className="css-37"
-          onClick={[Function]}
-          title={undefined}
-        >
-          Body small semibold
-        </span>
-        <span
-          className="css-37"
-          onClick={[Function]}
-          title={undefined}
-        >
-          Body small semibold
         </span>
         <div
           style={
@@ -42757,17 +43374,17 @@ exports[`Storyshots Common Text 1`] = `
         />
         <span
           className="css-38"
-          onClick={[Function]}
+          onClick={undefined}
           title={undefined}
         >
-          Body small primary link
+          Body small extrabold Body small extrabold
         </span>
         <span
           className="css-38"
-          onClick={[Function]}
+          onClick={undefined}
           title={undefined}
         >
-          Body small primary link
+          Body small extrabold Body small extrabold
         </span>
         <div
           style={
@@ -42778,17 +43395,17 @@ exports[`Storyshots Common Text 1`] = `
         />
         <span
           className="css-39"
-          onClick={[Function]}
+          onClick={undefined}
           title={undefined}
         >
-          Body small secondary link
+          Body small semibold
         </span>
         <span
           className="css-39"
-          onClick={[Function]}
+          onClick={undefined}
           title={undefined}
         >
-          Body small secondary link
+          Body small semibold
         </span>
         <div
           style={
@@ -42802,10 +43419,73 @@ exports[`Storyshots Common Text 1`] = `
           onClick={[Function]}
           title={undefined}
         >
-          Body small secondary link extrabold
+          Body small primary link semibold
         </span>
         <span
           className="css-40"
+          onClick={[Function]}
+          title={undefined}
+        >
+          Body small primary link semibold
+        </span>
+        <div
+          style={
+            Object {
+              "minHeight": 24,
+            }
+          }
+        />
+        <span
+          className="css-41"
+          onClick={[Function]}
+          title={undefined}
+        >
+          Body small primary link
+        </span>
+        <span
+          className="css-41"
+          onClick={[Function]}
+          title={undefined}
+        >
+          Body small primary link
+        </span>
+        <div
+          style={
+            Object {
+              "minHeight": 24,
+            }
+          }
+        />
+        <span
+          className="css-42"
+          onClick={[Function]}
+          title={undefined}
+        >
+          Body small secondary link
+        </span>
+        <span
+          className="css-42"
+          onClick={[Function]}
+          title={undefined}
+        >
+          Body small secondary link
+        </span>
+        <div
+          style={
+            Object {
+              "minHeight": 24,
+            }
+          }
+        />
+        <span
+          className="css-43"
+          onClick={[Function]}
+          title={undefined}
+        >
+          Body small secondary link extrabold
+        </span>
+        <span
+          className="css-43"
           onClick={[Function]}
           title={undefined}
         >
@@ -42819,14 +43499,14 @@ exports[`Storyshots Common Text 1`] = `
           }
         />
         <span
-          className="css-41"
+          className="css-44"
           onClick={undefined}
           title={undefined}
         >
           Body small error Body small error
         </span>
         <span
-          className="css-41"
+          className="css-44"
           onClick={undefined}
           title={undefined}
         >
@@ -42840,18 +43520,39 @@ exports[`Storyshots Common Text 1`] = `
           }
         />
         <span
-          className="css-41"
+          className="css-44"
           onClick={undefined}
           title={undefined}
         >
           Body small success Body small success
         </span>
         <span
-          className="css-41"
+          className="css-44"
           onClick={undefined}
           title={undefined}
         >
           Body small success Body small success
+        </span>
+        <div
+          style={
+            Object {
+              "minHeight": 24,
+            }
+          }
+        />
+        <span
+          className="css-44"
+          onClick={undefined}
+          title={undefined}
+        >
+          Body small wallet Body small wallet
+        </span>
+        <span
+          className="css-44"
+          onClick={undefined}
+          title={undefined}
+        >
+          Body small wallet Body small wallet
         </span>
         <div
           style={
@@ -50378,7 +51079,7 @@ exports[`Storyshots Common/NameWithIcon Horizontal 1`] = `
   right: 1px;
   top: 1px;
   background-color: #f0f0f0;
-  border-radius: 5px;
+  border-radius: 6px;
 }
 
 .css-7,
@@ -50390,7 +51091,7 @@ exports[`Storyshots Common/NameWithIcon Horizontal 1`] = `
   right: 0;
   top: 0;
   background-image: -webkit-image-set(url('icons/icon-team-placeholder-avatar-256.png') 1x, url('icons/icon-team-placeholder-avatar-256.png') 2x, url('icons/icon-team-placeholder-avatar-192.png') 3x);
-  border-radius: 5px;
+  border-radius: 6px;
   flex-shrink: 0;
   height: 32px;
   opacity: 1;
@@ -50606,7 +51307,7 @@ exports[`Storyshots Common/NameWithIcon Subcomponents 1`] = `
   right: 1px;
   top: 1px;
   background-color: #f0f0f0;
-  border-radius: 8px;
+  border-radius: 10px;
 }
 
 .css-1,
@@ -50618,7 +51319,7 @@ exports[`Storyshots Common/NameWithIcon Subcomponents 1`] = `
   right: 0;
   top: 0;
   background-image: -webkit-image-set(url('icons/icon-team-placeholder-avatar-256.png') 1x, url('icons/icon-team-placeholder-avatar-256.png') 2x, url('icons/icon-team-placeholder-avatar-192.png') 3x);
-  border-radius: 8px;
+  border-radius: 10px;
   flex-shrink: 0;
   height: 64px;
   opacity: 1;
@@ -50852,7 +51553,7 @@ exports[`Storyshots Common/NameWithIcon Vertical 1`] = `
   right: 1px;
   top: 1px;
   background-color: #f0f0f0;
-  border-radius: 8px;
+  border-radius: 10px;
 }
 
 .css-7,
@@ -50864,7 +51565,7 @@ exports[`Storyshots Common/NameWithIcon Vertical 1`] = `
   right: 0;
   top: 0;
   background-image: -webkit-image-set(url('icons/icon-team-placeholder-avatar-256.png') 1x, url('icons/icon-team-placeholder-avatar-256.png') 2x, url('icons/icon-team-placeholder-avatar-192.png') 3x);
-  border-radius: 8px;
+  border-radius: 10px;
   flex-shrink: 0;
   height: 64px;
   opacity: 1;
@@ -179924,7 +180625,7 @@ exports[`Storyshots Teams/Edit team description Description changed 1`] = `
   right: 1px;
   top: 1px;
   background-color: #f0f0f0;
-  border-radius: 8px;
+  border-radius: 10px;
 }
 
 .css-2,
@@ -179936,7 +180637,7 @@ exports[`Storyshots Teams/Edit team description Description changed 1`] = `
   right: 0;
   top: 0;
   background-image: -webkit-image-set(url('icons/icon-team-placeholder-avatar-256.png') 1x, url('icons/icon-team-placeholder-avatar-256.png') 2x, url('icons/icon-team-placeholder-avatar-192.png') 3x);
-  border-radius: 8px;
+  border-radius: 10px;
   flex-shrink: 0;
   height: 64px;
   opacity: 1;
@@ -180345,7 +181046,7 @@ exports[`Storyshots Teams/Edit team description Description unchanged 1`] = `
   right: 1px;
   top: 1px;
   background-color: #f0f0f0;
-  border-radius: 8px;
+  border-radius: 10px;
 }
 
 .css-2,
@@ -180357,7 +181058,7 @@ exports[`Storyshots Teams/Edit team description Description unchanged 1`] = `
   right: 0;
   top: 0;
   background-image: -webkit-image-set(url('icons/icon-team-placeholder-avatar-256.png') 1x, url('icons/icon-team-placeholder-avatar-256.png') 2x, url('icons/icon-team-placeholder-avatar-192.png') 3x);
-  border-radius: 8px;
+  border-radius: 10px;
   flex-shrink: 0;
   height: 64px;
   opacity: 1;
@@ -181063,7 +181764,7 @@ exports[`Storyshots Teams/Main TeamList 1`] = `
   right: 1px;
   top: 1px;
   background-color: #f0f0f0;
-  border-radius: 5px;
+  border-radius: 6px;
 }
 
 .css-1,
@@ -181075,7 +181776,7 @@ exports[`Storyshots Teams/Main TeamList 1`] = `
   right: 0;
   top: 0;
   background-image: -webkit-image-set(url('icons/icon-team-placeholder-avatar-256.png') 1x, url('icons/icon-team-placeholder-avatar-256.png') 2x, url('icons/icon-team-placeholder-avatar-192.png') 3x);
-  border-radius: 5px;
+  border-radius: 6px;
   flex-shrink: 0;
   height: 32px;
   opacity: 1;
@@ -183525,7 +184226,7 @@ exports[`Storyshots Teams/Roles ConfirmAdmin 1`] = `
   right: 1px;
   top: 1px;
   background-color: #f0f0f0;
-  border-radius: 6px;
+  border-radius: 8px;
 }
 
 .css-3,
@@ -183537,7 +184238,7 @@ exports[`Storyshots Teams/Roles ConfirmAdmin 1`] = `
   right: 0;
   top: 0;
   background-image: -webkit-image-set(url('icons/icon-team-placeholder-avatar-192.png') 1x, url('icons/icon-team-placeholder-avatar-192.png') 2x, url('icons/icon-team-placeholder-avatar-960.png') 3x);
-  border-radius: 6px;
+  border-radius: 8px;
   flex-shrink: 0;
   height: 48px;
   opacity: 1;
@@ -184195,7 +184896,7 @@ exports[`Storyshots Teams/Roles ConfirmOwner 1`] = `
   right: 1px;
   top: 1px;
   background-color: #f0f0f0;
-  border-radius: 6px;
+  border-radius: 8px;
 }
 
 .css-3,
@@ -184207,7 +184908,7 @@ exports[`Storyshots Teams/Roles ConfirmOwner 1`] = `
   right: 0;
   top: 0;
   background-image: -webkit-image-set(url('icons/icon-team-placeholder-avatar-192.png') 1x, url('icons/icon-team-placeholder-avatar-192.png') 2x, url('icons/icon-team-placeholder-avatar-960.png') 3x);
-  border-radius: 6px;
+  border-radius: 8px;
   flex-shrink: 0;
   height: 48px;
   opacity: 1;
@@ -184833,7 +185534,7 @@ exports[`Storyshots Teams/Roles ConfirmReader 1`] = `
   right: 1px;
   top: 1px;
   background-color: #f0f0f0;
-  border-radius: 6px;
+  border-radius: 8px;
 }
 
 .css-3,
@@ -184845,7 +185546,7 @@ exports[`Storyshots Teams/Roles ConfirmReader 1`] = `
   right: 0;
   top: 0;
   background-image: -webkit-image-set(url('icons/icon-team-placeholder-avatar-192.png') 1x, url('icons/icon-team-placeholder-avatar-192.png') 2x, url('icons/icon-team-placeholder-avatar-960.png') 3x);
-  border-radius: 6px;
+  border-radius: 8px;
   flex-shrink: 0;
   height: 48px;
   opacity: 1;
@@ -185547,7 +186248,7 @@ exports[`Storyshots Teams/Roles ConfirmWriter 1`] = `
   right: 1px;
   top: 1px;
   background-color: #f0f0f0;
-  border-radius: 6px;
+  border-radius: 8px;
 }
 
 .css-3,
@@ -185559,7 +186260,7 @@ exports[`Storyshots Teams/Roles ConfirmWriter 1`] = `
   right: 0;
   top: 0;
   background-image: -webkit-image-set(url('icons/icon-team-placeholder-avatar-192.png') 1x, url('icons/icon-team-placeholder-avatar-192.png') 2x, url('icons/icon-team-placeholder-avatar-960.png') 3x);
-  border-radius: 6px;
+  border-radius: 8px;
   flex-shrink: 0;
   height: 48px;
   opacity: 1;

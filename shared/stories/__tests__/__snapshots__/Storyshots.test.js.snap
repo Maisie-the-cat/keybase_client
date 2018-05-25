@@ -2432,7 +2432,7 @@ exports[`Storyshots Chat/Conversation/Input Editing 1`] = `
           <div
             style={
               Object {
-                "alignItems": "center",
+                "alignItems": "flex-end",
                 "display": "flex",
                 "flexDirection": "row",
               }
@@ -2779,7 +2779,7 @@ exports[`Storyshots Chat/Conversation/Input Exploding 1`] = `
           <div
             style={
               Object {
-                "alignItems": "center",
+                "alignItems": "flex-end",
                 "display": "flex",
                 "flexDirection": "row",
               }
@@ -3144,7 +3144,7 @@ exports[`Storyshots Chat/Conversation/Input Normal 1`] = `
           <div
             style={
               Object {
-                "alignItems": "center",
+                "alignItems": "flex-end",
                 "display": "flex",
                 "flexDirection": "row",
               }
@@ -3481,7 +3481,7 @@ exports[`Storyshots Chat/Conversation/Input Pending waiting 1`] = `
           <div
             style={
               Object {
-                "alignItems": "center",
+                "alignItems": "flex-end",
                 "display": "flex",
                 "flexDirection": "row",
               }
@@ -3829,7 +3829,7 @@ exports[`Storyshots Chat/Conversation/Input Typing 1 1`] = `
           <div
             style={
               Object {
-                "alignItems": "center",
+                "alignItems": "flex-end",
                 "display": "flex",
                 "flexDirection": "row",
               }
@@ -4184,7 +4184,7 @@ exports[`Storyshots Chat/Conversation/Input Typing 2 1`] = `
           <div
             style={
               Object {
-                "alignItems": "center",
+                "alignItems": "flex-end",
                 "display": "flex",
                 "flexDirection": "row",
               }
@@ -4547,7 +4547,7 @@ exports[`Storyshots Chat/Conversation/Input Typing 3 1`] = `
           <div
             style={
               Object {
-                "alignItems": "center",
+                "alignItems": "flex-end",
                 "display": "flex",
                 "flexDirection": "row",
               }
@@ -42460,7 +42460,6 @@ exports[`Storyshots Common Text 1`] = `
   font-size: 11px;
   line-height: 15px;
   color: rgba(0, 0, 0, 0.40);
-  cursor: pointer;
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
   font-family: OpenSans;
@@ -42477,7 +42476,7 @@ exports[`Storyshots Common Text 1`] = `
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
   font-family: OpenSans;
-  font-weight: 400;
+  font-weight: 600;
   display: block;
 }
 
@@ -42485,7 +42484,7 @@ exports[`Storyshots Common Text 1`] = `
 [data-css-18] {
   font-size: 11px;
   line-height: 15px;
-  color: rgba(0, 0, 0, 0.60);
+  color: #4C8EFF;
   cursor: pointer;
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
@@ -42503,12 +42502,25 @@ exports[`Storyshots Common Text 1`] = `
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
   font-family: OpenSans;
-  font-weight: 800;
+  font-weight: 400;
   display: block;
 }
 
 .css-20,
 [data-css-20] {
+  font-size: 11px;
+  line-height: 15px;
+  color: rgba(0, 0, 0, 0.60);
+  cursor: pointer;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  font-family: OpenSans;
+  font-weight: 800;
+  display: block;
+}
+
+.css-21,
+[data-css-21] {
   font-size: 11px;
   line-height: 15px;
   color: #ff4d61;
@@ -42519,8 +42531,8 @@ exports[`Storyshots Common Text 1`] = `
   display: block;
 }
 
-.css-21,
-[data-css-21] {
+.css-22,
+[data-css-22] {
   font-size: 11px;
   line-height: 15px;
   color: #34ad79;
@@ -42531,8 +42543,20 @@ exports[`Storyshots Common Text 1`] = `
   display: block;
 }
 
-.css-22,
-[data-css-22] {
+.css-23,
+[data-css-23] {
+  font-size: 11px;
+  line-height: 15px;
+  color: #845cdb;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  font-family: OpenSans;
+  font-weight: 400;
+  display: block;
+}
+
+.css-24,
+[data-css-24] {
   font-size: 24px;
   line-height: 28px;
   color: #ffffff;
@@ -42543,34 +42567,10 @@ exports[`Storyshots Common Text 1`] = `
   display: block;
 }
 
-.css-23,
-[data-css-23] {
-  font-size: 24px;
-  line-height: 28px;
-  color: #ffffff;
-  -webkit-font-smoothing: antialiased;
-  text-rendering: optimizeLegibility;
-  font-family: OpenSans;
-  font-weight: 800;
-  display: block;
-}
-
-.css-24,
-[data-css-24] {
-  font-size: 16px;
-  line-height: 20px;
-  color: #ffffff;
-  -webkit-font-smoothing: antialiased;
-  text-rendering: optimizeLegibility;
-  font-family: OpenSans;
-  font-weight: 600;
-  display: block;
-}
-
 .css-25,
 [data-css-25] {
-  font-size: 16px;
-  line-height: 20px;
+  font-size: 24px;
+  line-height: 28px;
   color: #ffffff;
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
@@ -42584,20 +42584,6 @@ exports[`Storyshots Common Text 1`] = `
   font-size: 16px;
   line-height: 20px;
   color: #ffffff;
-  cursor: pointer;
-  text-decoration: underline;
-  -webkit-font-smoothing: antialiased;
-  text-rendering: optimizeLegibility;
-  font-family: OpenSans;
-  font-weight: 600;
-  opacity: 0;
-}
-
-.css-27,
-[data-css-27] {
-  font-size: 14px;
-  line-height: 18px;
-  color: #ffffff;
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
   font-family: OpenSans;
@@ -42605,10 +42591,22 @@ exports[`Storyshots Common Text 1`] = `
   display: block;
 }
 
+.css-27,
+[data-css-27] {
+  font-size: 16px;
+  line-height: 20px;
+  color: #ffffff;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  font-family: OpenSans;
+  font-weight: 800;
+  display: block;
+}
+
 .css-28,
 [data-css-28] {
-  font-size: 14px;
-  line-height: 18px;
+  font-size: 16px;
+  line-height: 20px;
   color: #ffffff;
   cursor: pointer;
   text-decoration: underline;
@@ -42621,26 +42619,28 @@ exports[`Storyshots Common Text 1`] = `
 
 .css-29,
 [data-css-29] {
-  font-size: 13px;
-  line-height: 17px;
-  color: #ffffff;
-  -webkit-font-smoothing: antialiased;
-  text-rendering: optimizeLegibility;
-  font-family: OpenSans;
-  font-weight: 400;
-  display: block;
-}
-
-.css-30,
-[data-css-30] {
-  font-size: 13px;
-  line-height: 17px;
+  font-size: 14px;
+  line-height: 18px;
   color: #ffffff;
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
   font-family: OpenSans;
   font-weight: 600;
   display: block;
+}
+
+.css-30,
+[data-css-30] {
+  font-size: 14px;
+  line-height: 18px;
+  color: #ffffff;
+  cursor: pointer;
+  text-decoration: underline;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  font-family: OpenSans;
+  font-weight: 600;
+  opacity: 0;
 }
 
 .css-31,
@@ -42651,7 +42651,7 @@ exports[`Storyshots Common Text 1`] = `
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
   font-family: OpenSans;
-  font-weight: 800;
+  font-weight: 400;
   display: block;
 }
 
@@ -42660,6 +42660,30 @@ exports[`Storyshots Common Text 1`] = `
   font-size: 13px;
   line-height: 17px;
   color: #ffffff;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  font-family: OpenSans;
+  font-weight: 600;
+  display: block;
+}
+
+.css-33,
+[data-css-33] {
+  font-size: 13px;
+  line-height: 17px;
+  color: #ffffff;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  font-family: OpenSans;
+  font-weight: 800;
+  display: block;
+}
+
+.css-34,
+[data-css-34] {
+  font-size: 13px;
+  line-height: 17px;
+  color: #ffffff;
   cursor: pointer;
   text-decoration: underline;
   -webkit-font-smoothing: antialiased;
@@ -42669,8 +42693,8 @@ exports[`Storyshots Common Text 1`] = `
   display: block;
 }
 
-.css-33,
-[data-css-33] {
+.css-35,
+[data-css-35] {
   font-size: 13px;
   line-height: 17px;
   color: #ffffff;
@@ -42683,8 +42707,8 @@ exports[`Storyshots Common Text 1`] = `
   opacity: 0;
 }
 
-.css-34,
-[data-css-34] {
+.css-36,
+[data-css-36] {
   font-size: 13px;
   line-height: 17px;
   color: #ffffff;
@@ -42695,8 +42719,8 @@ exports[`Storyshots Common Text 1`] = `
   opacity: 0;
 }
 
-.css-35,
-[data-css-35] {
+.css-37,
+[data-css-37] {
   font-size: 11px;
   line-height: 15px;
   color: rgba(255, 255, 255, 0.40);
@@ -42707,8 +42731,8 @@ exports[`Storyshots Common Text 1`] = `
   display: block;
 }
 
-.css-36,
-[data-css-36] {
+.css-38,
+[data-css-38] {
   font-size: 11px;
   line-height: 15px;
   color: rgba(255, 255, 255, 0.40);
@@ -42719,45 +42743,16 @@ exports[`Storyshots Common Text 1`] = `
   display: block;
 }
 
-.css-37,
-[data-css-37] {
+.css-39,
+[data-css-39] {
   font-size: 11px;
   line-height: 15px;
   color: rgba(255, 255, 255, 0.40);
-  cursor: pointer;
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
   font-family: OpenSans;
   font-weight: 600;
   display: block;
-}
-
-.css-38,
-[data-css-38] {
-  font-size: 11px;
-  line-height: 15px;
-  color: #ffffff;
-  cursor: pointer;
-  text-decoration: underline;
-  -webkit-font-smoothing: antialiased;
-  text-rendering: optimizeLegibility;
-  font-family: OpenSans;
-  font-weight: 400;
-  display: block;
-}
-
-.css-39,
-[data-css-39] {
-  font-size: 11px;
-  line-height: 15px;
-  color: #ffffff;
-  cursor: pointer;
-  text-decoration: underline;
-  -webkit-font-smoothing: antialiased;
-  text-rendering: optimizeLegibility;
-  font-family: OpenSans;
-  font-weight: 400;
-  opacity: 0;
 }
 
 .css-40,
@@ -42770,12 +42765,54 @@ exports[`Storyshots Common Text 1`] = `
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
   font-family: OpenSans;
-  font-weight: 800;
-  opacity: 0;
+  font-weight: 600;
+  display: block;
 }
 
 .css-41,
 [data-css-41] {
+  font-size: 11px;
+  line-height: 15px;
+  color: #ffffff;
+  cursor: pointer;
+  text-decoration: underline;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  font-family: OpenSans;
+  font-weight: 400;
+  display: block;
+}
+
+.css-42,
+[data-css-42] {
+  font-size: 11px;
+  line-height: 15px;
+  color: #ffffff;
+  cursor: pointer;
+  text-decoration: underline;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  font-family: OpenSans;
+  font-weight: 400;
+  opacity: 0;
+}
+
+.css-43,
+[data-css-43] {
+  font-size: 11px;
+  line-height: 15px;
+  color: #ffffff;
+  cursor: pointer;
+  text-decoration: underline;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  font-family: OpenSans;
+  font-weight: 800;
+  opacity: 0;
+}
+
+.css-44,
+[data-css-44] {
   font-size: 11px;
   line-height: 15px;
   color: #ffffff;
@@ -43193,14 +43230,14 @@ exports[`Storyshots Common Text 1`] = `
         />
         <span
           className="css-16"
-          onClick={[Function]}
+          onClick={undefined}
           title={undefined}
         >
           Body small semibold
         </span>
         <span
           className="css-16"
-          onClick={[Function]}
+          onClick={undefined}
           title={undefined}
         >
           Body small semibold
@@ -43217,13 +43254,34 @@ exports[`Storyshots Common Text 1`] = `
           onClick={[Function]}
           title={undefined}
         >
-          Body small primary link
+          Body small primary link semibold
         </span>
         <span
           className="css-17 hover-underline"
           onClick={[Function]}
           title={undefined}
         >
+          Body small primary link semibold
+        </span>
+        <div
+          style={
+            Object {
+              "minHeight": 24,
+            }
+          }
+        />
+        <span
+          className="css-18 hover-underline"
+          onClick={[Function]}
+          title={undefined}
+        >
+          Body small primary link
+        </span>
+        <span
+          className="css-18 hover-underline"
+          onClick={[Function]}
+          title={undefined}
+        >
           Body small primary link
         </span>
         <div
@@ -43234,14 +43292,14 @@ exports[`Storyshots Common Text 1`] = `
           }
         />
         <span
-          className="css-18 hover-underline"
+          className="css-19 hover-underline"
           onClick={[Function]}
           title={undefined}
         >
           Body small secondary link
         </span>
         <span
-          className="css-18 hover-underline"
+          className="css-19 hover-underline"
           onClick={[Function]}
           title={undefined}
         >
@@ -43255,39 +43313,18 @@ exports[`Storyshots Common Text 1`] = `
           }
         />
         <span
-          className="css-19 hover-underline"
+          className="css-20 hover-underline"
           onClick={[Function]}
           title={undefined}
         >
           Body small secondary link extrabold
         </span>
         <span
-          className="css-19 hover-underline"
+          className="css-20 hover-underline"
           onClick={[Function]}
           title={undefined}
         >
           Body small secondary link extrabold
-        </span>
-        <div
-          style={
-            Object {
-              "minHeight": 24,
-            }
-          }
-        />
-        <span
-          className="css-20"
-          onClick={undefined}
-          title={undefined}
-        >
-          Body small error Body small error
-        </span>
-        <span
-          className="css-20"
-          onClick={undefined}
-          title={undefined}
-        >
-          Body small error Body small error
         </span>
         <div
           style={
@@ -43301,14 +43338,56 @@ exports[`Storyshots Common Text 1`] = `
           onClick={undefined}
           title={undefined}
         >
-          Body small success Body small success
+          Body small error Body small error
         </span>
         <span
           className="css-21"
           onClick={undefined}
           title={undefined}
         >
+          Body small error Body small error
+        </span>
+        <div
+          style={
+            Object {
+              "minHeight": 24,
+            }
+          }
+        />
+        <span
+          className="css-22"
+          onClick={undefined}
+          title={undefined}
+        >
           Body small success Body small success
+        </span>
+        <span
+          className="css-22"
+          onClick={undefined}
+          title={undefined}
+        >
+          Body small success Body small success
+        </span>
+        <div
+          style={
+            Object {
+              "minHeight": 24,
+            }
+          }
+        />
+        <span
+          className="css-23"
+          onClick={undefined}
+          title={undefined}
+        >
+          Body small wallet Body small wallet
+        </span>
+        <span
+          className="css-23"
+          onClick={undefined}
+          title={undefined}
+        >
+          Body small wallet Body small wallet
         </span>
         <div
           style={
@@ -43391,14 +43470,14 @@ exports[`Storyshots Common Text 1`] = `
           />
         </div>
         <span
-          className="css-22"
+          className="css-24"
           onClick={undefined}
           title={undefined}
         >
           Header big Header big
         </span>
         <span
-          className="css-22"
+          className="css-24"
           onClick={undefined}
           title={undefined}
         >
@@ -43415,55 +43494,6 @@ exports[`Storyshots Common Text 1`] = `
           style={
             Object {
               "minHeight": 36,
-            }
-          }
-        />
-        <span
-          className="css-23"
-          onClick={undefined}
-          title={undefined}
-        >
-          Header big extrabold
-        </span>
-        <span
-          className="css-23"
-          onClick={undefined}
-          title={undefined}
-        >
-          Header big extrabold
-        </span>
-        <div
-          style={
-            Object {
-              "minHeight": 24,
-            }
-          }
-        />
-        <div
-          style={
-            Object {
-              "minHeight": 36,
-            }
-          }
-        />
-        <span
-          className="css-24"
-          onClick={undefined}
-          title={undefined}
-        >
-          Header Header
-        </span>
-        <span
-          className="css-24"
-          onClick={undefined}
-          title={undefined}
-        >
-          Header Header
-        </span>
-        <div
-          style={
-            Object {
-              "minHeight": 24,
             }
           }
         />
@@ -43472,35 +43502,14 @@ exports[`Storyshots Common Text 1`] = `
           onClick={undefined}
           title={undefined}
         >
-          Header Extrabold
+          Header big extrabold
         </span>
         <span
           className="css-25"
           onClick={undefined}
           title={undefined}
         >
-          Header Extrabold
-        </span>
-        <div
-          style={
-            Object {
-              "minHeight": 24,
-            }
-          }
-        />
-        <span
-          className="css-26"
-          onClick={[Function]}
-          title={undefined}
-        >
-          Header link Header link
-        </span>
-        <span
-          className="css-26"
-          onClick={[Function]}
-          title={undefined}
-        >
-          Header link Header link
+          Header big extrabold
         </span>
         <div
           style={
@@ -43517,18 +43526,39 @@ exports[`Storyshots Common Text 1`] = `
           }
         />
         <span
+          className="css-26"
+          onClick={undefined}
+          title={undefined}
+        >
+          Header Header
+        </span>
+        <span
+          className="css-26"
+          onClick={undefined}
+          title={undefined}
+        >
+          Header Header
+        </span>
+        <div
+          style={
+            Object {
+              "minHeight": 24,
+            }
+          }
+        />
+        <span
           className="css-27"
           onClick={undefined}
           title={undefined}
         >
-          Body big Body big
+          Header Extrabold
         </span>
         <span
           className="css-27"
           onClick={undefined}
           title={undefined}
         >
-          Body big Body big
+          Header Extrabold
         </span>
         <div
           style={
@@ -43542,14 +43572,14 @@ exports[`Storyshots Common Text 1`] = `
           onClick={[Function]}
           title={undefined}
         >
-          Body big link Body big link
+          Header link Header link
         </span>
         <span
           className="css-28"
           onClick={[Function]}
           title={undefined}
         >
-          Body big link Body big link
+          Header link Header link
         </span>
         <div
           style={
@@ -43570,13 +43600,62 @@ exports[`Storyshots Common Text 1`] = `
           onClick={undefined}
           title={undefined}
         >
-          Body text Body text Body text
+          Body big Body big
         </span>
         <span
           className="css-29"
           onClick={undefined}
           title={undefined}
         >
+          Body big Body big
+        </span>
+        <div
+          style={
+            Object {
+              "minHeight": 24,
+            }
+          }
+        />
+        <span
+          className="css-30"
+          onClick={[Function]}
+          title={undefined}
+        >
+          Body big link Body big link
+        </span>
+        <span
+          className="css-30"
+          onClick={[Function]}
+          title={undefined}
+        >
+          Body big link Body big link
+        </span>
+        <div
+          style={
+            Object {
+              "minHeight": 24,
+            }
+          }
+        />
+        <div
+          style={
+            Object {
+              "minHeight": 36,
+            }
+          }
+        />
+        <span
+          className="css-31"
+          onClick={undefined}
+          title={undefined}
+        >
+          Body text Body text Body text
+        </span>
+        <span
+          className="css-31"
+          onClick={undefined}
+          title={undefined}
+        >
           Body text Body text Body text
         </span>
         <div
@@ -43587,60 +43666,18 @@ exports[`Storyshots Common Text 1`] = `
           }
         />
         <span
-          className="css-30"
+          className="css-32"
           onClick={undefined}
           title={undefined}
         >
           Body semibold Body semibold
         </span>
         <span
-          className="css-30"
+          className="css-32"
           onClick={undefined}
           title={undefined}
         >
           Body semibold Body semibold
-        </span>
-        <div
-          style={
-            Object {
-              "minHeight": 24,
-            }
-          }
-        />
-        <span
-          className="css-31"
-          onClick={undefined}
-          title={undefined}
-        >
-          Body extrabold Body extrabold
-        </span>
-        <span
-          className="css-31"
-          onClick={undefined}
-          title={undefined}
-        >
-          Body extrabold Body extrabold
-        </span>
-        <div
-          style={
-            Object {
-              "minHeight": 24,
-            }
-          }
-        />
-        <span
-          className="css-32"
-          onClick={[Function]}
-          title={undefined}
-        >
-          Body primary link
-        </span>
-        <span
-          className="css-32"
-          onClick={[Function]}
-          title={undefined}
-        >
-          Body primary link
         </span>
         <div
           style={
@@ -43651,13 +43688,55 @@ exports[`Storyshots Common Text 1`] = `
         />
         <span
           className="css-33"
-          onClick={[Function]}
+          onClick={undefined}
           title={undefined}
         >
-          Body secondary link
+          Body extrabold Body extrabold
         </span>
         <span
           className="css-33"
+          onClick={undefined}
+          title={undefined}
+        >
+          Body extrabold Body extrabold
+        </span>
+        <div
+          style={
+            Object {
+              "minHeight": 24,
+            }
+          }
+        />
+        <span
+          className="css-34"
+          onClick={[Function]}
+          title={undefined}
+        >
+          Body primary link
+        </span>
+        <span
+          className="css-34"
+          onClick={[Function]}
+          title={undefined}
+        >
+          Body primary link
+        </span>
+        <div
+          style={
+            Object {
+              "minHeight": 24,
+            }
+          }
+        />
+        <span
+          className="css-35"
+          onClick={[Function]}
+          title={undefined}
+        >
+          Body secondary link
+        </span>
+        <span
+          className="css-35"
           onClick={[Function]}
           title={undefined}
         >
@@ -43671,14 +43750,14 @@ exports[`Storyshots Common Text 1`] = `
           }
         />
         <span
-          className="css-34"
+          className="css-36"
           onClick={undefined}
           title={undefined}
         >
           Body error Body error
         </span>
         <span
-          className="css-34"
+          className="css-36"
           onClick={undefined}
           title={undefined}
         >
@@ -43692,14 +43771,14 @@ exports[`Storyshots Common Text 1`] = `
           }
         />
         <span
-          className="css-34"
+          className="css-36"
           onClick={undefined}
           title={undefined}
         >
           Body success Body success
         </span>
         <span
-          className="css-34"
+          className="css-36"
           onClick={undefined}
           title={undefined}
         >
@@ -43720,60 +43799,18 @@ exports[`Storyshots Common Text 1`] = `
           }
         />
         <span
-          className="css-35"
+          className="css-37"
           onClick={undefined}
           title={undefined}
         >
           Body small Body small
         </span>
         <span
-          className="css-35"
+          className="css-37"
           onClick={undefined}
           title={undefined}
         >
           Body small Body small
-        </span>
-        <div
-          style={
-            Object {
-              "minHeight": 24,
-            }
-          }
-        />
-        <span
-          className="css-36"
-          onClick={undefined}
-          title={undefined}
-        >
-          Body small extrabold Body small extrabold
-        </span>
-        <span
-          className="css-36"
-          onClick={undefined}
-          title={undefined}
-        >
-          Body small extrabold Body small extrabold
-        </span>
-        <div
-          style={
-            Object {
-              "minHeight": 24,
-            }
-          }
-        />
-        <span
-          className="css-37"
-          onClick={[Function]}
-          title={undefined}
-        >
-          Body small semibold
-        </span>
-        <span
-          className="css-37"
-          onClick={[Function]}
-          title={undefined}
-        >
-          Body small semibold
         </span>
         <div
           style={
@@ -43784,17 +43821,17 @@ exports[`Storyshots Common Text 1`] = `
         />
         <span
           className="css-38"
-          onClick={[Function]}
+          onClick={undefined}
           title={undefined}
         >
-          Body small primary link
+          Body small extrabold Body small extrabold
         </span>
         <span
           className="css-38"
-          onClick={[Function]}
+          onClick={undefined}
           title={undefined}
         >
-          Body small primary link
+          Body small extrabold Body small extrabold
         </span>
         <div
           style={
@@ -43805,17 +43842,17 @@ exports[`Storyshots Common Text 1`] = `
         />
         <span
           className="css-39"
-          onClick={[Function]}
+          onClick={undefined}
           title={undefined}
         >
-          Body small secondary link
+          Body small semibold
         </span>
         <span
           className="css-39"
-          onClick={[Function]}
+          onClick={undefined}
           title={undefined}
         >
-          Body small secondary link
+          Body small semibold
         </span>
         <div
           style={
@@ -43829,10 +43866,73 @@ exports[`Storyshots Common Text 1`] = `
           onClick={[Function]}
           title={undefined}
         >
-          Body small secondary link extrabold
+          Body small primary link semibold
         </span>
         <span
           className="css-40"
+          onClick={[Function]}
+          title={undefined}
+        >
+          Body small primary link semibold
+        </span>
+        <div
+          style={
+            Object {
+              "minHeight": 24,
+            }
+          }
+        />
+        <span
+          className="css-41"
+          onClick={[Function]}
+          title={undefined}
+        >
+          Body small primary link
+        </span>
+        <span
+          className="css-41"
+          onClick={[Function]}
+          title={undefined}
+        >
+          Body small primary link
+        </span>
+        <div
+          style={
+            Object {
+              "minHeight": 24,
+            }
+          }
+        />
+        <span
+          className="css-42"
+          onClick={[Function]}
+          title={undefined}
+        >
+          Body small secondary link
+        </span>
+        <span
+          className="css-42"
+          onClick={[Function]}
+          title={undefined}
+        >
+          Body small secondary link
+        </span>
+        <div
+          style={
+            Object {
+              "minHeight": 24,
+            }
+          }
+        />
+        <span
+          className="css-43"
+          onClick={[Function]}
+          title={undefined}
+        >
+          Body small secondary link extrabold
+        </span>
+        <span
+          className="css-43"
           onClick={[Function]}
           title={undefined}
         >
@@ -43846,14 +43946,14 @@ exports[`Storyshots Common Text 1`] = `
           }
         />
         <span
-          className="css-41"
+          className="css-44"
           onClick={undefined}
           title={undefined}
         >
           Body small error Body small error
         </span>
         <span
-          className="css-41"
+          className="css-44"
           onClick={undefined}
           title={undefined}
         >
@@ -43867,18 +43967,39 @@ exports[`Storyshots Common Text 1`] = `
           }
         />
         <span
-          className="css-41"
+          className="css-44"
           onClick={undefined}
           title={undefined}
         >
           Body small success Body small success
         </span>
         <span
-          className="css-41"
+          className="css-44"
           onClick={undefined}
           title={undefined}
         >
           Body small success Body small success
+        </span>
+        <div
+          style={
+            Object {
+              "minHeight": 24,
+            }
+          }
+        />
+        <span
+          className="css-44"
+          onClick={undefined}
+          title={undefined}
+        >
+          Body small wallet Body small wallet
+        </span>
+        <span
+          className="css-44"
+          onClick={undefined}
+          title={undefined}
+        >
+          Body small wallet Body small wallet
         </span>
         <div
           style={

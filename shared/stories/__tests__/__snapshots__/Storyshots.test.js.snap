@@ -60200,7 +60200,7 @@ exports[`Storyshots Login Error 1`] = `
 </div>
 `;
 
-exports[`Storyshots Login/Forms Failure 1`] = `
+exports[`Storyshots Login Failure 1`] = `
 .css-0,
 [data-css-0] {
   font-size: 24px;
@@ -60210,23 +60210,17 @@ exports[`Storyshots Login/Forms Failure 1`] = `
   text-rendering: optimizeLegibility;
   font-family: OpenSans;
   font-weight: 700;
-  margin-top: 27px;
 }
 
 .css-1,
 [data-css-1] {
-  font-size: 13px;
-  line-height: 17px;
-  color: rgba(0, 0, 0, 0.75);
+  font-size: 11px;
+  line-height: 15px;
+  color: rgba(0, 0, 0, 0.40);
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
   font-family: OpenSans;
   font-weight: 400;
-  margin-bottom: 40px;
-  margin-left: 40px;
-  margin-right: 40px;
-  margin-top: 16px;
-  text-align: center;
 }
 
 .css-2,
@@ -60240,6 +60234,27 @@ exports[`Storyshots Login/Forms Failure 1`] = `
   font-weight: 600;
   text-align: center;
   white-space: pre;
+}
+
+.css-3,
+[data-css-3] {
+  font-size: 13px;
+  line-height: 14px;
+  color: #2645A3;
+  user-select: text;
+  cursor: text;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  font-family: Source Code Pro;
+  background-color: #EBF2FC;
+  border-radius: 2px;
+  display: inline-block;
+  height: 16px;
+  padding: 2px;
+  word-wrap: break-word;
+  -webkit-user-select: text;
+  -moz-user-select: text;
+  -ms-user-select: text;
 }
 
 <div
@@ -60262,10 +60277,10 @@ exports[`Storyshots Login/Forms Failure 1`] = `
         Object {
           "alignItems": "center",
           "display": "flex",
-          "flex": 1,
           "flexDirection": "column",
+          "height": "100%",
           "justifyContent": "center",
-          "marginTop": 20,
+          "width": "100%",
         }
       }
     >
@@ -60273,13 +60288,20 @@ exports[`Storyshots Login/Forms Failure 1`] = `
         className={undefined}
         draggable="false"
         onClick={null}
-        srcSet="icons/icon-keybase-logo-80.png 1x, icons/icon-keybase-logo-80@2x.png 2x"
+        srcSet="icons/icon-keybase-logo-logged-out-80.png 1x, icons/icon-keybase-logo-logged-out-80@2x.png 2x"
         style={
           Object {
             "userSelect": "none",
           }
         }
         title={undefined}
+      />
+      <div
+        style={
+          Object {
+            "height": 16,
+          }
+        }
       />
       <span
         className="css-0"
@@ -60288,15 +60310,27 @@ exports[`Storyshots Login/Forms Failure 1`] = `
       >
         Keybase
       </span>
+      <div
+        style={
+          Object {
+            "height": 16,
+          }
+        }
+      />
       <span
         className="css-1"
         onClick={undefined}
         title={undefined}
       >
-        Oops, we had a problem communicating with our services.
-        <br />
-        This might be because you lost connectivity.
+        Something went wrong
       </span>
+      <div
+        style={
+          Object {
+            "height": 16,
+          }
+        }
+      />
       <div
         style={
           Object {
@@ -60359,6 +60393,30 @@ exports[`Storyshots Login/Forms Failure 1`] = `
           </div>
         </div>
       </div>
+      <div
+        style={
+          Object {
+            "height": 16,
+          }
+        }
+      />
+      <span
+        className="css-1"
+        onClick={undefined}
+        title={undefined}
+      >
+        Send us feedback! Run
+         
+        <span
+          className="css-3"
+          onClick={undefined}
+          title={undefined}
+        >
+          keybase log send
+        </span>
+         
+        from the terminal.
+      </span>
     </div>
     <div
       id="modal-root"
@@ -60367,7 +60425,7 @@ exports[`Storyshots Login/Forms Failure 1`] = `
 </div>
 `;
 
-exports[`Storyshots Login/Forms Intro: First time user 1`] = `
+exports[`Storyshots Login Failure feedback 1`] = `
 .css-0,
 [data-css-0] {
   font-size: 24px;
@@ -60377,19 +60435,17 @@ exports[`Storyshots Login/Forms Intro: First time user 1`] = `
   text-rendering: optimizeLegibility;
   font-family: OpenSans;
   font-weight: 700;
-  margin-top: 27px;
 }
 
 .css-1,
 [data-css-1] {
-  font-size: 13px;
-  line-height: 17px;
-  color: rgba(0, 0, 0, 0.75);
+  font-size: 11px;
+  line-height: 15px;
+  color: rgba(0, 0, 0, 0.40);
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
   font-family: OpenSans;
-  font-weight: 600;
-  margin-top: 4px;
+  font-weight: 400;
 }
 
 .css-2,
@@ -60407,26 +60463,15 @@ exports[`Storyshots Login/Forms Intro: First time user 1`] = `
 
 .css-3,
 [data-css-3] {
-  font-size: 13px;
-  line-height: 17px;
+  font-size: 14px;
+  line-height: 18px;
   color: rgba(0, 0, 0, 0.75);
-  cursor: pointer;
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
   font-family: OpenSans;
-  font-weight: 400;
-}
-
-.css-4,
-[data-css-4] {
-  font-size: 13px;
-  line-height: 17px;
-  color: #4C8EFF;
-  cursor: pointer;
-  -webkit-font-smoothing: antialiased;
-  text-rendering: optimizeLegibility;
-  font-family: OpenSans;
-  font-weight: 400;
+  font-weight: 600;
+  text-align: center;
+  white-space: pre;
 }
 
 <div
@@ -60449,10 +60494,10 @@ exports[`Storyshots Login/Forms Intro: First time user 1`] = `
         Object {
           "alignItems": "center",
           "display": "flex",
-          "flex": 1,
           "flexDirection": "column",
+          "height": "100%",
           "justifyContent": "center",
-          "marginTop": 45,
+          "width": "100%",
         }
       }
     >
@@ -60460,7 +60505,7 @@ exports[`Storyshots Login/Forms Intro: First time user 1`] = `
         className={undefined}
         draggable="false"
         onClick={null}
-        srcSet="icons/icon-keybase-logo-80.png 1x, icons/icon-keybase-logo-80@2x.png 2x"
+        srcSet="icons/icon-keybase-logo-logged-out-80.png 1x, icons/icon-keybase-logo-logged-out-80@2x.png 2x"
         style={
           Object {
             "userSelect": "none",
@@ -60468,20 +60513,41 @@ exports[`Storyshots Login/Forms Intro: First time user 1`] = `
         }
         title={undefined}
       />
+      <div
+        style={
+          Object {
+            "height": 16,
+          }
+        }
+      />
       <span
         className="css-0"
         onClick={undefined}
         title={undefined}
       >
-        Join Keybase
+        Keybase
       </span>
+      <div
+        style={
+          Object {
+            "height": 16,
+          }
+        }
+      />
       <span
         className="css-1"
         onClick={undefined}
         title={undefined}
       >
-        Public key crypto for everyone
+        Something went wrong
       </span>
+      <div
+        style={
+          Object {
+            "height": 16,
+          }
+        }
+      />
       <div
         style={
           Object {
@@ -60539,7 +60605,7 @@ exports[`Storyshots Login/Forms Intro: First time user 1`] = `
               onClick={undefined}
               title={undefined}
             >
-              Create an account
+              Reload
             </span>
           </div>
         </div>
@@ -60547,187 +60613,10 @@ exports[`Storyshots Login/Forms Intro: First time user 1`] = `
       <div
         style={
           Object {
-            "marginBottom": 15,
-            "marginTop": 91,
-            "textAlign": "center",
+            "height": 16,
           }
         }
-      >
-        <span
-          className="css-3"
-          onClick={[Function]}
-          title={undefined}
-        >
-          Already on Keybase?
-        </span>
-        <br />
-        <span
-          className="css-4"
-          onClick={[Function]}
-          title={undefined}
-        >
-          Log in
-        </span>
-      </div>
-    </div>
-    <div
-      id="modal-root"
-    />
-  </div>
-</div>
-`;
-
-exports[`Storyshots Login/Forms Intro: User who just deleted self 1`] = `
-.css-0,
-[data-css-0] {
-  font-size: 13px;
-  line-height: 17px;
-  color: #ffffff;
-  -webkit-font-smoothing: antialiased;
-  text-rendering: optimizeLegibility;
-  font-family: OpenSans;
-  font-weight: 600;
-}
-
-.css-1,
-[data-css-1] {
-  font-size: 24px;
-  line-height: 28px;
-  color: #ff6f21;
-  -webkit-font-smoothing: antialiased;
-  text-rendering: optimizeLegibility;
-  font-family: OpenSans;
-  font-weight: 700;
-  margin-top: 27px;
-}
-
-.css-2,
-[data-css-2] {
-  font-size: 13px;
-  line-height: 17px;
-  color: rgba(0, 0, 0, 0.75);
-  -webkit-font-smoothing: antialiased;
-  text-rendering: optimizeLegibility;
-  font-family: OpenSans;
-  font-weight: 600;
-  margin-top: 4px;
-}
-
-.css-3,
-[data-css-3] {
-  font-size: 14px;
-  line-height: 18px;
-  color: #ffffff;
-  -webkit-font-smoothing: antialiased;
-  text-rendering: optimizeLegibility;
-  font-family: OpenSans;
-  font-weight: 600;
-  text-align: center;
-  white-space: pre;
-}
-
-.css-4,
-[data-css-4] {
-  font-size: 13px;
-  line-height: 17px;
-  color: rgba(0, 0, 0, 0.75);
-  cursor: pointer;
-  -webkit-font-smoothing: antialiased;
-  text-rendering: optimizeLegibility;
-  font-family: OpenSans;
-  font-weight: 400;
-}
-
-.css-5,
-[data-css-5] {
-  font-size: 13px;
-  line-height: 17px;
-  color: #4C8EFF;
-  cursor: pointer;
-  -webkit-font-smoothing: antialiased;
-  text-rendering: optimizeLegibility;
-  font-family: OpenSans;
-  font-weight: 400;
-}
-
-<div
-  style={
-    Object {
-      "flex": 1,
-      "overflow": "auto",
-    }
-  }
->
-  <div
-    style={
-      Object {
-        "height": "100%",
-      }
-    }
-  >
-    <div
-      style={
-        Object {
-          "alignItems": "center",
-          "display": "flex",
-          "flex": 1,
-          "flexDirection": "column",
-          "justifyContent": "center",
-          "marginTop": 0,
-        }
-      }
-    >
-      <div
-        style={
-          Object {
-            "alignItems": "center",
-            "alignSelf": "stretch",
-            "backgroundColor": "#3DCCA6",
-            "color": "#ffffff",
-            "display": "flex",
-            "flexDirection": "row",
-            "height": 45,
-            "justifyContent": "center",
-            "marginBottom": 40,
-          }
-        }
-      >
-        <span
-          className="css-0"
-          onClick={undefined}
-          title={undefined}
-        >
-          Your Keybase account "
-          hal9000
-          " has been deleted. Au revoir!
-        </span>
-      </div>
-      <img
-        className={undefined}
-        draggable="false"
-        onClick={null}
-        srcSet="icons/icon-keybase-logo-80.png 1x, icons/icon-keybase-logo-80@2x.png 2x"
-        style={
-          Object {
-            "userSelect": "none",
-          }
-        }
-        title={undefined}
       />
-      <span
-        className="css-1"
-        onClick={undefined}
-        title={undefined}
-      >
-        Join Keybase
-      </span>
-      <span
-        className="css-2"
-        onClick={undefined}
-        title={undefined}
-      >
-        Public key crypto for everyone
-      </span>
       <div
         style={
           Object {
@@ -60750,7 +60639,7 @@ exports[`Storyshots Login/Forms Intro: User who just deleted self 1`] = `
             Object {
               "alignItems": "center",
               "alignSelf": "center",
-              "backgroundColor": "#4C8EFF",
+              "backgroundColor": "#e6e6e6",
               "borderRadius": 50,
               "cursor": "pointer",
               "display": "inline-block",
@@ -60785,35 +60674,10 @@ exports[`Storyshots Login/Forms Intro: User who just deleted self 1`] = `
               onClick={undefined}
               title={undefined}
             >
-              Create an account
+              Send us feedback
             </span>
           </div>
         </div>
-      </div>
-      <div
-        style={
-          Object {
-            "marginBottom": 15,
-            "marginTop": 91,
-            "textAlign": "center",
-          }
-        }
-      >
-        <span
-          className="css-4"
-          onClick={[Function]}
-          title={undefined}
-        >
-          Already on Keybase?
-        </span>
-        <br />
-        <span
-          className="css-5"
-          onClick={[Function]}
-          title={undefined}
-        >
-          Log in
-        </span>
       </div>
     </div>
     <div
@@ -60823,20 +60687,9 @@ exports[`Storyshots Login/Forms Intro: User who just deleted self 1`] = `
 </div>
 `;
 
-exports[`Storyshots Login/Forms Intro: User who just revoked device 1`] = `
+exports[`Storyshots Login Intro 1`] = `
 .css-0,
 [data-css-0] {
-  font-size: 13px;
-  line-height: 17px;
-  color: #ffffff;
-  -webkit-font-smoothing: antialiased;
-  text-rendering: optimizeLegibility;
-  font-family: OpenSans;
-  font-weight: 600;
-}
-
-.css-1,
-[data-css-1] {
   font-size: 24px;
   line-height: 28px;
   color: #ff6f21;
@@ -60844,23 +60697,10 @@ exports[`Storyshots Login/Forms Intro: User who just revoked device 1`] = `
   text-rendering: optimizeLegibility;
   font-family: OpenSans;
   font-weight: 700;
-  margin-top: 27px;
 }
 
-.css-2,
-[data-css-2] {
-  font-size: 13px;
-  line-height: 17px;
-  color: rgba(0, 0, 0, 0.75);
-  -webkit-font-smoothing: antialiased;
-  text-rendering: optimizeLegibility;
-  font-family: OpenSans;
-  font-weight: 600;
-  margin-top: 4px;
-}
-
-.css-3,
-[data-css-3] {
+.css-1,
+[data-css-1] {
   font-size: 14px;
   line-height: 18px;
   color: #ffffff;
@@ -60872,8 +60712,8 @@ exports[`Storyshots Login/Forms Intro: User who just revoked device 1`] = `
   white-space: pre;
 }
 
-.css-4,
-[data-css-4] {
+.css-2,
+[data-css-2] {
   font-size: 13px;
   line-height: 17px;
   color: rgba(0, 0, 0, 0.75);
@@ -60884,16 +60724,49 @@ exports[`Storyshots Login/Forms Intro: User who just revoked device 1`] = `
   font-weight: 400;
 }
 
-.css-5,
-[data-css-5] {
-  font-size: 13px;
-  line-height: 17px;
-  color: #4C8EFF;
-  cursor: pointer;
+.css-3,
+[data-css-3] {
+  font-size: 14px;
+  line-height: 18px;
+  color: rgba(0, 0, 0, 0.75);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  font-family: OpenSans;
+  font-weight: 600;
+  text-align: center;
+  white-space: pre;
+}
+
+.css-4,
+[data-css-4] {
+  font-size: 11px;
+  line-height: 15px;
+  color: rgba(0, 0, 0, 0.40);
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
   font-family: OpenSans;
   font-weight: 400;
+}
+
+.css-5,
+[data-css-5] {
+  font-size: 13px;
+  line-height: 14px;
+  color: #2645A3;
+  user-select: text;
+  cursor: text;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  font-family: Source Code Pro;
+  background-color: #EBF2FC;
+  border-radius: 2px;
+  display: inline-block;
+  height: 16px;
+  padding: 2px;
+  word-wrap: break-word;
+  -webkit-user-select: text;
+  -moz-user-select: text;
+  -ms-user-select: text;
 }
 
 <div
@@ -60914,12 +60787,12 @@ exports[`Storyshots Login/Forms Intro: User who just revoked device 1`] = `
     <div
       style={
         Object {
-          "alignItems": "center",
+          "alignItems": "stretch",
           "display": "flex",
-          "flex": 1,
           "flexDirection": "column",
-          "justifyContent": "center",
-          "marginTop": 0,
+          "height": "100%",
+          "justifyContent": "flex-start",
+          "width": "100%",
         }
       }
     >
@@ -60927,143 +60800,238 @@ exports[`Storyshots Login/Forms Intro: User who just revoked device 1`] = `
         style={
           Object {
             "alignItems": "center",
-            "alignSelf": "stretch",
-            "backgroundColor": "#3DCCA6",
-            "color": "#ffffff",
             "display": "flex",
-            "flexDirection": "row",
-            "height": 45,
+            "flexDirection": "column",
+            "height": "100%",
             "justifyContent": "center",
-            "marginBottom": 40,
-          }
-        }
-      >
-        <span
-          className="css-0"
-          onClick={undefined}
-          title={undefined}
-        >
-          DEVICE_NAME
-        </span>
-        <span
-          className="css-0"
-          onClick={undefined}
-          title={undefined}
-        >
-           was revoked successfully
-        </span>
-      </div>
-      <img
-        className={undefined}
-        draggable="false"
-        onClick={null}
-        srcSet="icons/icon-keybase-logo-80.png 1x, icons/icon-keybase-logo-80@2x.png 2x"
-        style={
-          Object {
-            "userSelect": "none",
-          }
-        }
-        title={undefined}
-      />
-      <span
-        className="css-1"
-        onClick={undefined}
-        title={undefined}
-      >
-        Join Keybase
-      </span>
-      <span
-        className="css-2"
-        onClick={undefined}
-        title={undefined}
-      >
-        Public key crypto for everyone
-      </span>
-      <div
-        style={
-          Object {
-            "alignItems": "center",
-            "display": "flex",
-            "flexDirection": "row",
-            "justifyContent": "center",
-            "minHeight": 64,
+            "padding": 40,
             "width": "100%",
           }
         }
       >
         <div
-          onClick={[Function]}
-          onMouseDown={[Function]}
-          onMouseEnter={undefined}
-          onMouseLeave={undefined}
-          onMouseUp={[Function]}
           style={
             Object {
               "alignItems": "center",
               "alignSelf": "center",
-              "backgroundColor": "#4C8EFF",
-              "borderRadius": 50,
-              "cursor": "pointer",
-              "display": "inline-block",
+              "display": "flex",
               "flexDirection": "column",
-              "height": 32,
-              "justifyContent": "center",
-              "lineHeight": "inherit",
-              "minWidth": undefined,
-              "paddingLeft": 24,
-              "paddingRight": 24,
-              "position": "relative",
-              "textAlign": "left",
-              "transform": "none",
-              "transition": "none",
+              "justifyContent": "flex-start",
             }
           }
         >
+          <img
+            className={undefined}
+            draggable="false"
+            onClick={null}
+            srcSet="icons/icon-keybase-logo-80.png 1x, icons/icon-keybase-logo-80@2x.png 2x"
+            style={
+              Object {
+                "userSelect": "none",
+              }
+            }
+            title={undefined}
+          />
+          <div
+            style={
+              Object {
+                "height": 16,
+              }
+            }
+          />
+          <span
+            className="css-0"
+            onClick={undefined}
+            title={undefined}
+          >
+            Join Keybase
+          </span>
+          <div
+            style={
+              Object {
+                "height": 16,
+              }
+            }
+          />
           <div
             style={
               Object {
                 "alignItems": "center",
                 "display": "flex",
                 "flexDirection": "row",
-                "height": "100%",
                 "justifyContent": "center",
-                "position": "relative",
+                "width": "100%",
               }
             }
           >
-            <span
-              className="css-3"
-              onClick={undefined}
-              title={undefined}
+            <div
+              onClick={[Function]}
+              onMouseDown={[Function]}
+              onMouseEnter={undefined}
+              onMouseLeave={undefined}
+              onMouseUp={[Function]}
+              style={
+                Object {
+                  "alignItems": "center",
+                  "alignSelf": "center",
+                  "backgroundColor": "#4C8EFF",
+                  "borderRadius": 50,
+                  "cursor": "pointer",
+                  "display": "inline-block",
+                  "flexDirection": "column",
+                  "height": 32,
+                  "justifyContent": "center",
+                  "lineHeight": "inherit",
+                  "minWidth": undefined,
+                  "paddingLeft": 24,
+                  "paddingRight": 24,
+                  "position": "relative",
+                  "textAlign": "left",
+                  "transform": "none",
+                  "transition": "none",
+                }
+              }
             >
-              Create an account
-            </span>
+              <div
+                style={
+                  Object {
+                    "alignItems": "center",
+                    "display": "flex",
+                    "flexDirection": "row",
+                    "height": "100%",
+                    "justifyContent": "center",
+                    "position": "relative",
+                  }
+                }
+              >
+                <span
+                  className="css-1"
+                  onClick={undefined}
+                  title={undefined}
+                >
+                  Create an account
+                </span>
+              </div>
+            </div>
           </div>
         </div>
-      </div>
-      <div
-        style={
-          Object {
-            "marginBottom": 15,
-            "marginTop": 91,
-            "textAlign": "center",
+        <div
+          style={
+            Object {
+              "height": 40,
+            }
           }
-        }
-      >
+        />
+        <div
+          style={
+            Object {
+              "alignItems": "stretch",
+              "alignSelf": "center",
+              "display": "flex",
+              "flexDirection": "column",
+              "justifyContent": "flex-start",
+            }
+          }
+        >
+          <span
+            className="css-2"
+            onClick={[Function]}
+            title={undefined}
+          >
+            Already on Keybase?
+          </span>
+          <div
+            style={
+              Object {
+                "height": 8,
+              }
+            }
+          />
+          <div
+            style={
+              Object {
+                "alignItems": "center",
+                "display": "flex",
+                "flexDirection": "row",
+                "justifyContent": "center",
+                "width": "100%",
+              }
+            }
+          >
+            <div
+              onClick={[Function]}
+              onMouseDown={[Function]}
+              onMouseEnter={undefined}
+              onMouseLeave={undefined}
+              onMouseUp={[Function]}
+              style={
+                Object {
+                  "alignItems": "center",
+                  "alignSelf": "center",
+                  "backgroundColor": "#e6e6e6",
+                  "borderRadius": 50,
+                  "cursor": "pointer",
+                  "display": "inline-block",
+                  "flexDirection": "column",
+                  "height": 32,
+                  "justifyContent": "center",
+                  "lineHeight": "inherit",
+                  "minWidth": undefined,
+                  "paddingLeft": 24,
+                  "paddingRight": 24,
+                  "position": "relative",
+                  "textAlign": "left",
+                  "transform": "none",
+                  "transition": "none",
+                }
+              }
+            >
+              <div
+                style={
+                  Object {
+                    "alignItems": "center",
+                    "display": "flex",
+                    "flexDirection": "row",
+                    "height": "100%",
+                    "justifyContent": "center",
+                    "position": "relative",
+                  }
+                }
+              >
+                <span
+                  className="css-3"
+                  onClick={undefined}
+                  title={undefined}
+                >
+                  Log in
+                </span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div
+          style={
+            Object {
+              "height": 40,
+            }
+          }
+        />
         <span
           className="css-4"
-          onClick={[Function]}
+          onClick={undefined}
           title={undefined}
         >
-          Already on Keybase?
-        </span>
-        <br />
-        <span
-          className="css-5"
-          onClick={[Function]}
-          title={undefined}
-        >
-          Log in
+          Send us feedback! Run
+           
+          <span
+            className="css-5"
+            onClick={undefined}
+            title={undefined}
+          >
+            keybase log send
+          </span>
+           
+          from the terminal.
         </span>
       </div>
     </div>
@@ -61074,7 +61042,7 @@ exports[`Storyshots Login/Forms Intro: User who just revoked device 1`] = `
 </div>
 `;
 
-exports[`Storyshots Login/Forms Intro: User who tried to login from revoked device 1`] = `
+exports[`Storyshots Login Intro: banner 1`] = `
 .css-0,
 [data-css-0] {
   font-size: 13px;
@@ -61084,6 +61052,7 @@ exports[`Storyshots Login/Forms Intro: User who tried to login from revoked devi
   text-rendering: optimizeLegibility;
   font-family: OpenSans;
   font-weight: 600;
+  text-align: center;
 }
 
 .css-1,
@@ -61095,23 +61064,10 @@ exports[`Storyshots Login/Forms Intro: User who tried to login from revoked devi
   text-rendering: optimizeLegibility;
   font-family: OpenSans;
   font-weight: 700;
-  margin-top: 27px;
 }
 
 .css-2,
 [data-css-2] {
-  font-size: 13px;
-  line-height: 17px;
-  color: rgba(0, 0, 0, 0.75);
-  -webkit-font-smoothing: antialiased;
-  text-rendering: optimizeLegibility;
-  font-family: OpenSans;
-  font-weight: 600;
-  margin-top: 4px;
-}
-
-.css-3,
-[data-css-3] {
   font-size: 14px;
   line-height: 18px;
   color: #ffffff;
@@ -61123,8 +61079,8 @@ exports[`Storyshots Login/Forms Intro: User who tried to login from revoked devi
   white-space: pre;
 }
 
-.css-4,
-[data-css-4] {
+.css-3,
+[data-css-3] {
   font-size: 13px;
   line-height: 17px;
   color: rgba(0, 0, 0, 0.75);
@@ -61135,16 +61091,49 @@ exports[`Storyshots Login/Forms Intro: User who tried to login from revoked devi
   font-weight: 400;
 }
 
+.css-4,
+[data-css-4] {
+  font-size: 14px;
+  line-height: 18px;
+  color: rgba(0, 0, 0, 0.75);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  font-family: OpenSans;
+  font-weight: 600;
+  text-align: center;
+  white-space: pre;
+}
+
 .css-5,
 [data-css-5] {
-  font-size: 13px;
-  line-height: 17px;
-  color: #4C8EFF;
-  cursor: pointer;
+  font-size: 11px;
+  line-height: 15px;
+  color: rgba(0, 0, 0, 0.40);
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
   font-family: OpenSans;
   font-weight: 400;
+}
+
+.css-6,
+[data-css-6] {
+  font-size: 13px;
+  line-height: 14px;
+  color: #2645A3;
+  user-select: text;
+  cursor: text;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  font-family: Source Code Pro;
+  background-color: #EBF2FC;
+  border-radius: 2px;
+  display: inline-block;
+  height: 16px;
+  padding: 2px;
+  word-wrap: break-word;
+  -webkit-user-select: text;
+  -moz-user-select: text;
+  -ms-user-select: text;
 }
 
 <div
@@ -61165,27 +61154,30 @@ exports[`Storyshots Login/Forms Intro: User who tried to login from revoked devi
     <div
       style={
         Object {
-          "alignItems": "center",
+          "alignItems": "stretch",
           "display": "flex",
-          "flex": 1,
           "flexDirection": "column",
-          "justifyContent": "center",
-          "marginTop": 0,
+          "height": "100%",
+          "justifyContent": "flex-start",
+          "width": "100%",
         }
       }
     >
       <div
         style={
           Object {
-            "alignItems": "center",
-            "alignSelf": "stretch",
+            "alignItems": "stretch",
             "backgroundColor": "#4C8EFF",
-            "color": "#ffffff",
             "display": "flex",
-            "flexDirection": "row",
-            "height": 45,
+            "flexDirection": "column",
             "justifyContent": "center",
-            "marginBottom": 40,
+            "minHeight": 40,
+            "paddingBottom": 8,
+            "paddingLeft": 64,
+            "paddingRight": 64,
+            "paddingTop": 8,
+            "position": "absolute",
+            "width": "100%",
           }
         }
       >
@@ -61194,120 +61186,245 @@ exports[`Storyshots Login/Forms Intro: User who tried to login from revoked devi
           onClick={undefined}
           title={undefined}
         >
-          has been revoked, please log in again.
+          You just deleted your account!
         </span>
       </div>
-      <img
-        className={undefined}
-        draggable="false"
-        onClick={null}
-        srcSet="icons/icon-keybase-logo-80.png 1x, icons/icon-keybase-logo-80@2x.png 2x"
-        style={
-          Object {
-            "userSelect": "none",
-          }
-        }
-        title={undefined}
-      />
-      <span
-        className="css-1"
-        onClick={undefined}
-        title={undefined}
-      >
-        Join Keybase
-      </span>
-      <span
-        className="css-2"
-        onClick={undefined}
-        title={undefined}
-      >
-        Public key crypto for everyone
-      </span>
       <div
         style={
           Object {
             "alignItems": "center",
             "display": "flex",
-            "flexDirection": "row",
+            "flexDirection": "column",
+            "height": "100%",
             "justifyContent": "center",
-            "minHeight": 64,
+            "padding": 40,
             "width": "100%",
           }
         }
       >
         <div
-          onClick={[Function]}
-          onMouseDown={[Function]}
-          onMouseEnter={undefined}
-          onMouseLeave={undefined}
-          onMouseUp={[Function]}
           style={
             Object {
               "alignItems": "center",
               "alignSelf": "center",
-              "backgroundColor": "#4C8EFF",
-              "borderRadius": 50,
-              "cursor": "pointer",
-              "display": "inline-block",
+              "display": "flex",
               "flexDirection": "column",
-              "height": 32,
-              "justifyContent": "center",
-              "lineHeight": "inherit",
-              "minWidth": undefined,
-              "paddingLeft": 24,
-              "paddingRight": 24,
-              "position": "relative",
-              "textAlign": "left",
-              "transform": "none",
-              "transition": "none",
+              "justifyContent": "flex-start",
             }
           }
         >
+          <img
+            className={undefined}
+            draggable="false"
+            onClick={null}
+            srcSet="icons/icon-keybase-logo-80.png 1x, icons/icon-keybase-logo-80@2x.png 2x"
+            style={
+              Object {
+                "userSelect": "none",
+              }
+            }
+            title={undefined}
+          />
+          <div
+            style={
+              Object {
+                "height": 16,
+              }
+            }
+          />
+          <span
+            className="css-1"
+            onClick={undefined}
+            title={undefined}
+          >
+            Join Keybase
+          </span>
+          <div
+            style={
+              Object {
+                "height": 16,
+              }
+            }
+          />
           <div
             style={
               Object {
                 "alignItems": "center",
                 "display": "flex",
                 "flexDirection": "row",
-                "height": "100%",
                 "justifyContent": "center",
-                "position": "relative",
+                "width": "100%",
               }
             }
           >
-            <span
-              className="css-3"
-              onClick={undefined}
-              title={undefined}
+            <div
+              onClick={[Function]}
+              onMouseDown={[Function]}
+              onMouseEnter={undefined}
+              onMouseLeave={undefined}
+              onMouseUp={[Function]}
+              style={
+                Object {
+                  "alignItems": "center",
+                  "alignSelf": "center",
+                  "backgroundColor": "#4C8EFF",
+                  "borderRadius": 50,
+                  "cursor": "pointer",
+                  "display": "inline-block",
+                  "flexDirection": "column",
+                  "height": 32,
+                  "justifyContent": "center",
+                  "lineHeight": "inherit",
+                  "minWidth": undefined,
+                  "paddingLeft": 24,
+                  "paddingRight": 24,
+                  "position": "relative",
+                  "textAlign": "left",
+                  "transform": "none",
+                  "transition": "none",
+                }
+              }
             >
-              Create an account
-            </span>
+              <div
+                style={
+                  Object {
+                    "alignItems": "center",
+                    "display": "flex",
+                    "flexDirection": "row",
+                    "height": "100%",
+                    "justifyContent": "center",
+                    "position": "relative",
+                  }
+                }
+              >
+                <span
+                  className="css-2"
+                  onClick={undefined}
+                  title={undefined}
+                >
+                  Create an account
+                </span>
+              </div>
+            </div>
           </div>
         </div>
-      </div>
-      <div
-        style={
-          Object {
-            "marginBottom": 15,
-            "marginTop": 91,
-            "textAlign": "center",
+        <div
+          style={
+            Object {
+              "height": 40,
+            }
           }
-        }
-      >
-        <span
-          className="css-4"
-          onClick={[Function]}
-          title={undefined}
+        />
+        <div
+          style={
+            Object {
+              "alignItems": "stretch",
+              "alignSelf": "center",
+              "display": "flex",
+              "flexDirection": "column",
+              "justifyContent": "flex-start",
+            }
+          }
         >
-          Already on Keybase?
-        </span>
-        <br />
+          <span
+            className="css-3"
+            onClick={[Function]}
+            title={undefined}
+          >
+            Already on Keybase?
+          </span>
+          <div
+            style={
+              Object {
+                "height": 8,
+              }
+            }
+          />
+          <div
+            style={
+              Object {
+                "alignItems": "center",
+                "display": "flex",
+                "flexDirection": "row",
+                "justifyContent": "center",
+                "width": "100%",
+              }
+            }
+          >
+            <div
+              onClick={[Function]}
+              onMouseDown={[Function]}
+              onMouseEnter={undefined}
+              onMouseLeave={undefined}
+              onMouseUp={[Function]}
+              style={
+                Object {
+                  "alignItems": "center",
+                  "alignSelf": "center",
+                  "backgroundColor": "#e6e6e6",
+                  "borderRadius": 50,
+                  "cursor": "pointer",
+                  "display": "inline-block",
+                  "flexDirection": "column",
+                  "height": 32,
+                  "justifyContent": "center",
+                  "lineHeight": "inherit",
+                  "minWidth": undefined,
+                  "paddingLeft": 24,
+                  "paddingRight": 24,
+                  "position": "relative",
+                  "textAlign": "left",
+                  "transform": "none",
+                  "transition": "none",
+                }
+              }
+            >
+              <div
+                style={
+                  Object {
+                    "alignItems": "center",
+                    "display": "flex",
+                    "flexDirection": "row",
+                    "height": "100%",
+                    "justifyContent": "center",
+                    "position": "relative",
+                  }
+                }
+              >
+                <span
+                  className="css-4"
+                  onClick={undefined}
+                  title={undefined}
+                >
+                  Log in
+                </span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div
+          style={
+            Object {
+              "height": 40,
+            }
+          }
+        />
         <span
           className="css-5"
-          onClick={[Function]}
+          onClick={undefined}
           title={undefined}
         >
-          Log in
+          Send us feedback! Run
+           
+          <span
+            className="css-6"
+            onClick={undefined}
+            title={undefined}
+          >
+            keybase log send
+          </span>
+           
+          from the terminal.
         </span>
       </div>
     </div>
@@ -61318,7 +61435,7 @@ exports[`Storyshots Login/Forms Intro: User who tried to login from revoked devi
 </div>
 `;
 
-exports[`Storyshots Login/Forms Splash 1`] = `
+exports[`Storyshots Login Splash 1`] = `
 .css-0,
 [data-css-0] {
   font-size: 24px;
@@ -61328,7 +61445,6 @@ exports[`Storyshots Login/Forms Splash 1`] = `
   text-rendering: optimizeLegibility;
   font-family: OpenSans;
   font-weight: 700;
-  margin-top: 27px;
 }
 
 .css-1,
@@ -61340,7 +61456,6 @@ exports[`Storyshots Login/Forms Splash 1`] = `
   text-rendering: optimizeLegibility;
   font-family: OpenSans;
   font-weight: 400;
-  margin-top: 4px;
 }
 
 <div
@@ -61363,10 +61478,10 @@ exports[`Storyshots Login/Forms Splash 1`] = `
         Object {
           "alignItems": "center",
           "display": "flex",
-          "flex": 1,
           "flexDirection": "column",
+          "height": "100%",
           "justifyContent": "center",
-          "marginTop": 20,
+          "width": "100%",
         }
       }
     >
@@ -61382,6 +61497,13 @@ exports[`Storyshots Login/Forms Splash 1`] = `
         }
         title={undefined}
       />
+      <div
+        style={
+          Object {
+            "height": 16,
+          }
+        }
+      />
       <span
         className="css-0"
         onClick={undefined}
@@ -61389,13 +61511,19 @@ exports[`Storyshots Login/Forms Splash 1`] = `
       >
         Keybase
       </span>
+      <div
+        style={
+          Object {
+            "height": 16,
+          }
+        }
+      />
       <span
         className="css-1"
         onClick={undefined}
         title={undefined}
       >
-        Loading…
-        
+        Loading...
       </span>
     </div>
     <div

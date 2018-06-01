@@ -2344,6 +2344,7 @@ exports[`Storyshots Chat/Conversation/Input Editing 1`] = `
   line-height: 15px;
   color: rgba(0, 0, 0, 0.20);
   cursor: text;
+  user-select: text;
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
   font-family: OpenSans;
@@ -2353,6 +2354,9 @@ exports[`Storyshots Chat/Conversation/Input Editing 1`] = `
   margin-right: 8px;
   margin-top: 0;
   text-align: right;
+  -webkit-user-select: text;
+  -moz-user-select: text;
+  -ms-user-select: text;
 }
 
 <div
@@ -2397,10 +2401,11 @@ exports[`Storyshots Chat/Conversation/Input Editing 1`] = `
           style={
             Object {
               "alignItems": "flex-start",
-              "backgroundColor": "rgba(255, 247, 90, 0.60)",
+              "backgroundColor": "#fffdcc",
               "display": "flex",
               "flexDirection": "column",
-              "padding": 4,
+              "maxWidth": 48,
+              "padding": 8,
             }
           }
         >
@@ -2409,7 +2414,7 @@ exports[`Storyshots Chat/Conversation/Input Editing 1`] = `
             onClick={undefined}
             title={undefined}
           >
-            Editing:
+            Edit:
           </span>
           <span
             className="css-1"
@@ -2717,6 +2722,7 @@ exports[`Storyshots Chat/Conversation/Input Exploding 1`] = `
   line-height: 15px;
   color: rgba(0, 0, 0, 0.20);
   cursor: text;
+  user-select: text;
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
   font-family: OpenSans;
@@ -2726,6 +2732,9 @@ exports[`Storyshots Chat/Conversation/Input Exploding 1`] = `
   margin-right: 8px;
   margin-top: 0;
   text-align: right;
+  -webkit-user-select: text;
+  -moz-user-select: text;
+  -ms-user-select: text;
 }
 
 <div
@@ -3082,6 +3091,7 @@ exports[`Storyshots Chat/Conversation/Input Normal 1`] = `
   line-height: 15px;
   color: rgba(0, 0, 0, 0.20);
   cursor: text;
+  user-select: text;
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
   font-family: OpenSans;
@@ -3091,6 +3101,9 @@ exports[`Storyshots Chat/Conversation/Input Normal 1`] = `
   margin-right: 8px;
   margin-top: 0;
   text-align: right;
+  -webkit-user-select: text;
+  -moz-user-select: text;
+  -ms-user-select: text;
 }
 
 <div
@@ -3419,6 +3432,7 @@ exports[`Storyshots Chat/Conversation/Input Pending waiting 1`] = `
   line-height: 15px;
   color: rgba(0, 0, 0, 0.20);
   cursor: text;
+  user-select: text;
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
   font-family: OpenSans;
@@ -3428,6 +3442,9 @@ exports[`Storyshots Chat/Conversation/Input Pending waiting 1`] = `
   margin-right: 8px;
   margin-top: 0;
   text-align: right;
+  -webkit-user-select: text;
+  -moz-user-select: text;
+  -ms-user-select: text;
 }
 
 <div
@@ -3767,6 +3784,7 @@ exports[`Storyshots Chat/Conversation/Input Typing 1 1`] = `
   line-height: 15px;
   color: rgba(0, 0, 0, 0.20);
   cursor: text;
+  user-select: text;
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
   font-family: OpenSans;
@@ -3776,6 +3794,9 @@ exports[`Storyshots Chat/Conversation/Input Typing 1 1`] = `
   margin-right: 8px;
   margin-top: 0;
   text-align: right;
+  -webkit-user-select: text;
+  -moz-user-select: text;
+  -ms-user-select: text;
 }
 
 <div
@@ -4122,6 +4143,7 @@ exports[`Storyshots Chat/Conversation/Input Typing 2 1`] = `
   line-height: 15px;
   color: rgba(0, 0, 0, 0.20);
   cursor: text;
+  user-select: text;
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
   font-family: OpenSans;
@@ -4131,6 +4153,9 @@ exports[`Storyshots Chat/Conversation/Input Typing 2 1`] = `
   margin-right: 8px;
   margin-top: 0;
   text-align: right;
+  -webkit-user-select: text;
+  -moz-user-select: text;
+  -ms-user-select: text;
 }
 
 <div
@@ -4485,6 +4510,7 @@ exports[`Storyshots Chat/Conversation/Input Typing 3 1`] = `
   line-height: 15px;
   color: rgba(0, 0, 0, 0.20);
   cursor: text;
+  user-select: text;
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
   font-family: OpenSans;
@@ -4494,6 +4520,9 @@ exports[`Storyshots Chat/Conversation/Input Typing 3 1`] = `
   margin-right: 8px;
   margin-top: 0;
   text-align: right;
+  -webkit-user-select: text;
+  -moz-user-select: text;
+  -ms-user-select: text;
 }
 
 <div
@@ -6822,10 +6851,10 @@ exports[`Storyshots Chat/Conversation/Rows Text 1`] = `
   cursor: text;
   user-select: text;
   word-break: break-word;
-  background-color: #fff75a;
-  opacity: 0.6;
-  padding-left: 2px;
-  padding-right: 2px;
+  background-color: #fffdcc;
+  border-radius: 2px;
+  padding-left: 8px;
+  padding-right: 8px;
   -webkit-user-select: text;
   -moz-user-select: text;
   -ms-user-select: text;
@@ -181519,6 +181548,24 @@ exports[`Storyshots Styles Colors 1`] = `
           onClick={undefined}
           title={undefined}
         >
+          yellow3: #fffdcc
+        </span>
+        <div
+          style={
+            Object {
+              "backgroundColor": "#fffdcc",
+              "height": 60,
+              "width": 60,
+            }
+          }
+        />
+      </div>
+      <div>
+        <span
+          className="css-0"
+          onClick={undefined}
+          title={undefined}
+        >
           yellowGreen: #a8cf36
         </span>
         <div
@@ -181597,24 +181644,6 @@ exports[`Storyshots Styles Colors 1`] = `
           style={
             Object {
               "backgroundColor": "#d2e697",
-              "height": 60,
-              "width": 60,
-            }
-          }
-        />
-      </div>
-      <div>
-        <span
-          className="css-0"
-          onClick={undefined}
-          title={undefined}
-        >
-          yellow_60: rgba(255, 247, 90, 0.60)
-        </span>
-        <div
-          style={
-            Object {
-              "backgroundColor": "rgba(255, 247, 90, 0.60)",
               "height": 60,
               "width": 60,
             }

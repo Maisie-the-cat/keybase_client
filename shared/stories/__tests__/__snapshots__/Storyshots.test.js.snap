@@ -2413,7 +2413,6 @@ exports[`Storyshots Chat/Conversation/Input Editing 1`] = `
                   "display": "flex",
                   "flexDirection": "row",
                   "justifyContent": "flex-start",
-                  "marginRight": 8,
                   "marginTop": 13,
                 }
               }
@@ -3089,7 +3088,6 @@ exports[`Storyshots Chat/Conversation/Input Normal 1`] = `
                   "display": "flex",
                   "flexDirection": "row",
                   "justifyContent": "flex-start",
-                  "marginRight": 8,
                   "marginTop": 13,
                 }
               }
@@ -3389,7 +3387,6 @@ exports[`Storyshots Chat/Conversation/Input Pending waiting 1`] = `
                   "display": "flex",
                   "flexDirection": "row",
                   "justifyContent": "flex-start",
-                  "marginRight": 8,
                   "marginTop": 13,
                 }
               }
@@ -3700,7 +3697,6 @@ exports[`Storyshots Chat/Conversation/Input Typing 1 1`] = `
                   "display": "flex",
                   "flexDirection": "row",
                   "justifyContent": "flex-start",
-                  "marginRight": 8,
                   "marginTop": 13,
                 }
               }
@@ -4016,7 +4012,6 @@ exports[`Storyshots Chat/Conversation/Input Typing 2 1`] = `
                   "display": "flex",
                   "flexDirection": "row",
                   "justifyContent": "flex-start",
-                  "marginRight": 8,
                   "marginTop": 13,
                 }
               }
@@ -4338,7 +4333,6 @@ exports[`Storyshots Chat/Conversation/Input Typing 3 1`] = `
                   "display": "flex",
                   "flexDirection": "row",
                   "justifyContent": "flex-start",
-                  "marginRight": 8,
                   "marginTop": 13,
                 }
               }
@@ -6930,6 +6924,19 @@ exports[`Storyshots Chat/Conversation/Set explode time New 1`] = `
 [data-css-3] {
   font-size: 12px;
   line-height: 16px;
+  color: #ffffff;
+  cursor: pointer;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  font-family: OpenSans;
+  font-weight: 400;
+  margin-top: 4px;
+}
+
+.css-4,
+[data-css-4] {
+  font-size: 12px;
+  line-height: 16px;
   color: rgba(0, 0, 0, 0.40);
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
@@ -6937,8 +6944,8 @@ exports[`Storyshots Chat/Conversation/Set explode time New 1`] = `
   font-weight: 600;
 }
 
-.css-4,
-[data-css-4] {
+.css-5,
+[data-css-5] {
   font-size: 13px;
   line-height: 17px;
   color: rgba(0, 0, 0, 0.75);
@@ -6950,8 +6957,8 @@ exports[`Storyshots Chat/Conversation/Set explode time New 1`] = `
   -webkit-flex: 1;
 }
 
-.css-5,
-[data-css-5] {
+.css-6,
+[data-css-6] {
   font-size: 13px;
   line-height: 17px;
   color: rgba(0, 0, 0, 0.75);
@@ -7069,6 +7076,12 @@ exports[`Storyshots Chat/Conversation/Set explode time New 1`] = `
               >
                 E X P L O D E
               </span>
+              <span
+                className="css-3 hover-underline"
+                onClick={[Function]}
+              >
+                Learn more
+              </span>
             </div>
           </div>
           <div
@@ -7096,7 +7109,7 @@ exports[`Storyshots Chat/Conversation/Set explode time New 1`] = `
               }
             >
               <span
-                className="css-3"
+                className="css-4"
               >
                 Explode messages after:
               </span>
@@ -7128,10 +7141,10 @@ exports[`Storyshots Chat/Conversation/Set explode time New 1`] = `
                 }
               >
                 <span
-                  className="css-4"
+                  className="css-5"
                 >
                   <span
-                    className="css-5"
+                    className="css-6"
                   >
                     7
                   </span>
@@ -7166,10 +7179,10 @@ exports[`Storyshots Chat/Conversation/Set explode time New 1`] = `
                 }
               >
                 <span
-                  className="css-4"
+                  className="css-5"
                 >
                   <span
-                    className="css-5"
+                    className="css-6"
                   >
                     3
                   </span>
@@ -7204,10 +7217,10 @@ exports[`Storyshots Chat/Conversation/Set explode time New 1`] = `
                 }
               >
                 <span
-                  className="css-4"
+                  className="css-5"
                 >
                   <span
-                    className="css-5"
+                    className="css-6"
                   >
                     24
                   </span>
@@ -7242,12 +7255,12 @@ exports[`Storyshots Chat/Conversation/Set explode time New 1`] = `
                 }
               >
                 <span
-                  className="css-4"
+                  className="css-5"
                 >
                   <span
-                    className="css-5"
+                    className="css-6"
                   >
-                    12
+                    6
                   </span>
                    hours
                 </span>
@@ -7280,88 +7293,12 @@ exports[`Storyshots Chat/Conversation/Set explode time New 1`] = `
                 }
               >
                 <span
-                  className="css-4"
+                  className="css-5"
                 >
                   <span
-                    className="css-5"
+                    className="css-6"
                   >
-                    3
-                  </span>
-                   hours
-                </span>
-              </div>
-            </div>
-            <div
-              className="menu-hover"
-              onClick={[Function]}
-              style={
-                Object {
-                  "cursor": "pointer",
-                  "display": "flex",
-                  "flexDirection": "column",
-                  "paddingBottom": 4,
-                  "paddingLeft": 16,
-                  "paddingRight": 16,
-                  "paddingTop": 4,
-                }
-              }
-            >
-              <div
-                style={
-                  Object {
-                    "alignItems": "stretch",
-                    "display": "flex",
-                    "flexDirection": "row",
-                    "justifyContent": "flex-start",
-                    "width": "100%",
-                  }
-                }
-              >
-                <span
-                  className="css-4"
-                >
-                  <span
-                    className="css-5"
-                  >
-                    1
-                  </span>
-                   hour
-                </span>
-              </div>
-            </div>
-            <div
-              className="menu-hover"
-              onClick={[Function]}
-              style={
-                Object {
-                  "cursor": "pointer",
-                  "display": "flex",
-                  "flexDirection": "column",
-                  "paddingBottom": 4,
-                  "paddingLeft": 16,
-                  "paddingRight": 16,
-                  "paddingTop": 4,
-                }
-              }
-            >
-              <div
-                style={
-                  Object {
-                    "alignItems": "stretch",
-                    "display": "flex",
-                    "flexDirection": "row",
-                    "justifyContent": "flex-start",
-                    "width": "100%",
-                  }
-                }
-              >
-                <span
-                  className="css-4"
-                >
-                  <span
-                    className="css-5"
-                  >
-                    30
+                    60
                   </span>
                    minutes
                 </span>
@@ -7394,12 +7331,12 @@ exports[`Storyshots Chat/Conversation/Set explode time New 1`] = `
                 }
               >
                 <span
-                  className="css-4"
+                  className="css-5"
                 >
                   <span
-                    className="css-5"
+                    className="css-6"
                   >
-                    10
+                    5
                   </span>
                    minutes
                 </span>
@@ -7432,86 +7369,10 @@ exports[`Storyshots Chat/Conversation/Set explode time New 1`] = `
                 }
               >
                 <span
-                  className="css-4"
+                  className="css-5"
                 >
                   <span
-                    className="css-5"
-                  >
-                    3
-                  </span>
-                   minutes
-                </span>
-              </div>
-            </div>
-            <div
-              className="menu-hover"
-              onClick={[Function]}
-              style={
-                Object {
-                  "cursor": "pointer",
-                  "display": "flex",
-                  "flexDirection": "column",
-                  "paddingBottom": 4,
-                  "paddingLeft": 16,
-                  "paddingRight": 16,
-                  "paddingTop": 4,
-                }
-              }
-            >
-              <div
-                style={
-                  Object {
-                    "alignItems": "stretch",
-                    "display": "flex",
-                    "flexDirection": "row",
-                    "justifyContent": "flex-start",
-                    "width": "100%",
-                  }
-                }
-              >
-                <span
-                  className="css-4"
-                >
-                  <span
-                    className="css-5"
-                  >
-                    1
-                  </span>
-                   minute
-                </span>
-              </div>
-            </div>
-            <div
-              className="menu-hover"
-              onClick={[Function]}
-              style={
-                Object {
-                  "cursor": "pointer",
-                  "display": "flex",
-                  "flexDirection": "column",
-                  "paddingBottom": 4,
-                  "paddingLeft": 16,
-                  "paddingRight": 16,
-                  "paddingTop": 4,
-                }
-              }
-            >
-              <div
-                style={
-                  Object {
-                    "alignItems": "stretch",
-                    "display": "flex",
-                    "flexDirection": "row",
-                    "justifyContent": "flex-start",
-                    "width": "100%",
-                  }
-                }
-              >
-                <span
-                  className="css-4"
-                >
-                  <span
-                    className="css-5"
+                    className="css-6"
                   >
                     30
                   </span>
@@ -7546,7 +7407,7 @@ exports[`Storyshots Chat/Conversation/Set explode time New 1`] = `
                 }
               >
                 <span
-                  className="css-4"
+                  className="css-5"
                 >
                   Never
                 </span>
@@ -7835,7 +7696,7 @@ exports[`Storyshots Chat/Conversation/Set explode time Old 1`] = `
                   <span
                     className="css-2"
                   >
-                    12
+                    6
                   </span>
                    hours
                 </span>
@@ -7873,83 +7734,7 @@ exports[`Storyshots Chat/Conversation/Set explode time Old 1`] = `
                   <span
                     className="css-2"
                   >
-                    3
-                  </span>
-                   hours
-                </span>
-              </div>
-            </div>
-            <div
-              className="menu-hover"
-              onClick={[Function]}
-              style={
-                Object {
-                  "cursor": "pointer",
-                  "display": "flex",
-                  "flexDirection": "column",
-                  "paddingBottom": 4,
-                  "paddingLeft": 16,
-                  "paddingRight": 16,
-                  "paddingTop": 4,
-                }
-              }
-            >
-              <div
-                style={
-                  Object {
-                    "alignItems": "stretch",
-                    "display": "flex",
-                    "flexDirection": "row",
-                    "justifyContent": "flex-start",
-                    "width": "100%",
-                  }
-                }
-              >
-                <span
-                  className="css-1"
-                >
-                  <span
-                    className="css-2"
-                  >
-                    1
-                  </span>
-                   hour
-                </span>
-              </div>
-            </div>
-            <div
-              className="menu-hover"
-              onClick={[Function]}
-              style={
-                Object {
-                  "cursor": "pointer",
-                  "display": "flex",
-                  "flexDirection": "column",
-                  "paddingBottom": 4,
-                  "paddingLeft": 16,
-                  "paddingRight": 16,
-                  "paddingTop": 4,
-                }
-              }
-            >
-              <div
-                style={
-                  Object {
-                    "alignItems": "stretch",
-                    "display": "flex",
-                    "flexDirection": "row",
-                    "justifyContent": "flex-start",
-                    "width": "100%",
-                  }
-                }
-              >
-                <span
-                  className="css-1"
-                >
-                  <span
-                    className="css-2"
-                  >
-                    30
+                    60
                   </span>
                    minutes
                 </span>
@@ -7987,85 +7772,9 @@ exports[`Storyshots Chat/Conversation/Set explode time Old 1`] = `
                   <span
                     className="css-2"
                   >
-                    10
+                    5
                   </span>
                    minutes
-                </span>
-              </div>
-            </div>
-            <div
-              className="menu-hover"
-              onClick={[Function]}
-              style={
-                Object {
-                  "cursor": "pointer",
-                  "display": "flex",
-                  "flexDirection": "column",
-                  "paddingBottom": 4,
-                  "paddingLeft": 16,
-                  "paddingRight": 16,
-                  "paddingTop": 4,
-                }
-              }
-            >
-              <div
-                style={
-                  Object {
-                    "alignItems": "stretch",
-                    "display": "flex",
-                    "flexDirection": "row",
-                    "justifyContent": "flex-start",
-                    "width": "100%",
-                  }
-                }
-              >
-                <span
-                  className="css-1"
-                >
-                  <span
-                    className="css-2"
-                  >
-                    3
-                  </span>
-                   minutes
-                </span>
-              </div>
-            </div>
-            <div
-              className="menu-hover"
-              onClick={[Function]}
-              style={
-                Object {
-                  "cursor": "pointer",
-                  "display": "flex",
-                  "flexDirection": "column",
-                  "paddingBottom": 4,
-                  "paddingLeft": 16,
-                  "paddingRight": 16,
-                  "paddingTop": 4,
-                }
-              }
-            >
-              <div
-                style={
-                  Object {
-                    "alignItems": "stretch",
-                    "display": "flex",
-                    "flexDirection": "row",
-                    "justifyContent": "flex-start",
-                    "width": "100%",
-                  }
-                }
-              >
-                <span
-                  className="css-1"
-                >
-                  <span
-                    className="css-2"
-                  >
-                    1
-                  </span>
-                   minute
                 </span>
               </div>
             </div>
@@ -8428,7 +8137,7 @@ exports[`Storyshots Chat/Conversation/Set explode time Selected 1`] = `
                   <span
                     className="css-2"
                   >
-                    12
+                    6
                   </span>
                    hours
                 </span>
@@ -8488,83 +8197,7 @@ exports[`Storyshots Chat/Conversation/Set explode time Selected 1`] = `
                   <span
                     className="css-2"
                   >
-                    3
-                  </span>
-                   hours
-                </span>
-              </div>
-            </div>
-            <div
-              className="menu-hover"
-              onClick={[Function]}
-              style={
-                Object {
-                  "cursor": "pointer",
-                  "display": "flex",
-                  "flexDirection": "column",
-                  "paddingBottom": 4,
-                  "paddingLeft": 16,
-                  "paddingRight": 16,
-                  "paddingTop": 4,
-                }
-              }
-            >
-              <div
-                style={
-                  Object {
-                    "alignItems": "stretch",
-                    "display": "flex",
-                    "flexDirection": "row",
-                    "justifyContent": "flex-start",
-                    "width": "100%",
-                  }
-                }
-              >
-                <span
-                  className="css-1"
-                >
-                  <span
-                    className="css-2"
-                  >
-                    1
-                  </span>
-                   hour
-                </span>
-              </div>
-            </div>
-            <div
-              className="menu-hover"
-              onClick={[Function]}
-              style={
-                Object {
-                  "cursor": "pointer",
-                  "display": "flex",
-                  "flexDirection": "column",
-                  "paddingBottom": 4,
-                  "paddingLeft": 16,
-                  "paddingRight": 16,
-                  "paddingTop": 4,
-                }
-              }
-            >
-              <div
-                style={
-                  Object {
-                    "alignItems": "stretch",
-                    "display": "flex",
-                    "flexDirection": "row",
-                    "justifyContent": "flex-start",
-                    "width": "100%",
-                  }
-                }
-              >
-                <span
-                  className="css-1"
-                >
-                  <span
-                    className="css-2"
-                  >
-                    30
+                    60
                   </span>
                    minutes
                 </span>
@@ -8602,85 +8235,9 @@ exports[`Storyshots Chat/Conversation/Set explode time Selected 1`] = `
                   <span
                     className="css-2"
                   >
-                    10
+                    5
                   </span>
                    minutes
-                </span>
-              </div>
-            </div>
-            <div
-              className="menu-hover"
-              onClick={[Function]}
-              style={
-                Object {
-                  "cursor": "pointer",
-                  "display": "flex",
-                  "flexDirection": "column",
-                  "paddingBottom": 4,
-                  "paddingLeft": 16,
-                  "paddingRight": 16,
-                  "paddingTop": 4,
-                }
-              }
-            >
-              <div
-                style={
-                  Object {
-                    "alignItems": "stretch",
-                    "display": "flex",
-                    "flexDirection": "row",
-                    "justifyContent": "flex-start",
-                    "width": "100%",
-                  }
-                }
-              >
-                <span
-                  className="css-1"
-                >
-                  <span
-                    className="css-2"
-                  >
-                    3
-                  </span>
-                   minutes
-                </span>
-              </div>
-            </div>
-            <div
-              className="menu-hover"
-              onClick={[Function]}
-              style={
-                Object {
-                  "cursor": "pointer",
-                  "display": "flex",
-                  "flexDirection": "column",
-                  "paddingBottom": 4,
-                  "paddingLeft": 16,
-                  "paddingRight": 16,
-                  "paddingTop": 4,
-                }
-              }
-            >
-              <div
-                style={
-                  Object {
-                    "alignItems": "stretch",
-                    "display": "flex",
-                    "flexDirection": "row",
-                    "justifyContent": "flex-start",
-                    "width": "100%",
-                  }
-                }
-              >
-                <span
-                  className="css-1"
-                >
-                  <span
-                    className="css-2"
-                  >
-                    1
-                  </span>
-                   minute
                 </span>
               </div>
             </div>

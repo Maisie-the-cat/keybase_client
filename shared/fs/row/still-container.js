@@ -4,7 +4,7 @@ import * as Types from '../../constants/types/fs'
 import * as Constants from '../../constants/fs'
 import {compose, connect, setDisplayName, type TypedState, type Dispatch} from '../../util/container'
 import {isMobile} from '../../constants/platform'
-import {Row} from './row'
+import Still from './still'
 import * as StateMappers from '../utils/state-mappers'
 
 const mapStateToProps = (state: TypedState, {path}) => {
@@ -68,6 +68,6 @@ const mergeProps = (stateProps, dispatchProps) => {
   }
 }
 
-export default compose(connect(mapStateToProps, mapDispatchToProps, mergeProps), setDisplayName('FileRow'))(
-  Row
+export default compose(connect(mapStateToProps, mapDispatchToProps, mergeProps), setDisplayName('StillRow'))(
+  Still
 )

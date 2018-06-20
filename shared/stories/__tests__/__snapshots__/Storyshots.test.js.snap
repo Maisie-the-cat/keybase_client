@@ -4505,11 +4505,24 @@ exports[`Storyshots Chat/Conversation/Message popup Attachment 1`] = `
 [data-css-4] {
   font-size: 12px;
   line-height: 16px;
-  color: rgba(0, 0, 0, 0.60);
+  color: rgba(0, 0, 0, 0.40);
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
   font-family: OpenSans;
   font-weight: 600;
+  display: -webkit-box;
+  display: -moz-box;
+  display: -ms-flexbox;
+  display: -webkit-flex;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  text-decoration: inherit;
+  -webkit-box-orient: horizontal;
+  -webkit-box-direction: normal;
+  -webkit-flex-direction: row;
+  -webkit-box-lines: multiple;
+  -webkit-flex-wrap: wrap;
 }
 
 .css-5,
@@ -4525,6 +4538,19 @@ exports[`Storyshots Chat/Conversation/Message popup Attachment 1`] = `
 
 .css-6,
 [data-css-6] {
+  font-size: 12px;
+  line-height: 16px;
+  color: #4C8EFF;
+  cursor: pointer;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  font-family: OpenSans;
+  font-weight: 600;
+  text-decoration: inherit;
+}
+
+.css-7,
+[data-css-7] {
   font-size: 13px;
   line-height: 17px;
   color: rgba(0, 0, 0, 0.75);
@@ -4657,8 +4683,10 @@ exports[`Storyshots Chat/Conversation/Message popup Attachment 1`] = `
                   }
                 />
                 <div
+                  onClick={[Function]}
                   style={
                     Object {
+                      "cursor": "pointer",
                       "flexShrink": 0,
                       "height": 16,
                       "position": "relative",
@@ -4684,7 +4712,16 @@ exports[`Storyshots Chat/Conversation/Message popup Attachment 1`] = `
                 <span
                   className="css-4"
                 >
-                  cjb
+                  <span
+                    className="css-5"
+                  >
+                    <span
+                      className="css-6 hover-underline"
+                      onClick={[Function]}
+                    >
+                      cjb
+                    </span>
+                  </span>
                 </span>
               </div>
             </div>
@@ -4752,7 +4789,7 @@ exports[`Storyshots Chat/Conversation/Message popup Attachment 1`] = `
               }
             >
               <span
-                className="css-6 title"
+                className="css-7 title"
               >
                 Delete
               </span>
@@ -4778,7 +4815,7 @@ exports[`Storyshots Chat/Conversation/Message popup Attachment 1`] = `
               }
             >
               <span
-                className="css-6 title"
+                className="css-7 title"
               >
                 Delete this + everything above
               </span>
@@ -4809,7 +4846,7 @@ exports[`Storyshots Chat/Conversation/Message popup Attachment 1`] = `
               }
             >
               <span
-                className="css-6 title"
+                className="css-7 title"
               >
                 Show in Finder
               </span>
@@ -4830,7 +4867,7 @@ exports[`Storyshots Chat/Conversation/Message popup Attachment 1`] = `
               }
             >
               <span
-                className="css-6 title"
+                className="css-7 title"
               >
                 Save
               </span>
@@ -4851,7 +4888,7 @@ exports[`Storyshots Chat/Conversation/Message popup Attachment 1`] = `
               }
             >
               <span
-                className="css-6 title"
+                className="css-7 title"
               >
                 Share
               </span>
@@ -4872,7 +4909,7 @@ exports[`Storyshots Chat/Conversation/Message popup Attachment 1`] = `
               }
             >
               <span
-                className="css-6 title"
+                className="css-7 title"
               >
                 Download
               </span>
@@ -4893,7 +4930,7 @@ exports[`Storyshots Chat/Conversation/Message popup Exploding attachment 1`] = `
 [data-css-0] {
   font-size: 12px;
   line-height: 16px;
-  color: #000000;
+  color: rgba(0, 0, 0, 0.75);
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
   font-family: OpenSans;
@@ -4943,15 +4980,52 @@ exports[`Storyshots Chat/Conversation/Message popup Exploding attachment 1`] = `
 [data-css-4] {
   font-size: 12px;
   line-height: 16px;
-  color: rgba(0, 0, 0, 0.60);
+  color: rgba(0, 0, 0, 0.40);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  font-family: OpenSans;
+  font-weight: 600;
+  display: -webkit-box;
+  display: -moz-box;
+  display: -ms-flexbox;
+  display: -webkit-flex;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  text-decoration: inherit;
+  -webkit-box-orient: horizontal;
+  -webkit-box-direction: normal;
+  -webkit-flex-direction: row;
+  -webkit-box-lines: multiple;
+  -webkit-flex-wrap: wrap;
+}
+
+.css-5,
+[data-css-5] {
+  font-size: 12px;
+  line-height: 16px;
+  color: rgba(0, 0, 0, 0.40);
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
   font-family: OpenSans;
   font-weight: 600;
 }
 
-.css-5,
-[data-css-5] {
+.css-6,
+[data-css-6] {
+  font-size: 12px;
+  line-height: 16px;
+  color: #4C8EFF;
+  cursor: pointer;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  font-family: OpenSans;
+  font-weight: 600;
+  text-decoration: inherit;
+}
+
+.css-7,
+[data-css-7] {
   font-size: 13px;
   line-height: 17px;
   color: #ffffff;
@@ -4962,8 +5036,8 @@ exports[`Storyshots Chat/Conversation/Message popup Exploding attachment 1`] = `
   text-align: center;
 }
 
-.css-6,
-[data-css-6] {
+.css-8,
+[data-css-8] {
   font-size: 13px;
   line-height: 17px;
   color: rgba(0, 0, 0, 0.75);
@@ -5049,16 +5123,30 @@ exports[`Storyshots Chat/Conversation/Message popup Exploding attachment 1`] = `
                   "alignItems": "stretch",
                   "alignSelf": "center",
                   "display": "flex",
-                  "flexDirection": "row",
+                  "flexDirection": "column",
                   "justifyContent": "flex-start",
                 }
               }
             >
+              <div
+                style={
+                  Object {
+                    "height": 8,
+                  }
+                }
+              />
               <span
                 className="css-0"
               >
                 EXPLODING MESSAGE
               </span>
+              <div
+                style={
+                  Object {
+                    "height": 8,
+                  }
+                }
+              />
             </div>
             <div
               style={
@@ -5095,8 +5183,10 @@ exports[`Storyshots Chat/Conversation/Message popup Exploding attachment 1`] = `
                   }
                 />
                 <div
+                  onClick={[Function]}
                   style={
                     Object {
+                      "cursor": "pointer",
                       "flexShrink": 0,
                       "height": 16,
                       "position": "relative",
@@ -5122,7 +5212,16 @@ exports[`Storyshots Chat/Conversation/Message popup Exploding attachment 1`] = `
                 <span
                   className="css-4"
                 >
-                  cjb
+                  <span
+                    className="css-5"
+                  >
+                    <span
+                      className="css-6 hover-underline"
+                      onClick={[Function]}
+                    >
+                      cjb
+                    </span>
+                  </span>
                 </span>
               </div>
             </div>
@@ -5140,7 +5239,7 @@ exports[`Storyshots Chat/Conversation/Message popup Exploding attachment 1`] = `
               <span
                 className="css-1"
               >
-                using device 
+                using device 
                 device
               </span>
             </div>
@@ -5182,7 +5281,7 @@ exports[`Storyshots Chat/Conversation/Message popup Exploding attachment 1`] = `
                 }
               />
               <span
-                className="css-5"
+                className="css-7"
               >
                 [mocked]
               </span>
@@ -5222,7 +5321,7 @@ exports[`Storyshots Chat/Conversation/Message popup Exploding attachment 1`] = `
               }
             >
               <span
-                className="css-6 title"
+                className="css-8 title"
               >
                 Explode now
               </span>
@@ -5243,7 +5342,7 @@ exports[`Storyshots Chat/Conversation/Message popup Exploding attachment 1`] = `
               }
             >
               <span
-                className="css-6 title"
+                className="css-8 title"
               >
                 Delete this + everything above
               </span>
@@ -5264,7 +5363,7 @@ exports[`Storyshots Chat/Conversation/Message popup Exploding attachment 1`] = `
               }
             >
               <span
-                className="css-6 title"
+                className="css-8 title"
               >
                 Download
               </span>
@@ -5285,7 +5384,7 @@ exports[`Storyshots Chat/Conversation/Message popup Exploding later 1`] = `
 [data-css-0] {
   font-size: 12px;
   line-height: 16px;
-  color: #000000;
+  color: rgba(0, 0, 0, 0.75);
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
   font-family: OpenSans;
@@ -5335,15 +5434,52 @@ exports[`Storyshots Chat/Conversation/Message popup Exploding later 1`] = `
 [data-css-4] {
   font-size: 12px;
   line-height: 16px;
-  color: rgba(0, 0, 0, 0.60);
+  color: rgba(0, 0, 0, 0.40);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  font-family: OpenSans;
+  font-weight: 600;
+  display: -webkit-box;
+  display: -moz-box;
+  display: -ms-flexbox;
+  display: -webkit-flex;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  text-decoration: inherit;
+  -webkit-box-orient: horizontal;
+  -webkit-box-direction: normal;
+  -webkit-flex-direction: row;
+  -webkit-box-lines: multiple;
+  -webkit-flex-wrap: wrap;
+}
+
+.css-5,
+[data-css-5] {
+  font-size: 12px;
+  line-height: 16px;
+  color: rgba(0, 0, 0, 0.40);
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
   font-family: OpenSans;
   font-weight: 600;
 }
 
-.css-5,
-[data-css-5] {
+.css-6,
+[data-css-6] {
+  font-size: 12px;
+  line-height: 16px;
+  color: #4C8EFF;
+  cursor: pointer;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  font-family: OpenSans;
+  font-weight: 600;
+  text-decoration: inherit;
+}
+
+.css-7,
+[data-css-7] {
   font-size: 13px;
   line-height: 17px;
   color: #ffffff;
@@ -5354,8 +5490,8 @@ exports[`Storyshots Chat/Conversation/Message popup Exploding later 1`] = `
   text-align: center;
 }
 
-.css-6,
-[data-css-6] {
+.css-8,
+[data-css-8] {
   font-size: 13px;
   line-height: 17px;
   color: rgba(0, 0, 0, 0.75);
@@ -5441,16 +5577,30 @@ exports[`Storyshots Chat/Conversation/Message popup Exploding later 1`] = `
                   "alignItems": "stretch",
                   "alignSelf": "center",
                   "display": "flex",
-                  "flexDirection": "row",
+                  "flexDirection": "column",
                   "justifyContent": "flex-start",
                 }
               }
             >
+              <div
+                style={
+                  Object {
+                    "height": 8,
+                  }
+                }
+              />
               <span
                 className="css-0"
               >
                 EXPLODING MESSAGE
               </span>
+              <div
+                style={
+                  Object {
+                    "height": 8,
+                  }
+                }
+              />
             </div>
             <div
               style={
@@ -5487,8 +5637,10 @@ exports[`Storyshots Chat/Conversation/Message popup Exploding later 1`] = `
                   }
                 />
                 <div
+                  onClick={[Function]}
                   style={
                     Object {
+                      "cursor": "pointer",
                       "flexShrink": 0,
                       "height": 16,
                       "position": "relative",
@@ -5514,7 +5666,16 @@ exports[`Storyshots Chat/Conversation/Message popup Exploding later 1`] = `
                 <span
                   className="css-4"
                 >
-                  cjb
+                  <span
+                    className="css-5"
+                  >
+                    <span
+                      className="css-6 hover-underline"
+                      onClick={[Function]}
+                    >
+                      cjb
+                    </span>
+                  </span>
                 </span>
               </div>
             </div>
@@ -5532,7 +5693,7 @@ exports[`Storyshots Chat/Conversation/Message popup Exploding later 1`] = `
               <span
                 className="css-1"
               >
-                using device 
+                using device 
                 device
               </span>
             </div>
@@ -5574,7 +5735,7 @@ exports[`Storyshots Chat/Conversation/Message popup Exploding later 1`] = `
                 }
               />
               <span
-                className="css-5"
+                className="css-7"
               >
                 [mocked]
               </span>
@@ -5614,7 +5775,7 @@ exports[`Storyshots Chat/Conversation/Message popup Exploding later 1`] = `
               }
             >
               <span
-                className="css-6 title"
+                className="css-8 title"
               >
                 Explode now
               </span>
@@ -5635,7 +5796,7 @@ exports[`Storyshots Chat/Conversation/Message popup Exploding later 1`] = `
               }
             >
               <span
-                className="css-6 title"
+                className="css-8 title"
               >
                 Delete this + everything above
               </span>
@@ -5656,7 +5817,7 @@ exports[`Storyshots Chat/Conversation/Message popup Exploding later 1`] = `
               }
             >
               <span
-                className="css-6 title"
+                className="css-8 title"
               >
                 Edit
               </span>
@@ -5677,7 +5838,7 @@ exports[`Storyshots Chat/Conversation/Message popup Exploding soon 1`] = `
 [data-css-0] {
   font-size: 12px;
   line-height: 16px;
-  color: #000000;
+  color: rgba(0, 0, 0, 0.75);
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
   font-family: OpenSans;
@@ -5727,15 +5888,52 @@ exports[`Storyshots Chat/Conversation/Message popup Exploding soon 1`] = `
 [data-css-4] {
   font-size: 12px;
   line-height: 16px;
-  color: rgba(0, 0, 0, 0.60);
+  color: rgba(0, 0, 0, 0.40);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  font-family: OpenSans;
+  font-weight: 600;
+  display: -webkit-box;
+  display: -moz-box;
+  display: -ms-flexbox;
+  display: -webkit-flex;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  text-decoration: inherit;
+  -webkit-box-orient: horizontal;
+  -webkit-box-direction: normal;
+  -webkit-flex-direction: row;
+  -webkit-box-lines: multiple;
+  -webkit-flex-wrap: wrap;
+}
+
+.css-5,
+[data-css-5] {
+  font-size: 12px;
+  line-height: 16px;
+  color: rgba(0, 0, 0, 0.40);
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
   font-family: OpenSans;
   font-weight: 600;
 }
 
-.css-5,
-[data-css-5] {
+.css-6,
+[data-css-6] {
+  font-size: 12px;
+  line-height: 16px;
+  color: #4C8EFF;
+  cursor: pointer;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  font-family: OpenSans;
+  font-weight: 600;
+  text-decoration: inherit;
+}
+
+.css-7,
+[data-css-7] {
   font-size: 13px;
   line-height: 17px;
   color: #ffffff;
@@ -5746,8 +5944,8 @@ exports[`Storyshots Chat/Conversation/Message popup Exploding soon 1`] = `
   text-align: center;
 }
 
-.css-6,
-[data-css-6] {
+.css-8,
+[data-css-8] {
   font-size: 13px;
   line-height: 17px;
   color: rgba(0, 0, 0, 0.75);
@@ -5833,16 +6031,30 @@ exports[`Storyshots Chat/Conversation/Message popup Exploding soon 1`] = `
                   "alignItems": "stretch",
                   "alignSelf": "center",
                   "display": "flex",
-                  "flexDirection": "row",
+                  "flexDirection": "column",
                   "justifyContent": "flex-start",
                 }
               }
             >
+              <div
+                style={
+                  Object {
+                    "height": 8,
+                  }
+                }
+              />
               <span
                 className="css-0"
               >
                 EXPLODING MESSAGE
               </span>
+              <div
+                style={
+                  Object {
+                    "height": 8,
+                  }
+                }
+              />
             </div>
             <div
               style={
@@ -5879,8 +6091,10 @@ exports[`Storyshots Chat/Conversation/Message popup Exploding soon 1`] = `
                   }
                 />
                 <div
+                  onClick={[Function]}
                   style={
                     Object {
+                      "cursor": "pointer",
                       "flexShrink": 0,
                       "height": 16,
                       "position": "relative",
@@ -5906,7 +6120,16 @@ exports[`Storyshots Chat/Conversation/Message popup Exploding soon 1`] = `
                 <span
                   className="css-4"
                 >
-                  cjb
+                  <span
+                    className="css-5"
+                  >
+                    <span
+                      className="css-6 hover-underline"
+                      onClick={[Function]}
+                    >
+                      cjb
+                    </span>
+                  </span>
                 </span>
               </div>
             </div>
@@ -5924,7 +6147,7 @@ exports[`Storyshots Chat/Conversation/Message popup Exploding soon 1`] = `
               <span
                 className="css-1"
               >
-                using device 
+                using device 
                 device
               </span>
             </div>
@@ -5966,7 +6189,7 @@ exports[`Storyshots Chat/Conversation/Message popup Exploding soon 1`] = `
                 }
               />
               <span
-                className="css-5"
+                className="css-7"
               >
                 [mocked]
               </span>
@@ -6006,7 +6229,7 @@ exports[`Storyshots Chat/Conversation/Message popup Exploding soon 1`] = `
               }
             >
               <span
-                className="css-6 title"
+                className="css-8 title"
               >
                 Explode now
               </span>
@@ -6027,7 +6250,7 @@ exports[`Storyshots Chat/Conversation/Message popup Exploding soon 1`] = `
               }
             >
               <span
-                className="css-6 title"
+                className="css-8 title"
               >
                 Delete this + everything above
               </span>
@@ -6048,7 +6271,7 @@ exports[`Storyshots Chat/Conversation/Message popup Exploding soon 1`] = `
               }
             >
               <span
-                className="css-6 title"
+                className="css-8 title"
               >
                 Edit
               </span>
@@ -6119,11 +6342,24 @@ exports[`Storyshots Chat/Conversation/Message popup Text 1`] = `
 [data-css-4] {
   font-size: 12px;
   line-height: 16px;
-  color: rgba(0, 0, 0, 0.60);
+  color: rgba(0, 0, 0, 0.40);
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
   font-family: OpenSans;
   font-weight: 600;
+  display: -webkit-box;
+  display: -moz-box;
+  display: -ms-flexbox;
+  display: -webkit-flex;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  text-decoration: inherit;
+  -webkit-box-orient: horizontal;
+  -webkit-box-direction: normal;
+  -webkit-flex-direction: row;
+  -webkit-box-lines: multiple;
+  -webkit-flex-wrap: wrap;
 }
 
 .css-5,
@@ -6139,6 +6375,19 @@ exports[`Storyshots Chat/Conversation/Message popup Text 1`] = `
 
 .css-6,
 [data-css-6] {
+  font-size: 12px;
+  line-height: 16px;
+  color: #4C8EFF;
+  cursor: pointer;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  font-family: OpenSans;
+  font-weight: 600;
+  text-decoration: inherit;
+}
+
+.css-7,
+[data-css-7] {
   font-size: 13px;
   line-height: 17px;
   color: rgba(0, 0, 0, 0.75);
@@ -6271,8 +6520,10 @@ exports[`Storyshots Chat/Conversation/Message popup Text 1`] = `
                   }
                 />
                 <div
+                  onClick={[Function]}
                   style={
                     Object {
+                      "cursor": "pointer",
                       "flexShrink": 0,
                       "height": 16,
                       "position": "relative",
@@ -6298,7 +6549,16 @@ exports[`Storyshots Chat/Conversation/Message popup Text 1`] = `
                 <span
                   className="css-4"
                 >
-                  cjb
+                  <span
+                    className="css-5"
+                  >
+                    <span
+                      className="css-6 hover-underline"
+                      onClick={[Function]}
+                    >
+                      cjb
+                    </span>
+                  </span>
                 </span>
               </div>
             </div>
@@ -6366,7 +6626,7 @@ exports[`Storyshots Chat/Conversation/Message popup Text 1`] = `
               }
             >
               <span
-                className="css-6 title"
+                className="css-7 title"
               >
                 Delete
               </span>
@@ -6392,7 +6652,7 @@ exports[`Storyshots Chat/Conversation/Message popup Text 1`] = `
               }
             >
               <span
-                className="css-6 title"
+                className="css-7 title"
               >
                 Delete this + everything above
               </span>
@@ -6423,7 +6683,7 @@ exports[`Storyshots Chat/Conversation/Message popup Text 1`] = `
               }
             >
               <span
-                className="css-6 title"
+                className="css-7 title"
               >
                 Edit
               </span>
@@ -6444,7 +6704,7 @@ exports[`Storyshots Chat/Conversation/Message popup Text 1`] = `
               }
             >
               <span
-                className="css-6 title"
+                className="css-7 title"
               >
                 Copy text
               </span>
@@ -6465,7 +6725,7 @@ exports[`Storyshots Chat/Conversation/Message popup Text 1`] = `
               }
             >
               <span
-                className="css-6 title"
+                className="css-7 title"
               >
                 Quote
               </span>
@@ -6486,7 +6746,7 @@ exports[`Storyshots Chat/Conversation/Message popup Text 1`] = `
               }
             >
               <span
-                className="css-6 title"
+                className="css-7 title"
               >
                 Reply privately
               </span>
@@ -6507,7 +6767,7 @@ exports[`Storyshots Chat/Conversation/Message popup Text 1`] = `
               }
             >
               <span
-                className="css-6 title"
+                className="css-7 title"
               >
                 View profile
               </span>

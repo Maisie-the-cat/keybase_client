@@ -12992,7 +12992,6 @@ exports[`Storyshots Chat/Inbox Filtered 1`] = `
   overflow: hidden;
   text-overflow: ellipsis;
   white-space: nowrap;
-  width: 100%;
   padding-right: 7px;
   -webkit-box-lines: multiple;
   -webkit-flex-wrap: wrap;
@@ -13956,7 +13955,6 @@ exports[`Storyshots Chat/Inbox Simple 1`] = `
   overflow: hidden;
   text-overflow: ellipsis;
   white-space: nowrap;
-  width: 100%;
   padding-right: 7px;
   -webkit-box-lines: multiple;
   -webkit-flex-wrap: wrap;
@@ -14070,7 +14068,6 @@ exports[`Storyshots Chat/Inbox Simple 1`] = `
   overflow: hidden;
   text-overflow: ellipsis;
   white-space: nowrap;
-  width: 100%;
   padding-right: 7px;
   -webkit-box-lines: multiple;
   -webkit-flex-wrap: wrap;
@@ -14136,7 +14133,6 @@ exports[`Storyshots Chat/Inbox Simple 1`] = `
   overflow: hidden;
   text-overflow: ellipsis;
   white-space: nowrap;
-  width: 100%;
   padding-right: 7px;
   -webkit-box-lines: multiple;
   -webkit-flex-wrap: wrap;
@@ -56300,7 +56296,6 @@ exports[`Storyshots Common/NameWithIcon Vertical 1`] = `
   overflow: hidden;
   text-overflow: ellipsis;
   white-space: nowrap;
-  width: 100%;
   text-align: center;
   -webkit-box-lines: multiple;
   -webkit-flex-wrap: wrap;
@@ -56430,7 +56425,6 @@ exports[`Storyshots Common/NameWithIcon Vertical 1`] = `
   overflow: hidden;
   text-overflow: ellipsis;
   white-space: nowrap;
-  width: 100%;
   text-align: center;
   -webkit-box-lines: multiple;
   -webkit-flex-wrap: wrap;
@@ -65917,16 +65911,8 @@ exports[`Storyshots Files ResetBanner 1`] = `
   text-rendering: optimizeLegibility;
   font-family: OpenSans;
   font-weight: 600;
-  display: -webkit-box;
-  display: -moz-box;
-  display: -ms-flexbox;
-  display: -webkit-flex;
-  display: flex;
-  flex-direction: row;
-  text-align: center;
-  -webkit-box-orient: horizontal;
-  -webkit-box-direction: normal;
-  -webkit-flex-direction: row;
+  padding-right: 40px;
+  padding-left: 40px;
 }
 
 .css-6,
@@ -65935,21 +65921,20 @@ exports[`Storyshots Files ResetBanner 1`] = `
   line-height: 17px;
   color: #ffffff;
   cursor: pointer;
-  text-decoration: inherit;
+  text-decoration: underline;
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
   font-family: OpenSans;
   font-weight: 600;
-  display: -webkit-box;
-  display: -moz-box;
-  display: -ms-flexbox;
-  display: -webkit-flex;
-  display: flex;
-  flex-direction: row;
+  display: -webkit-inline-box;
+  display: -moz-inline-box;
+  display: -ms-inline-flexbox;
+  display: -webkit-inline-flex;
+  display: inline-flex;
   flex-wrap: wrap;
-  -webkit-box-orient: horizontal;
-  -webkit-box-direction: normal;
-  -webkit-flex-direction: row;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
   -webkit-box-lines: multiple;
   -webkit-flex-wrap: wrap;
 }
@@ -65977,6 +65962,7 @@ exports[`Storyshots Files ResetBanner 1`] = `
   text-rendering: optimizeLegibility;
   font-family: OpenSans;
   font-weight: 600;
+  display: inline;
 }
 
 .css-9,
@@ -66001,6 +65987,7 @@ exports[`Storyshots Files ResetBanner 1`] = `
   text-rendering: optimizeLegibility;
   font-family: OpenSans;
   font-weight: 600;
+  margin-top: 8px;
 }
 
 .css-11,
@@ -66012,7 +65999,6 @@ exports[`Storyshots Files ResetBanner 1`] = `
   text-rendering: optimizeLegibility;
   font-family: OpenSans;
   font-weight: 600;
-  margin-top: 8px;
 }
 
 .css-12,
@@ -66363,21 +66349,11 @@ exports[`Storyshots Files ResetBanner 1`] = `
                     </span>
                   </span>
                 </span>
-                <span
-                  className="css-10"
-                >
-                   lost all of their devices and
-                   
-                  these accounts have
-                   new keys.
-                </span>
+                 
+                lost all of their devices and these accounts have new keys.
+If you want to let them into this folder and the matching chat, you should either:
               </span>
             </div>
-            <span
-              className="css-10"
-            >
-              If you want to let them into this folder and the matching chat, you should either:
-            </span>
           </div>
           <div
             style={
@@ -66389,12 +66365,12 @@ exports[`Storyshots Files ResetBanner 1`] = `
             }
           >
             <span
-              className="css-11"
+              className="css-10"
             >
               1. Be satisfied with their new proofs, or
             </span>
             <span
-              className="css-11"
+              className="css-10"
             >
               2. Know them outside Keybase and have gotten a thumbs up from them.
             </span>
@@ -66411,7 +66387,7 @@ exports[`Storyshots Files ResetBanner 1`] = `
             }
           >
             <span
-              className="css-10"
+              className="css-11"
             >
               Don't let them in until one of those is true.
             </span>
@@ -66733,7 +66709,7 @@ exports[`Storyshots Files ResetBanner 1`] = `
           </div>
           <div>
             <span
-              className="css-10"
+              className="css-11"
             >
               Or until you're sure,
                
@@ -74383,7 +74359,6 @@ exports[`Storyshots People/Follow Suggestions One 1`] = `
   overflow: hidden;
   text-overflow: ellipsis;
   white-space: nowrap;
-  width: 100%;
   text-align: center;
   -webkit-box-lines: multiple;
   -webkit-flex-wrap: wrap;
@@ -74630,7 +74605,6 @@ exports[`Storyshots People/Follow Suggestions Overflow 1`] = `
   overflow: hidden;
   text-overflow: ellipsis;
   white-space: nowrap;
-  width: 100%;
   text-align: center;
   -webkit-box-lines: multiple;
   -webkit-flex-wrap: wrap;
@@ -75919,7 +75893,6 @@ exports[`Storyshots People/Follow Suggestions Several 1`] = `
   overflow: hidden;
   text-overflow: ellipsis;
   white-space: nowrap;
-  width: 100%;
   text-align: center;
   -webkit-box-lines: multiple;
   -webkit-flex-wrap: wrap;
@@ -76653,7 +76626,6 @@ exports[`Storyshots People/Follow notification A few people followed you 1`] = `
   overflow: hidden;
   text-overflow: ellipsis;
   white-space: wrap;
-  width: 100%;
   -webkit-box-lines: multiple;
   -webkit-flex-wrap: wrap;
 }
@@ -77089,7 +77061,6 @@ exports[`Storyshots People/Follow notification Many people followed you 1`] = `
   overflow: hidden;
   text-overflow: ellipsis;
   white-space: wrap;
-  width: 100%;
   -webkit-box-lines: multiple;
   -webkit-flex-wrap: wrap;
 }
@@ -77565,7 +77536,6 @@ exports[`Storyshots People/Follow notification Someone followed you 1`] = `
   overflow: hidden;
   text-overflow: ellipsis;
   white-space: nowrap;
-  width: 100%;
   -webkit-box-lines: multiple;
   -webkit-flex-wrap: wrap;
 }
@@ -77819,7 +77789,6 @@ exports[`Storyshots People/Follow notification Someone you follow followed you 1
   overflow: hidden;
   text-overflow: ellipsis;
   white-space: nowrap;
-  width: 100%;
   -webkit-box-lines: multiple;
   -webkit-flex-wrap: wrap;
 }
@@ -228846,7 +228815,6 @@ exports[`Storyshots Wallets/Transaction Details Received from Keybase user (pend
   overflow: hidden;
   text-overflow: ellipsis;
   white-space: nowrap;
-  width: 100%;
   -webkit-box-lines: multiple;
   -webkit-flex-wrap: wrap;
 }
@@ -229657,7 +229625,6 @@ exports[`Storyshots Wallets/Transaction Details Received from Keybase user 1`] =
   overflow: hidden;
   text-overflow: ellipsis;
   white-space: nowrap;
-  width: 100%;
   -webkit-box-lines: multiple;
   -webkit-flex-wrap: wrap;
 }
@@ -231296,7 +231263,6 @@ exports[`Storyshots Wallets/Transaction Details Sending to Keybase user (pending
   overflow: hidden;
   text-overflow: ellipsis;
   white-space: nowrap;
-  width: 100%;
   -webkit-box-lines: multiple;
   -webkit-flex-wrap: wrap;
 }
@@ -232134,7 +232100,6 @@ exports[`Storyshots Wallets/Transaction Details Sending to Keybase user 1`] = `
   overflow: hidden;
   text-overflow: ellipsis;
   white-space: nowrap;
-  width: 100%;
   -webkit-box-lines: multiple;
   -webkit-flex-wrap: wrap;
 }
@@ -233728,7 +233693,6 @@ exports[`Storyshots Wallets/Transaction Keybase User (receiver - large) 1`] = `
   overflow: hidden;
   text-overflow: ellipsis;
   white-space: nowrap;
-  width: 100%;
   -webkit-box-lines: multiple;
   -webkit-flex-wrap: wrap;
 }
@@ -234541,7 +234505,6 @@ exports[`Storyshots Wallets/Transaction Keybase User (receiver - small) 1`] = `
   overflow: hidden;
   text-overflow: ellipsis;
   white-space: nowrap;
-  width: 100%;
   -webkit-box-lines: multiple;
   -webkit-flex-wrap: wrap;
 }
@@ -235112,7 +235075,6 @@ exports[`Storyshots Wallets/Transaction Keybase User (sender - large) 1`] = `
   overflow: hidden;
   text-overflow: ellipsis;
   white-space: nowrap;
-  width: 100%;
   -webkit-box-lines: multiple;
   -webkit-flex-wrap: wrap;
 }
@@ -235925,7 +235887,6 @@ exports[`Storyshots Wallets/Transaction Keybase User (sender - small) 1`] = `
   overflow: hidden;
   text-overflow: ellipsis;
   white-space: nowrap;
-  width: 100%;
   -webkit-box-lines: multiple;
   -webkit-flex-wrap: wrap;
 }

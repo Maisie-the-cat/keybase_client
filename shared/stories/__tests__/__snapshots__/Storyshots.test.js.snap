@@ -69612,7 +69612,7 @@ exports[`Storyshots Files UploadBanner 1`] = `
     }
   >
     <div
-      className="uploadBoxAnimation"
+      className="upload-animation-loop"
       style={
         Object {
           "alignItems": "center",
@@ -69620,6 +69620,7 @@ exports[`Storyshots Files UploadBanner 1`] = `
           "flexDirection": "column",
           "height": 40,
           "justifyContent": "center",
+          "position": "relative",
         }
       }
     >
@@ -69629,9 +69630,24 @@ exports[`Storyshots Files UploadBanner 1`] = `
   from { background-position-y: 0; }
   to {background-position-y: 100%; }
 }
-.uploadBoxAnimation {
-  animation: slideUp 2s linear infinite normal;
-  background-image: url('upload-pattern-80.png')
+.upload-animation-loop {
+  animation: slideUp 4s linear infinite normal;
+  background-repeat: repeat-x;
+  background-image: -webkit-image-set(url('upload-pattern-2-600.png') 1x, url('upload-pattern-2-600@2x.png') 2x, url('upload-pattern-2-600@3x.png') 3x);
+}
+.upload-animation-enter {
+  top: 40px;
+}
+.upload-animation-enter-active {
+  top: 0;
+  transition: all .3s cubic-bezier(.13,.72,.31,.95);
+}
+.upload-animation-exit {
+  top: 0;
+}
+.upload-animation-exit-active {
+  top: 40px;
+  transition: all .3s cubic-bezier(.13,.72,.31,.95);
 }
 
       </style>

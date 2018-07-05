@@ -65720,10 +65720,15 @@ exports[`Storyshots Files Preview 1`] = `
   font-size: 14px;
   line-height: 18px;
   color: rgba(0, 0, 0, 0.75);
+  user-select: text;
+  cursor: text;
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
   font-family: OpenSans;
   font-weight: 600;
+  -webkit-user-select: text;
+  -moz-user-select: text;
+  -ms-user-select: text;
 }
 
 .css-3,
@@ -67347,8 +67352,18 @@ exports[`Storyshots Files Rows 1`] = `
   white-space: pre;
 }
 
-.css-7,
-[data-css-7] {
+.css-7 .fs-path-item-editing-trash-icon,
+[data-css-7] .fs-path-item-editing-trash-icon {
+  color: rgba(0, 0, 0, 0.40);
+}
+
+.css-7 .fs-path-item-editing-trash-icon:hover,
+[data-css-7] .fs-path-item-editing-trash-icon:hover {
+  color: rgba(0, 0, 0, 0.60);
+}
+
+.css-8,
+[data-css-8] {
   font-size: 13px;
   line-height: 17px;
   color: #ffffff;
@@ -67361,8 +67376,8 @@ exports[`Storyshots Files Rows 1`] = `
   opacity: 0;
 }
 
-.css-8,
-[data-css-8] {
+.css-9,
+[data-css-9] {
   font-size: 13px;
   line-height: 17px;
   color: #ff4d61;
@@ -67372,8 +67387,8 @@ exports[`Storyshots Files Rows 1`] = `
   font-weight: 400;
 }
 
-.css-9,
-[data-css-9] {
+.css-10,
+[data-css-10] {
   font-size: 13px;
   line-height: 17px;
   color: #2645A3;
@@ -67387,8 +67402,8 @@ exports[`Storyshots Files Rows 1`] = `
   white-space: nowrap;
 }
 
-.css-10,
-[data-css-10] {
+.css-11,
+[data-css-11] {
   font-size: 11px;
   line-height: 13px;
   color: #ffffff;
@@ -67399,8 +67414,8 @@ exports[`Storyshots Files Rows 1`] = `
   display: block;
 }
 
-.css-11,
-[data-css-11] {
+.css-12,
+[data-css-12] {
   font-size: 13px;
   line-height: 17px;
   color: #2645A3;
@@ -67414,8 +67429,8 @@ exports[`Storyshots Files Rows 1`] = `
   white-space: nowrap;
 }
 
-.css-12,
-[data-css-12] {
+.css-13,
+[data-css-13] {
   font-size: 13px;
   line-height: 17px;
   color: #2645A3;
@@ -67428,8 +67443,8 @@ exports[`Storyshots Files Rows 1`] = `
   white-space: nowrap;
 }
 
-.css-13,
-[data-css-13] {
+.css-14,
+[data-css-14] {
   font-size: 12px;
   line-height: 16px;
   color: rgba(0, 0, 0, 0.40);
@@ -67439,8 +67454,8 @@ exports[`Storyshots Files Rows 1`] = `
   font-weight: 400;
 }
 
-.css-14,
-[data-css-14] {
+.css-15,
+[data-css-15] {
   font-size: 12px;
   line-height: 16px;
   color: rgba(0, 0, 0, 0.40);
@@ -67453,8 +67468,8 @@ exports[`Storyshots Files Rows 1`] = `
   white-space: nowrap;
 }
 
-.css-15,
-[data-css-15] {
+.css-16,
+[data-css-16] {
   font-size: 12px;
   line-height: 16px;
   color: rgba(0, 0, 0, 0.60);
@@ -67781,7 +67796,6 @@ exports[`Storyshots Files Rows 1`] = `
                   "textAlign": "left",
                   "transform": "none",
                   "transition": "none",
-                  "width": 80,
                 }
               }
             >
@@ -67805,6 +67819,7 @@ exports[`Storyshots Files Rows 1`] = `
               </div>
             </div>
             <div
+              className="css-7"
               onClick={[Function]}
               onMouseDown={[Function]}
               onMouseUp={[Function]}
@@ -67827,7 +67842,7 @@ exports[`Storyshots Files Rows 1`] = `
             >
               <div>
                 <span
-                  className="css-5"
+                  className="css-5 fs-path-item-editing-trash-icon"
                   onClick={null}
                   style={
                     Object {
@@ -67992,7 +68007,6 @@ exports[`Storyshots Files Rows 1`] = `
                   "textAlign": "left",
                   "transform": "none",
                   "transition": "none",
-                  "width": 80,
                 }
               }
             >
@@ -68016,6 +68030,7 @@ exports[`Storyshots Files Rows 1`] = `
               </div>
             </div>
             <div
+              className="css-7"
               onClick={[Function]}
               onMouseDown={[Function]}
               onMouseUp={[Function]}
@@ -68038,7 +68053,7 @@ exports[`Storyshots Files Rows 1`] = `
             >
               <div>
                 <span
-                  className="css-5"
+                  className="css-5 fs-path-item-editing-trash-icon"
                   onClick={null}
                   style={
                     Object {
@@ -68203,7 +68218,6 @@ exports[`Storyshots Files Rows 1`] = `
                   "textAlign": "left",
                   "transform": "none",
                   "transition": "none",
-                  "width": 80,
                 }
               }
             >
@@ -68220,7 +68234,7 @@ exports[`Storyshots Files Rows 1`] = `
                 }
               >
                 <span
-                  className="css-7"
+                  className="css-8"
                 >
                   Create
                 </span>
@@ -68253,6 +68267,7 @@ exports[`Storyshots Files Rows 1`] = `
               </div>
             </div>
             <div
+              className="css-7"
               onClick={[Function]}
               onMouseDown={[Function]}
               onMouseUp={[Function]}
@@ -68275,7 +68290,7 @@ exports[`Storyshots Files Rows 1`] = `
             >
               <div>
                 <span
-                  className="css-5"
+                  className="css-5 fs-path-item-editing-trash-icon"
                   onClick={null}
                   style={
                     Object {
@@ -68417,7 +68432,7 @@ exports[`Storyshots Files Rows 1`] = `
             }
           >
             <span
-              className="css-8"
+              className="css-9"
             >
               Failed
             </span>
@@ -68445,7 +68460,6 @@ exports[`Storyshots Files Rows 1`] = `
                   "textAlign": "left",
                   "transform": "none",
                   "transition": "none",
-                  "width": 80,
                 }
               }
             >
@@ -68469,6 +68483,7 @@ exports[`Storyshots Files Rows 1`] = `
               </div>
             </div>
             <div
+              className="css-7"
               onClick={[Function]}
               onMouseDown={[Function]}
               onMouseUp={[Function]}
@@ -68491,7 +68506,7 @@ exports[`Storyshots Files Rows 1`] = `
             >
               <div>
                 <span
-                  className="css-5"
+                  className="css-5 fs-path-item-editing-trash-icon"
                   onClick={null}
                   style={
                     Object {
@@ -68599,7 +68614,7 @@ exports[`Storyshots Files Rows 1`] = `
             }
           >
             <span
-              className="css-9"
+              className="css-10"
             >
               foo
             </span>
@@ -68619,7 +68634,7 @@ exports[`Storyshots Files Rows 1`] = `
               }
             >
               <span
-                className="css-10"
+                className="css-11"
               >
                 ENCRYPTING
               </span>
@@ -68709,7 +68724,7 @@ exports[`Storyshots Files Rows 1`] = `
             }
           >
             <span
-              className="css-11"
+              className="css-12"
             >
               foo
             </span>
@@ -68729,7 +68744,7 @@ exports[`Storyshots Files Rows 1`] = `
               }
             >
               <span
-                className="css-10"
+                className="css-11"
               >
                 ENCRYPTING
               </span>
@@ -68819,7 +68834,7 @@ exports[`Storyshots Files Rows 1`] = `
             }
           >
             <span
-              className="css-11"
+              className="css-12"
             >
               foo
             </span>
@@ -68839,7 +68854,7 @@ exports[`Storyshots Files Rows 1`] = `
               }
             >
               <span
-                className="css-10"
+                className="css-11"
               >
                 ENCRYPTING & UPLOADING
               </span>
@@ -68929,7 +68944,7 @@ exports[`Storyshots Files Rows 1`] = `
             }
           >
             <span
-              className="css-11"
+              className="css-12"
             >
               foo
             </span>
@@ -68949,7 +68964,7 @@ exports[`Storyshots Files Rows 1`] = `
               }
             >
               <span
-                className="css-10"
+                className="css-11"
               >
                 UPLOADING
               </span>
@@ -69039,7 +69054,7 @@ exports[`Storyshots Files Rows 1`] = `
             }
           >
             <span
-              className="css-11"
+              className="css-12"
             >
               foo
             </span>
@@ -69059,7 +69074,7 @@ exports[`Storyshots Files Rows 1`] = `
               }
             >
               <span
-                className="css-10"
+                className="css-11"
               >
                 DONE
               </span>
@@ -69149,7 +69164,7 @@ exports[`Storyshots Files Rows 1`] = `
             }
           >
             <span
-              className="css-11"
+              className="css-12"
             >
               foo
             </span>
@@ -69169,7 +69184,7 @@ exports[`Storyshots Files Rows 1`] = `
               }
             >
               <span
-                className="css-10"
+                className="css-11"
               >
                 UPLOAD ERROR
               </span>
@@ -69299,7 +69314,7 @@ exports[`Storyshots Files Rows 1`] = `
               }
             >
               <span
-                className="css-12"
+                className="css-13"
               >
                 bar
               </span>
@@ -69312,16 +69327,16 @@ exports[`Storyshots Files Rows 1`] = `
                 }
               >
                 <span
-                  className="css-13"
+                  className="css-14"
                 >
                   [mocked]
                 </span>
                 <span
-                  className="css-14"
+                  className="css-15"
                 >
                    by 
                   <span
-                    className="css-15"
+                    className="css-16"
                   >
                     alice
                   </span>

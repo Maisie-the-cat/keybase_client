@@ -65720,10 +65720,15 @@ exports[`Storyshots Files Preview 1`] = `
   font-size: 14px;
   line-height: 18px;
   color: rgba(0, 0, 0, 0.75);
+  user-select: text;
+  cursor: text;
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
   font-family: OpenSans;
   font-weight: 600;
+  -webkit-user-select: text;
+  -moz-user-select: text;
+  -ms-user-select: text;
 }
 
 .css-3,
@@ -67347,8 +67352,18 @@ exports[`Storyshots Files Rows 1`] = `
   white-space: pre;
 }
 
-.css-7,
-[data-css-7] {
+.css-7 .fs-path-item-editing-trash-icon,
+[data-css-7] .fs-path-item-editing-trash-icon {
+  color: rgba(0, 0, 0, 0.40);
+}
+
+.css-7 .fs-path-item-editing-trash-icon:hover,
+[data-css-7] .fs-path-item-editing-trash-icon:hover {
+  color: rgba(0, 0, 0, 0.60);
+}
+
+.css-8,
+[data-css-8] {
   font-size: 13px;
   line-height: 17px;
   color: #ffffff;
@@ -67361,8 +67376,8 @@ exports[`Storyshots Files Rows 1`] = `
   opacity: 0;
 }
 
-.css-8,
-[data-css-8] {
+.css-9,
+[data-css-9] {
   font-size: 13px;
   line-height: 17px;
   color: #ff4d61;
@@ -67372,8 +67387,8 @@ exports[`Storyshots Files Rows 1`] = `
   font-weight: 400;
 }
 
-.css-9,
-[data-css-9] {
+.css-10,
+[data-css-10] {
   font-size: 13px;
   line-height: 17px;
   color: #2645A3;
@@ -67387,8 +67402,8 @@ exports[`Storyshots Files Rows 1`] = `
   white-space: nowrap;
 }
 
-.css-10,
-[data-css-10] {
+.css-11,
+[data-css-11] {
   font-size: 11px;
   line-height: 13px;
   color: #ffffff;
@@ -67399,8 +67414,8 @@ exports[`Storyshots Files Rows 1`] = `
   display: block;
 }
 
-.css-11,
-[data-css-11] {
+.css-12,
+[data-css-12] {
   font-size: 13px;
   line-height: 17px;
   color: #2645A3;
@@ -67414,8 +67429,8 @@ exports[`Storyshots Files Rows 1`] = `
   white-space: nowrap;
 }
 
-.css-12,
-[data-css-12] {
+.css-13,
+[data-css-13] {
   font-size: 13px;
   line-height: 17px;
   color: #2645A3;
@@ -67428,8 +67443,8 @@ exports[`Storyshots Files Rows 1`] = `
   white-space: nowrap;
 }
 
-.css-13,
-[data-css-13] {
+.css-14,
+[data-css-14] {
   font-size: 12px;
   line-height: 16px;
   color: rgba(0, 0, 0, 0.40);
@@ -67439,8 +67454,8 @@ exports[`Storyshots Files Rows 1`] = `
   font-weight: 400;
 }
 
-.css-14,
-[data-css-14] {
+.css-15,
+[data-css-15] {
   font-size: 12px;
   line-height: 16px;
   color: rgba(0, 0, 0, 0.40);
@@ -67453,8 +67468,8 @@ exports[`Storyshots Files Rows 1`] = `
   white-space: nowrap;
 }
 
-.css-15,
-[data-css-15] {
+.css-16,
+[data-css-16] {
   font-size: 12px;
   line-height: 16px;
   color: rgba(0, 0, 0, 0.60);
@@ -67781,7 +67796,6 @@ exports[`Storyshots Files Rows 1`] = `
                   "textAlign": "left",
                   "transform": "none",
                   "transition": "none",
-                  "width": 80,
                 }
               }
             >
@@ -67805,6 +67819,7 @@ exports[`Storyshots Files Rows 1`] = `
               </div>
             </div>
             <div
+              className="css-7"
               onClick={[Function]}
               onMouseDown={[Function]}
               onMouseUp={[Function]}
@@ -67827,7 +67842,7 @@ exports[`Storyshots Files Rows 1`] = `
             >
               <div>
                 <span
-                  className="css-5"
+                  className="css-5 fs-path-item-editing-trash-icon"
                   onClick={null}
                   style={
                     Object {
@@ -67992,7 +68007,6 @@ exports[`Storyshots Files Rows 1`] = `
                   "textAlign": "left",
                   "transform": "none",
                   "transition": "none",
-                  "width": 80,
                 }
               }
             >
@@ -68016,6 +68030,7 @@ exports[`Storyshots Files Rows 1`] = `
               </div>
             </div>
             <div
+              className="css-7"
               onClick={[Function]}
               onMouseDown={[Function]}
               onMouseUp={[Function]}
@@ -68038,7 +68053,7 @@ exports[`Storyshots Files Rows 1`] = `
             >
               <div>
                 <span
-                  className="css-5"
+                  className="css-5 fs-path-item-editing-trash-icon"
                   onClick={null}
                   style={
                     Object {
@@ -68203,7 +68218,6 @@ exports[`Storyshots Files Rows 1`] = `
                   "textAlign": "left",
                   "transform": "none",
                   "transition": "none",
-                  "width": 80,
                 }
               }
             >
@@ -68220,7 +68234,7 @@ exports[`Storyshots Files Rows 1`] = `
                 }
               >
                 <span
-                  className="css-7"
+                  className="css-8"
                 >
                   Create
                 </span>
@@ -68253,6 +68267,7 @@ exports[`Storyshots Files Rows 1`] = `
               </div>
             </div>
             <div
+              className="css-7"
               onClick={[Function]}
               onMouseDown={[Function]}
               onMouseUp={[Function]}
@@ -68275,7 +68290,7 @@ exports[`Storyshots Files Rows 1`] = `
             >
               <div>
                 <span
-                  className="css-5"
+                  className="css-5 fs-path-item-editing-trash-icon"
                   onClick={null}
                   style={
                     Object {
@@ -68417,7 +68432,7 @@ exports[`Storyshots Files Rows 1`] = `
             }
           >
             <span
-              className="css-8"
+              className="css-9"
             >
               Failed
             </span>
@@ -68445,7 +68460,6 @@ exports[`Storyshots Files Rows 1`] = `
                   "textAlign": "left",
                   "transform": "none",
                   "transition": "none",
-                  "width": 80,
                 }
               }
             >
@@ -68469,6 +68483,7 @@ exports[`Storyshots Files Rows 1`] = `
               </div>
             </div>
             <div
+              className="css-7"
               onClick={[Function]}
               onMouseDown={[Function]}
               onMouseUp={[Function]}
@@ -68491,7 +68506,7 @@ exports[`Storyshots Files Rows 1`] = `
             >
               <div>
                 <span
-                  className="css-5"
+                  className="css-5 fs-path-item-editing-trash-icon"
                   onClick={null}
                   style={
                     Object {
@@ -68599,7 +68614,7 @@ exports[`Storyshots Files Rows 1`] = `
             }
           >
             <span
-              className="css-9"
+              className="css-10"
             >
               foo
             </span>
@@ -68619,7 +68634,7 @@ exports[`Storyshots Files Rows 1`] = `
               }
             >
               <span
-                className="css-10"
+                className="css-11"
               >
                 ENCRYPTING
               </span>
@@ -68709,7 +68724,7 @@ exports[`Storyshots Files Rows 1`] = `
             }
           >
             <span
-              className="css-11"
+              className="css-12"
             >
               foo
             </span>
@@ -68729,7 +68744,7 @@ exports[`Storyshots Files Rows 1`] = `
               }
             >
               <span
-                className="css-10"
+                className="css-11"
               >
                 ENCRYPTING
               </span>
@@ -68819,7 +68834,7 @@ exports[`Storyshots Files Rows 1`] = `
             }
           >
             <span
-              className="css-11"
+              className="css-12"
             >
               foo
             </span>
@@ -68839,7 +68854,7 @@ exports[`Storyshots Files Rows 1`] = `
               }
             >
               <span
-                className="css-10"
+                className="css-11"
               >
                 ENCRYPTING & UPLOADING
               </span>
@@ -68929,7 +68944,7 @@ exports[`Storyshots Files Rows 1`] = `
             }
           >
             <span
-              className="css-11"
+              className="css-12"
             >
               foo
             </span>
@@ -68949,7 +68964,7 @@ exports[`Storyshots Files Rows 1`] = `
               }
             >
               <span
-                className="css-10"
+                className="css-11"
               >
                 UPLOADING
               </span>
@@ -69039,7 +69054,7 @@ exports[`Storyshots Files Rows 1`] = `
             }
           >
             <span
-              className="css-11"
+              className="css-12"
             >
               foo
             </span>
@@ -69059,7 +69074,7 @@ exports[`Storyshots Files Rows 1`] = `
               }
             >
               <span
-                className="css-10"
+                className="css-11"
               >
                 DONE
               </span>
@@ -69149,7 +69164,7 @@ exports[`Storyshots Files Rows 1`] = `
             }
           >
             <span
-              className="css-11"
+              className="css-12"
             >
               foo
             </span>
@@ -69169,7 +69184,7 @@ exports[`Storyshots Files Rows 1`] = `
               }
             >
               <span
-                className="css-10"
+                className="css-11"
               >
                 UPLOAD ERROR
               </span>
@@ -69299,7 +69314,7 @@ exports[`Storyshots Files Rows 1`] = `
               }
             >
               <span
-                className="css-12"
+                className="css-13"
               >
                 bar
               </span>
@@ -69312,16 +69327,16 @@ exports[`Storyshots Files Rows 1`] = `
                 }
               >
                 <span
-                  className="css-13"
+                  className="css-14"
                 >
                   [mocked]
                 </span>
                 <span
-                  className="css-14"
+                  className="css-15"
                 >
                    by 
                   <span
-                    className="css-15"
+                    className="css-16"
                   >
                     alice
                   </span>
@@ -76907,7 +76922,7 @@ exports[`Storyshots People/Follow notification A few people followed you 1`] = `
                 and 
               </span>
               <span
-                className="css-4 hover-underline"
+                className="css-6 hover-underline"
                 onClick={[Function]}
               >
                 chrisnojima
@@ -77323,7 +77338,7 @@ exports[`Storyshots People/Follow notification Many people followed you 1`] = `
               className="css-3"
             >
               <span
-                className="css-4 hover-underline"
+                className="css-6 hover-underline"
                 onClick={[Function]}
               >
                 chrisnojima
@@ -197401,6 +197416,24 @@ exports[`Storyshots Tracker Followed 1`] = `
   white-space: pre;
 }
 
+.css-19,
+[data-css-19] {
+  color: #ffffff;
+}
+
+.css-20,
+[data-css-20] {
+  font-size: 14px;
+  line-height: 18px;
+  color: #ffffff;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  font-family: OpenSans;
+  font-weight: 600;
+  text-align: center;
+  white-space: pre;
+}
+
 <div
   style={
     Object {
@@ -199784,6 +199817,7 @@ exports[`Storyshots Tracker Followed 1`] = `
                 "height": 32,
                 "justifyContent": "center",
                 "lineHeight": "inherit",
+                "marginRight": 8,
                 "minWidth": 102,
                 "paddingLeft": 24,
                 "paddingRight": 24,
@@ -199811,6 +199845,75 @@ exports[`Storyshots Tracker Followed 1`] = `
                 className="css-18"
               >
                 Close
+              </span>
+            </div>
+          </div>
+          <div
+            onClick={[Function]}
+            onMouseDown={[Function]}
+            onMouseUp={[Function]}
+            style={
+              Object {
+                "alignItems": "center",
+                "alignSelf": "center",
+                "backgroundColor": "#4C8EFF",
+                "borderRadius": 50,
+                "cursor": "pointer",
+                "display": "inline-block",
+                "flexDirection": "column",
+                "height": 32,
+                "justifyContent": "center",
+                "lineHeight": "inherit",
+                "marginLeft": 4,
+                "minWidth": undefined,
+                "paddingLeft": 24,
+                "paddingRight": 24,
+                "position": "relative",
+                "textAlign": "left",
+                "transform": "none",
+                "transition": "none",
+              }
+            }
+          >
+            <div
+              style={
+                Object {
+                  "alignItems": "center",
+                  "display": "flex",
+                  "flexDirection": "row",
+                  "height": "100%",
+                  "justifyContent": "center",
+                  "position": "relative",
+                }
+              }
+            >
+              <div>
+                <span
+                  className="css-19"
+                  onClick={null}
+                  style={
+                    Object {
+                      "WebkitFontSmoothing": "antialiased",
+                      "fontFamily": "kb",
+                      "fontSize": 16,
+                      "fontStyle": "normal",
+                      "fontVariant": "normal",
+                      "fontWeight": "normal",
+                      "lineHeight": 1,
+                      "marginRight": 8,
+                      "speak": "none",
+                      "textTransform": "none",
+                      "userSelect": "none",
+                    }
+                  }
+                >
+                  
+                </span>
+              </div>
+              <span
+                className="css-20"
+              >
+                Chat
               </span>
             </div>
           </div>
@@ -214501,6 +214604,24 @@ exports[`Storyshots Tracker Whatevz 1`] = `
   white-space: pre;
 }
 
+.css-20,
+[data-css-20] {
+  color: #ffffff;
+}
+
+.css-21,
+[data-css-21] {
+  font-size: 14px;
+  line-height: 18px;
+  color: #ffffff;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  font-family: OpenSans;
+  font-weight: 600;
+  text-align: center;
+  white-space: pre;
+}
+
 <div
   style={
     Object {
@@ -215099,6 +215220,7 @@ exports[`Storyshots Tracker Whatevz 1`] = `
                 "height": 32,
                 "justifyContent": "center",
                 "lineHeight": "inherit",
+                "marginRight": 8,
                 "minWidth": 102,
                 "paddingLeft": 24,
                 "paddingRight": 24,
@@ -215126,6 +215248,75 @@ exports[`Storyshots Tracker Whatevz 1`] = `
                 className="css-19"
               >
                 Close
+              </span>
+            </div>
+          </div>
+          <div
+            onClick={[Function]}
+            onMouseDown={[Function]}
+            onMouseUp={[Function]}
+            style={
+              Object {
+                "alignItems": "center",
+                "alignSelf": "center",
+                "backgroundColor": "#4C8EFF",
+                "borderRadius": 50,
+                "cursor": "pointer",
+                "display": "inline-block",
+                "flexDirection": "column",
+                "height": 32,
+                "justifyContent": "center",
+                "lineHeight": "inherit",
+                "marginLeft": 4,
+                "minWidth": undefined,
+                "paddingLeft": 24,
+                "paddingRight": 24,
+                "position": "relative",
+                "textAlign": "left",
+                "transform": "none",
+                "transition": "none",
+              }
+            }
+          >
+            <div
+              style={
+                Object {
+                  "alignItems": "center",
+                  "display": "flex",
+                  "flexDirection": "row",
+                  "height": "100%",
+                  "justifyContent": "center",
+                  "position": "relative",
+                }
+              }
+            >
+              <div>
+                <span
+                  className="css-20"
+                  onClick={null}
+                  style={
+                    Object {
+                      "WebkitFontSmoothing": "antialiased",
+                      "fontFamily": "kb",
+                      "fontSize": 16,
+                      "fontStyle": "normal",
+                      "fontVariant": "normal",
+                      "fontWeight": "normal",
+                      "lineHeight": 1,
+                      "marginRight": 8,
+                      "speak": "none",
+                      "textTransform": "none",
+                      "userSelect": "none",
+                    }
+                  }
+                >
+                  
+                </span>
+              </div>
+              <span
+                className="css-21"
+              >
+                Chat
               </span>
             </div>
           </div>
@@ -215386,6 +215577,24 @@ exports[`Storyshots Tracker You follow them 1`] = `
   font-size: 14px;
   line-height: 18px;
   color: rgba(0, 0, 0, 0.75);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  font-family: OpenSans;
+  font-weight: 600;
+  text-align: center;
+  white-space: pre;
+}
+
+.css-18,
+[data-css-18] {
+  color: #ffffff;
+}
+
+.css-19,
+[data-css-19] {
+  font-size: 14px;
+  line-height: 18px;
+  color: #ffffff;
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
   font-family: OpenSans;
@@ -217772,6 +217981,7 @@ exports[`Storyshots Tracker You follow them 1`] = `
                 "height": 32,
                 "justifyContent": "center",
                 "lineHeight": "inherit",
+                "marginRight": 8,
                 "minWidth": 102,
                 "paddingLeft": 24,
                 "paddingRight": 24,
@@ -217799,6 +218009,75 @@ exports[`Storyshots Tracker You follow them 1`] = `
                 className="css-17"
               >
                 Close
+              </span>
+            </div>
+          </div>
+          <div
+            onClick={[Function]}
+            onMouseDown={[Function]}
+            onMouseUp={[Function]}
+            style={
+              Object {
+                "alignItems": "center",
+                "alignSelf": "center",
+                "backgroundColor": "#4C8EFF",
+                "borderRadius": 50,
+                "cursor": "pointer",
+                "display": "inline-block",
+                "flexDirection": "column",
+                "height": 32,
+                "justifyContent": "center",
+                "lineHeight": "inherit",
+                "marginLeft": 4,
+                "minWidth": undefined,
+                "paddingLeft": 24,
+                "paddingRight": 24,
+                "position": "relative",
+                "textAlign": "left",
+                "transform": "none",
+                "transition": "none",
+              }
+            }
+          >
+            <div
+              style={
+                Object {
+                  "alignItems": "center",
+                  "display": "flex",
+                  "flexDirection": "row",
+                  "height": "100%",
+                  "justifyContent": "center",
+                  "position": "relative",
+                }
+              }
+            >
+              <div>
+                <span
+                  className="css-18"
+                  onClick={null}
+                  style={
+                    Object {
+                      "WebkitFontSmoothing": "antialiased",
+                      "fontFamily": "kb",
+                      "fontSize": 16,
+                      "fontStyle": "normal",
+                      "fontVariant": "normal",
+                      "fontWeight": "normal",
+                      "lineHeight": 1,
+                      "marginRight": 8,
+                      "speak": "none",
+                      "textTransform": "none",
+                      "userSelect": "none",
+                    }
+                  }
+                >
+                  
+                </span>
+              </div>
+              <span
+                className="css-19"
+              >
+                Chat
               </span>
             </div>
           </div>
@@ -220353,7 +220632,7 @@ exports[`Storyshots UnlockFolders Success 1`] = `
 </div>
 `;
 
-exports[`Storyshots Wallets Receive 1`] = `
+exports[`Storyshots Wallets Receive to primary 1`] = `
 .css-0,
 [data-css-0] {
   color: #ffffff;
@@ -221032,6 +221311,551 @@ exports[`Storyshots Wallets Receive 1`] = `
               >
                 <span
                   className="css-12"
+                >
+                  Close
+                </span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div
+      id="modal-root"
+    />
+  </div>
+</div>
+`;
+
+exports[`Storyshots Wallets Receive to secondary 1`] = `
+.css-0,
+[data-css-0] {
+  color: #ffffff;
+}
+
+.css-1,
+[data-css-1] {
+  font-size: 12px;
+  line-height: 16px;
+  color: rgba(0, 0, 0, 0.40);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  font-family: OpenSans;
+  font-weight: 600;
+}
+
+.css-2,
+[data-css-2] {
+  font-size: 16px;
+  line-height: 20px;
+  color: rgba(0, 0, 0, 0.75);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  font-family: OpenSans;
+  font-weight: 600;
+  margin-bottom: 24px;
+}
+
+.css-3,
+[data-css-3] {
+  font-size: 13px;
+  line-height: 17px;
+  color: rgba(0, 0, 0, 0.75);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  font-family: OpenSans;
+  font-weight: 400;
+  margin-bottom: 24px;
+  text-align: center;
+}
+
+.css-4,
+[data-css-4] {
+  transition: opacity 0.1s ease-out;
+  opacity: 0;
+  -webkit-transition: opacity 0.1s ease-out;
+  -moz-transition: opacity 0.1s ease-out;
+}
+
+.css-4.visible,
+[data-css-4].visible {
+  opacity: 1;
+}
+
+.css-6,
+[data-css-6] {
+  font-size: 12px;
+  line-height: 16px;
+  color: #ffffff;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  font-family: OpenSans;
+  font-weight: 400;
+  text-align: center;
+}
+
+.css-7,
+[data-css-7] {
+  font-size: 13px;
+  line-height: 17px;
+  color: #4C8EFF;
+  overflow: hidden;
+  display: -webkit-box;
+  text-overflow: ellipsis;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 1;
+  user-select: all;
+  cursor: text;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  font-family: Source Code Pro;
+  font-weight: 600;
+  text-align: left;
+  width: 100%;
+  -webkit-user-select: all;
+  -moz-user-select: all;
+  -ms-user-select: all;
+}
+
+.css-8,
+[data-css-8] {
+  font-size: 14px;
+  line-height: 18px;
+  color: #ffffff;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  font-family: OpenSans;
+  font-weight: 600;
+  text-align: center;
+  white-space: pre;
+}
+
+.css-9,
+[data-css-9] {
+  color: rgba(0, 0, 0, 0.10);
+}
+
+.css-10,
+[data-css-10] {
+  font-size: 12px;
+  line-height: 16px;
+  color: rgba(0, 0, 0, 0.40);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  font-family: OpenSans;
+  font-weight: 400;
+  margin-bottom: 24px;
+  max-width: 272px;
+  text-align: center;
+}
+
+.css-11,
+[data-css-11] {
+  font-size: 14px;
+  line-height: 18px;
+  color: rgba(0, 0, 0, 0.75);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  font-family: OpenSans;
+  font-weight: 600;
+  text-align: center;
+  white-space: pre;
+}
+
+<div
+  style={
+    Object {
+      "flex": 1,
+      "overflow": "auto",
+    }
+  }
+>
+  <div
+    style={
+      Object {
+        "height": "100%",
+      }
+    }
+  >
+    <div
+      onClick={[Function]}
+      style={
+        Object {
+          "alignItems": "center",
+          "background": "rgba(0, 0, 0, 0.60)",
+          "bottom": 0,
+          "display": "flex",
+          "flexDirection": "column",
+          "justifyContent": "center",
+          "left": 0,
+          "paddingBottom": 16,
+          "paddingLeft": 40,
+          "paddingRight": 40,
+          "paddingTop": 16,
+          "position": "absolute",
+          "right": 0,
+          "top": 0,
+        }
+      }
+    >
+      <div
+        style={
+          Object {
+            "display": "flex",
+            "flexDirection": "row",
+            "maxHeight": "100%",
+            "maxWidth": "100%",
+            "position": "relative",
+          }
+        }
+      >
+        <div>
+          <span
+            className="css-0"
+            onClick={null}
+            style={
+              Object {
+                "WebkitFontSmoothing": "antialiased",
+                "cursor": "pointer",
+                "fontFamily": "kb",
+                "fontSize": 16,
+                "fontStyle": "normal",
+                "fontVariant": "normal",
+                "fontWeight": "normal",
+                "lineHeight": 1,
+                "position": "absolute",
+                "right": -22,
+                "speak": "none",
+                "textTransform": "none",
+                "userSelect": "none",
+              }
+            }
+          >
+            
+          </span>
+        </div>
+        <div
+          onClick={[Function]}
+          style={
+            Object {
+              "background": "#ffffff",
+              "borderRadius": 4,
+              "boxShadow": "0 2px 5px 0 rgba(0, 0, 0, 0.20)",
+              "display": "flex",
+              "flex": 1,
+              "flexDirection": "column",
+              "maxWidth": "100%",
+              "position": "relative",
+            }
+          }
+        >
+          <div
+            style={
+              Object {
+                "alignItems": "center",
+                "alignSelf": "center",
+                "display": "flex",
+                "flexDirection": "column",
+                "justifyContent": "flex-start",
+                "maxWidth": 360,
+                "paddingBottom": 64,
+                "paddingLeft": 24,
+                "paddingRight": 24,
+                "paddingTop": 64,
+                "textAlign": "center",
+              }
+            }
+          >
+            <img
+              draggable="false"
+              onClick={null}
+              srcSet="icons/icon-wallet-receive-48.png 1x, icons/icon-wallet-receive-48@2x.png 2x"
+              style={
+                Object {
+                  "marginBottom": 16,
+                  "userSelect": "none",
+                }
+              }
+            />
+            <span
+              className="css-1"
+            >
+              cecileb
+              ’s wallet
+            </span>
+            <span
+              className="css-2"
+            >
+              Receive
+            </span>
+            <span
+              className="css-3"
+            >
+              To receive Lumens or assets from non-Keybase users, pass your Stellar addresses around:
+            </span>
+            <div
+              style={
+                Object {
+                  "alignItems": "stretch",
+                  "alignSelf": "center",
+                  "display": "flex",
+                  "flexDirection": "column",
+                  "justifyContent": "flex-start",
+                  "marginBottom": 8,
+                  "width": "100%",
+                }
+              }
+            >
+              <div
+                style={
+                  Object {
+                    "alignItems": "center",
+                    "alignSelf": "center",
+                    "backgroundColor": "#EBF2FC",
+                    "borderRadius": 100,
+                    "display": "flex",
+                    "flex": 1,
+                    "flexDirection": "row",
+                    "justifyContent": "flex-start",
+                    "maxWidth": 460,
+                    "overflow": "hidden",
+                    "paddingBottom": 6,
+                    "paddingLeft": 16,
+                    "paddingTop": 6,
+                    "position": "relative",
+                    "width": "100%",
+                  }
+                }
+              >
+                <div>
+                  <div
+                    className="css-4"
+                    style={
+                      Object {
+                        "alignItems": "center",
+                        "backgroundColor": "rgba(0, 0, 0, 0.75)",
+                        "borderRadius": 100,
+                        "borderWidth": 0,
+                        "display": "flex",
+                        "justifyContent": "center",
+                        "margin": 4,
+                        "paddingBottom": 4,
+                        "paddingLeft": 8,
+                        "paddingRight": 8,
+                        "paddingTop": 4,
+                      }
+                    }
+                  >
+                    <span
+                      className="css-6"
+                    >
+                      Copied to clipboard
+                    </span>
+                  </div>
+                </div>
+                <span
+                  className="css-7"
+                >
+                  G33T5671ASCZZX09235678ASQ511U12O91AQ
+                </span>
+                <div
+                  onClick={[Function]}
+                  onMouseDown={[Function]}
+                  onMouseUp={[Function]}
+                  style={
+                    Object {
+                      "alignItems": "center",
+                      "alignSelf": "center",
+                      "backgroundColor": "#4C8EFF",
+                      "borderRadius": 50,
+                      "cursor": "pointer",
+                      "display": "inline-block",
+                      "flexDirection": "column",
+                      "height": "100%",
+                      "justifyContent": "center",
+                      "lineHeight": "inherit",
+                      "minWidth": undefined,
+                      "paddingLeft": 17,
+                      "paddingRight": 17,
+                      "position": "absolute",
+                      "right": 0,
+                      "textAlign": "left",
+                      "transform": "none",
+                      "transition": "none",
+                    }
+                  }
+                >
+                  <div
+                    style={
+                      Object {
+                        "alignItems": "center",
+                        "display": "flex",
+                        "flexDirection": "row",
+                        "height": "100%",
+                        "justifyContent": "center",
+                        "position": "relative",
+                      }
+                    }
+                  >
+                    <div>
+                      <span
+                        className="css-0"
+                        onClick={null}
+                        style={
+                          Object {
+                            "WebkitFontSmoothing": "antialiased",
+                            "fontFamily": "kb",
+                            "fontSize": 16,
+                            "fontStyle": "normal",
+                            "fontVariant": "normal",
+                            "fontWeight": "normal",
+                            "lineHeight": 1,
+                            "speak": "none",
+                            "textTransform": "none",
+                            "userSelect": "none",
+                          }
+                        }
+                      >
+                        
+                      </span>
+                    </div>
+                    <span
+                      className="css-8"
+                    />
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div
+              style={
+                Object {
+                  "alignItems": "center",
+                  "alignSelf": "center",
+                  "display": "flex",
+                  "flexDirection": "column",
+                  "justifyContent": "flex-start",
+                }
+              }
+            >
+              <div
+                style={
+                  Object {
+                    "alignItems": "center",
+                    "alignSelf": "center",
+                    "display": "flex",
+                    "flexDirection": "row",
+                    "justifyContent": "flex-start",
+                  }
+                }
+              >
+                <div
+                  style={
+                    Object {
+                      "backgroundColor": "rgba(0, 0, 0, 0.05)",
+                      "height": 1,
+                      "width": 24,
+                    }
+                  }
+                />
+                <div
+                  style={
+                    Object {
+                      "width": 8,
+                    }
+                  }
+                />
+                <div>
+                  <span
+                    className="css-9"
+                    onClick={null}
+                    style={
+                      Object {
+                        "WebkitFontSmoothing": "antialiased",
+                        "fontFamily": "kb",
+                        "fontSize": 16,
+                        "fontStyle": "normal",
+                        "fontVariant": "normal",
+                        "fontWeight": "normal",
+                        "lineHeight": 1,
+                        "speak": "none",
+                        "textTransform": "none",
+                        "userSelect": "none",
+                      }
+                    }
+                  >
+                    
+                  </span>
+                </div>
+                <div
+                  style={
+                    Object {
+                      "width": 8,
+                    }
+                  }
+                />
+                <div
+                  style={
+                    Object {
+                      "backgroundColor": "rgba(0, 0, 0, 0.05)",
+                      "height": 1,
+                      "width": 24,
+                    }
+                  }
+                />
+              </div>
+              <div
+                style={
+                  Object {
+                    "height": 4,
+                  }
+                }
+              />
+              <span
+                className="css-10"
+              >
+                Use the chat interface to request Lumens from a Keybase user.
+              </span>
+            </div>
+            <div
+              onClick={[Function]}
+              onMouseDown={[Function]}
+              onMouseUp={[Function]}
+              style={
+                Object {
+                  "alignItems": "center",
+                  "alignSelf": "center",
+                  "backgroundColor": "#e6e6e6",
+                  "borderRadius": 50,
+                  "cursor": "pointer",
+                  "display": "inline-block",
+                  "flexDirection": "column",
+                  "height": 32,
+                  "justifyContent": "center",
+                  "lineHeight": "inherit",
+                  "minWidth": undefined,
+                  "paddingLeft": 24,
+                  "paddingRight": 24,
+                  "position": "relative",
+                  "textAlign": "left",
+                  "transform": "none",
+                  "transition": "none",
+                }
+              }
+            >
+              <div
+                style={
+                  Object {
+                    "alignItems": "center",
+                    "display": "flex",
+                    "flexDirection": "row",
+                    "height": "100%",
+                    "justifyContent": "center",
+                    "position": "relative",
+                  }
+                }
+              >
+                <span
+                  className="css-11"
                 >
                   Close
                 </span>
@@ -232716,7 +233540,7 @@ exports[`Storyshots Wallets/Transaction Keybase User (receiver - large) 1`] = `
 [data-css-6] {
   font-size: 13px;
   line-height: 17px;
-  color: #34AD8D;
+  color: #4C8EFF;
   cursor: pointer;
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
@@ -233529,7 +234353,7 @@ exports[`Storyshots Wallets/Transaction Keybase User (receiver - small) 1`] = `
 [data-css-5] {
   font-size: 12px;
   line-height: 16px;
-  color: #34AD8D;
+  color: #4C8EFF;
   cursor: pointer;
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
@@ -234089,7 +234913,7 @@ exports[`Storyshots Wallets/Transaction Keybase User (sender - large) 1`] = `
 [data-css-6] {
   font-size: 13px;
   line-height: 17px;
-  color: #34AD8D;
+  color: #4C8EFF;
   cursor: pointer;
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
@@ -234902,7 +235726,7 @@ exports[`Storyshots Wallets/Transaction Keybase User (sender - small) 1`] = `
 [data-css-5] {
   font-size: 12px;
   line-height: 16px;
-  color: #34AD8D;
+  color: #4C8EFF;
   cursor: pointer;
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;

@@ -65757,24 +65757,55 @@ exports[`Storyshots Files Preview 1`] = `
   font-size: 12px;
   line-height: 16px;
   color: rgba(0, 0, 0, 0.60);
+  cursor: pointer;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  font-family: OpenSans;
+  font-weight: 400;
+  display: inline;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.css-5,
+[data-css-5] {
+  font-size: 12px;
+  line-height: 16px;
+  color: rgba(0, 0, 0, 0.60);
+  cursor: pointer;
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
   font-family: OpenSans;
   font-weight: 400;
 }
 
-.css-5,
-[data-css-5] {
-  color: rgba(0, 0, 0, 0.40);
-}
-
-.css-5:hover,
-[data-css-5]:hover {
-  color: rgba(0, 0, 0, 0.75);
+.css-6,
+[data-css-6] {
+  font-size: 12px;
+  line-height: 16px;
+  color: rgba(0, 0, 0, 0.60);
+  cursor: pointer;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  font-family: OpenSans;
+  font-weight: 400;
+  text-decoration: inherit;
+  display: inline;
 }
 
 .css-7,
 [data-css-7] {
+  color: rgba(0, 0, 0, 0.40);
+}
+
+.css-7:hover,
+[data-css-7]:hover {
+  color: rgba(0, 0, 0, 0.75);
+}
+
+.css-9,
+[data-css-9] {
   font-size: 14px;
   line-height: 18px;
   color: #2645A3;
@@ -65786,8 +65817,8 @@ exports[`Storyshots Files Preview 1`] = `
   margin-bottom: 8px;
 }
 
-.css-8,
-[data-css-8] {
+.css-10,
+[data-css-10] {
   font-size: 12px;
   line-height: 16px;
   color: rgba(0, 0, 0, 0.40);
@@ -65797,8 +65828,8 @@ exports[`Storyshots Files Preview 1`] = `
   font-weight: 400;
 }
 
-.css-9,
-[data-css-9] {
+.css-11,
+[data-css-11] {
   font-size: 14px;
   line-height: 18px;
   color: rgba(0, 0, 0, 0.75);
@@ -65918,7 +65949,15 @@ exports[`Storyshots Files Preview 1`] = `
               <span
                 className="css-4"
               >
-                foo
+                <span
+                  className="css-5"
+                >
+                  <span
+                    className="css-6 hover-underline"
+                  >
+                    foo
+                  </span>
+                </span>
               </span>
             </span>
           </div>
@@ -65935,7 +65974,7 @@ exports[`Storyshots Files Preview 1`] = `
         >
           <div>
             <span
-              className="css-5"
+              className="css-7"
               onClick={[Function]}
               style={
                 Object {
@@ -66060,12 +66099,12 @@ exports[`Storyshots Files Preview 1`] = `
               }
             />
             <span
-              className="css-7"
+              className="css-9"
             >
               bar.jpg
             </span>
             <span
-              className="css-8"
+              className="css-10"
             >
               10 KB
             </span>
@@ -66109,7 +66148,7 @@ exports[`Storyshots Files Preview 1`] = `
                 }
               >
                 <span
-                  className="css-9"
+                  className="css-11"
                 >
                   Download a copy
                 </span>
@@ -67480,10 +67519,41 @@ exports[`Storyshots Files Rows 1`] = `
   font-size: 12px;
   line-height: 16px;
   color: rgba(0, 0, 0, 0.60);
+  cursor: pointer;
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
   font-family: OpenSans;
   font-weight: 400;
+  display: inline;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.css-17,
+[data-css-17] {
+  font-size: 12px;
+  line-height: 16px;
+  color: rgba(0, 0, 0, 0.60);
+  cursor: pointer;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  font-family: OpenSans;
+  font-weight: 400;
+}
+
+.css-18,
+[data-css-18] {
+  font-size: 12px;
+  line-height: 16px;
+  color: rgba(0, 0, 0, 0.60);
+  cursor: pointer;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  font-family: OpenSans;
+  font-weight: 400;
+  text-decoration: inherit;
+  display: inline;
 }
 
 <div
@@ -69381,7 +69451,15 @@ exports[`Storyshots Files Rows 1`] = `
                   <span
                     className="css-16"
                   >
-                    alice
+                    <span
+                      className="css-17"
+                    >
+                      <span
+                        className="css-18 hover-underline"
+                      >
+                        alice
+                      </span>
+                    </span>
                   </span>
                 </span>
               </div>

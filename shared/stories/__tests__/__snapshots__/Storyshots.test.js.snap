@@ -6924,7 +6924,7 @@ exports[`Storyshots Chat/Conversation/Message popup Text 1`] = `
 exports[`Storyshots Chat/Conversation/React Button :+1: 1`] = `
 .css-0,
 [data-css-0] {
-  border-color: rgba(0, 0, 0, 0.05);
+  border-color: rgba(0, 0, 0, 0.10);
 }
 
 .css-0:hover,
@@ -6973,6 +6973,9 @@ exports[`Storyshots Chat/Conversation/React Button :+1: 1`] = `
         className="css-0"
         onClick={[Function]}
         onMouseDown={[Function]}
+        onMouseEnter={[Function]}
+        onMouseLeave={[Function]}
+        onMouseOver={[Function]}
         onMouseUp={[Function]}
         style={
           Object {
@@ -7061,6 +7064,14 @@ exports[`Storyshots Chat/Conversation/React Button :+1: 1`] = `
           </span>
         </div>
       </div>
+      <div
+        pointerEvents="box-none"
+        style={
+          Object {
+            "position": "absolute",
+          }
+        }
+      />
     </div>
     <div
       id="modal-root"
@@ -7072,7 +7083,7 @@ exports[`Storyshots Chat/Conversation/React Button :+1: 1`] = `
 exports[`Storyshots Chat/Conversation/React Button :face_with_cowboy_hat: active 1`] = `
 .css-0,
 [data-css-0] {
-  border-color: rgba(0, 0, 0, 0.05);
+  border-color: rgba(0, 0, 0, 0.10);
 }
 
 .css-0:hover,
@@ -7121,6 +7132,9 @@ exports[`Storyshots Chat/Conversation/React Button :face_with_cowboy_hat: active
         className="css-0"
         onClick={[Function]}
         onMouseDown={[Function]}
+        onMouseEnter={[Function]}
+        onMouseLeave={[Function]}
+        onMouseOver={[Function]}
         onMouseUp={[Function]}
         style={
           Object {
@@ -7211,6 +7225,136 @@ exports[`Storyshots Chat/Conversation/React Button :face_with_cowboy_hat: active
           </span>
         </div>
       </div>
+      <div
+        pointerEvents="box-none"
+        style={
+          Object {
+            "position": "absolute",
+          }
+        }
+      />
+    </div>
+    <div
+      id="modal-root"
+    />
+  </div>
+</div>
+`;
+
+exports[`Storyshots Chat/Conversation/React Button New reaction 1`] = `
+.css-0,
+[data-css-0] {
+  border-color: rgba(0, 0, 0, 0.10);
+}
+
+.css-0:hover,
+[data-css-0]:hover {
+  background-color: #EBF2FC;
+  border-color: #4C8EFF;
+}
+
+.css-2,
+[data-css-2] {
+  color: rgba(0, 0, 0, 0.40);
+}
+
+<div
+  style={
+    Object {
+      "flex": 1,
+      "overflow": "auto",
+    }
+  }
+>
+  <div
+    style={
+      Object {
+        "height": "100%",
+      }
+    }
+  >
+    <div
+      style={
+        Object {
+          "display": "flex",
+          "flexDirection": "row",
+          "justifyContent": "flex-start",
+          "padding": 24,
+        }
+      }
+    >
+      <div
+        className="css-0"
+        onClick={[Function]}
+        onMouseDown={[Function]}
+        onMouseUp={[Function]}
+        style={
+          Object {
+            "alignItems": "stretch",
+            "borderRadius": 12,
+            "borderStyle": "solid",
+            "borderWidth": 2,
+            "cursor": "pointer",
+            "display": "flex",
+            "flexDirection": "column",
+            "height": 24,
+            "lineHeight": 0,
+            "minWidth": undefined,
+            "position": "relative",
+            "textAlign": "left",
+            "transform": "none",
+            "transition": "border-color 0.1s ease-out, background-color 0.1s ease-out",
+            "width": 37,
+          }
+        }
+      >
+        <div
+          style={
+            Object {
+              "alignItems": "center",
+              "alignSelf": "center",
+              "display": "flex",
+              "flexDirection": "row",
+              "justifyContent": "center",
+              "paddingBottom": 8,
+              "paddingLeft": 4,
+              "paddingRight": 4,
+              "paddingTop": 8,
+            }
+          }
+        >
+          <div>
+            <span
+              className="css-2"
+              onClick={null}
+              style={
+                Object {
+                  "WebkitFontSmoothing": "antialiased",
+                  "fontFamily": "kb",
+                  "fontSize": 16,
+                  "fontStyle": "normal",
+                  "fontVariant": "normal",
+                  "fontWeight": "normal",
+                  "lineHeight": 1,
+                  "speak": "none",
+                  "textTransform": "none",
+                  "userSelect": "none",
+                }
+              }
+            >
+              
+            </span>
+          </div>
+        </div>
+      </div>
+      <div
+        pointerEvents="box-none"
+        style={
+          Object {
+            "position": "absolute",
+          }
+        }
+      />
     </div>
     <div
       id="modal-root"
@@ -10361,13 +10505,18 @@ exports[`Storyshots Chat/Conversation/Thread Normal 1`] = `
   color: rgba(0, 0, 0, 0.40);
 }
 
-.css-4:hover,
-[data-css-4]:hover {
+.css-5,
+[data-css-5] {
+  color: rgba(0, 0, 0, 0.40);
+}
+
+.css-5:hover,
+[data-css-5]:hover {
   color: rgba(0, 0, 0, 0.75);
 }
 
-.css-6,
-[data-css-6] {
+.css-7,
+[data-css-7] {
   font-size: 12px;
   line-height: 16px;
   color: rgb(153,153,153);
@@ -10379,19 +10528,19 @@ exports[`Storyshots Chat/Conversation/Thread Normal 1`] = `
   padding: 8px;
 }
 
-.css-7,
-[data-css-7] {
-  border-color: rgba(0, 0, 0, 0.05);
+.css-8,
+[data-css-8] {
+  border-color: rgba(0, 0, 0, 0.10);
 }
 
-.css-7:hover,
-[data-css-7]:hover {
+.css-8:hover,
+[data-css-8]:hover {
   background-color: #EBF2FC;
   border-color: #4C8EFF;
 }
 
-.css-9,
-[data-css-9] {
+.css-10,
+[data-css-10] {
   font-size: 12px;
   line-height: 16px;
   color: rgba(0, 0, 0, 0.40);
@@ -10401,8 +10550,8 @@ exports[`Storyshots Chat/Conversation/Thread Normal 1`] = `
   font-weight: 700;
 }
 
-.css-10,
-[data-css-10] {
+.css-11,
+[data-css-11] {
   font-size: 13px;
   line-height: 17px;
   color: inherit;
@@ -10609,31 +10758,99 @@ exports[`Storyshots Chat/Conversation/Thread Normal 1`] = `
                           </div>
                           <div
                             className="menu-button"
+                            style={
+                              Object {
+                                "alignItems": "center",
+                                "alignSelf": "flex-start",
+                                "display": "flex",
+                                "flexDirection": "row",
+                                "position": "relative",
+                                "top": 1,
+                              }
+                            }
                           >
-                            <div>
-                              <span
-                                className="css-4"
-                                onClick={[Function]}
+                            <div
+                              onClick={[Function]}
+                              onMouseDown={[Function]}
+                              onMouseUp={[Function]}
+                              style={
+                                Object {
+                                  "alignItems": "stretch",
+                                  "borderRadius": 0,
+                                  "cursor": "pointer",
+                                  "display": "flex",
+                                  "flexDirection": "column",
+                                  "height": undefined,
+                                  "lineHeight": 0,
+                                  "minWidth": undefined,
+                                  "position": "relative",
+                                  "textAlign": "left",
+                                  "transform": "none",
+                                  "transition": "none",
+                                  "width": 37,
+                                }
+                              }
+                            >
+                              <div
                                 style={
                                   Object {
-                                    "WebkitFontSmoothing": "antialiased",
-                                    "cursor": "pointer",
-                                    "fontFamily": "kb",
-                                    "fontSize": 16,
-                                    "fontStyle": "normal",
-                                    "fontVariant": "normal",
-                                    "fontWeight": "normal",
-                                    "lineHeight": 1,
-                                    "marginLeft": 8,
-                                    "marginRight": 4,
-                                    "speak": "none",
-                                    "textTransform": "none",
-                                    "userSelect": "none",
+                                    "alignItems": "center",
+                                    "alignSelf": "center",
+                                    "display": "flex",
+                                    "flexDirection": "row",
+                                    "justifyContent": "center",
                                   }
                                 }
                               >
-                                
-                              </span>
+                                <div>
+                                  <span
+                                    className="css-4"
+                                    onClick={null}
+                                    style={
+                                      Object {
+                                        "WebkitFontSmoothing": "antialiased",
+                                        "fontFamily": "kb",
+                                        "fontSize": 16,
+                                        "fontStyle": "normal",
+                                        "fontVariant": "normal",
+                                        "fontWeight": "normal",
+                                        "lineHeight": 1,
+                                        "speak": "none",
+                                        "textTransform": "none",
+                                        "userSelect": "none",
+                                      }
+                                    }
+                                  >
+                                    
+                                  </span>
+                                </div>
+                              </div>
+                            </div>
+                            <div>
+                              <div>
+                                <span
+                                  className="css-5"
+                                  onClick={[Function]}
+                                  style={
+                                    Object {
+                                      "WebkitFontSmoothing": "antialiased",
+                                      "cursor": "pointer",
+                                      "fontFamily": "kb",
+                                      "fontSize": 16,
+                                      "fontStyle": "normal",
+                                      "fontVariant": "normal",
+                                      "fontWeight": "normal",
+                                      "lineHeight": 1,
+                                      "marginRight": 4,
+                                      "speak": "none",
+                                      "textTransform": "none",
+                                      "userSelect": "none",
+                                    }
+                                  }
+                                >
+                                  
+                                </span>
+                              </div>
                             </div>
                           </div>
                         </div>
@@ -10738,31 +10955,99 @@ exports[`Storyshots Chat/Conversation/Thread Normal 1`] = `
                           </div>
                           <div
                             className="menu-button"
+                            style={
+                              Object {
+                                "alignItems": "center",
+                                "alignSelf": "flex-start",
+                                "display": "flex",
+                                "flexDirection": "row",
+                                "position": "relative",
+                                "top": 1,
+                              }
+                            }
                           >
-                            <div>
-                              <span
-                                className="css-4"
-                                onClick={[Function]}
+                            <div
+                              onClick={[Function]}
+                              onMouseDown={[Function]}
+                              onMouseUp={[Function]}
+                              style={
+                                Object {
+                                  "alignItems": "stretch",
+                                  "borderRadius": 0,
+                                  "cursor": "pointer",
+                                  "display": "flex",
+                                  "flexDirection": "column",
+                                  "height": undefined,
+                                  "lineHeight": 0,
+                                  "minWidth": undefined,
+                                  "position": "relative",
+                                  "textAlign": "left",
+                                  "transform": "none",
+                                  "transition": "none",
+                                  "width": 37,
+                                }
+                              }
+                            >
+                              <div
                                 style={
                                   Object {
-                                    "WebkitFontSmoothing": "antialiased",
-                                    "cursor": "pointer",
-                                    "fontFamily": "kb",
-                                    "fontSize": 16,
-                                    "fontStyle": "normal",
-                                    "fontVariant": "normal",
-                                    "fontWeight": "normal",
-                                    "lineHeight": 1,
-                                    "marginLeft": 8,
-                                    "marginRight": 4,
-                                    "speak": "none",
-                                    "textTransform": "none",
-                                    "userSelect": "none",
+                                    "alignItems": "center",
+                                    "alignSelf": "center",
+                                    "display": "flex",
+                                    "flexDirection": "row",
+                                    "justifyContent": "center",
                                   }
                                 }
                               >
-                                
-                              </span>
+                                <div>
+                                  <span
+                                    className="css-4"
+                                    onClick={null}
+                                    style={
+                                      Object {
+                                        "WebkitFontSmoothing": "antialiased",
+                                        "fontFamily": "kb",
+                                        "fontSize": 16,
+                                        "fontStyle": "normal",
+                                        "fontVariant": "normal",
+                                        "fontWeight": "normal",
+                                        "lineHeight": 1,
+                                        "speak": "none",
+                                        "textTransform": "none",
+                                        "userSelect": "none",
+                                      }
+                                    }
+                                  >
+                                    
+                                  </span>
+                                </div>
+                              </div>
+                            </div>
+                            <div>
+                              <div>
+                                <span
+                                  className="css-5"
+                                  onClick={[Function]}
+                                  style={
+                                    Object {
+                                      "WebkitFontSmoothing": "antialiased",
+                                      "cursor": "pointer",
+                                      "fontFamily": "kb",
+                                      "fontSize": 16,
+                                      "fontStyle": "normal",
+                                      "fontVariant": "normal",
+                                      "fontWeight": "normal",
+                                      "lineHeight": 1,
+                                      "marginRight": 4,
+                                      "speak": "none",
+                                      "textTransform": "none",
+                                      "userSelect": "none",
+                                    }
+                                  }
+                                >
+                                  
+                                </span>
+                              </div>
                             </div>
                           </div>
                         </div>
@@ -10803,7 +11088,7 @@ exports[`Storyshots Chat/Conversation/Thread Normal 1`] = `
                     }
                   >
                     <span
-                      className="css-6"
+                      className="css-7"
                     >
                       [mocked]
                     </span>
@@ -10882,31 +11167,99 @@ exports[`Storyshots Chat/Conversation/Thread Normal 1`] = `
                           </div>
                           <div
                             className="menu-button"
+                            style={
+                              Object {
+                                "alignItems": "center",
+                                "alignSelf": "flex-start",
+                                "display": "flex",
+                                "flexDirection": "row",
+                                "position": "relative",
+                                "top": 1,
+                              }
+                            }
                           >
-                            <div>
-                              <span
-                                className="css-4"
-                                onClick={[Function]}
+                            <div
+                              onClick={[Function]}
+                              onMouseDown={[Function]}
+                              onMouseUp={[Function]}
+                              style={
+                                Object {
+                                  "alignItems": "stretch",
+                                  "borderRadius": 0,
+                                  "cursor": "pointer",
+                                  "display": "flex",
+                                  "flexDirection": "column",
+                                  "height": undefined,
+                                  "lineHeight": 0,
+                                  "minWidth": undefined,
+                                  "position": "relative",
+                                  "textAlign": "left",
+                                  "transform": "none",
+                                  "transition": "none",
+                                  "width": 37,
+                                }
+                              }
+                            >
+                              <div
                                 style={
                                   Object {
-                                    "WebkitFontSmoothing": "antialiased",
-                                    "cursor": "pointer",
-                                    "fontFamily": "kb",
-                                    "fontSize": 16,
-                                    "fontStyle": "normal",
-                                    "fontVariant": "normal",
-                                    "fontWeight": "normal",
-                                    "lineHeight": 1,
-                                    "marginLeft": 8,
-                                    "marginRight": 4,
-                                    "speak": "none",
-                                    "textTransform": "none",
-                                    "userSelect": "none",
+                                    "alignItems": "center",
+                                    "alignSelf": "center",
+                                    "display": "flex",
+                                    "flexDirection": "row",
+                                    "justifyContent": "center",
                                   }
                                 }
                               >
-                                
-                              </span>
+                                <div>
+                                  <span
+                                    className="css-4"
+                                    onClick={null}
+                                    style={
+                                      Object {
+                                        "WebkitFontSmoothing": "antialiased",
+                                        "fontFamily": "kb",
+                                        "fontSize": 16,
+                                        "fontStyle": "normal",
+                                        "fontVariant": "normal",
+                                        "fontWeight": "normal",
+                                        "lineHeight": 1,
+                                        "speak": "none",
+                                        "textTransform": "none",
+                                        "userSelect": "none",
+                                      }
+                                    }
+                                  >
+                                    
+                                  </span>
+                                </div>
+                              </div>
+                            </div>
+                            <div>
+                              <div>
+                                <span
+                                  className="css-5"
+                                  onClick={[Function]}
+                                  style={
+                                    Object {
+                                      "WebkitFontSmoothing": "antialiased",
+                                      "cursor": "pointer",
+                                      "fontFamily": "kb",
+                                      "fontSize": 16,
+                                      "fontStyle": "normal",
+                                      "fontVariant": "normal",
+                                      "fontWeight": "normal",
+                                      "lineHeight": 1,
+                                      "marginRight": 4,
+                                      "speak": "none",
+                                      "textTransform": "none",
+                                      "userSelect": "none",
+                                    }
+                                  }
+                                >
+                                  
+                                </span>
+                              </div>
                             </div>
                           </div>
                         </div>
@@ -11011,31 +11364,99 @@ exports[`Storyshots Chat/Conversation/Thread Normal 1`] = `
                           </div>
                           <div
                             className="menu-button"
+                            style={
+                              Object {
+                                "alignItems": "center",
+                                "alignSelf": "flex-start",
+                                "display": "flex",
+                                "flexDirection": "row",
+                                "position": "relative",
+                                "top": 1,
+                              }
+                            }
                           >
-                            <div>
-                              <span
-                                className="css-4"
-                                onClick={[Function]}
+                            <div
+                              onClick={[Function]}
+                              onMouseDown={[Function]}
+                              onMouseUp={[Function]}
+                              style={
+                                Object {
+                                  "alignItems": "stretch",
+                                  "borderRadius": 0,
+                                  "cursor": "pointer",
+                                  "display": "flex",
+                                  "flexDirection": "column",
+                                  "height": undefined,
+                                  "lineHeight": 0,
+                                  "minWidth": undefined,
+                                  "position": "relative",
+                                  "textAlign": "left",
+                                  "transform": "none",
+                                  "transition": "none",
+                                  "width": 37,
+                                }
+                              }
+                            >
+                              <div
                                 style={
                                   Object {
-                                    "WebkitFontSmoothing": "antialiased",
-                                    "cursor": "pointer",
-                                    "fontFamily": "kb",
-                                    "fontSize": 16,
-                                    "fontStyle": "normal",
-                                    "fontVariant": "normal",
-                                    "fontWeight": "normal",
-                                    "lineHeight": 1,
-                                    "marginLeft": 8,
-                                    "marginRight": 4,
-                                    "speak": "none",
-                                    "textTransform": "none",
-                                    "userSelect": "none",
+                                    "alignItems": "center",
+                                    "alignSelf": "center",
+                                    "display": "flex",
+                                    "flexDirection": "row",
+                                    "justifyContent": "center",
                                   }
                                 }
                               >
-                                
-                              </span>
+                                <div>
+                                  <span
+                                    className="css-4"
+                                    onClick={null}
+                                    style={
+                                      Object {
+                                        "WebkitFontSmoothing": "antialiased",
+                                        "fontFamily": "kb",
+                                        "fontSize": 16,
+                                        "fontStyle": "normal",
+                                        "fontVariant": "normal",
+                                        "fontWeight": "normal",
+                                        "lineHeight": 1,
+                                        "speak": "none",
+                                        "textTransform": "none",
+                                        "userSelect": "none",
+                                      }
+                                    }
+                                  >
+                                    
+                                  </span>
+                                </div>
+                              </div>
+                            </div>
+                            <div>
+                              <div>
+                                <span
+                                  className="css-5"
+                                  onClick={[Function]}
+                                  style={
+                                    Object {
+                                      "WebkitFontSmoothing": "antialiased",
+                                      "cursor": "pointer",
+                                      "fontFamily": "kb",
+                                      "fontSize": 16,
+                                      "fontStyle": "normal",
+                                      "fontVariant": "normal",
+                                      "fontWeight": "normal",
+                                      "lineHeight": 1,
+                                      "marginRight": 4,
+                                      "speak": "none",
+                                      "textTransform": "none",
+                                      "userSelect": "none",
+                                    }
+                                  }
+                                >
+                                  
+                                </span>
+                              </div>
                             </div>
                           </div>
                         </div>
@@ -11069,9 +11490,12 @@ exports[`Storyshots Chat/Conversation/Thread Normal 1`] = `
                     }
                   >
                     <div
-                      className="css-7"
+                      className="css-8"
                       onClick={[Function]}
                       onMouseDown={[Function]}
+                      onMouseEnter={[Function]}
+                      onMouseLeave={[Function]}
+                      onMouseOver={[Function]}
                       onMouseUp={[Function]}
                       style={
                         Object {
@@ -11154,7 +11578,7 @@ exports[`Storyshots Chat/Conversation/Thread Normal 1`] = `
                           }
                         />
                         <span
-                          className="css-9"
+                          className="css-10"
                         >
                           1
                         </span>
@@ -11169,9 +11593,12 @@ exports[`Storyshots Chat/Conversation/Thread Normal 1`] = `
                       }
                     />
                     <div
-                      className="css-7"
+                      className="css-8"
                       onClick={[Function]}
                       onMouseDown={[Function]}
+                      onMouseEnter={[Function]}
+                      onMouseLeave={[Function]}
+                      onMouseOver={[Function]}
                       onMouseUp={[Function]}
                       style={
                         Object {
@@ -11254,7 +11681,7 @@ exports[`Storyshots Chat/Conversation/Thread Normal 1`] = `
                           }
                         />
                         <span
-                          className="css-9"
+                          className="css-10"
                         >
                           1
                         </span>
@@ -11269,9 +11696,12 @@ exports[`Storyshots Chat/Conversation/Thread Normal 1`] = `
                       }
                     />
                     <div
-                      className="css-7"
+                      className="css-8"
                       onClick={[Function]}
                       onMouseDown={[Function]}
+                      onMouseEnter={[Function]}
+                      onMouseLeave={[Function]}
+                      onMouseOver={[Function]}
                       onMouseUp={[Function]}
                       style={
                         Object {
@@ -11354,10 +11784,82 @@ exports[`Storyshots Chat/Conversation/Thread Normal 1`] = `
                           }
                         />
                         <span
-                          className="css-9"
+                          className="css-10"
                         >
                           1
                         </span>
+                      </div>
+                    </div>
+                    <div
+                      style={
+                        Object {
+                          "flexShrink": 0,
+                          "width": 8,
+                        }
+                      }
+                    />
+                    <div
+                      className="css-8"
+                      onClick={[Function]}
+                      onMouseDown={[Function]}
+                      onMouseUp={[Function]}
+                      style={
+                        Object {
+                          "alignItems": "stretch",
+                          "borderRadius": 12,
+                          "borderStyle": "solid",
+                          "borderWidth": 2,
+                          "cursor": "pointer",
+                          "display": "flex",
+                          "flexDirection": "column",
+                          "height": 24,
+                          "lineHeight": 0,
+                          "minWidth": undefined,
+                          "position": "relative",
+                          "textAlign": "left",
+                          "transform": "none",
+                          "transition": "border-color 0.1s ease-out, background-color 0.1s ease-out",
+                          "width": 37,
+                        }
+                      }
+                    >
+                      <div
+                        style={
+                          Object {
+                            "alignItems": "center",
+                            "alignSelf": "center",
+                            "display": "flex",
+                            "flexDirection": "row",
+                            "justifyContent": "center",
+                            "paddingBottom": 8,
+                            "paddingLeft": 4,
+                            "paddingRight": 4,
+                            "paddingTop": 8,
+                          }
+                        }
+                      >
+                        <div>
+                          <span
+                            className="css-4"
+                            onClick={null}
+                            style={
+                              Object {
+                                "WebkitFontSmoothing": "antialiased",
+                                "fontFamily": "kb",
+                                "fontSize": 16,
+                                "fontStyle": "normal",
+                                "fontVariant": "normal",
+                                "fontWeight": "normal",
+                                "lineHeight": 1,
+                                "speak": "none",
+                                "textTransform": "none",
+                                "userSelect": "none",
+                              }
+                            }
+                          >
+                            
+                          </span>
+                        </div>
                       </div>
                     </div>
                   </div>
@@ -11381,7 +11883,7 @@ exports[`Storyshots Chat/Conversation/Thread Normal 1`] = `
                     }
                   >
                     <span
-                      className="css-6"
+                      className="css-7"
                     >
                       [mocked]
                     </span>
@@ -11454,7 +11956,7 @@ exports[`Storyshots Chat/Conversation/Thread Normal 1`] = `
                             >
                               <div>
                                 <span
-                                  className="css-10"
+                                  className="css-11"
                                 >
                                   5 mollitia natus necessitatibus neque nesciunt nihil nisi nobis non-numquam non-provident non-recusandae nostrum nulla obcaecati odio odit officia officiis omnis optio pariatur perferendis perspiciatis placeat porro possimus praesentium quae quaerat quam quas quasi qui quia quibusdam quidem quis quisquam quo quod quos ratione reiciendis rem repellat repellendus reprehenderit repudiandae rerum saepe sapiente sed sequi similique sint sint sit sit soluta sunt sunt suscipit tempora tempore tenetur totam ullam unde ut vel
                                 </span>
@@ -11466,31 +11968,99 @@ exports[`Storyshots Chat/Conversation/Thread Normal 1`] = `
                           </div>
                           <div
                             className="menu-button"
+                            style={
+                              Object {
+                                "alignItems": "center",
+                                "alignSelf": "flex-start",
+                                "display": "flex",
+                                "flexDirection": "row",
+                                "position": "relative",
+                                "top": 1,
+                              }
+                            }
                           >
-                            <div>
-                              <span
-                                className="css-4"
-                                onClick={[Function]}
+                            <div
+                              onClick={[Function]}
+                              onMouseDown={[Function]}
+                              onMouseUp={[Function]}
+                              style={
+                                Object {
+                                  "alignItems": "stretch",
+                                  "borderRadius": 0,
+                                  "cursor": "pointer",
+                                  "display": "flex",
+                                  "flexDirection": "column",
+                                  "height": undefined,
+                                  "lineHeight": 0,
+                                  "minWidth": undefined,
+                                  "position": "relative",
+                                  "textAlign": "left",
+                                  "transform": "none",
+                                  "transition": "none",
+                                  "width": 37,
+                                }
+                              }
+                            >
+                              <div
                                 style={
                                   Object {
-                                    "WebkitFontSmoothing": "antialiased",
-                                    "cursor": "pointer",
-                                    "fontFamily": "kb",
-                                    "fontSize": 16,
-                                    "fontStyle": "normal",
-                                    "fontVariant": "normal",
-                                    "fontWeight": "normal",
-                                    "lineHeight": 1,
-                                    "marginLeft": 8,
-                                    "marginRight": 4,
-                                    "speak": "none",
-                                    "textTransform": "none",
-                                    "userSelect": "none",
+                                    "alignItems": "center",
+                                    "alignSelf": "center",
+                                    "display": "flex",
+                                    "flexDirection": "row",
+                                    "justifyContent": "center",
                                   }
                                 }
                               >
-                                
-                              </span>
+                                <div>
+                                  <span
+                                    className="css-4"
+                                    onClick={null}
+                                    style={
+                                      Object {
+                                        "WebkitFontSmoothing": "antialiased",
+                                        "fontFamily": "kb",
+                                        "fontSize": 16,
+                                        "fontStyle": "normal",
+                                        "fontVariant": "normal",
+                                        "fontWeight": "normal",
+                                        "lineHeight": 1,
+                                        "speak": "none",
+                                        "textTransform": "none",
+                                        "userSelect": "none",
+                                      }
+                                    }
+                                  >
+                                    
+                                  </span>
+                                </div>
+                              </div>
+                            </div>
+                            <div>
+                              <div>
+                                <span
+                                  className="css-5"
+                                  onClick={[Function]}
+                                  style={
+                                    Object {
+                                      "WebkitFontSmoothing": "antialiased",
+                                      "cursor": "pointer",
+                                      "fontFamily": "kb",
+                                      "fontSize": 16,
+                                      "fontStyle": "normal",
+                                      "fontVariant": "normal",
+                                      "fontWeight": "normal",
+                                      "lineHeight": 1,
+                                      "marginRight": 4,
+                                      "speak": "none",
+                                      "textTransform": "none",
+                                      "userSelect": "none",
+                                    }
+                                  }
+                                >
+                                  
+                                </span>
+                              </div>
                             </div>
                           </div>
                         </div>
@@ -11595,31 +12165,99 @@ exports[`Storyshots Chat/Conversation/Thread Normal 1`] = `
                           </div>
                           <div
                             className="menu-button"
+                            style={
+                              Object {
+                                "alignItems": "center",
+                                "alignSelf": "flex-start",
+                                "display": "flex",
+                                "flexDirection": "row",
+                                "position": "relative",
+                                "top": 1,
+                              }
+                            }
                           >
-                            <div>
-                              <span
-                                className="css-4"
-                                onClick={[Function]}
+                            <div
+                              onClick={[Function]}
+                              onMouseDown={[Function]}
+                              onMouseUp={[Function]}
+                              style={
+                                Object {
+                                  "alignItems": "stretch",
+                                  "borderRadius": 0,
+                                  "cursor": "pointer",
+                                  "display": "flex",
+                                  "flexDirection": "column",
+                                  "height": undefined,
+                                  "lineHeight": 0,
+                                  "minWidth": undefined,
+                                  "position": "relative",
+                                  "textAlign": "left",
+                                  "transform": "none",
+                                  "transition": "none",
+                                  "width": 37,
+                                }
+                              }
+                            >
+                              <div
                                 style={
                                   Object {
-                                    "WebkitFontSmoothing": "antialiased",
-                                    "cursor": "pointer",
-                                    "fontFamily": "kb",
-                                    "fontSize": 16,
-                                    "fontStyle": "normal",
-                                    "fontVariant": "normal",
-                                    "fontWeight": "normal",
-                                    "lineHeight": 1,
-                                    "marginLeft": 8,
-                                    "marginRight": 4,
-                                    "speak": "none",
-                                    "textTransform": "none",
-                                    "userSelect": "none",
+                                    "alignItems": "center",
+                                    "alignSelf": "center",
+                                    "display": "flex",
+                                    "flexDirection": "row",
+                                    "justifyContent": "center",
                                   }
                                 }
                               >
-                                
-                              </span>
+                                <div>
+                                  <span
+                                    className="css-4"
+                                    onClick={null}
+                                    style={
+                                      Object {
+                                        "WebkitFontSmoothing": "antialiased",
+                                        "fontFamily": "kb",
+                                        "fontSize": 16,
+                                        "fontStyle": "normal",
+                                        "fontVariant": "normal",
+                                        "fontWeight": "normal",
+                                        "lineHeight": 1,
+                                        "speak": "none",
+                                        "textTransform": "none",
+                                        "userSelect": "none",
+                                      }
+                                    }
+                                  >
+                                    
+                                  </span>
+                                </div>
+                              </div>
+                            </div>
+                            <div>
+                              <div>
+                                <span
+                                  className="css-5"
+                                  onClick={[Function]}
+                                  style={
+                                    Object {
+                                      "WebkitFontSmoothing": "antialiased",
+                                      "cursor": "pointer",
+                                      "fontFamily": "kb",
+                                      "fontSize": 16,
+                                      "fontStyle": "normal",
+                                      "fontVariant": "normal",
+                                      "fontWeight": "normal",
+                                      "lineHeight": 1,
+                                      "marginRight": 4,
+                                      "speak": "none",
+                                      "textTransform": "none",
+                                      "userSelect": "none",
+                                    }
+                                  }
+                                >
+                                  
+                                </span>
+                              </div>
                             </div>
                           </div>
                         </div>
@@ -11725,31 +12363,99 @@ exports[`Storyshots Chat/Conversation/Thread Normal 1`] = `
                           </div>
                           <div
                             className="menu-button"
+                            style={
+                              Object {
+                                "alignItems": "center",
+                                "alignSelf": "flex-start",
+                                "display": "flex",
+                                "flexDirection": "row",
+                                "position": "relative",
+                                "top": 1,
+                              }
+                            }
                           >
-                            <div>
-                              <span
-                                className="css-4"
-                                onClick={[Function]}
+                            <div
+                              onClick={[Function]}
+                              onMouseDown={[Function]}
+                              onMouseUp={[Function]}
+                              style={
+                                Object {
+                                  "alignItems": "stretch",
+                                  "borderRadius": 0,
+                                  "cursor": "pointer",
+                                  "display": "flex",
+                                  "flexDirection": "column",
+                                  "height": undefined,
+                                  "lineHeight": 0,
+                                  "minWidth": undefined,
+                                  "position": "relative",
+                                  "textAlign": "left",
+                                  "transform": "none",
+                                  "transition": "none",
+                                  "width": 37,
+                                }
+                              }
+                            >
+                              <div
                                 style={
                                   Object {
-                                    "WebkitFontSmoothing": "antialiased",
-                                    "cursor": "pointer",
-                                    "fontFamily": "kb",
-                                    "fontSize": 16,
-                                    "fontStyle": "normal",
-                                    "fontVariant": "normal",
-                                    "fontWeight": "normal",
-                                    "lineHeight": 1,
-                                    "marginLeft": 8,
-                                    "marginRight": 4,
-                                    "speak": "none",
-                                    "textTransform": "none",
-                                    "userSelect": "none",
+                                    "alignItems": "center",
+                                    "alignSelf": "center",
+                                    "display": "flex",
+                                    "flexDirection": "row",
+                                    "justifyContent": "center",
                                   }
                                 }
                               >
-                                
-                              </span>
+                                <div>
+                                  <span
+                                    className="css-4"
+                                    onClick={null}
+                                    style={
+                                      Object {
+                                        "WebkitFontSmoothing": "antialiased",
+                                        "fontFamily": "kb",
+                                        "fontSize": 16,
+                                        "fontStyle": "normal",
+                                        "fontVariant": "normal",
+                                        "fontWeight": "normal",
+                                        "lineHeight": 1,
+                                        "speak": "none",
+                                        "textTransform": "none",
+                                        "userSelect": "none",
+                                      }
+                                    }
+                                  >
+                                    
+                                  </span>
+                                </div>
+                              </div>
+                            </div>
+                            <div>
+                              <div>
+                                <span
+                                  className="css-5"
+                                  onClick={[Function]}
+                                  style={
+                                    Object {
+                                      "WebkitFontSmoothing": "antialiased",
+                                      "cursor": "pointer",
+                                      "fontFamily": "kb",
+                                      "fontSize": 16,
+                                      "fontStyle": "normal",
+                                      "fontVariant": "normal",
+                                      "fontWeight": "normal",
+                                      "lineHeight": 1,
+                                      "marginRight": 4,
+                                      "speak": "none",
+                                      "textTransform": "none",
+                                      "userSelect": "none",
+                                    }
+                                  }
+                                >
+                                  
+                                </span>
+                              </div>
                             </div>
                           </div>
                         </div>
@@ -11854,31 +12560,99 @@ exports[`Storyshots Chat/Conversation/Thread Normal 1`] = `
                           </div>
                           <div
                             className="menu-button"
+                            style={
+                              Object {
+                                "alignItems": "center",
+                                "alignSelf": "flex-start",
+                                "display": "flex",
+                                "flexDirection": "row",
+                                "position": "relative",
+                                "top": 1,
+                              }
+                            }
                           >
-                            <div>
-                              <span
-                                className="css-4"
-                                onClick={[Function]}
+                            <div
+                              onClick={[Function]}
+                              onMouseDown={[Function]}
+                              onMouseUp={[Function]}
+                              style={
+                                Object {
+                                  "alignItems": "stretch",
+                                  "borderRadius": 0,
+                                  "cursor": "pointer",
+                                  "display": "flex",
+                                  "flexDirection": "column",
+                                  "height": undefined,
+                                  "lineHeight": 0,
+                                  "minWidth": undefined,
+                                  "position": "relative",
+                                  "textAlign": "left",
+                                  "transform": "none",
+                                  "transition": "none",
+                                  "width": 37,
+                                }
+                              }
+                            >
+                              <div
                                 style={
                                   Object {
-                                    "WebkitFontSmoothing": "antialiased",
-                                    "cursor": "pointer",
-                                    "fontFamily": "kb",
-                                    "fontSize": 16,
-                                    "fontStyle": "normal",
-                                    "fontVariant": "normal",
-                                    "fontWeight": "normal",
-                                    "lineHeight": 1,
-                                    "marginLeft": 8,
-                                    "marginRight": 4,
-                                    "speak": "none",
-                                    "textTransform": "none",
-                                    "userSelect": "none",
+                                    "alignItems": "center",
+                                    "alignSelf": "center",
+                                    "display": "flex",
+                                    "flexDirection": "row",
+                                    "justifyContent": "center",
                                   }
                                 }
                               >
-                                
-                              </span>
+                                <div>
+                                  <span
+                                    className="css-4"
+                                    onClick={null}
+                                    style={
+                                      Object {
+                                        "WebkitFontSmoothing": "antialiased",
+                                        "fontFamily": "kb",
+                                        "fontSize": 16,
+                                        "fontStyle": "normal",
+                                        "fontVariant": "normal",
+                                        "fontWeight": "normal",
+                                        "lineHeight": 1,
+                                        "speak": "none",
+                                        "textTransform": "none",
+                                        "userSelect": "none",
+                                      }
+                                    }
+                                  >
+                                    
+                                  </span>
+                                </div>
+                              </div>
+                            </div>
+                            <div>
+                              <div>
+                                <span
+                                  className="css-5"
+                                  onClick={[Function]}
+                                  style={
+                                    Object {
+                                      "WebkitFontSmoothing": "antialiased",
+                                      "cursor": "pointer",
+                                      "fontFamily": "kb",
+                                      "fontSize": 16,
+                                      "fontStyle": "normal",
+                                      "fontVariant": "normal",
+                                      "fontWeight": "normal",
+                                      "lineHeight": 1,
+                                      "marginRight": 4,
+                                      "speak": "none",
+                                      "textTransform": "none",
+                                      "userSelect": "none",
+                                    }
+                                  }
+                                >
+                                  
+                                </span>
+                              </div>
                             </div>
                           </div>
                         </div>
@@ -11912,9 +12686,12 @@ exports[`Storyshots Chat/Conversation/Thread Normal 1`] = `
                     }
                   >
                     <div
-                      className="css-7"
+                      className="css-8"
                       onClick={[Function]}
                       onMouseDown={[Function]}
+                      onMouseEnter={[Function]}
+                      onMouseLeave={[Function]}
+                      onMouseOver={[Function]}
                       onMouseUp={[Function]}
                       style={
                         Object {
@@ -11997,10 +12774,82 @@ exports[`Storyshots Chat/Conversation/Thread Normal 1`] = `
                           }
                         />
                         <span
-                          className="css-9"
+                          className="css-10"
                         >
                           1
                         </span>
+                      </div>
+                    </div>
+                    <div
+                      style={
+                        Object {
+                          "flexShrink": 0,
+                          "width": 8,
+                        }
+                      }
+                    />
+                    <div
+                      className="css-8"
+                      onClick={[Function]}
+                      onMouseDown={[Function]}
+                      onMouseUp={[Function]}
+                      style={
+                        Object {
+                          "alignItems": "stretch",
+                          "borderRadius": 12,
+                          "borderStyle": "solid",
+                          "borderWidth": 2,
+                          "cursor": "pointer",
+                          "display": "flex",
+                          "flexDirection": "column",
+                          "height": 24,
+                          "lineHeight": 0,
+                          "minWidth": undefined,
+                          "position": "relative",
+                          "textAlign": "left",
+                          "transform": "none",
+                          "transition": "border-color 0.1s ease-out, background-color 0.1s ease-out",
+                          "width": 37,
+                        }
+                      }
+                    >
+                      <div
+                        style={
+                          Object {
+                            "alignItems": "center",
+                            "alignSelf": "center",
+                            "display": "flex",
+                            "flexDirection": "row",
+                            "justifyContent": "center",
+                            "paddingBottom": 8,
+                            "paddingLeft": 4,
+                            "paddingRight": 4,
+                            "paddingTop": 8,
+                          }
+                        }
+                      >
+                        <div>
+                          <span
+                            className="css-4"
+                            onClick={null}
+                            style={
+                              Object {
+                                "WebkitFontSmoothing": "antialiased",
+                                "fontFamily": "kb",
+                                "fontSize": 16,
+                                "fontStyle": "normal",
+                                "fontVariant": "normal",
+                                "fontWeight": "normal",
+                                "lineHeight": 1,
+                                "speak": "none",
+                                "textTransform": "none",
+                                "userSelect": "none",
+                              }
+                            }
+                          >
+                            
+                          </span>
+                        </div>
                       </div>
                     </div>
                   </div>
@@ -12088,31 +12937,99 @@ exports[`Storyshots Chat/Conversation/Thread Normal 1`] = `
                           </div>
                           <div
                             className="menu-button"
+                            style={
+                              Object {
+                                "alignItems": "center",
+                                "alignSelf": "flex-start",
+                                "display": "flex",
+                                "flexDirection": "row",
+                                "position": "relative",
+                                "top": 1,
+                              }
+                            }
                           >
-                            <div>
-                              <span
-                                className="css-4"
-                                onClick={[Function]}
+                            <div
+                              onClick={[Function]}
+                              onMouseDown={[Function]}
+                              onMouseUp={[Function]}
+                              style={
+                                Object {
+                                  "alignItems": "stretch",
+                                  "borderRadius": 0,
+                                  "cursor": "pointer",
+                                  "display": "flex",
+                                  "flexDirection": "column",
+                                  "height": undefined,
+                                  "lineHeight": 0,
+                                  "minWidth": undefined,
+                                  "position": "relative",
+                                  "textAlign": "left",
+                                  "transform": "none",
+                                  "transition": "none",
+                                  "width": 37,
+                                }
+                              }
+                            >
+                              <div
                                 style={
                                   Object {
-                                    "WebkitFontSmoothing": "antialiased",
-                                    "cursor": "pointer",
-                                    "fontFamily": "kb",
-                                    "fontSize": 16,
-                                    "fontStyle": "normal",
-                                    "fontVariant": "normal",
-                                    "fontWeight": "normal",
-                                    "lineHeight": 1,
-                                    "marginLeft": 8,
-                                    "marginRight": 4,
-                                    "speak": "none",
-                                    "textTransform": "none",
-                                    "userSelect": "none",
+                                    "alignItems": "center",
+                                    "alignSelf": "center",
+                                    "display": "flex",
+                                    "flexDirection": "row",
+                                    "justifyContent": "center",
                                   }
                                 }
                               >
-                                
-                              </span>
+                                <div>
+                                  <span
+                                    className="css-4"
+                                    onClick={null}
+                                    style={
+                                      Object {
+                                        "WebkitFontSmoothing": "antialiased",
+                                        "fontFamily": "kb",
+                                        "fontSize": 16,
+                                        "fontStyle": "normal",
+                                        "fontVariant": "normal",
+                                        "fontWeight": "normal",
+                                        "lineHeight": 1,
+                                        "speak": "none",
+                                        "textTransform": "none",
+                                        "userSelect": "none",
+                                      }
+                                    }
+                                  >
+                                    
+                                  </span>
+                                </div>
+                              </div>
+                            </div>
+                            <div>
+                              <div>
+                                <span
+                                  className="css-5"
+                                  onClick={[Function]}
+                                  style={
+                                    Object {
+                                      "WebkitFontSmoothing": "antialiased",
+                                      "cursor": "pointer",
+                                      "fontFamily": "kb",
+                                      "fontSize": 16,
+                                      "fontStyle": "normal",
+                                      "fontVariant": "normal",
+                                      "fontWeight": "normal",
+                                      "lineHeight": 1,
+                                      "marginRight": 4,
+                                      "speak": "none",
+                                      "textTransform": "none",
+                                      "userSelect": "none",
+                                    }
+                                  }
+                                >
+                                  
+                                </span>
+                              </div>
                             </div>
                           </div>
                         </div>
@@ -12217,31 +13134,99 @@ exports[`Storyshots Chat/Conversation/Thread Normal 1`] = `
                           </div>
                           <div
                             className="menu-button"
+                            style={
+                              Object {
+                                "alignItems": "center",
+                                "alignSelf": "flex-start",
+                                "display": "flex",
+                                "flexDirection": "row",
+                                "position": "relative",
+                                "top": 1,
+                              }
+                            }
                           >
-                            <div>
-                              <span
-                                className="css-4"
-                                onClick={[Function]}
+                            <div
+                              onClick={[Function]}
+                              onMouseDown={[Function]}
+                              onMouseUp={[Function]}
+                              style={
+                                Object {
+                                  "alignItems": "stretch",
+                                  "borderRadius": 0,
+                                  "cursor": "pointer",
+                                  "display": "flex",
+                                  "flexDirection": "column",
+                                  "height": undefined,
+                                  "lineHeight": 0,
+                                  "minWidth": undefined,
+                                  "position": "relative",
+                                  "textAlign": "left",
+                                  "transform": "none",
+                                  "transition": "none",
+                                  "width": 37,
+                                }
+                              }
+                            >
+                              <div
                                 style={
                                   Object {
-                                    "WebkitFontSmoothing": "antialiased",
-                                    "cursor": "pointer",
-                                    "fontFamily": "kb",
-                                    "fontSize": 16,
-                                    "fontStyle": "normal",
-                                    "fontVariant": "normal",
-                                    "fontWeight": "normal",
-                                    "lineHeight": 1,
-                                    "marginLeft": 8,
-                                    "marginRight": 4,
-                                    "speak": "none",
-                                    "textTransform": "none",
-                                    "userSelect": "none",
+                                    "alignItems": "center",
+                                    "alignSelf": "center",
+                                    "display": "flex",
+                                    "flexDirection": "row",
+                                    "justifyContent": "center",
                                   }
                                 }
                               >
-                                
-                              </span>
+                                <div>
+                                  <span
+                                    className="css-4"
+                                    onClick={null}
+                                    style={
+                                      Object {
+                                        "WebkitFontSmoothing": "antialiased",
+                                        "fontFamily": "kb",
+                                        "fontSize": 16,
+                                        "fontStyle": "normal",
+                                        "fontVariant": "normal",
+                                        "fontWeight": "normal",
+                                        "lineHeight": 1,
+                                        "speak": "none",
+                                        "textTransform": "none",
+                                        "userSelect": "none",
+                                      }
+                                    }
+                                  >
+                                    
+                                  </span>
+                                </div>
+                              </div>
+                            </div>
+                            <div>
+                              <div>
+                                <span
+                                  className="css-5"
+                                  onClick={[Function]}
+                                  style={
+                                    Object {
+                                      "WebkitFontSmoothing": "antialiased",
+                                      "cursor": "pointer",
+                                      "fontFamily": "kb",
+                                      "fontSize": 16,
+                                      "fontStyle": "normal",
+                                      "fontVariant": "normal",
+                                      "fontWeight": "normal",
+                                      "lineHeight": 1,
+                                      "marginRight": 4,
+                                      "speak": "none",
+                                      "textTransform": "none",
+                                      "userSelect": "none",
+                                    }
+                                  }
+                                >
+                                  
+                                </span>
+                              </div>
                             </div>
                           </div>
                         </div>

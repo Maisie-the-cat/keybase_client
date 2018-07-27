@@ -7392,6 +7392,7 @@ exports[`Storyshots Chat/Conversation/Reaction tooltip Example 1 1`] = `
             "display": "flex",
             "flexDirection": "column",
             "justifyContent": "flex-start",
+            "margin": 8,
             "overflowX": "hidden",
             "overflowY": "auto",
           }
@@ -7465,6 +7466,7 @@ exports[`Storyshots Chat/Conversation/Reaction tooltip Example 2 1`] = `
             "display": "flex",
             "flexDirection": "column",
             "justifyContent": "flex-start",
+            "margin": 8,
             "overflowX": "hidden",
             "overflowY": "auto",
           }
@@ -7538,6 +7540,7 @@ exports[`Storyshots Chat/Conversation/Reaction tooltip Example 3 1`] = `
             "display": "flex",
             "flexDirection": "column",
             "justifyContent": "flex-start",
+            "margin": 8,
             "overflowX": "hidden",
             "overflowY": "auto",
           }
@@ -7611,6 +7614,7 @@ exports[`Storyshots Chat/Conversation/Reaction tooltip Example 4 1`] = `
             "display": "flex",
             "flexDirection": "column",
             "justifyContent": "flex-start",
+            "margin": 8,
             "overflowX": "hidden",
             "overflowY": "auto",
           }
@@ -11492,6 +11496,8 @@ exports[`Storyshots Chat/Conversation/Thread Normal 1`] = `
                     </div>
                   </div>
                   <div
+                    onMouseLeave={[Function]}
+                    onMouseOver={[Function]}
                     style={
                       Object {
                         "alignItems": "flex-start",
@@ -11506,98 +11512,103 @@ exports[`Storyshots Chat/Conversation/Thread Normal 1`] = `
                     }
                   >
                     <div
-                      className="css-8"
-                      onClick={[Function]}
-                      onMouseDown={[Function]}
-                      onMouseEnter={[Function]}
                       onMouseLeave={[Function]}
                       onMouseOver={[Function]}
-                      onMouseUp={[Function]}
-                      style={
-                        Object {
-                          "alignItems": "stretch",
-                          "borderRadius": 12,
-                          "borderStyle": "solid",
-                          "borderWidth": 2,
-                          "cursor": "pointer",
-                          "display": "flex",
-                          "flexDirection": "column",
-                          "height": 24,
-                          "lineHeight": 0,
-                          "minWidth": undefined,
-                          "position": "relative",
-                          "textAlign": "left",
-                          "transform": "none",
-                          "transition": "border-color 0.1s ease-out, background-color 0.1s ease-out",
-                        }
-                      }
                     >
                       <div
+                        className="css-8"
+                        onClick={[Function]}
+                        onMouseDown={[Function]}
+                        onMouseEnter={[Function]}
+                        onMouseLeave={[Function]}
+                        onMouseOver={[Function]}
+                        onMouseUp={[Function]}
                         style={
                           Object {
-                            "alignItems": "center",
-                            "alignSelf": "center",
+                            "alignItems": "stretch",
+                            "borderRadius": 12,
+                            "borderStyle": "solid",
+                            "borderWidth": 2,
+                            "cursor": "pointer",
                             "display": "flex",
-                            "flexDirection": "row",
-                            "justifyContent": "center",
-                            "paddingBottom": 8,
-                            "paddingLeft": 6,
-                            "paddingRight": 6,
-                            "paddingTop": 8,
+                            "flexDirection": "column",
+                            "height": 24,
+                            "lineHeight": 0,
+                            "minWidth": undefined,
+                            "position": "relative",
+                            "textAlign": "left",
+                            "transform": "none",
+                            "transition": "border-color 0.1s ease-out, background-color 0.1s ease-out",
                           }
                         }
                       >
-                        <span
-                          className="emoji-mart-emoji"
-                          onClick={[Function]}
-                          onMouseEnter={[Function]}
-                          onMouseLeave={[Function]}
-                          title="flag-vu"
-                        >
-                          <span
-                            style={
-                              Object {
-                                "backgroundImage": "url([object Object])",
-                                "backgroundPosition": "9.80392156862745% 39.2156862745098%",
-                                "backgroundSize": "5200%",
-                                "display": "inline-block",
-                                "height": 16,
-                                "width": 16,
-                              }
-                            }
-                          >
-                            <span
-                              className="emoji-mart-emoji emoji-mart-emoji-native"
-                              onClick={[Function]}
-                              onMouseEnter={[Function]}
-                              onMouseLeave={[Function]}
-                              title={null}
-                            >
-                              <span
-                                style={
-                                  Object {
-                                    "fontSize": 0,
-                                  }
-                                }
-                              >
-                                🇻🇺
-                              </span>
-                            </span>
-                          </span>
-                        </span>
                         <div
                           style={
                             Object {
-                              "flexShrink": 0,
-                              "width": 4,
+                              "alignItems": "center",
+                              "alignSelf": "center",
+                              "display": "flex",
+                              "flexDirection": "row",
+                              "justifyContent": "center",
+                              "paddingBottom": 8,
+                              "paddingLeft": 6,
+                              "paddingRight": 6,
+                              "paddingTop": 8,
                             }
                           }
-                        />
-                        <span
-                          className="css-10"
                         >
-                          1
-                        </span>
+                          <span
+                            className="emoji-mart-emoji"
+                            onClick={[Function]}
+                            onMouseEnter={[Function]}
+                            onMouseLeave={[Function]}
+                            title="flag-vu"
+                          >
+                            <span
+                              style={
+                                Object {
+                                  "backgroundImage": "url([object Object])",
+                                  "backgroundPosition": "9.80392156862745% 39.2156862745098%",
+                                  "backgroundSize": "5200%",
+                                  "display": "inline-block",
+                                  "height": 16,
+                                  "width": 16,
+                                }
+                              }
+                            >
+                              <span
+                                className="emoji-mart-emoji emoji-mart-emoji-native"
+                                onClick={[Function]}
+                                onMouseEnter={[Function]}
+                                onMouseLeave={[Function]}
+                                title={null}
+                              >
+                                <span
+                                  style={
+                                    Object {
+                                      "fontSize": 0,
+                                    }
+                                  }
+                                >
+                                  🇻🇺
+                                </span>
+                              </span>
+                            </span>
+                          </span>
+                          <div
+                            style={
+                              Object {
+                                "flexShrink": 0,
+                                "width": 4,
+                              }
+                            }
+                          />
+                          <span
+                            className="css-10"
+                          >
+                            1
+                          </span>
+                        </div>
                       </div>
                     </div>
                     <div
@@ -11609,98 +11620,103 @@ exports[`Storyshots Chat/Conversation/Thread Normal 1`] = `
                       }
                     />
                     <div
-                      className="css-8"
-                      onClick={[Function]}
-                      onMouseDown={[Function]}
-                      onMouseEnter={[Function]}
                       onMouseLeave={[Function]}
                       onMouseOver={[Function]}
-                      onMouseUp={[Function]}
-                      style={
-                        Object {
-                          "alignItems": "stretch",
-                          "borderRadius": 12,
-                          "borderStyle": "solid",
-                          "borderWidth": 2,
-                          "cursor": "pointer",
-                          "display": "flex",
-                          "flexDirection": "column",
-                          "height": 24,
-                          "lineHeight": 0,
-                          "minWidth": undefined,
-                          "position": "relative",
-                          "textAlign": "left",
-                          "transform": "none",
-                          "transition": "border-color 0.1s ease-out, background-color 0.1s ease-out",
-                        }
-                      }
                     >
                       <div
+                        className="css-8"
+                        onClick={[Function]}
+                        onMouseDown={[Function]}
+                        onMouseEnter={[Function]}
+                        onMouseLeave={[Function]}
+                        onMouseOver={[Function]}
+                        onMouseUp={[Function]}
                         style={
                           Object {
-                            "alignItems": "center",
-                            "alignSelf": "center",
+                            "alignItems": "stretch",
+                            "borderRadius": 12,
+                            "borderStyle": "solid",
+                            "borderWidth": 2,
+                            "cursor": "pointer",
                             "display": "flex",
-                            "flexDirection": "row",
-                            "justifyContent": "center",
-                            "paddingBottom": 8,
-                            "paddingLeft": 6,
-                            "paddingRight": 6,
-                            "paddingTop": 8,
+                            "flexDirection": "column",
+                            "height": 24,
+                            "lineHeight": 0,
+                            "minWidth": undefined,
+                            "position": "relative",
+                            "textAlign": "left",
+                            "transform": "none",
+                            "transition": "border-color 0.1s ease-out, background-color 0.1s ease-out",
                           }
                         }
                       >
-                        <span
-                          className="emoji-mart-emoji"
-                          onClick={[Function]}
-                          onMouseEnter={[Function]}
-                          onMouseLeave={[Function]}
-                          title="man-pouting"
-                        >
-                          <span
-                            style={
-                              Object {
-                                "backgroundImage": "url([object Object])",
-                                "backgroundPosition": "64.70588235294117% 82.35294117647058%",
-                                "backgroundSize": "5200%",
-                                "display": "inline-block",
-                                "height": 16,
-                                "width": 16,
-                              }
-                            }
-                          >
-                            <span
-                              className="emoji-mart-emoji emoji-mart-emoji-native"
-                              onClick={[Function]}
-                              onMouseEnter={[Function]}
-                              onMouseLeave={[Function]}
-                              title={null}
-                            >
-                              <span
-                                style={
-                                  Object {
-                                    "fontSize": 0,
-                                  }
-                                }
-                              >
-                                🙎‍♂️
-                              </span>
-                            </span>
-                          </span>
-                        </span>
                         <div
                           style={
                             Object {
-                              "flexShrink": 0,
-                              "width": 4,
+                              "alignItems": "center",
+                              "alignSelf": "center",
+                              "display": "flex",
+                              "flexDirection": "row",
+                              "justifyContent": "center",
+                              "paddingBottom": 8,
+                              "paddingLeft": 6,
+                              "paddingRight": 6,
+                              "paddingTop": 8,
                             }
                           }
-                        />
-                        <span
-                          className="css-10"
                         >
-                          1
-                        </span>
+                          <span
+                            className="emoji-mart-emoji"
+                            onClick={[Function]}
+                            onMouseEnter={[Function]}
+                            onMouseLeave={[Function]}
+                            title="man-pouting"
+                          >
+                            <span
+                              style={
+                                Object {
+                                  "backgroundImage": "url([object Object])",
+                                  "backgroundPosition": "64.70588235294117% 82.35294117647058%",
+                                  "backgroundSize": "5200%",
+                                  "display": "inline-block",
+                                  "height": 16,
+                                  "width": 16,
+                                }
+                              }
+                            >
+                              <span
+                                className="emoji-mart-emoji emoji-mart-emoji-native"
+                                onClick={[Function]}
+                                onMouseEnter={[Function]}
+                                onMouseLeave={[Function]}
+                                title={null}
+                              >
+                                <span
+                                  style={
+                                    Object {
+                                      "fontSize": 0,
+                                    }
+                                  }
+                                >
+                                  🙎‍♂️
+                                </span>
+                              </span>
+                            </span>
+                          </span>
+                          <div
+                            style={
+                              Object {
+                                "flexShrink": 0,
+                                "width": 4,
+                              }
+                            }
+                          />
+                          <span
+                            className="css-10"
+                          >
+                            1
+                          </span>
+                        </div>
                       </div>
                     </div>
                     <div
@@ -11712,98 +11728,103 @@ exports[`Storyshots Chat/Conversation/Thread Normal 1`] = `
                       }
                     />
                     <div
-                      className="css-8"
-                      onClick={[Function]}
-                      onMouseDown={[Function]}
-                      onMouseEnter={[Function]}
                       onMouseLeave={[Function]}
                       onMouseOver={[Function]}
-                      onMouseUp={[Function]}
-                      style={
-                        Object {
-                          "alignItems": "stretch",
-                          "borderRadius": 12,
-                          "borderStyle": "solid",
-                          "borderWidth": 2,
-                          "cursor": "pointer",
-                          "display": "flex",
-                          "flexDirection": "column",
-                          "height": 24,
-                          "lineHeight": 0,
-                          "minWidth": undefined,
-                          "position": "relative",
-                          "textAlign": "left",
-                          "transform": "none",
-                          "transition": "border-color 0.1s ease-out, background-color 0.1s ease-out",
-                        }
-                      }
                     >
                       <div
+                        className="css-8"
+                        onClick={[Function]}
+                        onMouseDown={[Function]}
+                        onMouseEnter={[Function]}
+                        onMouseLeave={[Function]}
+                        onMouseOver={[Function]}
+                        onMouseUp={[Function]}
                         style={
                           Object {
-                            "alignItems": "center",
-                            "alignSelf": "center",
+                            "alignItems": "stretch",
+                            "borderRadius": 12,
+                            "borderStyle": "solid",
+                            "borderWidth": 2,
+                            "cursor": "pointer",
                             "display": "flex",
-                            "flexDirection": "row",
-                            "justifyContent": "center",
-                            "paddingBottom": 8,
-                            "paddingLeft": 6,
-                            "paddingRight": 6,
-                            "paddingTop": 8,
+                            "flexDirection": "column",
+                            "height": 24,
+                            "lineHeight": 0,
+                            "minWidth": undefined,
+                            "position": "relative",
+                            "textAlign": "left",
+                            "transform": "none",
+                            "transition": "border-color 0.1s ease-out, background-color 0.1s ease-out",
                           }
                         }
                       >
-                        <span
-                          className="emoji-mart-emoji"
-                          onClick={[Function]}
-                          onMouseEnter={[Function]}
-                          onMouseLeave={[Function]}
-                          title="flag-sn"
-                        >
-                          <span
-                            style={
-                              Object {
-                                "backgroundImage": "url([object Object])",
-                                "backgroundPosition": "7.8431372549019605% 64.70588235294117%",
-                                "backgroundSize": "5200%",
-                                "display": "inline-block",
-                                "height": 16,
-                                "width": 16,
-                              }
-                            }
-                          >
-                            <span
-                              className="emoji-mart-emoji emoji-mart-emoji-native"
-                              onClick={[Function]}
-                              onMouseEnter={[Function]}
-                              onMouseLeave={[Function]}
-                              title={null}
-                            >
-                              <span
-                                style={
-                                  Object {
-                                    "fontSize": 0,
-                                  }
-                                }
-                              >
-                                🇸🇳
-                              </span>
-                            </span>
-                          </span>
-                        </span>
                         <div
                           style={
                             Object {
-                              "flexShrink": 0,
-                              "width": 4,
+                              "alignItems": "center",
+                              "alignSelf": "center",
+                              "display": "flex",
+                              "flexDirection": "row",
+                              "justifyContent": "center",
+                              "paddingBottom": 8,
+                              "paddingLeft": 6,
+                              "paddingRight": 6,
+                              "paddingTop": 8,
                             }
                           }
-                        />
-                        <span
-                          className="css-10"
                         >
-                          1
-                        </span>
+                          <span
+                            className="emoji-mart-emoji"
+                            onClick={[Function]}
+                            onMouseEnter={[Function]}
+                            onMouseLeave={[Function]}
+                            title="flag-sn"
+                          >
+                            <span
+                              style={
+                                Object {
+                                  "backgroundImage": "url([object Object])",
+                                  "backgroundPosition": "7.8431372549019605% 64.70588235294117%",
+                                  "backgroundSize": "5200%",
+                                  "display": "inline-block",
+                                  "height": 16,
+                                  "width": 16,
+                                }
+                              }
+                            >
+                              <span
+                                className="emoji-mart-emoji emoji-mart-emoji-native"
+                                onClick={[Function]}
+                                onMouseEnter={[Function]}
+                                onMouseLeave={[Function]}
+                                title={null}
+                              >
+                                <span
+                                  style={
+                                    Object {
+                                      "fontSize": 0,
+                                    }
+                                  }
+                                >
+                                  🇸🇳
+                                </span>
+                              </span>
+                            </span>
+                          </span>
+                          <div
+                            style={
+                              Object {
+                                "flexShrink": 0,
+                                "width": 4,
+                              }
+                            }
+                          />
+                          <span
+                            className="css-10"
+                          >
+                            1
+                          </span>
+                        </div>
                       </div>
                     </div>
                     <div
@@ -12700,6 +12721,8 @@ exports[`Storyshots Chat/Conversation/Thread Normal 1`] = `
                     </div>
                   </div>
                   <div
+                    onMouseLeave={[Function]}
+                    onMouseOver={[Function]}
                     style={
                       Object {
                         "alignItems": "flex-start",
@@ -12714,98 +12737,103 @@ exports[`Storyshots Chat/Conversation/Thread Normal 1`] = `
                     }
                   >
                     <div
-                      className="css-8"
-                      onClick={[Function]}
-                      onMouseDown={[Function]}
-                      onMouseEnter={[Function]}
                       onMouseLeave={[Function]}
                       onMouseOver={[Function]}
-                      onMouseUp={[Function]}
-                      style={
-                        Object {
-                          "alignItems": "stretch",
-                          "borderRadius": 12,
-                          "borderStyle": "solid",
-                          "borderWidth": 2,
-                          "cursor": "pointer",
-                          "display": "flex",
-                          "flexDirection": "column",
-                          "height": 24,
-                          "lineHeight": 0,
-                          "minWidth": undefined,
-                          "position": "relative",
-                          "textAlign": "left",
-                          "transform": "none",
-                          "transition": "border-color 0.1s ease-out, background-color 0.1s ease-out",
-                        }
-                      }
                     >
                       <div
+                        className="css-8"
+                        onClick={[Function]}
+                        onMouseDown={[Function]}
+                        onMouseEnter={[Function]}
+                        onMouseLeave={[Function]}
+                        onMouseOver={[Function]}
+                        onMouseUp={[Function]}
                         style={
                           Object {
-                            "alignItems": "center",
-                            "alignSelf": "center",
+                            "alignItems": "stretch",
+                            "borderRadius": 12,
+                            "borderStyle": "solid",
+                            "borderWidth": 2,
+                            "cursor": "pointer",
                             "display": "flex",
-                            "flexDirection": "row",
-                            "justifyContent": "center",
-                            "paddingBottom": 8,
-                            "paddingLeft": 6,
-                            "paddingRight": 6,
-                            "paddingTop": 8,
+                            "flexDirection": "column",
+                            "height": 24,
+                            "lineHeight": 0,
+                            "minWidth": undefined,
+                            "position": "relative",
+                            "textAlign": "left",
+                            "transform": "none",
+                            "transition": "border-color 0.1s ease-out, background-color 0.1s ease-out",
                           }
                         }
                       >
-                        <span
-                          className="emoji-mart-emoji"
-                          onClick={[Function]}
-                          onMouseEnter={[Function]}
-                          onMouseLeave={[Function]}
-                          title="flag-tf"
-                        >
-                          <span
-                            style={
-                              Object {
-                                "backgroundImage": "url([object Object])",
-                                "backgroundPosition": "7.8431372549019605% 88.23529411764706%",
-                                "backgroundSize": "5200%",
-                                "display": "inline-block",
-                                "height": 16,
-                                "width": 16,
-                              }
-                            }
-                          >
-                            <span
-                              className="emoji-mart-emoji emoji-mart-emoji-native"
-                              onClick={[Function]}
-                              onMouseEnter={[Function]}
-                              onMouseLeave={[Function]}
-                              title={null}
-                            >
-                              <span
-                                style={
-                                  Object {
-                                    "fontSize": 0,
-                                  }
-                                }
-                              >
-                                🇹🇫
-                              </span>
-                            </span>
-                          </span>
-                        </span>
                         <div
                           style={
                             Object {
-                              "flexShrink": 0,
-                              "width": 4,
+                              "alignItems": "center",
+                              "alignSelf": "center",
+                              "display": "flex",
+                              "flexDirection": "row",
+                              "justifyContent": "center",
+                              "paddingBottom": 8,
+                              "paddingLeft": 6,
+                              "paddingRight": 6,
+                              "paddingTop": 8,
                             }
                           }
-                        />
-                        <span
-                          className="css-10"
                         >
-                          1
-                        </span>
+                          <span
+                            className="emoji-mart-emoji"
+                            onClick={[Function]}
+                            onMouseEnter={[Function]}
+                            onMouseLeave={[Function]}
+                            title="flag-tf"
+                          >
+                            <span
+                              style={
+                                Object {
+                                  "backgroundImage": "url([object Object])",
+                                  "backgroundPosition": "7.8431372549019605% 88.23529411764706%",
+                                  "backgroundSize": "5200%",
+                                  "display": "inline-block",
+                                  "height": 16,
+                                  "width": 16,
+                                }
+                              }
+                            >
+                              <span
+                                className="emoji-mart-emoji emoji-mart-emoji-native"
+                                onClick={[Function]}
+                                onMouseEnter={[Function]}
+                                onMouseLeave={[Function]}
+                                title={null}
+                              >
+                                <span
+                                  style={
+                                    Object {
+                                      "fontSize": 0,
+                                    }
+                                  }
+                                >
+                                  🇹🇫
+                                </span>
+                              </span>
+                            </span>
+                          </span>
+                          <div
+                            style={
+                              Object {
+                                "flexShrink": 0,
+                                "width": 4,
+                              }
+                            }
+                          />
+                          <span
+                            className="css-10"
+                          >
+                            1
+                          </span>
+                        </div>
                       </div>
                     </div>
                     <div

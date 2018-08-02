@@ -275064,11 +275064,12 @@ Array [
       <div
         style={
           Object {
-            "alignItems": "stretch",
+            "alignItems": "center",
             "backgroundColor": "#4C8EFF",
             "display": "flex",
             "flexDirection": "column",
-            "justifyContent": "flex-start",
+            "justifyContent": "center",
+            "minHeight": 40,
             "padding": 16,
             "paddingBottom": 8,
             "paddingTop": 8,
@@ -275130,11 +275131,12 @@ Array [
       <div
         style={
           Object {
-            "alignItems": "stretch",
+            "alignItems": "center",
             "backgroundColor": "#4C8EFF",
             "display": "flex",
             "flexDirection": "column",
-            "justifyContent": "flex-start",
+            "justifyContent": "center",
+            "minHeight": 40,
             "padding": 16,
             "paddingBottom": 8,
             "paddingTop": 8,
@@ -275196,11 +275198,12 @@ Array [
       <div
         style={
           Object {
-            "alignItems": "stretch",
+            "alignItems": "center",
             "backgroundColor": "#ff4d61",
             "display": "flex",
             "flexDirection": "column",
-            "justifyContent": "flex-start",
+            "justifyContent": "center",
+            "minHeight": 40,
             "padding": 16,
             "paddingBottom": 8,
             "paddingTop": 8,
@@ -298471,8 +298474,8 @@ Array [
 
 .css-2,
 [data-css-2] {
-  font-size: 13px;
-  line-height: 17px;
+  font-size: 14px;
+  line-height: 18px;
   color: rgba(0, 0, 0, 0.75);
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
@@ -298515,6 +298518,11 @@ Array [
   font-weight: 600;
   text-align: center;
   white-space: pre;
+}
+
+.css-6,
+[data-css-6] {
+  color: rgba(0, 0, 0, 0.75);
 }
 
 <div
@@ -298560,10 +298568,10 @@ Array [
         <div
           style={
             Object {
-              "alignItems": "center",
+              "alignItems": "stretch",
               "display": "flex",
-              "flexDirection": "row",
-              "justifyContent": "center",
+              "flexDirection": "column",
+              "justifyContent": "flex-start",
               "width": "100%",
             }
           }
@@ -298571,59 +298579,71 @@ Array [
           <div
             style={
               Object {
-                "flexShrink": 0,
-                "height": 16,
-                "position": "relative",
-                "userSelect": "none",
-                "width": 16,
+                "alignItems": "center",
+                "display": "flex",
+                "flexDirection": "row",
+                "justifyContent": "center",
+                "width": "100%",
               }
             }
           >
             <div
-              className="css-0"
-            />
+              style={
+                Object {
+                  "flexShrink": 0,
+                  "height": 16,
+                  "position": "relative",
+                  "userSelect": "none",
+                  "width": 16,
+                }
+              }
+            >
+              <div
+                className="css-0"
+              />
+              <div
+                className="css-1"
+              />
+            </div>
             <div
-              className="css-1"
+              style={
+                Object {
+                  "flexShrink": 0,
+                  "width": 4,
+                }
+              }
             />
+            <span
+              className="css-2"
+            >
+              cecileb's wallet
+            </span>
           </div>
           <div
             style={
               Object {
                 "flexShrink": 0,
-                "width": 4,
+                "height": 4,
               }
             }
           />
-          <span
-            className="css-2"
-          >
-            cecileb's wallet
-          </span>
-        </div>
-        <div
-          style={
-            Object {
-              "flexShrink": 0,
-              "height": 8,
+          <div
+            style={
+              Object {
+                "alignItems": "center",
+                "display": "flex",
+                "flexDirection": "row",
+                "justifyContent": "center",
+                "width": "100%",
+              }
             }
-          }
-        />
-        <div
-          style={
-            Object {
-              "alignItems": "center",
-              "display": "flex",
-              "flexDirection": "row",
-              "justifyContent": "center",
-              "width": "100%",
-            }
-          }
-        >
-          <span
-            className="css-3"
           >
-            Default Keybase wallet
-          </span>
+            <span
+              className="css-3"
+            >
+              Default Keybase wallet
+            </span>
+          </div>
         </div>
         <div
           style={
@@ -298831,8 +298851,8 @@ Array [
                     "justifyContent": "center",
                     "lineHeight": "inherit",
                     "minWidth": undefined,
-                    "paddingLeft": 24,
-                    "paddingRight": 24,
+                    "paddingLeft": 16,
+                    "paddingRight": 16,
                     "position": "relative",
                     "textAlign": "left",
                     "transform": "none",
@@ -298852,11 +298872,31 @@ Array [
                     }
                   }
                 >
+                  <div>
+                    <span
+                      className="css-6"
+                      onClick={null}
+                      style={
+                        Object {
+                          "WebkitFontSmoothing": "antialiased",
+                          "fontFamily": "kb",
+                          "fontSize": 16,
+                          "fontStyle": "normal",
+                          "fontVariant": "normal",
+                          "fontWeight": "normal",
+                          "lineHeight": 1,
+                          "speak": "none",
+                          "textTransform": "none",
+                          "userSelect": "none",
+                        }
+                      }
+                    >
+                      
+                    </span>
+                  </div>
                   <span
                     className="css-5"
-                  >
-                    ...
-                  </span>
+                  />
                 </div>
               </div>
             </div>
@@ -299403,8 +299443,8 @@ exports[`Storyshots Wallets/Wallet Second wallet 1`] = `
 Array [
   .css-0,
 [data-css-0] {
-  font-size: 13px;
-  line-height: 17px;
+  font-size: 14px;
+  line-height: 18px;
   color: rgba(0, 0, 0, 0.75);
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
@@ -299436,6 +299476,11 @@ Array [
   font-weight: 600;
   text-align: center;
   white-space: pre;
+}
+
+.css-3,
+[data-css-3] {
+  color: rgba(0, 0, 0, 0.75);
 }
 
 <div
@@ -299481,39 +299526,51 @@ Array [
         <div
           style={
             Object {
-              "alignItems": "center",
+              "alignItems": "stretch",
               "display": "flex",
-              "flexDirection": "row",
-              "justifyContent": "center",
+              "flexDirection": "column",
+              "justifyContent": "flex-start",
               "width": "100%",
             }
           }
         >
-          <span
-            className="css-0"
+          <div
+            style={
+              Object {
+                "alignItems": "center",
+                "display": "flex",
+                "flexDirection": "row",
+                "justifyContent": "center",
+                "width": "100%",
+              }
+            }
           >
-            Second wallet
-          </span>
+            <span
+              className="css-0"
+            >
+              Second wallet
+            </span>
+          </div>
+          <div
+            style={
+              Object {
+                "flexShrink": 0,
+                "height": 4,
+              }
+            }
+          />
+          <div
+            style={
+              Object {
+                "alignItems": "center",
+                "display": "flex",
+                "flexDirection": "row",
+                "justifyContent": "center",
+                "width": "100%",
+              }
+            }
+          />
         </div>
-        <div
-          style={
-            Object {
-              "flexShrink": 0,
-              "height": 8,
-            }
-          }
-        />
-        <div
-          style={
-            Object {
-              "alignItems": "center",
-              "display": "flex",
-              "flexDirection": "row",
-              "justifyContent": "center",
-              "width": "100%",
-            }
-          }
-        />
         <div
           style={
             Object {
@@ -299720,8 +299777,8 @@ Array [
                     "justifyContent": "center",
                     "lineHeight": "inherit",
                     "minWidth": undefined,
-                    "paddingLeft": 24,
-                    "paddingRight": 24,
+                    "paddingLeft": 16,
+                    "paddingRight": 16,
                     "position": "relative",
                     "textAlign": "left",
                     "transform": "none",
@@ -299741,11 +299798,31 @@ Array [
                     }
                   }
                 >
+                  <div>
+                    <span
+                      className="css-3"
+                      onClick={null}
+                      style={
+                        Object {
+                          "WebkitFontSmoothing": "antialiased",
+                          "fontFamily": "kb",
+                          "fontSize": 16,
+                          "fontStyle": "normal",
+                          "fontVariant": "normal",
+                          "fontWeight": "normal",
+                          "lineHeight": 1,
+                          "speak": "none",
+                          "textTransform": "none",
+                          "userSelect": "none",
+                        }
+                      }
+                    >
+                      
+                    </span>
+                  </div>
                   <span
                     className="css-2"
-                  >
-                    ...
-                  </span>
+                  />
                 </div>
               </div>
             </div>

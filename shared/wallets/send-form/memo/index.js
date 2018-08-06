@@ -1,52 +1,18 @@
 // @flow
 import * as React from 'react'
-import * as Kb from '../../../common-adapters'
-import * as Styles from '../../../styles'
-
-type Props = {|
-  encryptedNote: string,
-  publicMemo: string,
-|}
-
-const NoteAndMemo = (props: Props) => (
-  <Kb.Box2 direction="vertical" fullWidth={true} style={styles.container}>
-    <Kb.Divider />
-    <Kb.Box2 direction="vertical" fullWidth={true} style={styles.memoContainer}>
-      <Kb.Text type="BodyTinySemibold" style={styles.headingText}>
-        Encrypted note
-      </Kb.Text>
-      <Kb.Text type="BodySmall" style={styles.bodyText}>
-        {props.encryptedNote}
-      </Kb.Text>
-    </Kb.Box2>
-    <Kb.Divider />
-    <Kb.Box2 direction="vertical" fullWidth={true} style={styles.memoContainer}>
-      <Kb.Text type="BodyTinySemibold" style={styles.headingText}>
-        Public note
-      </Kb.Text>
-      <Kb.Text type="BodySmall" style={styles.bodyText}>
-        {props.publicMemo}
-      </Kb.Text>
-    </Kb.Box2>
-  </Kb.Box2>
+import {Box2, Text} from '../../../common-adapters'
+import {styleSheetCreate} from '../../../styles'
+type Props = {}
+const Memo = (props: Props) => (
+  <Box2 direction="vertical">
+    <Text type="Body" style={styles.text}>
+      Memo
+    </Text>
+  </Box2>
 )
-
-const styles = Styles.styleSheetCreate({
-  memoContainer: Styles.platformStyles({
-    isElectron: {
-      paddingTop: Styles.globalMargins.tiny,
-      paddingBottom: Styles.globalMargins.tiny,
-      paddingLeft: Styles.globalMargins.small,
-      paddingRight: Styles.globalMargins.small,
-    },
-  }),
-  headingText: {
-    color: Styles.globalColors.blue,
-    marginBottom: Styles.globalMargins.xtiny,
-  },
-  bodyText: {
-    color: Styles.globalColors.black_75,
+const styles = styleSheetCreate({
+  text: {
+    textAlign: 'center',
   },
 })
-
-export default NoteAndMemo
+export default Memo

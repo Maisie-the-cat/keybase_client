@@ -2234,42 +2234,25 @@ Array [
 [data-css-0] {
   font-size: 12px;
   line-height: 16px;
-  color: rgba(0, 0, 0, 0.40);
+  color: #ffffff;
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
   font-family: OpenSans;
-  font-weight: 400;
+  font-weight: 600;
 }
 
 .css-1,
 [data-css-1] {
-  font-size: 12px;
-  line-height: 16px;
-  color: #4C8EFF;
-  cursor: pointer;
-  -webkit-font-smoothing: antialiased;
-  text-rendering: optimizeLegibility;
-  font-family: OpenSans;
-  font-weight: 400;
-}
-
-.css-2 .bomb,
-[data-css-3]:hover .bomb {
-  color: rgba(0, 0, 0, 0.75);
-}
-
-.css-4,
-[data-css-4] {
   color: rgba(0, 0, 0, 0.40);
 }
 
-.css-4:hover,
-[data-css-4]:hover {
+.css-1:hover,
+[data-css-1]:hover {
   color: rgba(0, 0, 0, 0.75);
 }
 
-.css-6,
-[data-css-6] {
+.css-3,
+[data-css-3] {
   font-size: 12px;
   line-height: 16px;
   color: rgba(0, 0, 0, 0.40);
@@ -2279,13 +2262,13 @@ Array [
   font-weight: 400;
   flex-grow: 1;
   margin-bottom: 4px;
-  margin-left: 8px;
+  margin-left: 58px;
   text-align: left;
   -webkit-flex-grow: 1;
 }
 
-.css-7,
-[data-css-7] {
+.css-4,
+[data-css-4] {
   font-size: 12px;
   line-height: 16px;
   color: rgba(0, 0, 0, 0.20);
@@ -2296,9 +2279,7 @@ Array [
   font-family: OpenSans;
   font-weight: 400;
   margin-bottom: 4px;
-  margin-left: 8px;
-  margin-right: 8px;
-  margin-top: 0;
+  margin-right: 26px;
   text-align: right;
   -webkit-user-select: text;
   -moz-user-select: text;
@@ -2329,9 +2310,9 @@ Array [
       <div
         style={
           Object {
-            "borderTop": "solid 1px rgba(0, 0, 0, 0.05)",
+            "backgroundColor": "#ffffff",
             "display": "flex",
-            "flexDirection": "row",
+            "flexDirection": "column",
             "width": "100%",
           }
         }
@@ -2339,225 +2320,184 @@ Array [
         <div
           style={
             Object {
-              "alignItems": "flex-start",
+              "alignItems": "flex-end",
               "backgroundColor": "#fffdcc",
+              "borderColor": "rgba(0, 0, 0, 0.20)",
+              "borderRadius": 4,
+              "borderStyle": "solid",
+              "borderWidth": 1,
               "display": "flex",
-              "flexDirection": "column",
-              "maxWidth": 48,
-              "padding": 8,
+              "flexDirection": "row",
+              "marginLeft": 16,
+              "marginRight": 16,
             }
           }
         >
-          <span
-            className="css-0"
-          >
-            Edit:
-          </span>
-          <span
-            className="css-1 hover-underline"
+          <div
             onClick={[Function]}
+            style={
+              Object {
+                "alignSelf": "stretch",
+                "backgroundColor": "rgba(0, 0, 0, 0.75)",
+                "borderRadius": 2,
+                "cursor": "pointer",
+                "display": "flex",
+                "flexDirection": "column",
+                "justifyContent": "center",
+                "margin": 2,
+                "marginRight": 0,
+                "paddingLeft": 8,
+                "paddingRight": 8,
+              }
+            }
           >
-            Cancel
-          </span>
+            <span
+              className="css-0"
+            >
+              Cancel
+            </span>
+          </div>
+          <input
+            multiple={true}
+            onChange={[Function]}
+            style={
+              Object {
+                "display": "none",
+              }
+            }
+            type="file"
+          />
+          <div
+            style={
+              Object {
+                "backgroundColor": "#fffdcc",
+                "borderBottom": "1px solid rgba(0, 0, 0, 0)",
+                "display": "flex",
+                "flex": 1,
+                "flexDirection": "row",
+                "paddingBottom": 2,
+                "paddingLeft": 6,
+                "paddingRight": 6,
+                "paddingTop": 8,
+                "textAlign": "left",
+                "width": "100%",
+              }
+            }
+          >
+            <style>
+              ::-webkit-input-placeholder { color: rgba(0,0,0,.4); }
+            </style>
+            <textarea
+              autoFocus={false}
+              className="mousetrap"
+              onBlur={[Function]}
+              onChange={[Function]}
+              onCompositionEnd={[Function]}
+              onCompositionStart={[Function]}
+              onFocus={[Function]}
+              onKeyDown={[Function]}
+              onKeyUp={[Function]}
+              placeholder="Edit your message"
+              rows={1}
+              style={
+                Object {
+                  "WebkitFontSmoothing": "antialiased",
+                  "backgroundColor": "rgba(0, 0, 0, 0)",
+                  "border": "none",
+                  "color": "rgba(0, 0, 0, 0.75)",
+                  "flex": 1,
+                  "fontFamily": "OpenSans",
+                  "fontSize": 13,
+                  "fontWeight": 400,
+                  "height": "initial",
+                  "lineHeight": "17px",
+                  "maxHeight": 201,
+                  "minHeight": 21,
+                  "outlineWidth": 0,
+                  "paddingBottom": 0,
+                  "paddingTop": 0,
+                  "resize": "none",
+                  "textAlign": "left",
+                  "textRendering": "optimizeLegibility",
+                  "width": "100%",
+                  "wrap": "off",
+                }
+              }
+            />
+          </div>
+          <div>
+            <span
+              className="css-1"
+              onClick={[Function]}
+              style={
+                Object {
+                  "WebkitFontSmoothing": "antialiased",
+                  "bottom": 6,
+                  "cursor": "pointer",
+                  "fontFamily": "kb",
+                  "fontSize": 16,
+                  "fontStyle": "normal",
+                  "fontVariant": "normal",
+                  "fontWeight": "normal",
+                  "lineHeight": 1,
+                  "marginRight": 8,
+                  "position": "relative",
+                  "speak": "none",
+                  "textTransform": "none",
+                  "userSelect": "none",
+                }
+              }
+            >
+              
+            </span>
+          </div>
+          <div>
+            <span
+              className="css-1"
+              onClick={[Function]}
+              style={
+                Object {
+                  "WebkitFontSmoothing": "antialiased",
+                  "bottom": 6,
+                  "cursor": "pointer",
+                  "fontFamily": "kb",
+                  "fontSize": 16,
+                  "fontStyle": "normal",
+                  "fontVariant": "normal",
+                  "fontWeight": "normal",
+                  "lineHeight": 1,
+                  "marginRight": 8,
+                  "position": "relative",
+                  "speak": "none",
+                  "textTransform": "none",
+                  "userSelect": "none",
+                }
+              }
+            >
+              
+            </span>
+          </div>
         </div>
         <div
           style={
             Object {
-              "backgroundColor": "#ffffff",
+              "alignItems": "flex-start",
               "display": "flex",
-              "flexDirection": "column",
-              "width": "100%",
+              "flexDirection": "row",
             }
           }
         >
-          <div
-            style={
-              Object {
-                "alignItems": "flex-end",
-                "display": "flex",
-                "flexDirection": "row",
-              }
-            }
+          <span
+            className="css-3"
           >
-            <input
-              multiple={true}
-              onChange={[Function]}
-              style={
-                Object {
-                  "display": "none",
-                }
-              }
-              type="file"
-            />
-            <div
-              style={
-                Object {
-                  "backgroundColor": "#ffffff",
-                  "borderBottom": "1px solid rgba(0, 0, 0, 0)",
-                  "display": "flex",
-                  "flex": 1,
-                  "flexDirection": "row",
-                  "marginLeft": 8,
-                  "marginRight": 8,
-                  "marginTop": 8,
-                  "textAlign": "left",
-                  "width": "100%",
-                }
-              }
-            >
-              <style>
-                ::-webkit-input-placeholder { color: rgba(0,0,0,.4); }
-              </style>
-              <textarea
-                autoFocus={false}
-                className="mousetrap"
-                onBlur={[Function]}
-                onChange={[Function]}
-                onCompositionEnd={[Function]}
-                onCompositionStart={[Function]}
-                onFocus={[Function]}
-                onKeyDown={[Function]}
-                onKeyUp={[Function]}
-                placeholder="Edit your message"
-                rows={1}
-                style={
-                  Object {
-                    "WebkitFontSmoothing": "antialiased",
-                    "backgroundColor": "rgba(0, 0, 0, 0)",
-                    "border": "none",
-                    "color": "rgba(0, 0, 0, 0.75)",
-                    "flex": 1,
-                    "fontFamily": "OpenSans",
-                    "fontSize": 13,
-                    "fontWeight": 400,
-                    "height": "initial",
-                    "lineHeight": "17px",
-                    "maxHeight": 101,
-                    "minHeight": 21,
-                    "outlineWidth": 0,
-                    "paddingBottom": 0,
-                    "paddingTop": 0,
-                    "resize": "none",
-                    "textAlign": "left",
-                    "textRendering": "optimizeLegibility",
-                    "width": "100%",
-                    "wrap": "off",
-                  }
-                }
-              />
-            </div>
-            <div
-              className="css-3"
-              onClick={[Function]}
-              style={
-                Object {
-                  "alignItems": "stretch",
-                  "alignSelf": "flex-end",
-                  "display": "flex",
-                  "flexDirection": "row",
-                  "justifyContent": "flex-start",
-                  "marginTop": 13,
-                }
-              }
-            >
-              <div>
-                <span
-                  className="css-4 bomb"
-                  onClick={[Function]}
-                  style={
-                    Object {
-                      "WebkitFontSmoothing": "antialiased",
-                      "cursor": "pointer",
-                      "fontFamily": "kb",
-                      "fontSize": 16,
-                      "fontStyle": "normal",
-                      "fontVariant": "normal",
-                      "fontWeight": "normal",
-                      "lineHeight": 1,
-                      "paddingRight": 8,
-                      "paddingTop": 8,
-                      "speak": "none",
-                      "textTransform": "none",
-                      "userSelect": "none",
-                    }
-                  }
-                >
-                  
-                </span>
-              </div>
-            </div>
-            <div>
-              <span
-                className="css-4"
-                onClick={[Function]}
-                style={
-                  Object {
-                    "WebkitFontSmoothing": "antialiased",
-                    "cursor": "pointer",
-                    "fontFamily": "kb",
-                    "fontSize": 16,
-                    "fontStyle": "normal",
-                    "fontVariant": "normal",
-                    "fontWeight": "normal",
-                    "lineHeight": 1,
-                    "paddingRight": 8,
-                    "paddingTop": 8,
-                    "speak": "none",
-                    "textTransform": "none",
-                    "userSelect": "none",
-                  }
-                }
-              >
-                
-              </span>
-            </div>
-            <div>
-              <span
-                className="css-4"
-                onClick={[Function]}
-                style={
-                  Object {
-                    "WebkitFontSmoothing": "antialiased",
-                    "cursor": "pointer",
-                    "fontFamily": "kb",
-                    "fontSize": 16,
-                    "fontStyle": "normal",
-                    "fontVariant": "normal",
-                    "fontWeight": "normal",
-                    "lineHeight": 1,
-                    "paddingRight": 8,
-                    "paddingTop": 8,
-                    "speak": "none",
-                    "textTransform": "none",
-                    "userSelect": "none",
-                  }
-                }
-              >
-                
-              </span>
-            </div>
-          </div>
-          <div
-            style={
-              Object {
-                "alignItems": "flex-start",
-                "display": "flex",
-                "flexDirection": "row",
-              }
-            }
+            
+          </span>
+          <span
+            className="css-4"
+            onClick={[Function]}
           >
-            <span
-              className="css-6"
-            >
-              
-            </span>
-            <span
-              className="css-7"
-              onClick={[Function]}
-            >
-              *bold*, _italics_, \`code\`, &gt;quote
-            </span>
-          </div>
+            *bold*, _italics_, \`code\`, &gt;quote
+          </span>
         </div>
       </div>
     </div>
@@ -2586,41 +2526,31 @@ Array [
 
 exports[`Storyshots Chat/Conversation/Input Exploding 1`] = `
 Array [
-  .css-0,
-[data-css-0] {
-  color: rgba(0, 0, 0, 0.20);
-}
-
-.css-0:hover,
-[data-css-0]:hover {
-  color: rgba(0, 0, 0, 0.20);
-}
-
-.css-2 .bomb,
-[data-css-3]:hover .bomb {
+  .css-0 .timer,
+[data-css-1]:hover .timer,
+.css-1.expanded .timer,
+[data-css-1].expanded .timer {
   color: rgba(0, 0, 0, 0.75);
 }
 
-.css-4,
-[data-css-4] {
+.css-3,
+[data-css-3] {
   color: rgba(0, 0, 0, 0.40);
 }
 
-.css-4:hover,
-[data-css-4]:hover {
+.css-3:hover,
+[data-css-3]:hover {
   color: rgba(0, 0, 0, 0.75);
 }
 
-.css-6,
-[data-css-6] {
-  font-size: 10px;
-  line-height: 12px;
-  color: #ffffff;
-  -webkit-font-smoothing: antialiased;
-  text-rendering: optimizeLegibility;
-  font-family: OpenSans;
-  font-weight: 700;
-  display: block;
+.css-5,
+[data-css-5] {
+  color: rgba(0, 0, 0, 0.20);
+}
+
+.css-5:hover,
+[data-css-5]:hover {
+  color: rgba(0, 0, 0, 0.20);
 }
 
 .css-7,
@@ -2634,7 +2564,7 @@ Array [
   font-weight: 400;
   flex-grow: 1;
   margin-bottom: 4px;
-  margin-left: 8px;
+  margin-left: 58px;
   text-align: left;
   -webkit-flex-grow: 1;
 }
@@ -2651,9 +2581,7 @@ Array [
   font-family: OpenSans;
   font-weight: 400;
   margin-bottom: 4px;
-  margin-left: 8px;
-  margin-right: 8px;
-  margin-top: 0;
+  margin-right: 26px;
   text-align: right;
   -webkit-user-select: text;
   -moz-user-select: text;
@@ -2684,9 +2612,9 @@ Array [
       <div
         style={
           Object {
-            "borderTop": "solid 1px rgba(0, 0, 0, 0.05)",
+            "backgroundColor": "#ffffff",
             "display": "flex",
-            "flexDirection": "row",
+            "flexDirection": "column",
             "width": "100%",
           }
         }
@@ -2694,256 +2622,231 @@ Array [
         <div
           style={
             Object {
+              "alignItems": "flex-end",
               "backgroundColor": "#ffffff",
+              "borderColor": "rgba(0, 0, 0, 0.20)",
+              "borderRadius": 4,
+              "borderStyle": "solid",
+              "borderWidth": 1,
               "display": "flex",
-              "flexDirection": "column",
-              "width": "100%",
+              "flexDirection": "row",
+              "marginLeft": 16,
+              "marginRight": 16,
             }
           }
         >
           <div
+            className="css-1"
+            onClick={[Function]}
             style={
               Object {
-                "alignItems": "flex-end",
+                "alignSelf": "stretch",
+                "backgroundColor": "#ffffff",
+                "borderBottomLeftRadius": 3,
+                "borderRight": "1px solid rgba(0, 0, 0, 0.20)",
+                "borderTopLeftRadius": 3,
+                "cursor": "pointer",
                 "display": "flex",
-                "flexDirection": "row",
+                "flexDirection": "column",
+                "justifyContent": "flex-end",
+                "textAlign": "center",
+                "width": 32,
               }
             }
           >
-            <input
-              multiple={true}
-              onChange={[Function]}
-              style={
-                Object {
-                  "display": "none",
-                }
-              }
-              type="file"
-            />
-            <div
-              style={
-                Object {
-                  "backgroundColor": "#ffffff",
-                  "borderBottom": "1px solid rgba(0, 0, 0, 0)",
-                  "display": "flex",
-                  "flex": 1,
-                  "flexDirection": "row",
-                  "marginLeft": 8,
-                  "marginRight": 8,
-                  "marginTop": 8,
-                  "textAlign": "left",
-                  "width": "100%",
-                }
-              }
-            >
-              <style>
-                ::-webkit-input-placeholder { color: rgba(0,0,0,.4); }
-              </style>
-              <textarea
-                autoFocus={false}
-                className="mousetrap"
-                onBlur={[Function]}
-                onChange={[Function]}
-                onCompositionEnd={[Function]}
-                onCompositionStart={[Function]}
-                onFocus={[Function]}
-                onKeyDown={[Function]}
-                onKeyUp={[Function]}
-                placeholder="Write an exploding message"
-                rows={1}
-                style={
-                  Object {
-                    "WebkitFontSmoothing": "antialiased",
-                    "backgroundColor": "rgba(0, 0, 0, 0)",
-                    "border": "none",
-                    "color": "rgba(0, 0, 0, 0.75)",
-                    "flex": 1,
-                    "fontFamily": "OpenSans",
-                    "fontSize": 13,
-                    "fontWeight": 400,
-                    "height": "initial",
-                    "lineHeight": "17px",
-                    "maxHeight": 101,
-                    "minHeight": 21,
-                    "outlineWidth": 0,
-                    "paddingBottom": 0,
-                    "paddingTop": 0,
-                    "resize": "none",
-                    "textAlign": "left",
-                    "textRendering": "optimizeLegibility",
-                    "width": "100%",
-                    "wrap": "off",
-                  }
-                }
-              />
-            </div>
             <div>
               <span
-                className="css-0"
+                className="css-3 timer"
                 onClick={[Function]}
                 style={
                   Object {
                     "WebkitFontSmoothing": "antialiased",
-                    "cursor": "text",
+                    "bottom": 6,
+                    "cursor": "pointer",
                     "fontFamily": "kb",
-                    "fontSize": 34,
+                    "fontSize": 16,
                     "fontStyle": "normal",
                     "fontVariant": "normal",
                     "fontWeight": "normal",
-                    "left": 183,
                     "lineHeight": 1,
-                    "marginTop": -27,
-                    "position": "absolute",
+                    "position": "relative",
                     "speak": "none",
                     "textTransform": "none",
                     "userSelect": "none",
                   }
                 }
               >
-                
+                
               </span>
             </div>
-            <div
+          </div>
+          <input
+            multiple={true}
+            onChange={[Function]}
+            style={
+              Object {
+                "display": "none",
+              }
+            }
+            type="file"
+          />
+          <div
+            style={
+              Object {
+                "backgroundColor": "#ffffff",
+                "borderBottom": "1px solid rgba(0, 0, 0, 0)",
+                "display": "flex",
+                "flex": 1,
+                "flexDirection": "row",
+                "paddingBottom": 2,
+                "paddingLeft": 6,
+                "paddingRight": 6,
+                "paddingTop": 8,
+                "textAlign": "left",
+                "width": "100%",
+              }
+            }
+          >
+            <style>
+              ::-webkit-input-placeholder { color: rgba(0,0,0,.4); }
+            </style>
+            <textarea
+              autoFocus={false}
+              className="mousetrap"
+              onBlur={[Function]}
+              onChange={[Function]}
+              onCompositionEnd={[Function]}
+              onCompositionStart={[Function]}
+              onFocus={[Function]}
+              onKeyDown={[Function]}
+              onKeyUp={[Function]}
+              placeholder="Write an exploding message"
+              rows={1}
+              style={
+                Object {
+                  "WebkitFontSmoothing": "antialiased",
+                  "backgroundColor": "rgba(0, 0, 0, 0)",
+                  "border": "none",
+                  "color": "rgba(0, 0, 0, 0.75)",
+                  "flex": 1,
+                  "fontFamily": "OpenSans",
+                  "fontSize": 13,
+                  "fontWeight": 400,
+                  "height": "initial",
+                  "lineHeight": "17px",
+                  "maxHeight": 201,
+                  "minHeight": 21,
+                  "outlineWidth": 0,
+                  "paddingBottom": 0,
+                  "paddingTop": 0,
+                  "resize": "none",
+                  "textAlign": "left",
+                  "textRendering": "optimizeLegibility",
+                  "width": "100%",
+                  "wrap": "off",
+                }
+              }
+            />
+          </div>
+          <div>
+            <span
+              className="css-5"
+              onClick={[Function]}
+              style={
+                Object {
+                  "WebkitFontSmoothing": "antialiased",
+                  "cursor": "text",
+                  "fontFamily": "kb",
+                  "fontSize": 34,
+                  "fontStyle": "normal",
+                  "fontVariant": "normal",
+                  "fontWeight": "normal",
+                  "left": 231,
+                  "lineHeight": 1,
+                  "marginTop": -30,
+                  "position": "absolute",
+                  "speak": "none",
+                  "textTransform": "none",
+                  "userSelect": "none",
+                }
+              }
+            >
+              
+            </span>
+          </div>
+          <div>
+            <span
               className="css-3"
               onClick={[Function]}
               style={
                 Object {
-                  "alignItems": "stretch",
-                  "alignSelf": "flex-end",
-                  "display": "flex",
-                  "flexDirection": "row",
-                  "justifyContent": "flex-start",
+                  "WebkitFontSmoothing": "antialiased",
+                  "bottom": 6,
+                  "cursor": "pointer",
+                  "fontFamily": "kb",
+                  "fontSize": 16,
+                  "fontStyle": "normal",
+                  "fontVariant": "normal",
+                  "fontWeight": "normal",
+                  "lineHeight": 1,
                   "marginRight": 8,
-                  "marginTop": 13,
+                  "position": "relative",
+                  "speak": "none",
+                  "textTransform": "none",
+                  "userSelect": "none",
                 }
               }
             >
-              <div>
-                <span
-                  className="css-4 bomb"
-                  onClick={[Function]}
-                  style={
-                    Object {
-                      "WebkitFontSmoothing": "antialiased",
-                      "cursor": "pointer",
-                      "fontFamily": "kb",
-                      "fontSize": 16,
-                      "fontStyle": "normal",
-                      "fontVariant": "normal",
-                      "fontWeight": "normal",
-                      "lineHeight": 1,
-                      "paddingRight": 8,
-                      "paddingTop": 8,
-                      "speak": "none",
-                      "textTransform": "none",
-                      "userSelect": "none",
-                    }
-                  }
-                >
-                  
-                </span>
-              </div>
-              <div
-                style={
-                  Object {
-                    "alignItems": "center",
-                    "alignSelf": "flex-start",
-                    "backgroundColor": "#4C8EFF",
-                    "borderColor": "#ffffff",
-                    "borderRadius": 3,
-                    "borderStyle": "solid",
-                    "borderWidth": 1,
-                    "cursor": "pointer",
-                    "display": "flex",
-                    "flexDirection": "column",
-                    "marginLeft": -11,
-                    "marginTop": -6,
-                    "paddingBottom": 1,
-                    "paddingLeft": 2,
-                    "paddingRight": 2,
-                    "paddingTop": 1,
-                  }
-                }
-              >
-                <span
-                  className="css-6"
-                >
-                  NEW
-                </span>
-              </div>
-            </div>
-            <div>
-              <span
-                className="css-4"
-                onClick={[Function]}
-                style={
-                  Object {
-                    "WebkitFontSmoothing": "antialiased",
-                    "cursor": "pointer",
-                    "fontFamily": "kb",
-                    "fontSize": 16,
-                    "fontStyle": "normal",
-                    "fontVariant": "normal",
-                    "fontWeight": "normal",
-                    "lineHeight": 1,
-                    "paddingRight": 8,
-                    "paddingTop": 8,
-                    "speak": "none",
-                    "textTransform": "none",
-                    "userSelect": "none",
-                  }
-                }
-              >
-                
-              </span>
-            </div>
-            <div>
-              <span
-                className="css-4"
-                onClick={[Function]}
-                style={
-                  Object {
-                    "WebkitFontSmoothing": "antialiased",
-                    "cursor": "pointer",
-                    "fontFamily": "kb",
-                    "fontSize": 16,
-                    "fontStyle": "normal",
-                    "fontVariant": "normal",
-                    "fontWeight": "normal",
-                    "lineHeight": 1,
-                    "paddingRight": 8,
-                    "paddingTop": 8,
-                    "speak": "none",
-                    "textTransform": "none",
-                    "userSelect": "none",
-                  }
-                }
-              >
-                
-              </span>
-            </div>
-          </div>
-          <div
-            style={
-              Object {
-                "alignItems": "flex-start",
-                "display": "flex",
-                "flexDirection": "row",
-              }
-            }
-          >
-            <span
-              className="css-7"
-            >
-              
+              
             </span>
+          </div>
+          <div>
             <span
-              className="css-8"
+              className="css-3"
               onClick={[Function]}
+              style={
+                Object {
+                  "WebkitFontSmoothing": "antialiased",
+                  "bottom": 6,
+                  "cursor": "pointer",
+                  "fontFamily": "kb",
+                  "fontSize": 16,
+                  "fontStyle": "normal",
+                  "fontVariant": "normal",
+                  "fontWeight": "normal",
+                  "lineHeight": 1,
+                  "marginRight": 8,
+                  "position": "relative",
+                  "speak": "none",
+                  "textTransform": "none",
+                  "userSelect": "none",
+                }
+              }
             >
-              *bold*, _italics_, \`code\`, &gt;quote
+              
             </span>
           </div>
+        </div>
+        <div
+          style={
+            Object {
+              "alignItems": "flex-start",
+              "display": "flex",
+              "flexDirection": "row",
+            }
+          }
+        >
+          <span
+            className="css-7"
+          >
+            
+          </span>
+          <span
+            className="css-8"
+            onClick={[Function]}
+          >
+            *bold*, _italics_, \`code\`, &gt;quote
+          </span>
         </div>
       </div>
     </div>
@@ -2972,23 +2875,25 @@ Array [
 
 exports[`Storyshots Chat/Conversation/Input Normal 1`] = `
 Array [
-  .css-0 .bomb,
-[data-css-1]:hover .bomb {
+  .css-0 .timer,
+[data-css-1]:hover .timer,
+.css-1.expanded .timer,
+[data-css-1].expanded .timer {
   color: rgba(0, 0, 0, 0.75);
 }
 
-.css-2,
-[data-css-2] {
+.css-3,
+[data-css-3] {
   color: rgba(0, 0, 0, 0.40);
 }
 
-.css-2:hover,
-[data-css-2]:hover {
+.css-3:hover,
+[data-css-3]:hover {
   color: rgba(0, 0, 0, 0.75);
 }
 
-.css-4,
-[data-css-4] {
+.css-5,
+[data-css-5] {
   font-size: 12px;
   line-height: 16px;
   color: rgba(0, 0, 0, 0.40);
@@ -2998,13 +2903,13 @@ Array [
   font-weight: 400;
   flex-grow: 1;
   margin-bottom: 4px;
-  margin-left: 8px;
+  margin-left: 58px;
   text-align: left;
   -webkit-flex-grow: 1;
 }
 
-.css-5,
-[data-css-5] {
+.css-6,
+[data-css-6] {
   font-size: 12px;
   line-height: 16px;
   color: rgba(0, 0, 0, 0.20);
@@ -3015,9 +2920,7 @@ Array [
   font-family: OpenSans;
   font-weight: 400;
   margin-bottom: 4px;
-  margin-left: 8px;
-  margin-right: 8px;
-  margin-top: 0;
+  margin-right: 26px;
   text-align: right;
   -webkit-user-select: text;
   -moz-user-select: text;
@@ -3048,9 +2951,9 @@ Array [
       <div
         style={
           Object {
-            "borderTop": "solid 1px rgba(0, 0, 0, 0.05)",
+            "backgroundColor": "#ffffff",
             "display": "flex",
-            "flexDirection": "row",
+            "flexDirection": "column",
             "width": "100%",
           }
         }
@@ -3058,136 +2961,46 @@ Array [
         <div
           style={
             Object {
+              "alignItems": "flex-end",
               "backgroundColor": "#ffffff",
+              "borderColor": "rgba(0, 0, 0, 0.20)",
+              "borderRadius": 4,
+              "borderStyle": "solid",
+              "borderWidth": 1,
               "display": "flex",
-              "flexDirection": "column",
-              "width": "100%",
+              "flexDirection": "row",
+              "marginLeft": 16,
+              "marginRight": 16,
             }
           }
         >
           <div
+            className="css-1"
+            onClick={[Function]}
             style={
               Object {
-                "alignItems": "flex-end",
+                "alignSelf": "stretch",
+                "backgroundColor": "#ffffff",
+                "borderBottomLeftRadius": 3,
+                "borderRight": "1px solid rgba(0, 0, 0, 0.20)",
+                "borderTopLeftRadius": 3,
+                "cursor": "pointer",
                 "display": "flex",
-                "flexDirection": "row",
+                "flexDirection": "column",
+                "justifyContent": "flex-end",
+                "textAlign": "center",
+                "width": 32,
               }
             }
           >
-            <input
-              multiple={true}
-              onChange={[Function]}
-              style={
-                Object {
-                  "display": "none",
-                }
-              }
-              type="file"
-            />
-            <div
-              style={
-                Object {
-                  "backgroundColor": "#ffffff",
-                  "borderBottom": "1px solid rgba(0, 0, 0, 0)",
-                  "display": "flex",
-                  "flex": 1,
-                  "flexDirection": "row",
-                  "marginLeft": 8,
-                  "marginRight": 8,
-                  "marginTop": 8,
-                  "textAlign": "left",
-                  "width": "100%",
-                }
-              }
-            >
-              <style>
-                ::-webkit-input-placeholder { color: rgba(0,0,0,.4); }
-              </style>
-              <textarea
-                autoFocus={false}
-                className="mousetrap"
-                onBlur={[Function]}
-                onChange={[Function]}
-                onCompositionEnd={[Function]}
-                onCompositionStart={[Function]}
-                onFocus={[Function]}
-                onKeyDown={[Function]}
-                onKeyUp={[Function]}
-                placeholder="Write a message"
-                rows={1}
-                style={
-                  Object {
-                    "WebkitFontSmoothing": "antialiased",
-                    "backgroundColor": "rgba(0, 0, 0, 0)",
-                    "border": "none",
-                    "color": "rgba(0, 0, 0, 0.75)",
-                    "flex": 1,
-                    "fontFamily": "OpenSans",
-                    "fontSize": 13,
-                    "fontWeight": 400,
-                    "height": "initial",
-                    "lineHeight": "17px",
-                    "maxHeight": 101,
-                    "minHeight": 21,
-                    "outlineWidth": 0,
-                    "paddingBottom": 0,
-                    "paddingTop": 0,
-                    "resize": "none",
-                    "textAlign": "left",
-                    "textRendering": "optimizeLegibility",
-                    "width": "100%",
-                    "wrap": "off",
-                  }
-                }
-              />
-            </div>
-            <div
-              className="css-1"
-              onClick={[Function]}
-              style={
-                Object {
-                  "alignItems": "stretch",
-                  "alignSelf": "flex-end",
-                  "display": "flex",
-                  "flexDirection": "row",
-                  "justifyContent": "flex-start",
-                  "marginTop": 13,
-                }
-              }
-            >
-              <div>
-                <span
-                  className="css-2 bomb"
-                  onClick={[Function]}
-                  style={
-                    Object {
-                      "WebkitFontSmoothing": "antialiased",
-                      "cursor": "pointer",
-                      "fontFamily": "kb",
-                      "fontSize": 16,
-                      "fontStyle": "normal",
-                      "fontVariant": "normal",
-                      "fontWeight": "normal",
-                      "lineHeight": 1,
-                      "paddingRight": 8,
-                      "paddingTop": 8,
-                      "speak": "none",
-                      "textTransform": "none",
-                      "userSelect": "none",
-                    }
-                  }
-                >
-                  
-                </span>
-              </div>
-            </div>
             <div>
               <span
-                className="css-2"
+                className="css-3 timer"
                 onClick={[Function]}
                 style={
                   Object {
                     "WebkitFontSmoothing": "antialiased",
+                    "bottom": 6,
                     "cursor": "pointer",
                     "fontFamily": "kb",
                     "fontSize": 16,
@@ -3195,64 +3008,158 @@ Array [
                     "fontVariant": "normal",
                     "fontWeight": "normal",
                     "lineHeight": 1,
-                    "paddingRight": 8,
-                    "paddingTop": 8,
+                    "position": "relative",
                     "speak": "none",
                     "textTransform": "none",
                     "userSelect": "none",
                   }
                 }
               >
-                
-              </span>
-            </div>
-            <div>
-              <span
-                className="css-2"
-                onClick={[Function]}
-                style={
-                  Object {
-                    "WebkitFontSmoothing": "antialiased",
-                    "cursor": "pointer",
-                    "fontFamily": "kb",
-                    "fontSize": 16,
-                    "fontStyle": "normal",
-                    "fontVariant": "normal",
-                    "fontWeight": "normal",
-                    "lineHeight": 1,
-                    "paddingRight": 8,
-                    "paddingTop": 8,
-                    "speak": "none",
-                    "textTransform": "none",
-                    "userSelect": "none",
-                  }
-                }
-              >
-                
+                
               </span>
             </div>
           </div>
+          <input
+            multiple={true}
+            onChange={[Function]}
+            style={
+              Object {
+                "display": "none",
+              }
+            }
+            type="file"
+          />
           <div
             style={
               Object {
-                "alignItems": "flex-start",
+                "backgroundColor": "#ffffff",
+                "borderBottom": "1px solid rgba(0, 0, 0, 0)",
                 "display": "flex",
+                "flex": 1,
                 "flexDirection": "row",
+                "paddingBottom": 2,
+                "paddingLeft": 6,
+                "paddingRight": 6,
+                "paddingTop": 8,
+                "textAlign": "left",
+                "width": "100%",
               }
             }
           >
+            <style>
+              ::-webkit-input-placeholder { color: rgba(0,0,0,.4); }
+            </style>
+            <textarea
+              autoFocus={false}
+              className="mousetrap"
+              onBlur={[Function]}
+              onChange={[Function]}
+              onCompositionEnd={[Function]}
+              onCompositionStart={[Function]}
+              onFocus={[Function]}
+              onKeyDown={[Function]}
+              onKeyUp={[Function]}
+              placeholder="Write a message"
+              rows={1}
+              style={
+                Object {
+                  "WebkitFontSmoothing": "antialiased",
+                  "backgroundColor": "rgba(0, 0, 0, 0)",
+                  "border": "none",
+                  "color": "rgba(0, 0, 0, 0.75)",
+                  "flex": 1,
+                  "fontFamily": "OpenSans",
+                  "fontSize": 13,
+                  "fontWeight": 400,
+                  "height": "initial",
+                  "lineHeight": "17px",
+                  "maxHeight": 201,
+                  "minHeight": 21,
+                  "outlineWidth": 0,
+                  "paddingBottom": 0,
+                  "paddingTop": 0,
+                  "resize": "none",
+                  "textAlign": "left",
+                  "textRendering": "optimizeLegibility",
+                  "width": "100%",
+                  "wrap": "off",
+                }
+              }
+            />
+          </div>
+          <div>
             <span
-              className="css-4"
-            >
-              
-            </span>
-            <span
-              className="css-5"
+              className="css-3"
               onClick={[Function]}
+              style={
+                Object {
+                  "WebkitFontSmoothing": "antialiased",
+                  "bottom": 6,
+                  "cursor": "pointer",
+                  "fontFamily": "kb",
+                  "fontSize": 16,
+                  "fontStyle": "normal",
+                  "fontVariant": "normal",
+                  "fontWeight": "normal",
+                  "lineHeight": 1,
+                  "marginRight": 8,
+                  "position": "relative",
+                  "speak": "none",
+                  "textTransform": "none",
+                  "userSelect": "none",
+                }
+              }
             >
-              *bold*, _italics_, \`code\`, &gt;quote
+              
             </span>
           </div>
+          <div>
+            <span
+              className="css-3"
+              onClick={[Function]}
+              style={
+                Object {
+                  "WebkitFontSmoothing": "antialiased",
+                  "bottom": 6,
+                  "cursor": "pointer",
+                  "fontFamily": "kb",
+                  "fontSize": 16,
+                  "fontStyle": "normal",
+                  "fontVariant": "normal",
+                  "fontWeight": "normal",
+                  "lineHeight": 1,
+                  "marginRight": 8,
+                  "position": "relative",
+                  "speak": "none",
+                  "textTransform": "none",
+                  "userSelect": "none",
+                }
+              }
+            >
+              
+            </span>
+          </div>
+        </div>
+        <div
+          style={
+            Object {
+              "alignItems": "flex-start",
+              "display": "flex",
+              "flexDirection": "row",
+            }
+          }
+        >
+          <span
+            className="css-5"
+          >
+            
+          </span>
+          <span
+            className="css-6"
+            onClick={[Function]}
+          >
+            *bold*, _italics_, \`code\`, &gt;quote
+          </span>
         </div>
       </div>
     </div>
@@ -3281,23 +3188,25 @@ Array [
 
 exports[`Storyshots Chat/Conversation/Input Pending waiting 1`] = `
 Array [
-  .css-0 .bomb,
-[data-css-1]:hover .bomb {
+  .css-0 .timer,
+[data-css-1]:hover .timer,
+.css-1.expanded .timer,
+[data-css-1].expanded .timer {
   color: rgba(0, 0, 0, 0.75);
 }
 
-.css-2,
-[data-css-2] {
+.css-3,
+[data-css-3] {
   color: rgba(0, 0, 0, 0.40);
 }
 
-.css-2:hover,
-[data-css-2]:hover {
+.css-3:hover,
+[data-css-3]:hover {
   color: rgba(0, 0, 0, 0.75);
 }
 
-.css-4,
-[data-css-4] {
+.css-5,
+[data-css-5] {
   font-size: 12px;
   line-height: 16px;
   color: rgba(0, 0, 0, 0.40);
@@ -3307,13 +3216,13 @@ Array [
   font-weight: 400;
   flex-grow: 1;
   margin-bottom: 4px;
-  margin-left: 8px;
+  margin-left: 58px;
   text-align: left;
   -webkit-flex-grow: 1;
 }
 
-.css-5,
-[data-css-5] {
+.css-6,
+[data-css-6] {
   font-size: 12px;
   line-height: 16px;
   color: rgba(0, 0, 0, 0.20);
@@ -3324,9 +3233,7 @@ Array [
   font-family: OpenSans;
   font-weight: 400;
   margin-bottom: 4px;
-  margin-left: 8px;
-  margin-right: 8px;
-  margin-top: 0;
+  margin-right: 26px;
   text-align: right;
   -webkit-user-select: text;
   -moz-user-select: text;
@@ -3357,9 +3264,9 @@ Array [
       <div
         style={
           Object {
-            "borderTop": "solid 1px rgba(0, 0, 0, 0.05)",
+            "backgroundColor": "#ffffff",
             "display": "flex",
-            "flexDirection": "row",
+            "flexDirection": "column",
             "width": "100%",
           }
         }
@@ -3367,136 +3274,46 @@ Array [
         <div
           style={
             Object {
+              "alignItems": "flex-end",
               "backgroundColor": "#ffffff",
+              "borderColor": "rgba(0, 0, 0, 0.20)",
+              "borderRadius": 4,
+              "borderStyle": "solid",
+              "borderWidth": 1,
               "display": "flex",
-              "flexDirection": "column",
-              "width": "100%",
+              "flexDirection": "row",
+              "marginLeft": 16,
+              "marginRight": 16,
             }
           }
         >
           <div
+            className="css-1"
+            onClick={[Function]}
             style={
               Object {
-                "alignItems": "flex-end",
+                "alignSelf": "stretch",
+                "backgroundColor": "#ffffff",
+                "borderBottomLeftRadius": 3,
+                "borderRight": "1px solid rgba(0, 0, 0, 0.20)",
+                "borderTopLeftRadius": 3,
+                "cursor": "pointer",
                 "display": "flex",
-                "flexDirection": "row",
+                "flexDirection": "column",
+                "justifyContent": "flex-end",
+                "textAlign": "center",
+                "width": 32,
               }
             }
           >
-            <input
-              multiple={true}
-              onChange={[Function]}
-              style={
-                Object {
-                  "display": "none",
-                }
-              }
-              type="file"
-            />
-            <div
-              style={
-                Object {
-                  "backgroundColor": "#ffffff",
-                  "borderBottom": "1px solid rgba(0, 0, 0, 0)",
-                  "display": "flex",
-                  "flex": 1,
-                  "flexDirection": "row",
-                  "marginLeft": 8,
-                  "marginRight": 8,
-                  "marginTop": 8,
-                  "textAlign": "left",
-                  "width": "100%",
-                }
-              }
-            >
-              <style>
-                ::-webkit-input-placeholder { color: rgba(0,0,0,.4); }
-              </style>
-              <textarea
-                autoFocus={false}
-                className="mousetrap"
-                onBlur={[Function]}
-                onChange={[Function]}
-                onCompositionEnd={[Function]}
-                onCompositionStart={[Function]}
-                onFocus={[Function]}
-                onKeyDown={[Function]}
-                onKeyUp={[Function]}
-                placeholder="Write a message"
-                rows={1}
-                style={
-                  Object {
-                    "WebkitFontSmoothing": "antialiased",
-                    "backgroundColor": "rgba(0, 0, 0, 0)",
-                    "border": "none",
-                    "color": "rgba(0, 0, 0, 0.75)",
-                    "flex": 1,
-                    "fontFamily": "OpenSans",
-                    "fontSize": 13,
-                    "fontWeight": 400,
-                    "height": "initial",
-                    "lineHeight": "17px",
-                    "maxHeight": 101,
-                    "minHeight": 21,
-                    "outlineWidth": 0,
-                    "paddingBottom": 0,
-                    "paddingTop": 0,
-                    "resize": "none",
-                    "textAlign": "left",
-                    "textRendering": "optimizeLegibility",
-                    "width": "100%",
-                    "wrap": "off",
-                  }
-                }
-              />
-            </div>
-            <div
-              className="css-1"
-              onClick={[Function]}
-              style={
-                Object {
-                  "alignItems": "stretch",
-                  "alignSelf": "flex-end",
-                  "display": "flex",
-                  "flexDirection": "row",
-                  "justifyContent": "flex-start",
-                  "marginTop": 13,
-                }
-              }
-            >
-              <div>
-                <span
-                  className="css-2 bomb"
-                  onClick={[Function]}
-                  style={
-                    Object {
-                      "WebkitFontSmoothing": "antialiased",
-                      "cursor": "pointer",
-                      "fontFamily": "kb",
-                      "fontSize": 16,
-                      "fontStyle": "normal",
-                      "fontVariant": "normal",
-                      "fontWeight": "normal",
-                      "lineHeight": 1,
-                      "paddingRight": 8,
-                      "paddingTop": 8,
-                      "speak": "none",
-                      "textTransform": "none",
-                      "userSelect": "none",
-                    }
-                  }
-                >
-                  
-                </span>
-              </div>
-            </div>
             <div>
               <span
-                className="css-2"
+                className="css-3 timer"
                 onClick={[Function]}
                 style={
                   Object {
                     "WebkitFontSmoothing": "antialiased",
+                    "bottom": 6,
                     "cursor": "pointer",
                     "fontFamily": "kb",
                     "fontSize": 16,
@@ -3504,64 +3321,158 @@ Array [
                     "fontVariant": "normal",
                     "fontWeight": "normal",
                     "lineHeight": 1,
-                    "paddingRight": 8,
-                    "paddingTop": 8,
+                    "position": "relative",
                     "speak": "none",
                     "textTransform": "none",
                     "userSelect": "none",
                   }
                 }
               >
-                
-              </span>
-            </div>
-            <div>
-              <span
-                className="css-2"
-                onClick={[Function]}
-                style={
-                  Object {
-                    "WebkitFontSmoothing": "antialiased",
-                    "cursor": "pointer",
-                    "fontFamily": "kb",
-                    "fontSize": 16,
-                    "fontStyle": "normal",
-                    "fontVariant": "normal",
-                    "fontWeight": "normal",
-                    "lineHeight": 1,
-                    "paddingRight": 8,
-                    "paddingTop": 8,
-                    "speak": "none",
-                    "textTransform": "none",
-                    "userSelect": "none",
-                  }
-                }
-              >
-                
+                
               </span>
             </div>
           </div>
+          <input
+            multiple={true}
+            onChange={[Function]}
+            style={
+              Object {
+                "display": "none",
+              }
+            }
+            type="file"
+          />
           <div
             style={
               Object {
-                "alignItems": "flex-start",
+                "backgroundColor": "#ffffff",
+                "borderBottom": "1px solid rgba(0, 0, 0, 0)",
                 "display": "flex",
+                "flex": 1,
                 "flexDirection": "row",
+                "paddingBottom": 2,
+                "paddingLeft": 6,
+                "paddingRight": 6,
+                "paddingTop": 8,
+                "textAlign": "left",
+                "width": "100%",
               }
             }
           >
+            <style>
+              ::-webkit-input-placeholder { color: rgba(0,0,0,.4); }
+            </style>
+            <textarea
+              autoFocus={false}
+              className="mousetrap"
+              onBlur={[Function]}
+              onChange={[Function]}
+              onCompositionEnd={[Function]}
+              onCompositionStart={[Function]}
+              onFocus={[Function]}
+              onKeyDown={[Function]}
+              onKeyUp={[Function]}
+              placeholder="Write a message"
+              rows={1}
+              style={
+                Object {
+                  "WebkitFontSmoothing": "antialiased",
+                  "backgroundColor": "rgba(0, 0, 0, 0)",
+                  "border": "none",
+                  "color": "rgba(0, 0, 0, 0.75)",
+                  "flex": 1,
+                  "fontFamily": "OpenSans",
+                  "fontSize": 13,
+                  "fontWeight": 400,
+                  "height": "initial",
+                  "lineHeight": "17px",
+                  "maxHeight": 201,
+                  "minHeight": 21,
+                  "outlineWidth": 0,
+                  "paddingBottom": 0,
+                  "paddingTop": 0,
+                  "resize": "none",
+                  "textAlign": "left",
+                  "textRendering": "optimizeLegibility",
+                  "width": "100%",
+                  "wrap": "off",
+                }
+              }
+            />
+          </div>
+          <div>
             <span
-              className="css-4"
-            >
-              
-            </span>
-            <span
-              className="css-5"
+              className="css-3"
               onClick={[Function]}
+              style={
+                Object {
+                  "WebkitFontSmoothing": "antialiased",
+                  "bottom": 6,
+                  "cursor": "pointer",
+                  "fontFamily": "kb",
+                  "fontSize": 16,
+                  "fontStyle": "normal",
+                  "fontVariant": "normal",
+                  "fontWeight": "normal",
+                  "lineHeight": 1,
+                  "marginRight": 8,
+                  "position": "relative",
+                  "speak": "none",
+                  "textTransform": "none",
+                  "userSelect": "none",
+                }
+              }
             >
-              *bold*, _italics_, \`code\`, &gt;quote
+              
             </span>
           </div>
+          <div>
+            <span
+              className="css-3"
+              onClick={[Function]}
+              style={
+                Object {
+                  "WebkitFontSmoothing": "antialiased",
+                  "bottom": 6,
+                  "cursor": "pointer",
+                  "fontFamily": "kb",
+                  "fontSize": 16,
+                  "fontStyle": "normal",
+                  "fontVariant": "normal",
+                  "fontWeight": "normal",
+                  "lineHeight": 1,
+                  "marginRight": 8,
+                  "position": "relative",
+                  "speak": "none",
+                  "textTransform": "none",
+                  "userSelect": "none",
+                }
+              }
+            >
+              
+            </span>
+          </div>
+        </div>
+        <div
+          style={
+            Object {
+              "alignItems": "flex-start",
+              "display": "flex",
+              "flexDirection": "row",
+            }
+          }
+        >
+          <span
+            className="css-5"
+          >
+            
+          </span>
+          <span
+            className="css-6"
+            onClick={[Function]}
+          >
+            *bold*, _italics_, \`code\`, &gt;quote
+          </span>
         </div>
       </div>
     </div>
@@ -3590,35 +3501,21 @@ Array [
 
 exports[`Storyshots Chat/Conversation/Input Typing 1 1`] = `
 Array [
-  .css-0 .bomb,
-[data-css-1]:hover .bomb {
+  .css-0 .timer,
+[data-css-1]:hover .timer,
+.css-1.expanded .timer,
+[data-css-1].expanded .timer {
   color: rgba(0, 0, 0, 0.75);
 }
 
-.css-2,
-[data-css-2] {
+.css-3,
+[data-css-3] {
   color: rgba(0, 0, 0, 0.40);
 }
 
-.css-2:hover,
-[data-css-2]:hover {
+.css-3:hover,
+[data-css-3]:hover {
   color: rgba(0, 0, 0, 0.75);
-}
-
-.css-4,
-[data-css-4] {
-  font-size: 12px;
-  line-height: 16px;
-  color: rgba(0, 0, 0, 0.40);
-  -webkit-font-smoothing: antialiased;
-  text-rendering: optimizeLegibility;
-  font-family: OpenSans;
-  font-weight: 400;
-  flex-grow: 1;
-  margin-bottom: 4px;
-  margin-left: 8px;
-  text-align: left;
-  -webkit-flex-grow: 1;
 }
 
 .css-5,
@@ -3629,11 +3526,27 @@ Array [
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
   font-family: OpenSans;
-  font-weight: 600;
+  font-weight: 400;
+  flex-grow: 1;
+  margin-bottom: 4px;
+  margin-left: 58px;
+  text-align: left;
+  -webkit-flex-grow: 1;
 }
 
 .css-6,
 [data-css-6] {
+  font-size: 12px;
+  line-height: 16px;
+  color: rgba(0, 0, 0, 0.40);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  font-family: OpenSans;
+  font-weight: 600;
+}
+
+.css-7,
+[data-css-7] {
   font-size: 12px;
   line-height: 16px;
   color: rgba(0, 0, 0, 0.20);
@@ -3644,9 +3557,7 @@ Array [
   font-family: OpenSans;
   font-weight: 400;
   margin-bottom: 4px;
-  margin-left: 8px;
-  margin-right: 8px;
-  margin-top: 0;
+  margin-right: 26px;
   text-align: right;
   -webkit-user-select: text;
   -moz-user-select: text;
@@ -3677,9 +3588,9 @@ Array [
       <div
         style={
           Object {
-            "borderTop": "solid 1px rgba(0, 0, 0, 0.05)",
+            "backgroundColor": "#ffffff",
             "display": "flex",
-            "flexDirection": "row",
+            "flexDirection": "column",
             "width": "100%",
           }
         }
@@ -3687,136 +3598,46 @@ Array [
         <div
           style={
             Object {
+              "alignItems": "flex-end",
               "backgroundColor": "#ffffff",
+              "borderColor": "rgba(0, 0, 0, 0.20)",
+              "borderRadius": 4,
+              "borderStyle": "solid",
+              "borderWidth": 1,
               "display": "flex",
-              "flexDirection": "column",
-              "width": "100%",
+              "flexDirection": "row",
+              "marginLeft": 16,
+              "marginRight": 16,
             }
           }
         >
           <div
+            className="css-1"
+            onClick={[Function]}
             style={
               Object {
-                "alignItems": "flex-end",
+                "alignSelf": "stretch",
+                "backgroundColor": "#ffffff",
+                "borderBottomLeftRadius": 3,
+                "borderRight": "1px solid rgba(0, 0, 0, 0.20)",
+                "borderTopLeftRadius": 3,
+                "cursor": "pointer",
                 "display": "flex",
-                "flexDirection": "row",
+                "flexDirection": "column",
+                "justifyContent": "flex-end",
+                "textAlign": "center",
+                "width": 32,
               }
             }
           >
-            <input
-              multiple={true}
-              onChange={[Function]}
-              style={
-                Object {
-                  "display": "none",
-                }
-              }
-              type="file"
-            />
-            <div
-              style={
-                Object {
-                  "backgroundColor": "#ffffff",
-                  "borderBottom": "1px solid rgba(0, 0, 0, 0)",
-                  "display": "flex",
-                  "flex": 1,
-                  "flexDirection": "row",
-                  "marginLeft": 8,
-                  "marginRight": 8,
-                  "marginTop": 8,
-                  "textAlign": "left",
-                  "width": "100%",
-                }
-              }
-            >
-              <style>
-                ::-webkit-input-placeholder { color: rgba(0,0,0,.4); }
-              </style>
-              <textarea
-                autoFocus={false}
-                className="mousetrap"
-                onBlur={[Function]}
-                onChange={[Function]}
-                onCompositionEnd={[Function]}
-                onCompositionStart={[Function]}
-                onFocus={[Function]}
-                onKeyDown={[Function]}
-                onKeyUp={[Function]}
-                placeholder="Write a message"
-                rows={1}
-                style={
-                  Object {
-                    "WebkitFontSmoothing": "antialiased",
-                    "backgroundColor": "rgba(0, 0, 0, 0)",
-                    "border": "none",
-                    "color": "rgba(0, 0, 0, 0.75)",
-                    "flex": 1,
-                    "fontFamily": "OpenSans",
-                    "fontSize": 13,
-                    "fontWeight": 400,
-                    "height": "initial",
-                    "lineHeight": "17px",
-                    "maxHeight": 101,
-                    "minHeight": 21,
-                    "outlineWidth": 0,
-                    "paddingBottom": 0,
-                    "paddingTop": 0,
-                    "resize": "none",
-                    "textAlign": "left",
-                    "textRendering": "optimizeLegibility",
-                    "width": "100%",
-                    "wrap": "off",
-                  }
-                }
-              />
-            </div>
-            <div
-              className="css-1"
-              onClick={[Function]}
-              style={
-                Object {
-                  "alignItems": "stretch",
-                  "alignSelf": "flex-end",
-                  "display": "flex",
-                  "flexDirection": "row",
-                  "justifyContent": "flex-start",
-                  "marginTop": 13,
-                }
-              }
-            >
-              <div>
-                <span
-                  className="css-2 bomb"
-                  onClick={[Function]}
-                  style={
-                    Object {
-                      "WebkitFontSmoothing": "antialiased",
-                      "cursor": "pointer",
-                      "fontFamily": "kb",
-                      "fontSize": 16,
-                      "fontStyle": "normal",
-                      "fontVariant": "normal",
-                      "fontWeight": "normal",
-                      "lineHeight": 1,
-                      "paddingRight": 8,
-                      "paddingTop": 8,
-                      "speak": "none",
-                      "textTransform": "none",
-                      "userSelect": "none",
-                    }
-                  }
-                >
-                  
-                </span>
-              </div>
-            </div>
             <div>
               <span
-                className="css-2"
+                className="css-3 timer"
                 onClick={[Function]}
                 style={
                   Object {
                     "WebkitFontSmoothing": "antialiased",
+                    "bottom": 6,
                     "cursor": "pointer",
                     "fontFamily": "kb",
                     "fontSize": 16,
@@ -3824,69 +3645,163 @@ Array [
                     "fontVariant": "normal",
                     "fontWeight": "normal",
                     "lineHeight": 1,
-                    "paddingRight": 8,
-                    "paddingTop": 8,
+                    "position": "relative",
                     "speak": "none",
                     "textTransform": "none",
                     "userSelect": "none",
                   }
                 }
               >
-                
-              </span>
-            </div>
-            <div>
-              <span
-                className="css-2"
-                onClick={[Function]}
-                style={
-                  Object {
-                    "WebkitFontSmoothing": "antialiased",
-                    "cursor": "pointer",
-                    "fontFamily": "kb",
-                    "fontSize": 16,
-                    "fontStyle": "normal",
-                    "fontVariant": "normal",
-                    "fontWeight": "normal",
-                    "lineHeight": 1,
-                    "paddingRight": 8,
-                    "paddingTop": 8,
-                    "speak": "none",
-                    "textTransform": "none",
-                    "userSelect": "none",
-                  }
-                }
-              >
-                
+                
               </span>
             </div>
           </div>
+          <input
+            multiple={true}
+            onChange={[Function]}
+            style={
+              Object {
+                "display": "none",
+              }
+            }
+            type="file"
+          />
           <div
             style={
               Object {
-                "alignItems": "flex-start",
+                "backgroundColor": "#ffffff",
+                "borderBottom": "1px solid rgba(0, 0, 0, 0)",
                 "display": "flex",
+                "flex": 1,
                 "flexDirection": "row",
+                "paddingBottom": 2,
+                "paddingLeft": 6,
+                "paddingRight": 6,
+                "paddingTop": 8,
+                "textAlign": "left",
+                "width": "100%",
               }
             }
           >
+            <style>
+              ::-webkit-input-placeholder { color: rgba(0,0,0,.4); }
+            </style>
+            <textarea
+              autoFocus={false}
+              className="mousetrap"
+              onBlur={[Function]}
+              onChange={[Function]}
+              onCompositionEnd={[Function]}
+              onCompositionStart={[Function]}
+              onFocus={[Function]}
+              onKeyDown={[Function]}
+              onKeyUp={[Function]}
+              placeholder="Write a message"
+              rows={1}
+              style={
+                Object {
+                  "WebkitFontSmoothing": "antialiased",
+                  "backgroundColor": "rgba(0, 0, 0, 0)",
+                  "border": "none",
+                  "color": "rgba(0, 0, 0, 0.75)",
+                  "flex": 1,
+                  "fontFamily": "OpenSans",
+                  "fontSize": 13,
+                  "fontWeight": 400,
+                  "height": "initial",
+                  "lineHeight": "17px",
+                  "maxHeight": 201,
+                  "minHeight": 21,
+                  "outlineWidth": 0,
+                  "paddingBottom": 0,
+                  "paddingTop": 0,
+                  "resize": "none",
+                  "textAlign": "left",
+                  "textRendering": "optimizeLegibility",
+                  "width": "100%",
+                  "wrap": "off",
+                }
+              }
+            />
+          </div>
+          <div>
             <span
-              className="css-4"
-            >
-              <span
-                className="css-5"
-              >
-                chris
-              </span>
-               is typing
-            </span>
-            <span
-              className="css-6"
+              className="css-3"
               onClick={[Function]}
+              style={
+                Object {
+                  "WebkitFontSmoothing": "antialiased",
+                  "bottom": 6,
+                  "cursor": "pointer",
+                  "fontFamily": "kb",
+                  "fontSize": 16,
+                  "fontStyle": "normal",
+                  "fontVariant": "normal",
+                  "fontWeight": "normal",
+                  "lineHeight": 1,
+                  "marginRight": 8,
+                  "position": "relative",
+                  "speak": "none",
+                  "textTransform": "none",
+                  "userSelect": "none",
+                }
+              }
             >
-              *bold*, _italics_, \`code\`, &gt;quote
+              
             </span>
           </div>
+          <div>
+            <span
+              className="css-3"
+              onClick={[Function]}
+              style={
+                Object {
+                  "WebkitFontSmoothing": "antialiased",
+                  "bottom": 6,
+                  "cursor": "pointer",
+                  "fontFamily": "kb",
+                  "fontSize": 16,
+                  "fontStyle": "normal",
+                  "fontVariant": "normal",
+                  "fontWeight": "normal",
+                  "lineHeight": 1,
+                  "marginRight": 8,
+                  "position": "relative",
+                  "speak": "none",
+                  "textTransform": "none",
+                  "userSelect": "none",
+                }
+              }
+            >
+              
+            </span>
+          </div>
+        </div>
+        <div
+          style={
+            Object {
+              "alignItems": "flex-start",
+              "display": "flex",
+              "flexDirection": "row",
+            }
+          }
+        >
+          <span
+            className="css-5"
+          >
+            <span
+              className="css-6"
+            >
+              chris
+            </span>
+             is typing
+          </span>
+          <span
+            className="css-7"
+            onClick={[Function]}
+          >
+            *bold*, _italics_, \`code\`, &gt;quote
+          </span>
         </div>
       </div>
     </div>
@@ -3915,35 +3830,21 @@ Array [
 
 exports[`Storyshots Chat/Conversation/Input Typing 2 1`] = `
 Array [
-  .css-0 .bomb,
-[data-css-1]:hover .bomb {
+  .css-0 .timer,
+[data-css-1]:hover .timer,
+.css-1.expanded .timer,
+[data-css-1].expanded .timer {
   color: rgba(0, 0, 0, 0.75);
 }
 
-.css-2,
-[data-css-2] {
+.css-3,
+[data-css-3] {
   color: rgba(0, 0, 0, 0.40);
 }
 
-.css-2:hover,
-[data-css-2]:hover {
+.css-3:hover,
+[data-css-3]:hover {
   color: rgba(0, 0, 0, 0.75);
-}
-
-.css-4,
-[data-css-4] {
-  font-size: 12px;
-  line-height: 16px;
-  color: rgba(0, 0, 0, 0.40);
-  -webkit-font-smoothing: antialiased;
-  text-rendering: optimizeLegibility;
-  font-family: OpenSans;
-  font-weight: 400;
-  flex-grow: 1;
-  margin-bottom: 4px;
-  margin-left: 8px;
-  text-align: left;
-  -webkit-flex-grow: 1;
 }
 
 .css-5,
@@ -3954,11 +3855,27 @@ Array [
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
   font-family: OpenSans;
-  font-weight: 600;
+  font-weight: 400;
+  flex-grow: 1;
+  margin-bottom: 4px;
+  margin-left: 58px;
+  text-align: left;
+  -webkit-flex-grow: 1;
 }
 
 .css-6,
 [data-css-6] {
+  font-size: 12px;
+  line-height: 16px;
+  color: rgba(0, 0, 0, 0.40);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  font-family: OpenSans;
+  font-weight: 600;
+}
+
+.css-7,
+[data-css-7] {
   font-size: 12px;
   line-height: 16px;
   color: rgba(0, 0, 0, 0.20);
@@ -3969,9 +3886,7 @@ Array [
   font-family: OpenSans;
   font-weight: 400;
   margin-bottom: 4px;
-  margin-left: 8px;
-  margin-right: 8px;
-  margin-top: 0;
+  margin-right: 26px;
   text-align: right;
   -webkit-user-select: text;
   -moz-user-select: text;
@@ -4002,9 +3917,9 @@ Array [
       <div
         style={
           Object {
-            "borderTop": "solid 1px rgba(0, 0, 0, 0.05)",
+            "backgroundColor": "#ffffff",
             "display": "flex",
-            "flexDirection": "row",
+            "flexDirection": "column",
             "width": "100%",
           }
         }
@@ -4012,136 +3927,46 @@ Array [
         <div
           style={
             Object {
+              "alignItems": "flex-end",
               "backgroundColor": "#ffffff",
+              "borderColor": "rgba(0, 0, 0, 0.20)",
+              "borderRadius": 4,
+              "borderStyle": "solid",
+              "borderWidth": 1,
               "display": "flex",
-              "flexDirection": "column",
-              "width": "100%",
+              "flexDirection": "row",
+              "marginLeft": 16,
+              "marginRight": 16,
             }
           }
         >
           <div
+            className="css-1"
+            onClick={[Function]}
             style={
               Object {
-                "alignItems": "flex-end",
+                "alignSelf": "stretch",
+                "backgroundColor": "#ffffff",
+                "borderBottomLeftRadius": 3,
+                "borderRight": "1px solid rgba(0, 0, 0, 0.20)",
+                "borderTopLeftRadius": 3,
+                "cursor": "pointer",
                 "display": "flex",
-                "flexDirection": "row",
+                "flexDirection": "column",
+                "justifyContent": "flex-end",
+                "textAlign": "center",
+                "width": 32,
               }
             }
           >
-            <input
-              multiple={true}
-              onChange={[Function]}
-              style={
-                Object {
-                  "display": "none",
-                }
-              }
-              type="file"
-            />
-            <div
-              style={
-                Object {
-                  "backgroundColor": "#ffffff",
-                  "borderBottom": "1px solid rgba(0, 0, 0, 0)",
-                  "display": "flex",
-                  "flex": 1,
-                  "flexDirection": "row",
-                  "marginLeft": 8,
-                  "marginRight": 8,
-                  "marginTop": 8,
-                  "textAlign": "left",
-                  "width": "100%",
-                }
-              }
-            >
-              <style>
-                ::-webkit-input-placeholder { color: rgba(0,0,0,.4); }
-              </style>
-              <textarea
-                autoFocus={false}
-                className="mousetrap"
-                onBlur={[Function]}
-                onChange={[Function]}
-                onCompositionEnd={[Function]}
-                onCompositionStart={[Function]}
-                onFocus={[Function]}
-                onKeyDown={[Function]}
-                onKeyUp={[Function]}
-                placeholder="Write a message"
-                rows={1}
-                style={
-                  Object {
-                    "WebkitFontSmoothing": "antialiased",
-                    "backgroundColor": "rgba(0, 0, 0, 0)",
-                    "border": "none",
-                    "color": "rgba(0, 0, 0, 0.75)",
-                    "flex": 1,
-                    "fontFamily": "OpenSans",
-                    "fontSize": 13,
-                    "fontWeight": 400,
-                    "height": "initial",
-                    "lineHeight": "17px",
-                    "maxHeight": 101,
-                    "minHeight": 21,
-                    "outlineWidth": 0,
-                    "paddingBottom": 0,
-                    "paddingTop": 0,
-                    "resize": "none",
-                    "textAlign": "left",
-                    "textRendering": "optimizeLegibility",
-                    "width": "100%",
-                    "wrap": "off",
-                  }
-                }
-              />
-            </div>
-            <div
-              className="css-1"
-              onClick={[Function]}
-              style={
-                Object {
-                  "alignItems": "stretch",
-                  "alignSelf": "flex-end",
-                  "display": "flex",
-                  "flexDirection": "row",
-                  "justifyContent": "flex-start",
-                  "marginTop": 13,
-                }
-              }
-            >
-              <div>
-                <span
-                  className="css-2 bomb"
-                  onClick={[Function]}
-                  style={
-                    Object {
-                      "WebkitFontSmoothing": "antialiased",
-                      "cursor": "pointer",
-                      "fontFamily": "kb",
-                      "fontSize": 16,
-                      "fontStyle": "normal",
-                      "fontVariant": "normal",
-                      "fontWeight": "normal",
-                      "lineHeight": 1,
-                      "paddingRight": 8,
-                      "paddingTop": 8,
-                      "speak": "none",
-                      "textTransform": "none",
-                      "userSelect": "none",
-                    }
-                  }
-                >
-                  
-                </span>
-              </div>
-            </div>
             <div>
               <span
-                className="css-2"
+                className="css-3 timer"
                 onClick={[Function]}
                 style={
                   Object {
                     "WebkitFontSmoothing": "antialiased",
+                    "bottom": 6,
                     "cursor": "pointer",
                     "fontFamily": "kb",
                     "fontSize": 16,
@@ -4149,75 +3974,169 @@ Array [
                     "fontVariant": "normal",
                     "fontWeight": "normal",
                     "lineHeight": 1,
-                    "paddingRight": 8,
-                    "paddingTop": 8,
+                    "position": "relative",
                     "speak": "none",
                     "textTransform": "none",
                     "userSelect": "none",
                   }
                 }
               >
-                
-              </span>
-            </div>
-            <div>
-              <span
-                className="css-2"
-                onClick={[Function]}
-                style={
-                  Object {
-                    "WebkitFontSmoothing": "antialiased",
-                    "cursor": "pointer",
-                    "fontFamily": "kb",
-                    "fontSize": 16,
-                    "fontStyle": "normal",
-                    "fontVariant": "normal",
-                    "fontWeight": "normal",
-                    "lineHeight": 1,
-                    "paddingRight": 8,
-                    "paddingTop": 8,
-                    "speak": "none",
-                    "textTransform": "none",
-                    "userSelect": "none",
-                  }
-                }
-              >
-                
+                
               </span>
             </div>
           </div>
+          <input
+            multiple={true}
+            onChange={[Function]}
+            style={
+              Object {
+                "display": "none",
+              }
+            }
+            type="file"
+          />
           <div
             style={
               Object {
-                "alignItems": "flex-start",
+                "backgroundColor": "#ffffff",
+                "borderBottom": "1px solid rgba(0, 0, 0, 0)",
                 "display": "flex",
+                "flex": 1,
                 "flexDirection": "row",
+                "paddingBottom": 2,
+                "paddingLeft": 6,
+                "paddingRight": 6,
+                "paddingTop": 8,
+                "textAlign": "left",
+                "width": "100%",
               }
             }
           >
+            <style>
+              ::-webkit-input-placeholder { color: rgba(0,0,0,.4); }
+            </style>
+            <textarea
+              autoFocus={false}
+              className="mousetrap"
+              onBlur={[Function]}
+              onChange={[Function]}
+              onCompositionEnd={[Function]}
+              onCompositionStart={[Function]}
+              onFocus={[Function]}
+              onKeyDown={[Function]}
+              onKeyUp={[Function]}
+              placeholder="Write a message"
+              rows={1}
+              style={
+                Object {
+                  "WebkitFontSmoothing": "antialiased",
+                  "backgroundColor": "rgba(0, 0, 0, 0)",
+                  "border": "none",
+                  "color": "rgba(0, 0, 0, 0.75)",
+                  "flex": 1,
+                  "fontFamily": "OpenSans",
+                  "fontSize": 13,
+                  "fontWeight": 400,
+                  "height": "initial",
+                  "lineHeight": "17px",
+                  "maxHeight": 201,
+                  "minHeight": 21,
+                  "outlineWidth": 0,
+                  "paddingBottom": 0,
+                  "paddingTop": 0,
+                  "resize": "none",
+                  "textAlign": "left",
+                  "textRendering": "optimizeLegibility",
+                  "width": "100%",
+                  "wrap": "off",
+                }
+              }
+            />
+          </div>
+          <div>
             <span
-              className="css-4"
-            >
-              <span
-                className="css-5"
-              >
-                chris
-              </span>
-               and 
-              <span
-                className="css-5"
-              >
-                strib
-              </span>
-               are typing
-            </span>
-            <span
-              className="css-6"
+              className="css-3"
               onClick={[Function]}
+              style={
+                Object {
+                  "WebkitFontSmoothing": "antialiased",
+                  "bottom": 6,
+                  "cursor": "pointer",
+                  "fontFamily": "kb",
+                  "fontSize": 16,
+                  "fontStyle": "normal",
+                  "fontVariant": "normal",
+                  "fontWeight": "normal",
+                  "lineHeight": 1,
+                  "marginRight": 8,
+                  "position": "relative",
+                  "speak": "none",
+                  "textTransform": "none",
+                  "userSelect": "none",
+                }
+              }
             >
-              *bold*, _italics_, \`code\`, &gt;quote
+              
             </span>
           </div>
+          <div>
+            <span
+              className="css-3"
+              onClick={[Function]}
+              style={
+                Object {
+                  "WebkitFontSmoothing": "antialiased",
+                  "bottom": 6,
+                  "cursor": "pointer",
+                  "fontFamily": "kb",
+                  "fontSize": 16,
+                  "fontStyle": "normal",
+                  "fontVariant": "normal",
+                  "fontWeight": "normal",
+                  "lineHeight": 1,
+                  "marginRight": 8,
+                  "position": "relative",
+                  "speak": "none",
+                  "textTransform": "none",
+                  "userSelect": "none",
+                }
+              }
+            >
+              
+            </span>
+          </div>
+        </div>
+        <div
+          style={
+            Object {
+              "alignItems": "flex-start",
+              "display": "flex",
+              "flexDirection": "row",
+            }
+          }
+        >
+          <span
+            className="css-5"
+          >
+            <span
+              className="css-6"
+            >
+              chris
+            </span>
+             and 
+            <span
+              className="css-6"
+            >
+              strib
+            </span>
+             are typing
+          </span>
+          <span
+            className="css-7"
+            onClick={[Function]}
+          >
+            *bold*, _italics_, \`code\`, &gt;quote
+          </span>
         </div>
       </div>
     </div>
@@ -4246,35 +4165,21 @@ Array [
 
 exports[`Storyshots Chat/Conversation/Input Typing 3 1`] = `
 Array [
-  .css-0 .bomb,
-[data-css-1]:hover .bomb {
+  .css-0 .timer,
+[data-css-1]:hover .timer,
+.css-1.expanded .timer,
+[data-css-1].expanded .timer {
   color: rgba(0, 0, 0, 0.75);
 }
 
-.css-2,
-[data-css-2] {
+.css-3,
+[data-css-3] {
   color: rgba(0, 0, 0, 0.40);
 }
 
-.css-2:hover,
-[data-css-2]:hover {
+.css-3:hover,
+[data-css-3]:hover {
   color: rgba(0, 0, 0, 0.75);
-}
-
-.css-4,
-[data-css-4] {
-  font-size: 12px;
-  line-height: 16px;
-  color: rgba(0, 0, 0, 0.40);
-  -webkit-font-smoothing: antialiased;
-  text-rendering: optimizeLegibility;
-  font-family: OpenSans;
-  font-weight: 400;
-  flex-grow: 1;
-  margin-bottom: 4px;
-  margin-left: 8px;
-  text-align: left;
-  -webkit-flex-grow: 1;
 }
 
 .css-5,
@@ -4285,11 +4190,27 @@ Array [
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
   font-family: OpenSans;
-  font-weight: 600;
+  font-weight: 400;
+  flex-grow: 1;
+  margin-bottom: 4px;
+  margin-left: 58px;
+  text-align: left;
+  -webkit-flex-grow: 1;
 }
 
 .css-6,
 [data-css-6] {
+  font-size: 12px;
+  line-height: 16px;
+  color: rgba(0, 0, 0, 0.40);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  font-family: OpenSans;
+  font-weight: 600;
+}
+
+.css-7,
+[data-css-7] {
   font-size: 12px;
   line-height: 16px;
   color: rgba(0, 0, 0, 0.20);
@@ -4300,9 +4221,7 @@ Array [
   font-family: OpenSans;
   font-weight: 400;
   margin-bottom: 4px;
-  margin-left: 8px;
-  margin-right: 8px;
-  margin-top: 0;
+  margin-right: 26px;
   text-align: right;
   -webkit-user-select: text;
   -moz-user-select: text;
@@ -4333,9 +4252,9 @@ Array [
       <div
         style={
           Object {
-            "borderTop": "solid 1px rgba(0, 0, 0, 0.05)",
+            "backgroundColor": "#ffffff",
             "display": "flex",
-            "flexDirection": "row",
+            "flexDirection": "column",
             "width": "100%",
           }
         }
@@ -4343,136 +4262,46 @@ Array [
         <div
           style={
             Object {
+              "alignItems": "flex-end",
               "backgroundColor": "#ffffff",
+              "borderColor": "rgba(0, 0, 0, 0.20)",
+              "borderRadius": 4,
+              "borderStyle": "solid",
+              "borderWidth": 1,
               "display": "flex",
-              "flexDirection": "column",
-              "width": "100%",
+              "flexDirection": "row",
+              "marginLeft": 16,
+              "marginRight": 16,
             }
           }
         >
           <div
+            className="css-1"
+            onClick={[Function]}
             style={
               Object {
-                "alignItems": "flex-end",
+                "alignSelf": "stretch",
+                "backgroundColor": "#ffffff",
+                "borderBottomLeftRadius": 3,
+                "borderRight": "1px solid rgba(0, 0, 0, 0.20)",
+                "borderTopLeftRadius": 3,
+                "cursor": "pointer",
                 "display": "flex",
-                "flexDirection": "row",
+                "flexDirection": "column",
+                "justifyContent": "flex-end",
+                "textAlign": "center",
+                "width": 32,
               }
             }
           >
-            <input
-              multiple={true}
-              onChange={[Function]}
-              style={
-                Object {
-                  "display": "none",
-                }
-              }
-              type="file"
-            />
-            <div
-              style={
-                Object {
-                  "backgroundColor": "#ffffff",
-                  "borderBottom": "1px solid rgba(0, 0, 0, 0)",
-                  "display": "flex",
-                  "flex": 1,
-                  "flexDirection": "row",
-                  "marginLeft": 8,
-                  "marginRight": 8,
-                  "marginTop": 8,
-                  "textAlign": "left",
-                  "width": "100%",
-                }
-              }
-            >
-              <style>
-                ::-webkit-input-placeholder { color: rgba(0,0,0,.4); }
-              </style>
-              <textarea
-                autoFocus={false}
-                className="mousetrap"
-                onBlur={[Function]}
-                onChange={[Function]}
-                onCompositionEnd={[Function]}
-                onCompositionStart={[Function]}
-                onFocus={[Function]}
-                onKeyDown={[Function]}
-                onKeyUp={[Function]}
-                placeholder="Write a message"
-                rows={1}
-                style={
-                  Object {
-                    "WebkitFontSmoothing": "antialiased",
-                    "backgroundColor": "rgba(0, 0, 0, 0)",
-                    "border": "none",
-                    "color": "rgba(0, 0, 0, 0.75)",
-                    "flex": 1,
-                    "fontFamily": "OpenSans",
-                    "fontSize": 13,
-                    "fontWeight": 400,
-                    "height": "initial",
-                    "lineHeight": "17px",
-                    "maxHeight": 101,
-                    "minHeight": 21,
-                    "outlineWidth": 0,
-                    "paddingBottom": 0,
-                    "paddingTop": 0,
-                    "resize": "none",
-                    "textAlign": "left",
-                    "textRendering": "optimizeLegibility",
-                    "width": "100%",
-                    "wrap": "off",
-                  }
-                }
-              />
-            </div>
-            <div
-              className="css-1"
-              onClick={[Function]}
-              style={
-                Object {
-                  "alignItems": "stretch",
-                  "alignSelf": "flex-end",
-                  "display": "flex",
-                  "flexDirection": "row",
-                  "justifyContent": "flex-start",
-                  "marginTop": 13,
-                }
-              }
-            >
-              <div>
-                <span
-                  className="css-2 bomb"
-                  onClick={[Function]}
-                  style={
-                    Object {
-                      "WebkitFontSmoothing": "antialiased",
-                      "cursor": "pointer",
-                      "fontFamily": "kb",
-                      "fontSize": 16,
-                      "fontStyle": "normal",
-                      "fontVariant": "normal",
-                      "fontWeight": "normal",
-                      "lineHeight": 1,
-                      "paddingRight": 8,
-                      "paddingTop": 8,
-                      "speak": "none",
-                      "textTransform": "none",
-                      "userSelect": "none",
-                    }
-                  }
-                >
-                  
-                </span>
-              </div>
-            </div>
             <div>
               <span
-                className="css-2"
+                className="css-3 timer"
                 onClick={[Function]}
                 style={
                   Object {
                     "WebkitFontSmoothing": "antialiased",
+                    "bottom": 6,
                     "cursor": "pointer",
                     "fontFamily": "kb",
                     "fontSize": 16,
@@ -4480,69 +4309,163 @@ Array [
                     "fontVariant": "normal",
                     "fontWeight": "normal",
                     "lineHeight": 1,
-                    "paddingRight": 8,
-                    "paddingTop": 8,
+                    "position": "relative",
                     "speak": "none",
                     "textTransform": "none",
                     "userSelect": "none",
                   }
                 }
               >
-                
-              </span>
-            </div>
-            <div>
-              <span
-                className="css-2"
-                onClick={[Function]}
-                style={
-                  Object {
-                    "WebkitFontSmoothing": "antialiased",
-                    "cursor": "pointer",
-                    "fontFamily": "kb",
-                    "fontSize": 16,
-                    "fontStyle": "normal",
-                    "fontVariant": "normal",
-                    "fontWeight": "normal",
-                    "lineHeight": 1,
-                    "paddingRight": 8,
-                    "paddingTop": 8,
-                    "speak": "none",
-                    "textTransform": "none",
-                    "userSelect": "none",
-                  }
-                }
-              >
-                
+                
               </span>
             </div>
           </div>
+          <input
+            multiple={true}
+            onChange={[Function]}
+            style={
+              Object {
+                "display": "none",
+              }
+            }
+            type="file"
+          />
           <div
             style={
               Object {
-                "alignItems": "flex-start",
+                "backgroundColor": "#ffffff",
+                "borderBottom": "1px solid rgba(0, 0, 0, 0)",
                 "display": "flex",
+                "flex": 1,
                 "flexDirection": "row",
+                "paddingBottom": 2,
+                "paddingLeft": 6,
+                "paddingRight": 6,
+                "paddingTop": 8,
+                "textAlign": "left",
+                "width": "100%",
               }
             }
           >
+            <style>
+              ::-webkit-input-placeholder { color: rgba(0,0,0,.4); }
+            </style>
+            <textarea
+              autoFocus={false}
+              className="mousetrap"
+              onBlur={[Function]}
+              onChange={[Function]}
+              onCompositionEnd={[Function]}
+              onCompositionStart={[Function]}
+              onFocus={[Function]}
+              onKeyDown={[Function]}
+              onKeyUp={[Function]}
+              placeholder="Write a message"
+              rows={1}
+              style={
+                Object {
+                  "WebkitFontSmoothing": "antialiased",
+                  "backgroundColor": "rgba(0, 0, 0, 0)",
+                  "border": "none",
+                  "color": "rgba(0, 0, 0, 0.75)",
+                  "flex": 1,
+                  "fontFamily": "OpenSans",
+                  "fontSize": 13,
+                  "fontWeight": 400,
+                  "height": "initial",
+                  "lineHeight": "17px",
+                  "maxHeight": 201,
+                  "minHeight": 21,
+                  "outlineWidth": 0,
+                  "paddingBottom": 0,
+                  "paddingTop": 0,
+                  "resize": "none",
+                  "textAlign": "left",
+                  "textRendering": "optimizeLegibility",
+                  "width": "100%",
+                  "wrap": "off",
+                }
+              }
+            />
+          </div>
+          <div>
             <span
-              className="css-4"
-            >
-              <span
-                className="css-5"
-              >
-                chris, strib, fred
-              </span>
-               are typing
-            </span>
-            <span
-              className="css-6"
+              className="css-3"
               onClick={[Function]}
+              style={
+                Object {
+                  "WebkitFontSmoothing": "antialiased",
+                  "bottom": 6,
+                  "cursor": "pointer",
+                  "fontFamily": "kb",
+                  "fontSize": 16,
+                  "fontStyle": "normal",
+                  "fontVariant": "normal",
+                  "fontWeight": "normal",
+                  "lineHeight": 1,
+                  "marginRight": 8,
+                  "position": "relative",
+                  "speak": "none",
+                  "textTransform": "none",
+                  "userSelect": "none",
+                }
+              }
             >
-              *bold*, _italics_, \`code\`, &gt;quote
+              
             </span>
           </div>
+          <div>
+            <span
+              className="css-3"
+              onClick={[Function]}
+              style={
+                Object {
+                  "WebkitFontSmoothing": "antialiased",
+                  "bottom": 6,
+                  "cursor": "pointer",
+                  "fontFamily": "kb",
+                  "fontSize": 16,
+                  "fontStyle": "normal",
+                  "fontVariant": "normal",
+                  "fontWeight": "normal",
+                  "lineHeight": 1,
+                  "marginRight": 8,
+                  "position": "relative",
+                  "speak": "none",
+                  "textTransform": "none",
+                  "userSelect": "none",
+                }
+              }
+            >
+              
+            </span>
+          </div>
+        </div>
+        <div
+          style={
+            Object {
+              "alignItems": "flex-start",
+              "display": "flex",
+              "flexDirection": "row",
+            }
+          }
+        >
+          <span
+            className="css-5"
+          >
+            <span
+              className="css-6"
+            >
+              chris, strib, fred
+            </span>
+             are typing
+          </span>
+          <span
+            className="css-7"
+            onClick={[Function]}
+          >
+            *bold*, _italics_, \`code\`, &gt;quote
+          </span>
         </div>
       </div>
     </div>
@@ -6969,6 +6892,7 @@ Array [
               "outline": "none",
               "overflowX": "hidden",
               "overflowY": "auto",
+              "paddingBottom": 8,
               "position": "absolute",
               "right": 0,
               "top": 0,

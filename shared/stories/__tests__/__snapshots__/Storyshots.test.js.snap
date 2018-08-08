@@ -280010,18 +280010,26 @@ Array [
 
 .css-1,
 [data-css-1] {
-  font-size: 13px;
-  line-height: 17px;
-  color: rgba(0, 0, 0, 0.75);
+  font-size: 12px;
+  line-height: 16px;
+  color: #4C8EFF;
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
   font-family: OpenSans;
   font-weight: 400;
-  text-align: center;
+  margin-right: 12px;
+  margin-top: 4px;
+  align-self: flex-start;
+  -webkit-align-self: flex-start;
 }
 
 .css-2,
 [data-css-2] {
+  color: rgba(0, 0, 0, 0.40);
+}
+
+.css-3,
+[data-css-3] {
   font-size: 24px;
   line-height: 28px;
   color: #845cdb;
@@ -280031,8 +280039,8 @@ Array [
   font-weight: 800;
 }
 
-.css-3,
-[data-css-3] {
+.css-4,
+[data-css-4] {
   font-size: 12px;
   line-height: 16px;
   color: #4C8EFF;
@@ -280043,8 +280051,8 @@ Array [
   font-weight: 400;
 }
 
-.css-4,
-[data-css-4] {
+.css-5,
+[data-css-5] {
   font-size: 12px;
   line-height: 16px;
   color: rgba(0, 0, 0, 0.40);
@@ -280055,18 +280063,30 @@ Array [
   margin-left: 1px;
 }
 
-.css-5,
-[data-css-5] {
+.css-6,
+[data-css-6] {
   color: rgba(0, 0, 0, 0.40);
 }
 
-.css-5:hover,
-[data-css-5]:hover {
+.css-6:hover,
+[data-css-6]:hover {
   color: rgba(0, 0, 0, 0.75);
 }
 
-.css-7,
-[data-css-7] {
+.css-8,
+[data-css-8] {
+  font-size: 13px;
+  line-height: 17px;
+  color: rgba(0, 0, 0, 0.75);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  font-family: OpenSans;
+  font-weight: 400;
+  text-align: center;
+}
+
+.css-9,
+[data-css-9] {
   font-size: 14px;
   line-height: 18px;
   color: #ffffff;
@@ -280078,8 +280098,8 @@ Array [
   white-space: pre;
 }
 
-.css-8,
-[data-css-8] {
+.css-10,
+[data-css-10] {
   font-size: 12px;
   line-height: 16px;
   color: rgba(255, 255, 255, 0.40);
@@ -280092,8 +280112,8 @@ Array [
   top: 20px;
 }
 
-.css-9,
-[data-css-9] {
+.css-11,
+[data-css-11] {
   font-size: 12px;
   line-height: 16px;
   color: rgba(255, 255, 255, 0.40);
@@ -280255,18 +280275,132 @@ Array [
                 style={
                   Object {
                     "alignItems": "stretch",
-                    "alignSelf": "center",
                     "display": "flex",
                     "flexDirection": "column",
                     "justifyContent": "flex-start",
+                    "width": "100%",
                   }
                 }
               >
-                <span
-                  className="css-1"
+                <div
+                  style={
+                    Object {
+                      "alignItems": "flex-start",
+                      "display": "flex",
+                      "flexDirection": "row",
+                      "justifyContent": "flex-start",
+                      "margin": 12,
+                      "width": "100%",
+                    }
+                  }
                 >
-                  Participants
-                </span>
+                  <span
+                    className="css-1"
+                  >
+                    To:
+                  </span>
+                  <div
+                    style={
+                      Object {
+                        "alignItems": "stretch",
+                        "alignSelf": "center",
+                        "display": "flex",
+                        "flexDirection": "column",
+                        "flexGrow": 1,
+                        "justifyContent": "flex-start",
+                      }
+                    }
+                  >
+                    <div
+                      style={
+                        Object {
+                          "alignItems": "stretch",
+                          "display": "flex",
+                          "flexDirection": "row",
+                          "justifyContent": "flex-start",
+                          "width": "100%",
+                        }
+                      }
+                    >
+                      <div>
+                        <span
+                          className="css-2"
+                          onClick={null}
+                          style={
+                            Object {
+                              "WebkitFontSmoothing": "antialiased",
+                              "fontFamily": "kb",
+                              "fontSize": 16,
+                              "fontStyle": "normal",
+                              "fontVariant": "normal",
+                              "fontWeight": "normal",
+                              "lineHeight": 1,
+                              "speak": "none",
+                              "textTransform": "none",
+                              "userSelect": "none",
+                            }
+                          }
+                        >
+                          
+                        </span>
+                      </div>
+                      <div
+                        style={
+                          Object {
+                            "alignItems": "center",
+                            "alignSelf": "center",
+                            "borderColor": "rgba(0, 0, 0, 0.10)",
+                            "borderRadius": 4,
+                            "borderStyle": "solid",
+                            "borderWidth": 0,
+                            "display": "flex",
+                            "flexDirection": "row",
+                            "justifyContent": "flex-start",
+                            "margin": 0,
+                            "padding": 4,
+                            "width": "100%",
+                          }
+                        }
+                      >
+                        <style>
+                          ::-webkit-input-placeholder { color: #cccccc; }
+                 ::-webkit-outer-spin-button, ::-webkit-inner-spin-button {-webkit-appearance: none; margin: 0;}
+                        </style>
+                        <textarea
+                          onBlur={[Function]}
+                          onChange={[Function]}
+                          onCompositionEnd={[Function]}
+                          onCompositionStart={[Function]}
+                          onFocus={[Function]}
+                          onKeyDown={[Function]}
+                          onKeyUp={[Function]}
+                          placeholder="Stellar address"
+                          rows={2}
+                          style={
+                            Object {
+                              "WebkitFontSmoothing": "antialiased",
+                              "borderWidth": 0,
+                              "color": "rgba(0, 0, 0, 0.75)",
+                              "fontFamily": "OpenSans",
+                              "fontSize": 13,
+                              "fontWeight": 600,
+                              "height": "initial",
+                              "lineHeight": "17px",
+                              "minHeight": 26,
+                              "outline": "none",
+                              "overflowY": "hidden",
+                              "paddingBottom": 0,
+                              "paddingTop": 0,
+                              "resize": "none",
+                              "textRendering": "optimizeLegibility",
+                              "width": "90%",
+                            }
+                          }
+                        />
+                      </div>
+                    </div>
+                  </div>
+                </div>
               </div>
               <div
                 style={
@@ -280352,12 +280486,12 @@ Array [
                     }
                   >
                     <span
-                      className="css-2"
+                      className="css-3"
                     >
                       XLM
                     </span>
                     <span
-                      className="css-3 hover-underline"
+                      className="css-4 hover-underline"
                       onClick={[Function]}
                     >
                       Change
@@ -280384,7 +280518,7 @@ Array [
                   }
                 >
                   <span
-                    className="css-4"
+                    className="css-5"
                   >
                     1 XLM = $0.2303
                   </span>
@@ -280398,7 +280532,7 @@ Array [
                   />
                   <div>
                     <span
-                      className="css-5"
+                      className="css-6"
                       onClick={[Function]}
                       style={
                         Object {
@@ -280433,7 +280567,7 @@ Array [
                 }
               >
                 <span
-                  className="css-1"
+                  className="css-8"
                 >
                   Memo
                 </span>
@@ -280450,7 +280584,7 @@ Array [
                 }
               >
                 <span
-                  className="css-1"
+                  className="css-8"
                 >
                   Note
                 </span>
@@ -280544,7 +280678,7 @@ Array [
                         </span>
                       </div>
                       <span
-                        className="css-7"
+                        className="css-9"
                       >
                         Send
                       </span>
@@ -280563,7 +280697,7 @@ Array [
                   }
                 >
                   <span
-                    className="css-1"
+                    className="css-8"
                   >
                     Available
                   </span>
@@ -280572,12 +280706,12 @@ Array [
             </div>
           </div>
           <span
-            className="css-8"
+            className="css-10"
           >
             Powered by
              
             <span
-              className="css-9 hover-underline"
+              className="css-11 hover-underline"
               onClick={[Function]}
             >
               stellar
@@ -283179,6 +283313,673 @@ Array [
           >
             Available
           </span>
+        </div>
+      </div>
+    </div>
+    <div
+      pointerEvents="box-none"
+      style={
+        Object {
+          "position": "absolute",
+        }
+      }
+    />
+    <div
+      id="modal-root"
+    />
+  </div>,
+  <div
+    pointerEvents="box-none"
+    style={
+      Object {
+        "position": "absolute",
+      }
+    }
+  />,
+]
+`;
+
+exports[`Storyshots Wallets/SendForm/Participants Address Error 1`] = `
+Array [
+  .css-0,
+[data-css-0] {
+  font-size: 12px;
+  line-height: 16px;
+  color: #4C8EFF;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  font-family: OpenSans;
+  font-weight: 400;
+  margin-right: 12px;
+  margin-top: 4px;
+  align-self: flex-start;
+  -webkit-align-self: flex-start;
+}
+
+.css-1,
+[data-css-1] {
+  color: rgba(0, 0, 0, 0.40);
+}
+
+.css-2,
+[data-css-2] {
+  font-size: 12px;
+  line-height: 16px;
+  color: #ff4d61;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  font-family: OpenSans;
+  font-weight: 400;
+  width: 100%;
+  word-wrap: break-word;
+}
+
+<div
+    style={
+      Object {
+        "height": "100%",
+        "width": "100%",
+      }
+    }
+  >
+    <div
+      style={
+        Object {
+          "maxWidth": 360,
+        }
+      }
+    >
+      <div
+        style={
+          Object {
+            "alignItems": "stretch",
+            "display": "flex",
+            "flexDirection": "column",
+            "justifyContent": "flex-start",
+            "width": "100%",
+          }
+        }
+      >
+        <div
+          style={
+            Object {
+              "alignItems": "flex-start",
+              "display": "flex",
+              "flexDirection": "row",
+              "justifyContent": "flex-start",
+              "margin": 12,
+              "width": "100%",
+            }
+          }
+        >
+          <span
+            className="css-0"
+          >
+            To:
+          </span>
+          <div
+            style={
+              Object {
+                "alignItems": "stretch",
+                "alignSelf": "center",
+                "display": "flex",
+                "flexDirection": "column",
+                "flexGrow": 1,
+                "justifyContent": "flex-start",
+              }
+            }
+          >
+            <div
+              style={
+                Object {
+                  "alignItems": "stretch",
+                  "display": "flex",
+                  "flexDirection": "row",
+                  "justifyContent": "flex-start",
+                  "width": "100%",
+                }
+              }
+            >
+              <div>
+                <span
+                  className="css-1"
+                  onClick={null}
+                  style={
+                    Object {
+                      "WebkitFontSmoothing": "antialiased",
+                      "fontFamily": "kb",
+                      "fontSize": 16,
+                      "fontStyle": "normal",
+                      "fontVariant": "normal",
+                      "fontWeight": "normal",
+                      "lineHeight": 1,
+                      "speak": "none",
+                      "textTransform": "none",
+                      "userSelect": "none",
+                    }
+                  }
+                >
+                  
+                </span>
+              </div>
+              <div
+                style={
+                  Object {
+                    "alignItems": "center",
+                    "alignSelf": "center",
+                    "borderColor": "rgba(0, 0, 0, 0.10)",
+                    "borderRadius": 4,
+                    "borderStyle": "solid",
+                    "borderWidth": 0,
+                    "display": "flex",
+                    "flexDirection": "row",
+                    "justifyContent": "flex-start",
+                    "margin": 0,
+                    "padding": 4,
+                    "width": "100%",
+                  }
+                }
+              >
+                <style>
+                  ::-webkit-input-placeholder { color: #cccccc; }
+                 ::-webkit-outer-spin-button, ::-webkit-inner-spin-button {-webkit-appearance: none; margin: 0;}
+                </style>
+                <textarea
+                  onBlur={[Function]}
+                  onChange={[Function]}
+                  onCompositionEnd={[Function]}
+                  onCompositionStart={[Function]}
+                  onFocus={[Function]}
+                  onKeyDown={[Function]}
+                  onKeyUp={[Function]}
+                  placeholder="Stellar address"
+                  rows={2}
+                  style={
+                    Object {
+                      "WebkitFontSmoothing": "antialiased",
+                      "borderWidth": 0,
+                      "color": "rgba(0, 0, 0, 0.75)",
+                      "fontFamily": "OpenSans",
+                      "fontSize": 13,
+                      "fontWeight": 600,
+                      "height": "initial",
+                      "lineHeight": "17px",
+                      "minHeight": 26,
+                      "outline": "none",
+                      "overflowY": "hidden",
+                      "paddingBottom": 0,
+                      "paddingTop": 0,
+                      "resize": "none",
+                      "textRendering": "optimizeLegibility",
+                      "width": "90%",
+                    }
+                  }
+                />
+              </div>
+            </div>
+            <span
+              className="css-2"
+            >
+              This Stellar address is incorrect
+            </span>
+          </div>
+        </div>
+        <div
+          style={
+            Object {
+              "backgroundColor": "#ff4d61",
+              "height": 1,
+              "width": "100%",
+            }
+          }
+        />
+      </div>
+    </div>
+    <div
+      pointerEvents="box-none"
+      style={
+        Object {
+          "position": "absolute",
+        }
+      }
+    />
+    <div
+      id="modal-root"
+    />
+  </div>,
+  <div
+    pointerEvents="box-none"
+    style={
+      Object {
+        "position": "absolute",
+      }
+    }
+  />,
+]
+`;
+
+exports[`Storyshots Wallets/SendForm/Participants Normal 1`] = `
+Array [
+  .css-0,
+[data-css-0] {
+  font-size: 12px;
+  line-height: 16px;
+  color: #4C8EFF;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  font-family: OpenSans;
+  font-weight: 400;
+  margin-right: 12px;
+  margin-top: 4px;
+  align-self: flex-start;
+  -webkit-align-self: flex-start;
+}
+
+.css-1,
+[data-css-1] {
+  color: rgba(0, 0, 0, 0.40);
+}
+
+<div
+    style={
+      Object {
+        "height": "100%",
+        "width": "100%",
+      }
+    }
+  >
+    <div
+      style={
+        Object {
+          "maxWidth": 360,
+        }
+      }
+    >
+      <div
+        style={
+          Object {
+            "alignItems": "stretch",
+            "display": "flex",
+            "flexDirection": "column",
+            "justifyContent": "flex-start",
+            "width": "100%",
+          }
+        }
+      >
+        <div
+          style={
+            Object {
+              "alignItems": "flex-start",
+              "display": "flex",
+              "flexDirection": "row",
+              "justifyContent": "flex-start",
+              "margin": 12,
+              "width": "100%",
+            }
+          }
+        >
+          <span
+            className="css-0"
+          >
+            To:
+          </span>
+          <div
+            style={
+              Object {
+                "alignItems": "stretch",
+                "alignSelf": "center",
+                "display": "flex",
+                "flexDirection": "column",
+                "flexGrow": 1,
+                "justifyContent": "flex-start",
+              }
+            }
+          >
+            <div
+              style={
+                Object {
+                  "alignItems": "stretch",
+                  "display": "flex",
+                  "flexDirection": "row",
+                  "justifyContent": "flex-start",
+                  "width": "100%",
+                }
+              }
+            >
+              <div>
+                <span
+                  className="css-1"
+                  onClick={null}
+                  style={
+                    Object {
+                      "WebkitFontSmoothing": "antialiased",
+                      "fontFamily": "kb",
+                      "fontSize": 16,
+                      "fontStyle": "normal",
+                      "fontVariant": "normal",
+                      "fontWeight": "normal",
+                      "lineHeight": 1,
+                      "speak": "none",
+                      "textTransform": "none",
+                      "userSelect": "none",
+                    }
+                  }
+                >
+                  
+                </span>
+              </div>
+              <div
+                style={
+                  Object {
+                    "alignItems": "center",
+                    "alignSelf": "center",
+                    "borderColor": "rgba(0, 0, 0, 0.10)",
+                    "borderRadius": 4,
+                    "borderStyle": "solid",
+                    "borderWidth": 0,
+                    "display": "flex",
+                    "flexDirection": "row",
+                    "justifyContent": "flex-start",
+                    "margin": 0,
+                    "padding": 4,
+                    "width": "100%",
+                  }
+                }
+              >
+                <style>
+                  ::-webkit-input-placeholder { color: #cccccc; }
+                 ::-webkit-outer-spin-button, ::-webkit-inner-spin-button {-webkit-appearance: none; margin: 0;}
+                </style>
+                <textarea
+                  onBlur={[Function]}
+                  onChange={[Function]}
+                  onCompositionEnd={[Function]}
+                  onCompositionStart={[Function]}
+                  onFocus={[Function]}
+                  onKeyDown={[Function]}
+                  onKeyUp={[Function]}
+                  placeholder="Stellar address"
+                  rows={2}
+                  style={
+                    Object {
+                      "WebkitFontSmoothing": "antialiased",
+                      "borderWidth": 0,
+                      "color": "rgba(0, 0, 0, 0.75)",
+                      "fontFamily": "OpenSans",
+                      "fontSize": 13,
+                      "fontWeight": 600,
+                      "height": "initial",
+                      "lineHeight": "17px",
+                      "minHeight": 26,
+                      "outline": "none",
+                      "overflowY": "hidden",
+                      "paddingBottom": 0,
+                      "paddingTop": 0,
+                      "resize": "none",
+                      "textRendering": "optimizeLegibility",
+                      "width": "90%",
+                    }
+                  }
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div
+      pointerEvents="box-none"
+      style={
+        Object {
+          "position": "absolute",
+        }
+      }
+    />
+    <div
+      id="modal-root"
+    />
+  </div>,
+  <div
+    pointerEvents="box-none"
+    style={
+      Object {
+        "position": "absolute",
+      }
+    }
+  />,
+]
+`;
+
+exports[`Storyshots Wallets/SendForm/Participants User match 1`] = `
+Array [
+  .css-0,
+[data-css-0] {
+  font-size: 12px;
+  line-height: 16px;
+  color: #4C8EFF;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  font-family: OpenSans;
+  font-weight: 400;
+  margin-right: 12px;
+  margin-top: 4px;
+  align-self: flex-start;
+  -webkit-align-self: flex-start;
+}
+
+.css-1,
+[data-css-1] {
+  bottom: 1px;
+  left: 1px;
+  position: absolute;
+  right: 1px;
+  top: 1px;
+  background-color: #f0f0f0;
+  border-radius: 50%;
+}
+
+.css-2,
+[data-css-2] {
+  background-size: cover;
+  bottom: 0;
+  left: 0;
+  position: absolute;
+  right: 0;
+  top: 0;
+  background-image: -webkit-image-set(url('icons/icon-placeholder-avatar-256.png') 1x, url('icons/icon-placeholder-avatar-256.png') 2x, url('icons/icon-placeholder-avatar-192.png') 3x);
+  border-radius: 50%;
+  flex-shrink: 0;
+  height: 32px;
+  opacity: 1;
+  width: 32px;
+  -webkit-flex-shrink: 0;
+}
+
+.css-3,
+[data-css-3] {
+  font-size: 13px;
+  line-height: 17px;
+  color: rgba(0, 0, 0, 0.75);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  font-family: OpenSans;
+  font-weight: 600;
+  display: -webkit-box;
+  display: -moz-box;
+  display: -ms-flexbox;
+  display: -webkit-flex;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  text-decoration: inherit;
+  -webkit-box-orient: horizontal;
+  -webkit-box-direction: normal;
+  -webkit-flex-direction: row;
+  -webkit-box-lines: multiple;
+  -webkit-flex-wrap: wrap;
+}
+
+.css-4,
+[data-css-4] {
+  font-size: 13px;
+  line-height: 17px;
+  color: rgba(0, 0, 0, 0.75);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  font-family: OpenSans;
+  font-weight: 600;
+}
+
+.css-5,
+[data-css-5] {
+  font-size: 13px;
+  line-height: 17px;
+  color: #4C8EFF;
+  cursor: pointer;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  font-family: OpenSans;
+  font-weight: 600;
+  text-decoration: inherit;
+}
+
+.css-6,
+[data-css-6] {
+  font-size: 12px;
+  line-height: 16px;
+  color: rgba(0, 0, 0, 0.40);
+  overflow: hidden;
+  display: -webkit-box;
+  text-overflow: ellipsis;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 1;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  font-family: OpenSans;
+  font-weight: 400;
+}
+
+<div
+    style={
+      Object {
+        "height": "100%",
+        "width": "100%",
+      }
+    }
+  >
+    <div
+      style={
+        Object {
+          "maxWidth": 360,
+        }
+      }
+    >
+      <div
+        style={
+          Object {
+            "alignItems": "stretch",
+            "display": "flex",
+            "flexDirection": "column",
+            "justifyContent": "flex-start",
+            "width": "100%",
+          }
+        }
+      >
+        <div
+          style={
+            Object {
+              "alignItems": "flex-start",
+              "display": "flex",
+              "flexDirection": "row",
+              "justifyContent": "flex-start",
+              "margin": 12,
+              "width": "100%",
+            }
+          }
+        >
+          <span
+            className="css-0"
+          >
+            To:
+          </span>
+          <div
+            onClick={[Function]}
+            onMouseDown={[Function]}
+            onMouseUp={[Function]}
+            style={
+              Object {
+                "alignItems": "center",
+                "borderRadius": 0,
+                "cursor": "pointer",
+                "display": "flex",
+                "flexDirection": "row",
+                "height": undefined,
+                "lineHeight": 0,
+                "minWidth": undefined,
+                "position": "relative",
+                "textAlign": "left",
+                "transform": "none",
+                "transition": "none",
+              }
+            }
+          >
+            <div
+              style={
+                Object {
+                  "flexShrink": 0,
+                  "height": 32,
+                  "marginRight": 16,
+                  "position": "relative",
+                  "userSelect": "none",
+                  "width": 32,
+                }
+              }
+            >
+              <div
+                className="css-1"
+              />
+              <div
+                className="css-2"
+              />
+            </div>
+            <div
+              style={
+                Object {
+                  "display": "flex",
+                  "flexDirection": "column",
+                }
+              }
+            >
+              <span
+                className="css-3"
+              >
+                <span
+                  className="css-4"
+                >
+                  <span
+                    className="css-5"
+                    onClick={[Function]}
+                  >
+                    yen
+                  </span>
+                </span>
+              </span>
+              <div
+                style={
+                  Object {
+                    "display": "flex",
+                    "flexDirection": "row",
+                  }
+                }
+              >
+                <span
+                  className="css-6"
+                >
+                  Addie Stokes
+                </span>
+              </div>
+            </div>
+          </div>
         </div>
       </div>
     </div>

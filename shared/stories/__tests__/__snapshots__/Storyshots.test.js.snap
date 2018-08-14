@@ -281324,18 +281324,6 @@ Array [
 
 .css-7,
 [data-css-7] {
-  font-size: 13px;
-  line-height: 17px;
-  color: rgba(0, 0, 0, 0.75);
-  -webkit-font-smoothing: antialiased;
-  text-rendering: optimizeLegibility;
-  font-family: OpenSans;
-  font-weight: 400;
-  text-align: center;
-}
-
-.css-8,
-[data-css-8] {
   font-size: 14px;
   line-height: 18px;
   color: #ffffff;
@@ -281345,6 +281333,18 @@ Array [
   font-weight: 600;
   text-align: center;
   white-space: pre;
+}
+
+.css-8,
+[data-css-8] {
+  font-size: 13px;
+  line-height: 17px;
+  color: rgba(0, 0, 0, 0.75);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  font-family: OpenSans;
+  font-weight: 400;
+  text-align: center;
 }
 
 .css-9,
@@ -281515,6 +281515,7 @@ Array [
                   "alignItems": "stretch",
                   "display": "flex",
                   "flexDirection": "column",
+                  "height": "100%",
                   "justifyContent": "flex-start",
                   "width": "100%",
                 }
@@ -281789,35 +281790,179 @@ Array [
                 style={
                   Object {
                     "alignItems": "stretch",
-                    "alignSelf": "center",
                     "display": "flex",
                     "flexDirection": "column",
                     "justifyContent": "flex-start",
+                    "width": "100%",
                   }
                 }
               >
-                <span
-                  className="css-7"
-                >
-                  Memo
-                </span>
-              </div>
-              <div
-                style={
-                  Object {
-                    "alignItems": "stretch",
-                    "alignSelf": "center",
-                    "display": "flex",
-                    "flexDirection": "column",
-                    "justifyContent": "flex-start",
+                <div
+                  style={
+                    Object {
+                      "alignItems": "stretch",
+                      "display": "flex",
+                      "flexDirection": "column",
+                      "justifyContent": "flex-start",
+                      "marginTop": 8,
+                      "paddingLeft": 16,
+                      "paddingRight": 16,
+                      "width": "100%",
+                    }
                   }
-                }
-              >
-                <span
-                  className="css-7"
                 >
-                  Note
-                </span>
+                  <div
+                    style={
+                      Object {
+                        "alignItems": "stretch",
+                        "display": "flex",
+                        "flexDirection": "row",
+                        "justifyContent": "flex-start",
+                        "width": "100%",
+                      }
+                    }
+                  >
+                    <style>
+                      ::-webkit-input-placeholder { color: rgba(0, 0, 0, 0.20); }
+                 ::-webkit-outer-spin-button, ::-webkit-inner-spin-button {-webkit-appearance: none; margin: 0;}
+                    </style>
+                    <textarea
+                      onBlur={[Function]}
+                      onChange={[Function]}
+                      onCompositionEnd={[Function]}
+                      onCompositionStart={[Function]}
+                      onFocus={[Function]}
+                      onKeyDown={[Function]}
+                      onKeyUp={[Function]}
+                      placeholder="Add an encrypted note"
+                      rows={3}
+                      style={
+                        Object {
+                          "WebkitFontSmoothing": "antialiased",
+                          "borderWidth": 0,
+                          "color": "rgba(0, 0, 0, 0.75)",
+                          "fontFamily": "OpenSans",
+                          "fontSize": 13,
+                          "fontWeight": 400,
+                          "height": "initial",
+                          "lineHeight": "17px",
+                          "maxHeight": 204,
+                          "minHeight": 39,
+                          "outline": "none",
+                          "padding": 0,
+                          "paddingBottom": 0,
+                          "paddingTop": 0,
+                          "resize": "none",
+                          "textRendering": "optimizeLegibility",
+                          "width": "100%",
+                        }
+                      }
+                    />
+                    <div
+                      style={
+                        Object {
+                          "alignSelf": "flex-end",
+                        }
+                      }
+                    >
+                      <span
+                        className="css-5"
+                        onClick={[Function]}
+                        style={
+                          Object {
+                            "WebkitFontSmoothing": "antialiased",
+                            "alignSelf": "flex-end",
+                            "cursor": "pointer",
+                            "fontFamily": "kb",
+                            "fontSize": 16,
+                            "fontStyle": "normal",
+                            "fontVariant": "normal",
+                            "fontWeight": "normal",
+                            "lineHeight": 1,
+                            "speak": "none",
+                            "textTransform": "none",
+                            "userSelect": "none",
+                          }
+                        }
+                      >
+                        
+                      </span>
+                    </div>
+                  </div>
+                </div>
+                <div
+                  style={
+                    Object {
+                      "backgroundColor": "rgba(0, 0, 0, 0.05)",
+                      "flex": 1,
+                      "marginTop": 8,
+                      "maxHeight": 1,
+                      "minHeight": 1,
+                    }
+                  }
+                />
+                <div
+                  style={
+                    Object {
+                      "alignItems": "stretch",
+                      "display": "flex",
+                      "flexDirection": "column",
+                      "justifyContent": "flex-start",
+                      "marginTop": 8,
+                      "paddingLeft": 16,
+                      "paddingRight": 16,
+                      "width": "100%",
+                    }
+                  }
+                >
+                  <style>
+                    ::-webkit-input-placeholder { color: rgba(0, 0, 0, 0.20); }
+                 ::-webkit-outer-spin-button, ::-webkit-inner-spin-button {-webkit-appearance: none; margin: 0;}
+                  </style>
+                  <textarea
+                    onBlur={[Function]}
+                    onChange={[Function]}
+                    onCompositionEnd={[Function]}
+                    onCompositionStart={[Function]}
+                    onFocus={[Function]}
+                    onKeyDown={[Function]}
+                    onKeyUp={[Function]}
+                    placeholder="Add a public memo"
+                    rows={2}
+                    style={
+                      Object {
+                        "WebkitFontSmoothing": "antialiased",
+                        "borderWidth": 0,
+                        "color": "rgba(0, 0, 0, 0.75)",
+                        "fontFamily": "OpenSans",
+                        "fontSize": 13,
+                        "fontWeight": 400,
+                        "height": "initial",
+                        "lineHeight": "17px",
+                        "maxHeight": 102,
+                        "minHeight": 26,
+                        "outline": "none",
+                        "padding": 0,
+                        "paddingBottom": 0,
+                        "paddingTop": 0,
+                        "resize": "none",
+                        "textRendering": "optimizeLegibility",
+                        "width": "100%",
+                      }
+                    }
+                  />
+                </div>
+                <div
+                  style={
+                    Object {
+                      "backgroundColor": "rgba(0, 0, 0, 0.05)",
+                      "flex": 1,
+                      "marginTop": 8,
+                      "maxHeight": 1,
+                      "minHeight": 1,
+                    }
+                  }
+                />
               </div>
               <div
                 style={
@@ -281908,7 +282053,7 @@ Array [
                         </span>
                       </div>
                       <span
-                        className="css-8"
+                        className="css-7"
                       >
                         Send
                       </span>
@@ -281927,7 +282072,7 @@ Array [
                   }
                 >
                   <span
-                    className="css-7"
+                    className="css-8"
                   >
                     Available
                   </span>
@@ -284554,6 +284699,677 @@ Array [
         }
       }
     />
+    <div
+      id="modal-root"
+    />
+  </div>,
+  <div
+    pointerEvents="box-none"
+    style={
+      Object {
+        "position": "absolute",
+      }
+    }
+  />,
+]
+`;
+
+exports[`Storyshots Wallets/SendForm/Note and Memo Input with a memo error 1`] = `
+Array [
+  .css-0,
+[data-css-0] {
+  color: rgba(0, 0, 0, 0.40);
+}
+
+.css-0:hover,
+[data-css-0]:hover {
+  color: rgba(0, 0, 0, 0.75);
+}
+
+.css-2,
+[data-css-2] {
+  font-size: 13px;
+  line-height: 17px;
+  color: #ff4d61;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  font-family: OpenSans;
+  font-weight: 400;
+}
+
+<div
+    style={
+      Object {
+        "height": "100%",
+        "width": "100%",
+      }
+    }
+  >
+    <div
+      style={
+        Object {
+          "alignItems": "stretch",
+          "display": "flex",
+          "flexDirection": "column",
+          "justifyContent": "flex-start",
+          "width": "100%",
+        }
+      }
+    >
+      <div
+        style={
+          Object {
+            "alignItems": "stretch",
+            "display": "flex",
+            "flexDirection": "column",
+            "justifyContent": "flex-start",
+            "marginTop": 8,
+            "paddingLeft": 16,
+            "paddingRight": 16,
+            "width": "100%",
+          }
+        }
+      >
+        <div
+          style={
+            Object {
+              "alignItems": "stretch",
+              "display": "flex",
+              "flexDirection": "row",
+              "justifyContent": "flex-start",
+              "width": "100%",
+            }
+          }
+        >
+          <style>
+            ::-webkit-input-placeholder { color: rgba(0, 0, 0, 0.20); }
+                 ::-webkit-outer-spin-button, ::-webkit-inner-spin-button {-webkit-appearance: none; margin: 0;}
+          </style>
+          <textarea
+            onBlur={[Function]}
+            onChange={[Function]}
+            onCompositionEnd={[Function]}
+            onCompositionStart={[Function]}
+            onFocus={[Function]}
+            onKeyDown={[Function]}
+            onKeyUp={[Function]}
+            placeholder="Add an encrypted note"
+            rows={3}
+            style={
+              Object {
+                "WebkitFontSmoothing": "antialiased",
+                "borderWidth": 0,
+                "color": "rgba(0, 0, 0, 0.75)",
+                "fontFamily": "OpenSans",
+                "fontSize": 13,
+                "fontWeight": 400,
+                "height": "initial",
+                "lineHeight": "17px",
+                "maxHeight": 204,
+                "minHeight": 39,
+                "outline": "none",
+                "padding": 0,
+                "paddingBottom": 0,
+                "paddingTop": 0,
+                "resize": "none",
+                "textRendering": "optimizeLegibility",
+                "width": "100%",
+              }
+            }
+          />
+          <div
+            style={
+              Object {
+                "alignSelf": "flex-end",
+              }
+            }
+          >
+            <span
+              className="css-0"
+              onClick={[Function]}
+              style={
+                Object {
+                  "WebkitFontSmoothing": "antialiased",
+                  "alignSelf": "flex-end",
+                  "cursor": "pointer",
+                  "fontFamily": "kb",
+                  "fontSize": 16,
+                  "fontStyle": "normal",
+                  "fontVariant": "normal",
+                  "fontWeight": "normal",
+                  "lineHeight": 1,
+                  "speak": "none",
+                  "textTransform": "none",
+                  "userSelect": "none",
+                }
+              }
+            >
+              
+            </span>
+          </div>
+        </div>
+      </div>
+      <div
+        style={
+          Object {
+            "backgroundColor": "rgba(0, 0, 0, 0.05)",
+            "flex": 1,
+            "marginTop": 8,
+            "maxHeight": 1,
+            "minHeight": 1,
+          }
+        }
+      />
+      <div
+        style={
+          Object {
+            "alignItems": "stretch",
+            "display": "flex",
+            "flexDirection": "column",
+            "justifyContent": "flex-start",
+            "marginTop": 8,
+            "paddingLeft": 16,
+            "paddingRight": 16,
+            "width": "100%",
+          }
+        }
+      >
+        <style>
+          ::-webkit-input-placeholder { color: rgba(0, 0, 0, 0.20); }
+                 ::-webkit-outer-spin-button, ::-webkit-inner-spin-button {-webkit-appearance: none; margin: 0;}
+        </style>
+        <textarea
+          onBlur={[Function]}
+          onChange={[Function]}
+          onCompositionEnd={[Function]}
+          onCompositionStart={[Function]}
+          onFocus={[Function]}
+          onKeyDown={[Function]}
+          onKeyUp={[Function]}
+          placeholder="Add a public memo"
+          rows={2}
+          style={
+            Object {
+              "WebkitFontSmoothing": "antialiased",
+              "borderWidth": 0,
+              "color": "rgba(0, 0, 0, 0.75)",
+              "fontFamily": "OpenSans",
+              "fontSize": 13,
+              "fontWeight": 400,
+              "height": "initial",
+              "lineHeight": "17px",
+              "maxHeight": 102,
+              "minHeight": 26,
+              "outline": "none",
+              "padding": 0,
+              "paddingBottom": 0,
+              "paddingTop": 0,
+              "resize": "none",
+              "textRendering": "optimizeLegibility",
+              "width": "100%",
+            }
+          }
+        />
+        <span
+          className="css-2"
+        >
+          There's something wrong with your memo.
+        </span>
+      </div>
+      <div
+        style={
+          Object {
+            "backgroundColor": "#ff4d61",
+            "flex": 1,
+            "marginTop": 8,
+            "maxHeight": 1,
+            "minHeight": 1,
+          }
+        }
+      />
+    </div>
+    <div
+      id="modal-root"
+    />
+  </div>,
+  <div
+    pointerEvents="box-none"
+    style={
+      Object {
+        "position": "absolute",
+      }
+    }
+  />,
+]
+`;
+
+exports[`Storyshots Wallets/SendForm/Note and Memo Input with a note error 1`] = `
+Array [
+  .css-0,
+[data-css-0] {
+  color: rgba(0, 0, 0, 0.40);
+}
+
+.css-0:hover,
+[data-css-0]:hover {
+  color: rgba(0, 0, 0, 0.75);
+}
+
+.css-2,
+[data-css-2] {
+  font-size: 13px;
+  line-height: 17px;
+  color: #ff4d61;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  font-family: OpenSans;
+  font-weight: 400;
+}
+
+<div
+    style={
+      Object {
+        "height": "100%",
+        "width": "100%",
+      }
+    }
+  >
+    <div
+      style={
+        Object {
+          "alignItems": "stretch",
+          "display": "flex",
+          "flexDirection": "column",
+          "justifyContent": "flex-start",
+          "width": "100%",
+        }
+      }
+    >
+      <div
+        style={
+          Object {
+            "alignItems": "stretch",
+            "display": "flex",
+            "flexDirection": "column",
+            "justifyContent": "flex-start",
+            "marginTop": 8,
+            "paddingLeft": 16,
+            "paddingRight": 16,
+            "width": "100%",
+          }
+        }
+      >
+        <div
+          style={
+            Object {
+              "alignItems": "stretch",
+              "display": "flex",
+              "flexDirection": "row",
+              "justifyContent": "flex-start",
+              "width": "100%",
+            }
+          }
+        >
+          <style>
+            ::-webkit-input-placeholder { color: rgba(0, 0, 0, 0.20); }
+                 ::-webkit-outer-spin-button, ::-webkit-inner-spin-button {-webkit-appearance: none; margin: 0;}
+          </style>
+          <textarea
+            onBlur={[Function]}
+            onChange={[Function]}
+            onCompositionEnd={[Function]}
+            onCompositionStart={[Function]}
+            onFocus={[Function]}
+            onKeyDown={[Function]}
+            onKeyUp={[Function]}
+            placeholder="Add an encrypted note"
+            rows={3}
+            style={
+              Object {
+                "WebkitFontSmoothing": "antialiased",
+                "borderWidth": 0,
+                "color": "rgba(0, 0, 0, 0.75)",
+                "fontFamily": "OpenSans",
+                "fontSize": 13,
+                "fontWeight": 400,
+                "height": "initial",
+                "lineHeight": "17px",
+                "maxHeight": 204,
+                "minHeight": 39,
+                "outline": "none",
+                "padding": 0,
+                "paddingBottom": 0,
+                "paddingTop": 0,
+                "resize": "none",
+                "textRendering": "optimizeLegibility",
+                "width": "100%",
+              }
+            }
+          />
+          <div
+            style={
+              Object {
+                "alignSelf": "flex-end",
+              }
+            }
+          >
+            <span
+              className="css-0"
+              onClick={[Function]}
+              style={
+                Object {
+                  "WebkitFontSmoothing": "antialiased",
+                  "alignSelf": "flex-end",
+                  "cursor": "pointer",
+                  "fontFamily": "kb",
+                  "fontSize": 16,
+                  "fontStyle": "normal",
+                  "fontVariant": "normal",
+                  "fontWeight": "normal",
+                  "lineHeight": 1,
+                  "speak": "none",
+                  "textTransform": "none",
+                  "userSelect": "none",
+                }
+              }
+            >
+              
+            </span>
+          </div>
+        </div>
+        <span
+          className="css-2"
+        >
+          There's something wrong with your note.
+        </span>
+      </div>
+      <div
+        style={
+          Object {
+            "backgroundColor": "#ff4d61",
+            "flex": 1,
+            "marginTop": 8,
+            "maxHeight": 1,
+            "minHeight": 1,
+          }
+        }
+      />
+      <div
+        style={
+          Object {
+            "alignItems": "stretch",
+            "display": "flex",
+            "flexDirection": "column",
+            "justifyContent": "flex-start",
+            "marginTop": 8,
+            "paddingLeft": 16,
+            "paddingRight": 16,
+            "width": "100%",
+          }
+        }
+      >
+        <style>
+          ::-webkit-input-placeholder { color: rgba(0, 0, 0, 0.20); }
+                 ::-webkit-outer-spin-button, ::-webkit-inner-spin-button {-webkit-appearance: none; margin: 0;}
+        </style>
+        <textarea
+          onBlur={[Function]}
+          onChange={[Function]}
+          onCompositionEnd={[Function]}
+          onCompositionStart={[Function]}
+          onFocus={[Function]}
+          onKeyDown={[Function]}
+          onKeyUp={[Function]}
+          placeholder="Add a public memo"
+          rows={2}
+          style={
+            Object {
+              "WebkitFontSmoothing": "antialiased",
+              "borderWidth": 0,
+              "color": "rgba(0, 0, 0, 0.75)",
+              "fontFamily": "OpenSans",
+              "fontSize": 13,
+              "fontWeight": 400,
+              "height": "initial",
+              "lineHeight": "17px",
+              "maxHeight": 102,
+              "minHeight": 26,
+              "outline": "none",
+              "padding": 0,
+              "paddingBottom": 0,
+              "paddingTop": 0,
+              "resize": "none",
+              "textRendering": "optimizeLegibility",
+              "width": "100%",
+            }
+          }
+        />
+      </div>
+      <div
+        style={
+          Object {
+            "backgroundColor": "rgba(0, 0, 0, 0.05)",
+            "flex": 1,
+            "marginTop": 8,
+            "maxHeight": 1,
+            "minHeight": 1,
+          }
+        }
+      />
+    </div>
+    <div
+      id="modal-root"
+    />
+  </div>,
+  <div
+    pointerEvents="box-none"
+    style={
+      Object {
+        "position": "absolute",
+      }
+    }
+  />,
+]
+`;
+
+exports[`Storyshots Wallets/SendForm/Note and Memo Normal input 1`] = `
+Array [
+  .css-0,
+[data-css-0] {
+  color: rgba(0, 0, 0, 0.40);
+}
+
+.css-0:hover,
+[data-css-0]:hover {
+  color: rgba(0, 0, 0, 0.75);
+}
+
+<div
+    style={
+      Object {
+        "height": "100%",
+        "width": "100%",
+      }
+    }
+  >
+    <div
+      style={
+        Object {
+          "alignItems": "stretch",
+          "display": "flex",
+          "flexDirection": "column",
+          "justifyContent": "flex-start",
+          "width": "100%",
+        }
+      }
+    >
+      <div
+        style={
+          Object {
+            "alignItems": "stretch",
+            "display": "flex",
+            "flexDirection": "column",
+            "justifyContent": "flex-start",
+            "marginTop": 8,
+            "paddingLeft": 16,
+            "paddingRight": 16,
+            "width": "100%",
+          }
+        }
+      >
+        <div
+          style={
+            Object {
+              "alignItems": "stretch",
+              "display": "flex",
+              "flexDirection": "row",
+              "justifyContent": "flex-start",
+              "width": "100%",
+            }
+          }
+        >
+          <style>
+            ::-webkit-input-placeholder { color: rgba(0, 0, 0, 0.20); }
+                 ::-webkit-outer-spin-button, ::-webkit-inner-spin-button {-webkit-appearance: none; margin: 0;}
+          </style>
+          <textarea
+            onBlur={[Function]}
+            onChange={[Function]}
+            onCompositionEnd={[Function]}
+            onCompositionStart={[Function]}
+            onFocus={[Function]}
+            onKeyDown={[Function]}
+            onKeyUp={[Function]}
+            placeholder="Add an encrypted note"
+            rows={3}
+            style={
+              Object {
+                "WebkitFontSmoothing": "antialiased",
+                "borderWidth": 0,
+                "color": "rgba(0, 0, 0, 0.75)",
+                "fontFamily": "OpenSans",
+                "fontSize": 13,
+                "fontWeight": 400,
+                "height": "initial",
+                "lineHeight": "17px",
+                "maxHeight": 204,
+                "minHeight": 39,
+                "outline": "none",
+                "padding": 0,
+                "paddingBottom": 0,
+                "paddingTop": 0,
+                "resize": "none",
+                "textRendering": "optimizeLegibility",
+                "width": "100%",
+              }
+            }
+          />
+          <div
+            style={
+              Object {
+                "alignSelf": "flex-end",
+              }
+            }
+          >
+            <span
+              className="css-0"
+              onClick={[Function]}
+              style={
+                Object {
+                  "WebkitFontSmoothing": "antialiased",
+                  "alignSelf": "flex-end",
+                  "cursor": "pointer",
+                  "fontFamily": "kb",
+                  "fontSize": 16,
+                  "fontStyle": "normal",
+                  "fontVariant": "normal",
+                  "fontWeight": "normal",
+                  "lineHeight": 1,
+                  "speak": "none",
+                  "textTransform": "none",
+                  "userSelect": "none",
+                }
+              }
+            >
+              
+            </span>
+          </div>
+        </div>
+      </div>
+      <div
+        style={
+          Object {
+            "backgroundColor": "rgba(0, 0, 0, 0.05)",
+            "flex": 1,
+            "marginTop": 8,
+            "maxHeight": 1,
+            "minHeight": 1,
+          }
+        }
+      />
+      <div
+        style={
+          Object {
+            "alignItems": "stretch",
+            "display": "flex",
+            "flexDirection": "column",
+            "justifyContent": "flex-start",
+            "marginTop": 8,
+            "paddingLeft": 16,
+            "paddingRight": 16,
+            "width": "100%",
+          }
+        }
+      >
+        <style>
+          ::-webkit-input-placeholder { color: rgba(0, 0, 0, 0.20); }
+                 ::-webkit-outer-spin-button, ::-webkit-inner-spin-button {-webkit-appearance: none; margin: 0;}
+        </style>
+        <textarea
+          onBlur={[Function]}
+          onChange={[Function]}
+          onCompositionEnd={[Function]}
+          onCompositionStart={[Function]}
+          onFocus={[Function]}
+          onKeyDown={[Function]}
+          onKeyUp={[Function]}
+          placeholder="Add a public memo"
+          rows={2}
+          style={
+            Object {
+              "WebkitFontSmoothing": "antialiased",
+              "borderWidth": 0,
+              "color": "rgba(0, 0, 0, 0.75)",
+              "fontFamily": "OpenSans",
+              "fontSize": 13,
+              "fontWeight": 400,
+              "height": "initial",
+              "lineHeight": "17px",
+              "maxHeight": 102,
+              "minHeight": 26,
+              "outline": "none",
+              "padding": 0,
+              "paddingBottom": 0,
+              "paddingTop": 0,
+              "resize": "none",
+              "textRendering": "optimizeLegibility",
+              "width": "100%",
+            }
+          }
+        />
+      </div>
+      <div
+        style={
+          Object {
+            "backgroundColor": "rgba(0, 0, 0, 0.05)",
+            "flex": 1,
+            "marginTop": 8,
+            "maxHeight": 1,
+            "minHeight": 1,
+          }
+        }
+      />
+    </div>
     <div
       id="modal-root"
     />

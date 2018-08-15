@@ -310083,7 +310083,7 @@ Array [
 ]
 `;
 
-exports[`Storyshots Wallets/Wallet Default wallet 1`] = `
+exports[`Storyshots Wallets/Wallet Default 1`] = `
 Array [
   .css-0,
 [data-css-0] {
@@ -310192,26 +310192,19 @@ Array [
             "alignItems": "stretch",
             "display": "flex",
             "flexDirection": "column",
-            "flexShrink": 0,
+            "flexGrow": 1,
+            "height": "100%",
             "justifyContent": "flex-start",
-            "width": "100%",
           }
         }
       >
         <div
           style={
             Object {
-              "flexShrink": 0,
-              "height": 8,
-            }
-          }
-        />
-        <div
-          style={
-            Object {
               "alignItems": "stretch",
               "display": "flex",
               "flexDirection": "column",
+              "flexShrink": 0,
               "justifyContent": "flex-start",
               "width": "100%",
             }
@@ -310220,200 +310213,19 @@ Array [
           <div
             style={
               Object {
-                "alignItems": "center",
-                "display": "flex",
-                "flexDirection": "row",
-                "justifyContent": "center",
-                "width": "100%",
-              }
-            }
-          >
-            <div
-              style={
-                Object {
-                  "flexShrink": 0,
-                  "height": 16,
-                  "position": "relative",
-                  "userSelect": "none",
-                  "width": 16,
-                }
-              }
-            >
-              <div
-                className="css-0"
-              />
-              <div
-                className="css-1"
-              />
-            </div>
-            <div
-              style={
-                Object {
-                  "flexShrink": 0,
-                  "width": 4,
-                }
-              }
-            />
-            <span
-              className="css-2"
-            >
-              cecileb's account
-            </span>
-          </div>
-          <div
-            style={
-              Object {
                 "flexShrink": 0,
-                "height": 4,
+                "height": 8,
               }
             }
           />
           <div
-            style={
-              Object {
-                "alignItems": "center",
-                "display": "flex",
-                "flexDirection": "row",
-                "justifyContent": "center",
-                "width": "100%",
-              }
-            }
-          >
-            <span
-              className="css-3"
-            >
-              Default Keybase wallet
-            </span>
-          </div>
-        </div>
-        <div
-          style={
-            Object {
-              "flexShrink": 0,
-              "height": 8,
-            }
-          }
-        />
-        <div
-          style={
-            Object {
-              "alignItems": "center",
-              "alignSelf": "center",
-              "display": "flex",
-              "flexDirection": "row",
-              "justifyContent": "center",
-            }
-          }
-        >
-          <div
-            onClick={[Function]}
-            onMouseDown={[Function]}
-            onMouseUp={[Function]}
             style={
               Object {
                 "alignItems": "stretch",
-                "borderRadius": 0,
-                "cursor": "pointer",
                 "display": "flex",
                 "flexDirection": "column",
-                "height": undefined,
-                "lineHeight": 0,
-                "minWidth": undefined,
-                "position": "relative",
-                "textAlign": "left",
-                "transform": "none",
-                "transition": "none",
-              }
-            }
-          >
-            <div
-              style={
-                Object {
-                  "alignItems": "stretch",
-                  "display": "flex",
-                  "flexDirection": "row",
-                  "justifyContent": "flex-start",
-                  "width": "100%",
-                }
-              }
-            >
-              <div
-                onClick={null}
-                onMouseDown={[Function]}
-                onMouseUp={[Function]}
-                style={
-                  Object {
-                    "alignItems": "center",
-                    "alignSelf": "center",
-                    "backgroundColor": "#845cdb",
-                    "borderRadius": 50,
-                    "display": "inline-block",
-                    "flexDirection": "column",
-                    "height": 32,
-                    "justifyContent": "center",
-                    "lineHeight": "inherit",
-                    "minWidth": undefined,
-                    "paddingLeft": 24,
-                    "paddingRight": 24,
-                    "position": "relative",
-                    "textAlign": "left",
-                    "transform": "none",
-                    "transition": "none",
-                  }
-                }
-              >
-                <div
-                  style={
-                    Object {
-                      "alignItems": "center",
-                      "display": "flex",
-                      "flexDirection": "row",
-                      "height": "100%",
-                      "justifyContent": "center",
-                      "position": "relative",
-                    }
-                  }
-                >
-                  <span
-                    className="css-4"
-                  >
-                    Send
-                  </span>
-                </div>
-              </div>
-            </div>
-          </div>
-          <div
-            style={
-              Object {
-                "flexShrink": 0,
-                "width": 8,
-              }
-            }
-          />
-          <div
-            onClick={[Function]}
-            onMouseDown={[Function]}
-            onMouseUp={[Function]}
-            style={
-              Object {
-                "alignItems": "center",
-                "alignSelf": "center",
-                "backgroundColor": "#e6e6e6",
-                "borderRadius": 50,
-                "cursor": "pointer",
-                "display": "inline-block",
-                "flexDirection": "column",
-                "height": 32,
-                "justifyContent": "center",
-                "lineHeight": "inherit",
-                "minWidth": undefined,
-                "paddingLeft": 24,
-                "paddingRight": 24,
-                "position": "relative",
-                "textAlign": "left",
-                "transform": "none",
-                "transition": "none",
+                "justifyContent": "flex-start",
+                "width": "100%",
               }
             }
           >
@@ -310423,16 +310235,66 @@ Array [
                   "alignItems": "center",
                   "display": "flex",
                   "flexDirection": "row",
-                  "height": "100%",
                   "justifyContent": "center",
-                  "position": "relative",
+                  "width": "100%",
+                }
+              }
+            >
+              <div
+                style={
+                  Object {
+                    "flexShrink": 0,
+                    "height": 16,
+                    "position": "relative",
+                    "userSelect": "none",
+                    "width": 16,
+                  }
+                }
+              >
+                <div
+                  className="css-0"
+                />
+                <div
+                  className="css-1"
+                />
+              </div>
+              <div
+                style={
+                  Object {
+                    "flexShrink": 0,
+                    "width": 4,
+                  }
+                }
+              />
+              <span
+                className="css-2"
+              >
+                cecileb's account
+              </span>
+            </div>
+            <div
+              style={
+                Object {
+                  "flexShrink": 0,
+                  "height": 4,
+                }
+              }
+            />
+            <div
+              style={
+                Object {
+                  "alignItems": "center",
+                  "display": "flex",
+                  "flexDirection": "row",
+                  "justifyContent": "center",
+                  "width": "100%",
                 }
               }
             >
               <span
-                className="css-5"
+                className="css-3"
               >
-                Receive
+                Default Keybase wallet
               </span>
             </div>
           </div>
@@ -310440,118 +310302,295 @@ Array [
             style={
               Object {
                 "flexShrink": 0,
-                "width": 8,
+                "height": 8,
               }
             }
           />
           <div
-            onClick={[Function]}
-            onMouseDown={[Function]}
-            onMouseUp={[Function]}
             style={
               Object {
-                "alignItems": "stretch",
-                "borderRadius": 0,
-                "cursor": "pointer",
+                "alignItems": "center",
+                "alignSelf": "center",
                 "display": "flex",
-                "flexDirection": "column",
-                "height": undefined,
-                "lineHeight": 0,
-                "minWidth": undefined,
-                "position": "relative",
-                "textAlign": "left",
-                "transform": "none",
-                "transition": "none",
+                "flexDirection": "row",
+                "justifyContent": "center",
               }
             }
           >
             <div
+              onClick={[Function]}
+              onMouseDown={[Function]}
+              onMouseUp={[Function]}
               style={
                 Object {
                   "alignItems": "stretch",
+                  "borderRadius": 0,
+                  "cursor": "pointer",
                   "display": "flex",
-                  "flexDirection": "row",
-                  "justifyContent": "flex-start",
-                  "width": "100%",
+                  "flexDirection": "column",
+                  "height": undefined,
+                  "lineHeight": 0,
+                  "minWidth": undefined,
+                  "position": "relative",
+                  "textAlign": "left",
+                  "transform": "none",
+                  "transition": "none",
                 }
               }
             >
               <div
-                onClick={null}
-                onMouseDown={[Function]}
-                onMouseUp={[Function]}
                 style={
                   Object {
-                    "alignItems": "center",
-                    "alignSelf": "center",
-                    "backgroundColor": "#e6e6e6",
-                    "borderRadius": 50,
-                    "display": "inline-block",
-                    "flexDirection": "column",
-                    "height": 32,
-                    "justifyContent": "center",
-                    "lineHeight": "inherit",
-                    "minWidth": undefined,
-                    "paddingLeft": 16,
-                    "paddingRight": 16,
-                    "position": "relative",
-                    "textAlign": "left",
-                    "transform": "none",
-                    "transition": "none",
+                    "alignItems": "stretch",
+                    "display": "flex",
+                    "flexDirection": "row",
+                    "justifyContent": "flex-start",
+                    "width": "100%",
                   }
                 }
               >
                 <div
+                  onClick={null}
+                  onMouseDown={[Function]}
+                  onMouseUp={[Function]}
                   style={
                     Object {
                       "alignItems": "center",
-                      "display": "flex",
-                      "flexDirection": "row",
-                      "height": "100%",
+                      "alignSelf": "center",
+                      "backgroundColor": "#845cdb",
+                      "borderRadius": 50,
+                      "display": "inline-block",
+                      "flexDirection": "column",
+                      "height": 32,
                       "justifyContent": "center",
+                      "lineHeight": "inherit",
+                      "minWidth": undefined,
+                      "paddingLeft": 24,
+                      "paddingRight": 24,
                       "position": "relative",
+                      "textAlign": "left",
+                      "transform": "none",
+                      "transition": "none",
                     }
                   }
                 >
-                  <div>
-                    <span
-                      className="css-6"
-                      onClick={null}
-                      style={
-                        Object {
-                          "WebkitFontSmoothing": "antialiased",
-                          "fontFamily": "kb",
-                          "fontSize": 16,
-                          "fontStyle": "normal",
-                          "fontVariant": "normal",
-                          "fontWeight": "normal",
-                          "lineHeight": 1,
-                          "speak": "none",
-                          "textTransform": "none",
-                          "userSelect": "none",
-                        }
+                  <div
+                    style={
+                      Object {
+                        "alignItems": "center",
+                        "display": "flex",
+                        "flexDirection": "row",
+                        "height": "100%",
+                        "justifyContent": "center",
+                        "position": "relative",
                       }
+                    }
+                  >
+                    <span
+                      className="css-4"
                     >
-                      
+                      Send
                     </span>
                   </div>
-                  <span
-                    className="css-5"
-                  />
+                </div>
+              </div>
+            </div>
+            <div
+              style={
+                Object {
+                  "flexShrink": 0,
+                  "width": 8,
+                }
+              }
+            />
+            <div
+              onClick={[Function]}
+              onMouseDown={[Function]}
+              onMouseUp={[Function]}
+              style={
+                Object {
+                  "alignItems": "center",
+                  "alignSelf": "center",
+                  "backgroundColor": "#e6e6e6",
+                  "borderRadius": 50,
+                  "cursor": "pointer",
+                  "display": "inline-block",
+                  "flexDirection": "column",
+                  "height": 32,
+                  "justifyContent": "center",
+                  "lineHeight": "inherit",
+                  "minWidth": undefined,
+                  "paddingLeft": 24,
+                  "paddingRight": 24,
+                  "position": "relative",
+                  "textAlign": "left",
+                  "transform": "none",
+                  "transition": "none",
+                }
+              }
+            >
+              <div
+                style={
+                  Object {
+                    "alignItems": "center",
+                    "display": "flex",
+                    "flexDirection": "row",
+                    "height": "100%",
+                    "justifyContent": "center",
+                    "position": "relative",
+                  }
+                }
+              >
+                <span
+                  className="css-5"
+                >
+                  Receive
+                </span>
+              </div>
+            </div>
+            <div
+              style={
+                Object {
+                  "flexShrink": 0,
+                  "width": 8,
+                }
+              }
+            />
+            <div
+              onClick={[Function]}
+              onMouseDown={[Function]}
+              onMouseUp={[Function]}
+              style={
+                Object {
+                  "alignItems": "stretch",
+                  "borderRadius": 0,
+                  "cursor": "pointer",
+                  "display": "flex",
+                  "flexDirection": "column",
+                  "height": undefined,
+                  "lineHeight": 0,
+                  "minWidth": undefined,
+                  "position": "relative",
+                  "textAlign": "left",
+                  "transform": "none",
+                  "transition": "none",
+                }
+              }
+            >
+              <div
+                style={
+                  Object {
+                    "alignItems": "stretch",
+                    "display": "flex",
+                    "flexDirection": "row",
+                    "justifyContent": "flex-start",
+                    "width": "100%",
+                  }
+                }
+              >
+                <div
+                  onClick={null}
+                  onMouseDown={[Function]}
+                  onMouseUp={[Function]}
+                  style={
+                    Object {
+                      "alignItems": "center",
+                      "alignSelf": "center",
+                      "backgroundColor": "#e6e6e6",
+                      "borderRadius": 50,
+                      "display": "inline-block",
+                      "flexDirection": "column",
+                      "height": 32,
+                      "justifyContent": "center",
+                      "lineHeight": "inherit",
+                      "minWidth": undefined,
+                      "paddingLeft": 16,
+                      "paddingRight": 16,
+                      "position": "relative",
+                      "textAlign": "left",
+                      "transform": "none",
+                      "transition": "none",
+                    }
+                  }
+                >
+                  <div
+                    style={
+                      Object {
+                        "alignItems": "center",
+                        "display": "flex",
+                        "flexDirection": "row",
+                        "height": "100%",
+                        "justifyContent": "center",
+                        "position": "relative",
+                      }
+                    }
+                  >
+                    <div>
+                      <span
+                        className="css-6"
+                        onClick={null}
+                        style={
+                          Object {
+                            "WebkitFontSmoothing": "antialiased",
+                            "fontFamily": "kb",
+                            "fontSize": 16,
+                            "fontStyle": "normal",
+                            "fontVariant": "normal",
+                            "fontWeight": "normal",
+                            "lineHeight": 1,
+                            "speak": "none",
+                            "textTransform": "none",
+                            "userSelect": "none",
+                          }
+                        }
+                      >
+                        
+                      </span>
+                    </div>
+                    <span
+                      className="css-5"
+                    />
+                  </div>
                 </div>
               </div>
             </div>
           </div>
+          <div
+            style={
+              Object {
+                "flexShrink": 0,
+                "height": 8,
+              }
+            }
+          />
         </div>
         <div
           style={
             Object {
               "flexShrink": 0,
-              "height": 8,
+              "height": 16,
             }
           }
         />
+        <div
+          style={
+            Object {
+              "height": "100%",
+              "overflow": "auto",
+            }
+          }
+        >
+          <div />
+        </div>
       </div>
+      <div
+        pointerEvents="box-none"
+        style={
+          Object {
+            "position": "absolute",
+          }
+        }
+      />
     </div>
     <div
       id="modal-root"
@@ -311080,7 +311119,492 @@ Array [
 ]
 `;
 
-exports[`Storyshots Wallets/Wallet Second wallet 1`] = `
+exports[`Storyshots Wallets/Wallet/Header Default wallet 1`] = `
+Array [
+  .css-0,
+[data-css-0] {
+  bottom: 1px;
+  left: 1px;
+  position: absolute;
+  right: 1px;
+  top: 1px;
+  background-color: #f0f0f0;
+  border-radius: 50%;
+}
+
+.css-1,
+[data-css-1] {
+  background-size: cover;
+  bottom: 0;
+  left: 0;
+  position: absolute;
+  right: 0;
+  top: 0;
+  background-image: -webkit-image-set(url('icons/icon-placeholder-avatar-256.png') 1x, url('icons/icon-placeholder-avatar-256.png') 2x, url('icons/icon-placeholder-avatar-192.png') 3x);
+  border-radius: 50%;
+  flex-shrink: 0;
+  height: 16px;
+  opacity: 1;
+  width: 16px;
+  -webkit-flex-shrink: 0;
+}
+
+.css-2,
+[data-css-2] {
+  font-size: 14px;
+  line-height: 18px;
+  color: rgba(0, 0, 0, 0.75);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  font-family: OpenSans;
+  font-weight: 600;
+}
+
+.css-3,
+[data-css-3] {
+  font-size: 12px;
+  line-height: 16px;
+  color: rgba(0, 0, 0, 0.40);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  font-family: OpenSans;
+  font-weight: 400;
+}
+
+.css-4,
+[data-css-4] {
+  font-size: 14px;
+  line-height: 18px;
+  color: #ffffff;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  font-family: OpenSans;
+  font-weight: 600;
+  text-align: center;
+  white-space: pre;
+}
+
+.css-5,
+[data-css-5] {
+  font-size: 14px;
+  line-height: 18px;
+  color: rgba(0, 0, 0, 0.75);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  font-family: OpenSans;
+  font-weight: 600;
+  text-align: center;
+  white-space: pre;
+}
+
+.css-6,
+[data-css-6] {
+  color: rgba(0, 0, 0, 0.75);
+}
+
+<div
+    style={
+      Object {
+        "height": "100%",
+        "width": "100%",
+      }
+    }
+  >
+    <div
+      style={
+        Object {
+          "alignItems": "stretch",
+          "alignSelf": "center",
+          "display": "flex",
+          "flexDirection": "row",
+          "justifyContent": "flex-start",
+          "width": 520,
+        }
+      }
+    >
+      <div
+        style={
+          Object {
+            "alignItems": "stretch",
+            "display": "flex",
+            "flexDirection": "column",
+            "flexShrink": 0,
+            "justifyContent": "flex-start",
+            "width": "100%",
+          }
+        }
+      >
+        <div
+          style={
+            Object {
+              "flexShrink": 0,
+              "height": 8,
+            }
+          }
+        />
+        <div
+          style={
+            Object {
+              "alignItems": "stretch",
+              "display": "flex",
+              "flexDirection": "column",
+              "justifyContent": "flex-start",
+              "width": "100%",
+            }
+          }
+        >
+          <div
+            style={
+              Object {
+                "alignItems": "center",
+                "display": "flex",
+                "flexDirection": "row",
+                "justifyContent": "center",
+                "width": "100%",
+              }
+            }
+          >
+            <div
+              style={
+                Object {
+                  "flexShrink": 0,
+                  "height": 16,
+                  "position": "relative",
+                  "userSelect": "none",
+                  "width": 16,
+                }
+              }
+            >
+              <div
+                className="css-0"
+              />
+              <div
+                className="css-1"
+              />
+            </div>
+            <div
+              style={
+                Object {
+                  "flexShrink": 0,
+                  "width": 4,
+                }
+              }
+            />
+            <span
+              className="css-2"
+            >
+              cecileb's account
+            </span>
+          </div>
+          <div
+            style={
+              Object {
+                "flexShrink": 0,
+                "height": 4,
+              }
+            }
+          />
+          <div
+            style={
+              Object {
+                "alignItems": "center",
+                "display": "flex",
+                "flexDirection": "row",
+                "justifyContent": "center",
+                "width": "100%",
+              }
+            }
+          >
+            <span
+              className="css-3"
+            >
+              Default Keybase wallet
+            </span>
+          </div>
+        </div>
+        <div
+          style={
+            Object {
+              "flexShrink": 0,
+              "height": 8,
+            }
+          }
+        />
+        <div
+          style={
+            Object {
+              "alignItems": "center",
+              "alignSelf": "center",
+              "display": "flex",
+              "flexDirection": "row",
+              "justifyContent": "center",
+            }
+          }
+        >
+          <div
+            onClick={[Function]}
+            onMouseDown={[Function]}
+            onMouseUp={[Function]}
+            style={
+              Object {
+                "alignItems": "stretch",
+                "borderRadius": 0,
+                "cursor": "pointer",
+                "display": "flex",
+                "flexDirection": "column",
+                "height": undefined,
+                "lineHeight": 0,
+                "minWidth": undefined,
+                "position": "relative",
+                "textAlign": "left",
+                "transform": "none",
+                "transition": "none",
+              }
+            }
+          >
+            <div
+              style={
+                Object {
+                  "alignItems": "stretch",
+                  "display": "flex",
+                  "flexDirection": "row",
+                  "justifyContent": "flex-start",
+                  "width": "100%",
+                }
+              }
+            >
+              <div
+                onClick={null}
+                onMouseDown={[Function]}
+                onMouseUp={[Function]}
+                style={
+                  Object {
+                    "alignItems": "center",
+                    "alignSelf": "center",
+                    "backgroundColor": "#845cdb",
+                    "borderRadius": 50,
+                    "display": "inline-block",
+                    "flexDirection": "column",
+                    "height": 32,
+                    "justifyContent": "center",
+                    "lineHeight": "inherit",
+                    "minWidth": undefined,
+                    "paddingLeft": 24,
+                    "paddingRight": 24,
+                    "position": "relative",
+                    "textAlign": "left",
+                    "transform": "none",
+                    "transition": "none",
+                  }
+                }
+              >
+                <div
+                  style={
+                    Object {
+                      "alignItems": "center",
+                      "display": "flex",
+                      "flexDirection": "row",
+                      "height": "100%",
+                      "justifyContent": "center",
+                      "position": "relative",
+                    }
+                  }
+                >
+                  <span
+                    className="css-4"
+                  >
+                    Send
+                  </span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div
+            style={
+              Object {
+                "flexShrink": 0,
+                "width": 8,
+              }
+            }
+          />
+          <div
+            onClick={[Function]}
+            onMouseDown={[Function]}
+            onMouseUp={[Function]}
+            style={
+              Object {
+                "alignItems": "center",
+                "alignSelf": "center",
+                "backgroundColor": "#e6e6e6",
+                "borderRadius": 50,
+                "cursor": "pointer",
+                "display": "inline-block",
+                "flexDirection": "column",
+                "height": 32,
+                "justifyContent": "center",
+                "lineHeight": "inherit",
+                "minWidth": undefined,
+                "paddingLeft": 24,
+                "paddingRight": 24,
+                "position": "relative",
+                "textAlign": "left",
+                "transform": "none",
+                "transition": "none",
+              }
+            }
+          >
+            <div
+              style={
+                Object {
+                  "alignItems": "center",
+                  "display": "flex",
+                  "flexDirection": "row",
+                  "height": "100%",
+                  "justifyContent": "center",
+                  "position": "relative",
+                }
+              }
+            >
+              <span
+                className="css-5"
+              >
+                Receive
+              </span>
+            </div>
+          </div>
+          <div
+            style={
+              Object {
+                "flexShrink": 0,
+                "width": 8,
+              }
+            }
+          />
+          <div
+            onClick={[Function]}
+            onMouseDown={[Function]}
+            onMouseUp={[Function]}
+            style={
+              Object {
+                "alignItems": "stretch",
+                "borderRadius": 0,
+                "cursor": "pointer",
+                "display": "flex",
+                "flexDirection": "column",
+                "height": undefined,
+                "lineHeight": 0,
+                "minWidth": undefined,
+                "position": "relative",
+                "textAlign": "left",
+                "transform": "none",
+                "transition": "none",
+              }
+            }
+          >
+            <div
+              style={
+                Object {
+                  "alignItems": "stretch",
+                  "display": "flex",
+                  "flexDirection": "row",
+                  "justifyContent": "flex-start",
+                  "width": "100%",
+                }
+              }
+            >
+              <div
+                onClick={null}
+                onMouseDown={[Function]}
+                onMouseUp={[Function]}
+                style={
+                  Object {
+                    "alignItems": "center",
+                    "alignSelf": "center",
+                    "backgroundColor": "#e6e6e6",
+                    "borderRadius": 50,
+                    "display": "inline-block",
+                    "flexDirection": "column",
+                    "height": 32,
+                    "justifyContent": "center",
+                    "lineHeight": "inherit",
+                    "minWidth": undefined,
+                    "paddingLeft": 16,
+                    "paddingRight": 16,
+                    "position": "relative",
+                    "textAlign": "left",
+                    "transform": "none",
+                    "transition": "none",
+                  }
+                }
+              >
+                <div
+                  style={
+                    Object {
+                      "alignItems": "center",
+                      "display": "flex",
+                      "flexDirection": "row",
+                      "height": "100%",
+                      "justifyContent": "center",
+                      "position": "relative",
+                    }
+                  }
+                >
+                  <div>
+                    <span
+                      className="css-6"
+                      onClick={null}
+                      style={
+                        Object {
+                          "WebkitFontSmoothing": "antialiased",
+                          "fontFamily": "kb",
+                          "fontSize": 16,
+                          "fontStyle": "normal",
+                          "fontVariant": "normal",
+                          "fontWeight": "normal",
+                          "lineHeight": 1,
+                          "speak": "none",
+                          "textTransform": "none",
+                          "userSelect": "none",
+                        }
+                      }
+                    >
+                      
+                    </span>
+                  </div>
+                  <span
+                    className="css-5"
+                  />
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div
+          style={
+            Object {
+              "flexShrink": 0,
+              "height": 8,
+            }
+          }
+        />
+      </div>
+    </div>
+    <div
+      id="modal-root"
+    />
+  </div>,
+  <div
+    pointerEvents="box-none"
+    style={
+      Object {
+        "position": "absolute",
+      }
+    }
+  />,
+]
+`;
+
+exports[`Storyshots Wallets/Wallet/Header Second wallet 1`] = `
 Array [
   .css-0,
 [data-css-0] {
@@ -311494,7 +312018,7 @@ Array [
 ]
 `;
 
-exports[`Storyshots Wallets/Wallet Settings, default 1`] = `
+exports[`Storyshots Wallets/Wallet/Settings Default 1`] = `
 Array [
   .css-0,
 [data-css-0] {
@@ -311982,7 +312506,7 @@ Array [
 ]
 `;
 
-exports[`Storyshots Wallets/Wallet Settings, secondary 1`] = `
+exports[`Storyshots Wallets/Wallet/Settings Secondary 1`] = `
 Array [
   .css-0,
 [data-css-0] {

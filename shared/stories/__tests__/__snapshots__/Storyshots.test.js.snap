@@ -4661,18 +4661,23 @@ exports[`Storyshots Chat/Conversation/React Button :+1: 1`] = `
 Array [
   .css-0,
 [data-css-0] {
-  background-color: #ffffff;
   border-color: rgba(0, 0, 0, 0.10);
 }
 
-.css-0:hover,
-[data-css-0]:hover {
-  background-color: #EBF2FC;
-  border-color: #4C8EFF;
+.css-0 .centered,
+[data-css-0] .centered {
+  animation: animation_1cq2c6j 300ms cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards;
+  -webkit-animation: animation_1cq2c6j 300ms cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards;
 }
 
-.css-2,
-[data-css-2] {
+.css-0 .offscreen,
+[data-css-0] .offscreen {
+  animation: animation_szgu42 300ms cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards;
+  -webkit-animation: animation_szgu42 300ms cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards;
+}
+
+.css-1,
+[data-css-1] {
   font-size: 11px;
   line-height: 15px;
   color: rgba(0, 0, 0, 0.40);
@@ -4711,6 +4716,7 @@ Array [
         style={
           Object {
             "alignItems": "stretch",
+            "backgroundColor": "#ffffff",
             "borderRadius": 12,
             "borderStyle": "solid",
             "borderWidth": 2,
@@ -4801,7 +4807,7 @@ Array [
             }
           />
           <span
-            className="css-2"
+            className="css-1"
           >
             1
           </span>
@@ -4827,18 +4833,23 @@ exports[`Storyshots Chat/Conversation/React Button :face_with_cowboy_hat: active
 Array [
   .css-0,
 [data-css-0] {
-  background-color: #ffffff;
   border-color: rgba(0, 0, 0, 0.10);
 }
 
-.css-0:hover,
-[data-css-0]:hover {
-  background-color: #EBF2FC;
-  border-color: #4C8EFF;
+.css-0 .centered,
+[data-css-0] .centered {
+  animation: animation_1cq2c6j 300ms cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards;
+  -webkit-animation: animation_1cq2c6j 300ms cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards;
 }
 
-.css-2,
-[data-css-2] {
+.css-0 .offscreen,
+[data-css-0] .offscreen {
+  animation: animation_szgu42 300ms cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards;
+  -webkit-animation: animation_szgu42 300ms cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards;
+}
+
+.css-1,
+[data-css-1] {
   font-size: 11px;
   line-height: 15px;
   color: #4C8EFF;
@@ -4969,7 +4980,7 @@ Array [
             }
           />
           <span
-            className="css-2"
+            className="css-1"
           >
             4
           </span>
@@ -4995,7 +5006,6 @@ exports[`Storyshots Chat/Conversation/React Button New reaction 1`] = `
 Array [
   .css-0,
 [data-css-0] {
-  background-color: #ffffff;
   border-color: rgba(0, 0, 0, 0.10);
 }
 
@@ -5003,6 +5013,18 @@ Array [
 [data-css-0]:hover {
   background-color: #EBF2FC;
   border-color: #4C8EFF;
+}
+
+.css-0 .centered,
+[data-css-0] .centered {
+  animation: animation_1cq2c6j 300ms cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards;
+  -webkit-animation: animation_1cq2c6j 300ms cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards;
+}
+
+.css-0 .offscreen,
+[data-css-0] .offscreen {
+  animation: animation_szgu42 300ms cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards;
+  -webkit-animation: animation_szgu42 300ms cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards;
 }
 
 .css-2,
@@ -5029,6 +5051,7 @@ Array [
       }
     >
       <div
+        border={1}
         className="css-0"
         onClick={[Function]}
         onMouseDown={[Function]}
@@ -5038,6 +5061,7 @@ Array [
         style={
           Object {
             "alignItems": "stretch",
+            "backgroundColor": "#ffffff",
             "borderRadius": 12,
             "borderStyle": "solid",
             "borderWidth": 2,
@@ -5046,7 +5070,9 @@ Array [
             "flexDirection": "column",
             "height": 24,
             "lineHeight": 0,
+            "minHeight": 16,
             "minWidth": undefined,
+            "overflow": "hidden",
             "position": "relative",
             "textAlign": "left",
             "transform": "none",
@@ -5083,13 +5109,91 @@ Array [
                   "fontVariant": "normal",
                   "fontWeight": "normal",
                   "lineHeight": 1,
+                  "position": "absolute",
                   "speak": "none",
                   "textTransform": "none",
+                  "top": 3,
+                  "transform": "translateX(-8px)",
                   "userSelect": "none",
                 }
               }
             >
               
+            </span>
+          </div>
+          <div>
+            <span
+              className="css-2"
+              onClick={null}
+              style={
+                Object {
+                  "WebkitFontSmoothing": "antialiased",
+                  "fontFamily": "kb",
+                  "fontSize": 16,
+                  "fontStyle": "normal",
+                  "fontVariant": "normal",
+                  "fontWeight": "normal",
+                  "lineHeight": 1,
+                  "position": "absolute",
+                  "speak": "none",
+                  "textTransform": "none",
+                  "top": 3,
+                  "transform": "translateX(22px)",
+                  "userSelect": "none",
+                }
+              }
+            >
+              
+            </span>
+          </div>
+          <div>
+            <span
+              className="css-2"
+              onClick={null}
+              style={
+                Object {
+                  "WebkitFontSmoothing": "antialiased",
+                  "fontFamily": "kb",
+                  "fontSize": 16,
+                  "fontStyle": "normal",
+                  "fontVariant": "normal",
+                  "fontWeight": "normal",
+                  "lineHeight": 1,
+                  "position": "absolute",
+                  "speak": "none",
+                  "textTransform": "none",
+                  "top": 3,
+                  "transform": "translateX(22px)",
+                  "userSelect": "none",
+                }
+              }
+            >
+              
+            </span>
+          </div>
+          <div>
+            <span
+              className="css-2"
+              onClick={null}
+              style={
+                Object {
+                  "WebkitFontSmoothing": "antialiased",
+                  "fontFamily": "kb",
+                  "fontSize": 16,
+                  "fontStyle": "normal",
+                  "fontVariant": "normal",
+                  "fontWeight": "normal",
+                  "lineHeight": 1,
+                  "position": "absolute",
+                  "speak": "none",
+                  "textTransform": "none",
+                  "top": 3,
+                  "transform": "translateX(22px)",
+                  "userSelect": "none",
+                }
+              }
+            >
+              
             </span>
           </div>
         </div>
@@ -6794,7 +6898,19 @@ Array [
 
 .css-7,
 [data-css-7] {
-  color: rgba(0, 0, 0, 0.40);
+  border-color: rgba(0, 0, 0, 0.10);
+}
+
+.css-7 .centered,
+[data-css-7] .centered {
+  animation: animation_1cq2c6j 300ms cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards;
+  -webkit-animation: animation_1cq2c6j 300ms cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards;
+}
+
+.css-7 .offscreen,
+[data-css-7] .offscreen {
+  animation: animation_szgu42 300ms cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards;
+  -webkit-animation: animation_szgu42 300ms cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards;
 }
 
 .css-8,
@@ -6802,13 +6918,18 @@ Array [
   color: rgba(0, 0, 0, 0.40);
 }
 
-.css-8:hover,
-[data-css-8]:hover {
+.css-9,
+[data-css-9] {
+  color: rgba(0, 0, 0, 0.40);
+}
+
+.css-9:hover,
+[data-css-9]:hover {
   color: rgba(0, 0, 0, 0.75);
 }
 
-.css-10,
-[data-css-10] {
+.css-11,
+[data-css-11] {
   font-size: 12px;
   line-height: 16px;
   color: rgb(153,153,153);
@@ -6820,20 +6941,8 @@ Array [
   padding: 8px;
 }
 
-.css-11,
-[data-css-11] {
-  background-color: #ffffff;
-  border-color: rgba(0, 0, 0, 0.10);
-}
-
-.css-11:hover,
-[data-css-11]:hover {
-  background-color: #EBF2FC;
-  border-color: #4C8EFF;
-}
-
-.css-13,
-[data-css-13] {
+.css-12,
+[data-css-12] {
   font-size: 11px;
   line-height: 15px;
   color: rgba(0, 0, 0, 0.40);
@@ -6843,8 +6952,31 @@ Array [
   font-weight: 700;
 }
 
-.css-14,
-[data-css-14] {
+.css-13,
+[data-css-13] {
+  border-color: rgba(0, 0, 0, 0.10);
+}
+
+.css-13:hover,
+[data-css-13]:hover {
+  background-color: #EBF2FC;
+  border-color: #4C8EFF;
+}
+
+.css-13 .centered,
+[data-css-13] .centered {
+  animation: animation_1cq2c6j 300ms cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards;
+  -webkit-animation: animation_1cq2c6j 300ms cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards;
+}
+
+.css-13 .offscreen,
+[data-css-13] .offscreen {
+  animation: animation_szgu42 300ms cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards;
+  -webkit-animation: animation_szgu42 300ms cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards;
+}
+
+.css-15,
+[data-css-15] {
   font-size: 13px;
   line-height: 17px;
   color: inherit;
@@ -7057,14 +7189,15 @@ Array [
                               <div
                                 style={
                                   Object {
-                                    "alignItems": "flex-start",
-                                    "bottom": -2,
+                                    "alignItems": "center",
+                                    "display": "flex",
+                                    "flexDirection": "row",
                                     "height": 21,
                                     "justifyContent": "center",
                                     "pointerEvents": "none",
                                     "position": "absolute",
                                     "right": 0,
-                                    "width": 32,
+                                    "top": -1,
                                   }
                                 }
                               />
@@ -7094,6 +7227,8 @@ Array [
                             }
                           >
                             <div
+                              border={0}
+                              className="css-7"
                               onClick={[Function]}
                               onMouseDown={[Function]}
                               onMouseEnter={[Function]}
@@ -7102,13 +7237,16 @@ Array [
                               style={
                                 Object {
                                   "alignItems": "stretch",
-                                  "borderRadius": 0,
+                                  "borderRadius": 12,
+                                  "borderStyle": "solid",
                                   "cursor": "pointer",
                                   "display": "flex",
                                   "flexDirection": "column",
                                   "height": undefined,
                                   "lineHeight": 0,
+                                  "minHeight": 16,
                                   "minWidth": undefined,
+                                  "overflow": "hidden",
                                   "position": "relative",
                                   "textAlign": "left",
                                   "transform": "none",
@@ -7130,7 +7268,7 @@ Array [
                               >
                                 <div>
                                   <span
-                                    className="css-7"
+                                    className="css-8"
                                     onClick={null}
                                     style={
                                       Object {
@@ -7141,8 +7279,11 @@ Array [
                                         "fontVariant": "normal",
                                         "fontWeight": "normal",
                                         "lineHeight": 1,
+                                        "position": "absolute",
                                         "speak": "none",
                                         "textTransform": "none",
+                                        "top": 1,
+                                        "transform": "translateX(-8px)",
                                         "userSelect": "none",
                                       }
                                     }
@@ -7150,12 +7291,87 @@ Array [
                                     
                                   </span>
                                 </div>
+                                <div>
+                                  <span
+                                    className="css-8"
+                                    onClick={null}
+                                    style={
+                                      Object {
+                                        "WebkitFontSmoothing": "antialiased",
+                                        "fontFamily": "kb",
+                                        "fontSize": 16,
+                                        "fontStyle": "normal",
+                                        "fontVariant": "normal",
+                                        "fontWeight": "normal",
+                                        "lineHeight": 1,
+                                        "position": "absolute",
+                                        "speak": "none",
+                                        "textTransform": "none",
+                                        "top": 1,
+                                        "transform": "translateX(22px)",
+                                        "userSelect": "none",
+                                      }
+                                    }
+                                  >
+                                    
+                                  </span>
+                                </div>
+                                <div>
+                                  <span
+                                    className="css-8"
+                                    onClick={null}
+                                    style={
+                                      Object {
+                                        "WebkitFontSmoothing": "antialiased",
+                                        "fontFamily": "kb",
+                                        "fontSize": 16,
+                                        "fontStyle": "normal",
+                                        "fontVariant": "normal",
+                                        "fontWeight": "normal",
+                                        "lineHeight": 1,
+                                        "position": "absolute",
+                                        "speak": "none",
+                                        "textTransform": "none",
+                                        "top": 1,
+                                        "transform": "translateX(22px)",
+                                        "userSelect": "none",
+                                      }
+                                    }
+                                  >
+                                    
+                                  </span>
+                                </div>
+                                <div>
+                                  <span
+                                    className="css-8"
+                                    onClick={null}
+                                    style={
+                                      Object {
+                                        "WebkitFontSmoothing": "antialiased",
+                                        "fontFamily": "kb",
+                                        "fontSize": 16,
+                                        "fontStyle": "normal",
+                                        "fontVariant": "normal",
+                                        "fontWeight": "normal",
+                                        "lineHeight": 1,
+                                        "position": "absolute",
+                                        "speak": "none",
+                                        "textTransform": "none",
+                                        "top": 1,
+                                        "transform": "translateX(22px)",
+                                        "userSelect": "none",
+                                      }
+                                    }
+                                  >
+                                    
+                                  </span>
+                                </div>
                               </div>
                             </div>
                             <div>
                               <div>
                                 <span
-                                  className="css-8"
+                                  className="css-9"
                                   onClick={[Function]}
                                   style={
                                     Object {
@@ -7308,14 +7524,15 @@ Array [
                               <div
                                 style={
                                   Object {
-                                    "alignItems": "flex-start",
-                                    "bottom": -2,
+                                    "alignItems": "center",
+                                    "display": "flex",
+                                    "flexDirection": "row",
                                     "height": 21,
                                     "justifyContent": "center",
                                     "pointerEvents": "none",
                                     "position": "absolute",
                                     "right": 0,
-                                    "width": 32,
+                                    "top": -1,
                                   }
                                 }
                               />
@@ -7345,6 +7562,8 @@ Array [
                             }
                           >
                             <div
+                              border={0}
+                              className="css-7"
                               onClick={[Function]}
                               onMouseDown={[Function]}
                               onMouseEnter={[Function]}
@@ -7353,13 +7572,16 @@ Array [
                               style={
                                 Object {
                                   "alignItems": "stretch",
-                                  "borderRadius": 0,
+                                  "borderRadius": 12,
+                                  "borderStyle": "solid",
                                   "cursor": "pointer",
                                   "display": "flex",
                                   "flexDirection": "column",
                                   "height": undefined,
                                   "lineHeight": 0,
+                                  "minHeight": 16,
                                   "minWidth": undefined,
+                                  "overflow": "hidden",
                                   "position": "relative",
                                   "textAlign": "left",
                                   "transform": "none",
@@ -7381,7 +7603,7 @@ Array [
                               >
                                 <div>
                                   <span
-                                    className="css-7"
+                                    className="css-8"
                                     onClick={null}
                                     style={
                                       Object {
@@ -7392,8 +7614,11 @@ Array [
                                         "fontVariant": "normal",
                                         "fontWeight": "normal",
                                         "lineHeight": 1,
+                                        "position": "absolute",
                                         "speak": "none",
                                         "textTransform": "none",
+                                        "top": 1,
+                                        "transform": "translateX(-8px)",
                                         "userSelect": "none",
                                       }
                                     }
@@ -7401,12 +7626,87 @@ Array [
                                     
                                   </span>
                                 </div>
+                                <div>
+                                  <span
+                                    className="css-8"
+                                    onClick={null}
+                                    style={
+                                      Object {
+                                        "WebkitFontSmoothing": "antialiased",
+                                        "fontFamily": "kb",
+                                        "fontSize": 16,
+                                        "fontStyle": "normal",
+                                        "fontVariant": "normal",
+                                        "fontWeight": "normal",
+                                        "lineHeight": 1,
+                                        "position": "absolute",
+                                        "speak": "none",
+                                        "textTransform": "none",
+                                        "top": 1,
+                                        "transform": "translateX(22px)",
+                                        "userSelect": "none",
+                                      }
+                                    }
+                                  >
+                                    
+                                  </span>
+                                </div>
+                                <div>
+                                  <span
+                                    className="css-8"
+                                    onClick={null}
+                                    style={
+                                      Object {
+                                        "WebkitFontSmoothing": "antialiased",
+                                        "fontFamily": "kb",
+                                        "fontSize": 16,
+                                        "fontStyle": "normal",
+                                        "fontVariant": "normal",
+                                        "fontWeight": "normal",
+                                        "lineHeight": 1,
+                                        "position": "absolute",
+                                        "speak": "none",
+                                        "textTransform": "none",
+                                        "top": 1,
+                                        "transform": "translateX(22px)",
+                                        "userSelect": "none",
+                                      }
+                                    }
+                                  >
+                                    
+                                  </span>
+                                </div>
+                                <div>
+                                  <span
+                                    className="css-8"
+                                    onClick={null}
+                                    style={
+                                      Object {
+                                        "WebkitFontSmoothing": "antialiased",
+                                        "fontFamily": "kb",
+                                        "fontSize": 16,
+                                        "fontStyle": "normal",
+                                        "fontVariant": "normal",
+                                        "fontWeight": "normal",
+                                        "lineHeight": 1,
+                                        "position": "absolute",
+                                        "speak": "none",
+                                        "textTransform": "none",
+                                        "top": 1,
+                                        "transform": "translateX(22px)",
+                                        "userSelect": "none",
+                                      }
+                                    }
+                                  >
+                                    
+                                  </span>
+                                </div>
                               </div>
                             </div>
                             <div>
                               <div>
                                 <span
-                                  className="css-8"
+                                  className="css-9"
                                   onClick={[Function]}
                                   style={
                                     Object {
@@ -7469,7 +7769,7 @@ Array [
                     }
                   >
                     <span
-                      className="css-10"
+                      className="css-11"
                     >
                       [mocked]
                     </span>
@@ -7574,14 +7874,15 @@ Array [
                               <div
                                 style={
                                   Object {
-                                    "alignItems": "flex-start",
-                                    "bottom": -2,
+                                    "alignItems": "center",
+                                    "display": "flex",
+                                    "flexDirection": "row",
                                     "height": 21,
                                     "justifyContent": "center",
                                     "pointerEvents": "none",
                                     "position": "absolute",
                                     "right": 0,
-                                    "width": 32,
+                                    "top": -1,
                                   }
                                 }
                               />
@@ -7611,6 +7912,8 @@ Array [
                             }
                           >
                             <div
+                              border={0}
+                              className="css-7"
                               onClick={[Function]}
                               onMouseDown={[Function]}
                               onMouseEnter={[Function]}
@@ -7619,13 +7922,16 @@ Array [
                               style={
                                 Object {
                                   "alignItems": "stretch",
-                                  "borderRadius": 0,
+                                  "borderRadius": 12,
+                                  "borderStyle": "solid",
                                   "cursor": "pointer",
                                   "display": "flex",
                                   "flexDirection": "column",
                                   "height": undefined,
                                   "lineHeight": 0,
+                                  "minHeight": 16,
                                   "minWidth": undefined,
+                                  "overflow": "hidden",
                                   "position": "relative",
                                   "textAlign": "left",
                                   "transform": "none",
@@ -7647,7 +7953,7 @@ Array [
                               >
                                 <div>
                                   <span
-                                    className="css-7"
+                                    className="css-8"
                                     onClick={null}
                                     style={
                                       Object {
@@ -7658,8 +7964,11 @@ Array [
                                         "fontVariant": "normal",
                                         "fontWeight": "normal",
                                         "lineHeight": 1,
+                                        "position": "absolute",
                                         "speak": "none",
                                         "textTransform": "none",
+                                        "top": 1,
+                                        "transform": "translateX(-8px)",
                                         "userSelect": "none",
                                       }
                                     }
@@ -7667,12 +7976,87 @@ Array [
                                     
                                   </span>
                                 </div>
+                                <div>
+                                  <span
+                                    className="css-8"
+                                    onClick={null}
+                                    style={
+                                      Object {
+                                        "WebkitFontSmoothing": "antialiased",
+                                        "fontFamily": "kb",
+                                        "fontSize": 16,
+                                        "fontStyle": "normal",
+                                        "fontVariant": "normal",
+                                        "fontWeight": "normal",
+                                        "lineHeight": 1,
+                                        "position": "absolute",
+                                        "speak": "none",
+                                        "textTransform": "none",
+                                        "top": 1,
+                                        "transform": "translateX(22px)",
+                                        "userSelect": "none",
+                                      }
+                                    }
+                                  >
+                                    
+                                  </span>
+                                </div>
+                                <div>
+                                  <span
+                                    className="css-8"
+                                    onClick={null}
+                                    style={
+                                      Object {
+                                        "WebkitFontSmoothing": "antialiased",
+                                        "fontFamily": "kb",
+                                        "fontSize": 16,
+                                        "fontStyle": "normal",
+                                        "fontVariant": "normal",
+                                        "fontWeight": "normal",
+                                        "lineHeight": 1,
+                                        "position": "absolute",
+                                        "speak": "none",
+                                        "textTransform": "none",
+                                        "top": 1,
+                                        "transform": "translateX(22px)",
+                                        "userSelect": "none",
+                                      }
+                                    }
+                                  >
+                                    
+                                  </span>
+                                </div>
+                                <div>
+                                  <span
+                                    className="css-8"
+                                    onClick={null}
+                                    style={
+                                      Object {
+                                        "WebkitFontSmoothing": "antialiased",
+                                        "fontFamily": "kb",
+                                        "fontSize": 16,
+                                        "fontStyle": "normal",
+                                        "fontVariant": "normal",
+                                        "fontWeight": "normal",
+                                        "lineHeight": 1,
+                                        "position": "absolute",
+                                        "speak": "none",
+                                        "textTransform": "none",
+                                        "top": 1,
+                                        "transform": "translateX(22px)",
+                                        "userSelect": "none",
+                                      }
+                                    }
+                                  >
+                                    
+                                  </span>
+                                </div>
                               </div>
                             </div>
                             <div>
                               <div>
                                 <span
-                                  className="css-8"
+                                  className="css-9"
                                   onClick={[Function]}
                                   style={
                                     Object {
@@ -7825,14 +8209,15 @@ Array [
                               <div
                                 style={
                                   Object {
-                                    "alignItems": "flex-start",
-                                    "bottom": -2,
+                                    "alignItems": "center",
+                                    "display": "flex",
+                                    "flexDirection": "row",
                                     "height": 21,
                                     "justifyContent": "center",
                                     "pointerEvents": "none",
                                     "position": "absolute",
                                     "right": 0,
-                                    "width": 32,
+                                    "top": -1,
                                   }
                                 }
                               />
@@ -7862,6 +8247,8 @@ Array [
                             }
                           >
                             <div
+                              border={0}
+                              className="css-7"
                               onClick={[Function]}
                               onMouseDown={[Function]}
                               onMouseEnter={[Function]}
@@ -7870,13 +8257,16 @@ Array [
                               style={
                                 Object {
                                   "alignItems": "stretch",
-                                  "borderRadius": 0,
+                                  "borderRadius": 12,
+                                  "borderStyle": "solid",
                                   "cursor": "pointer",
                                   "display": "flex",
                                   "flexDirection": "column",
                                   "height": undefined,
                                   "lineHeight": 0,
+                                  "minHeight": 16,
                                   "minWidth": undefined,
+                                  "overflow": "hidden",
                                   "position": "relative",
                                   "textAlign": "left",
                                   "transform": "none",
@@ -7898,7 +8288,7 @@ Array [
                               >
                                 <div>
                                   <span
-                                    className="css-7"
+                                    className="css-8"
                                     onClick={null}
                                     style={
                                       Object {
@@ -7909,8 +8299,11 @@ Array [
                                         "fontVariant": "normal",
                                         "fontWeight": "normal",
                                         "lineHeight": 1,
+                                        "position": "absolute",
                                         "speak": "none",
                                         "textTransform": "none",
+                                        "top": 1,
+                                        "transform": "translateX(-8px)",
                                         "userSelect": "none",
                                       }
                                     }
@@ -7918,12 +8311,87 @@ Array [
                                     
                                   </span>
                                 </div>
+                                <div>
+                                  <span
+                                    className="css-8"
+                                    onClick={null}
+                                    style={
+                                      Object {
+                                        "WebkitFontSmoothing": "antialiased",
+                                        "fontFamily": "kb",
+                                        "fontSize": 16,
+                                        "fontStyle": "normal",
+                                        "fontVariant": "normal",
+                                        "fontWeight": "normal",
+                                        "lineHeight": 1,
+                                        "position": "absolute",
+                                        "speak": "none",
+                                        "textTransform": "none",
+                                        "top": 1,
+                                        "transform": "translateX(22px)",
+                                        "userSelect": "none",
+                                      }
+                                    }
+                                  >
+                                    
+                                  </span>
+                                </div>
+                                <div>
+                                  <span
+                                    className="css-8"
+                                    onClick={null}
+                                    style={
+                                      Object {
+                                        "WebkitFontSmoothing": "antialiased",
+                                        "fontFamily": "kb",
+                                        "fontSize": 16,
+                                        "fontStyle": "normal",
+                                        "fontVariant": "normal",
+                                        "fontWeight": "normal",
+                                        "lineHeight": 1,
+                                        "position": "absolute",
+                                        "speak": "none",
+                                        "textTransform": "none",
+                                        "top": 1,
+                                        "transform": "translateX(22px)",
+                                        "userSelect": "none",
+                                      }
+                                    }
+                                  >
+                                    
+                                  </span>
+                                </div>
+                                <div>
+                                  <span
+                                    className="css-8"
+                                    onClick={null}
+                                    style={
+                                      Object {
+                                        "WebkitFontSmoothing": "antialiased",
+                                        "fontFamily": "kb",
+                                        "fontSize": 16,
+                                        "fontStyle": "normal",
+                                        "fontVariant": "normal",
+                                        "fontWeight": "normal",
+                                        "lineHeight": 1,
+                                        "position": "absolute",
+                                        "speak": "none",
+                                        "textTransform": "none",
+                                        "top": 1,
+                                        "transform": "translateX(22px)",
+                                        "userSelect": "none",
+                                      }
+                                    }
+                                  >
+                                    
+                                  </span>
+                                </div>
                               </div>
                             </div>
                             <div>
                               <div>
                                 <span
-                                  className="css-8"
+                                  className="css-9"
                                   onClick={[Function]}
                                   style={
                                     Object {
@@ -7985,7 +8453,7 @@ Array [
                           onMouseOver={[Function]}
                         >
                           <div
-                            className="css-11"
+                            className="css-7"
                             onClick={[Function]}
                             onMouseDown={[Function]}
                             onMouseEnter={[Function]}
@@ -7995,6 +8463,7 @@ Array [
                             style={
                               Object {
                                 "alignItems": "stretch",
+                                "backgroundColor": "#ffffff",
                                 "borderRadius": 12,
                                 "borderStyle": "solid",
                                 "borderWidth": 2,
@@ -8085,7 +8554,7 @@ Array [
                                 }
                               />
                               <span
-                                className="css-13"
+                                className="css-12"
                               >
                                 1
                               </span>
@@ -8105,7 +8574,7 @@ Array [
                           onMouseOver={[Function]}
                         >
                           <div
-                            className="css-11"
+                            className="css-7"
                             onClick={[Function]}
                             onMouseDown={[Function]}
                             onMouseEnter={[Function]}
@@ -8115,6 +8584,7 @@ Array [
                             style={
                               Object {
                                 "alignItems": "stretch",
+                                "backgroundColor": "#ffffff",
                                 "borderRadius": 12,
                                 "borderStyle": "solid",
                                 "borderWidth": 2,
@@ -8205,7 +8675,7 @@ Array [
                                 }
                               />
                               <span
-                                className="css-13"
+                                className="css-12"
                               >
                                 1
                               </span>
@@ -8225,7 +8695,7 @@ Array [
                           onMouseOver={[Function]}
                         >
                           <div
-                            className="css-11"
+                            className="css-7"
                             onClick={[Function]}
                             onMouseDown={[Function]}
                             onMouseEnter={[Function]}
@@ -8235,6 +8705,7 @@ Array [
                             style={
                               Object {
                                 "alignItems": "stretch",
+                                "backgroundColor": "#ffffff",
                                 "borderRadius": 12,
                                 "borderStyle": "solid",
                                 "borderWidth": 2,
@@ -8325,7 +8796,7 @@ Array [
                                 }
                               />
                               <span
-                                className="css-13"
+                                className="css-12"
                               >
                                 1
                               </span>
@@ -8341,7 +8812,8 @@ Array [
                           }
                         />
                         <div
-                          className="css-11"
+                          border={1}
+                          className="css-13"
                           onClick={[Function]}
                           onMouseDown={[Function]}
                           onMouseEnter={[Function]}
@@ -8350,6 +8822,7 @@ Array [
                           style={
                             Object {
                               "alignItems": "stretch",
+                              "backgroundColor": "#ffffff",
                               "borderRadius": 12,
                               "borderStyle": "solid",
                               "borderWidth": 2,
@@ -8358,7 +8831,9 @@ Array [
                               "flexDirection": "column",
                               "height": 24,
                               "lineHeight": 0,
+                              "minHeight": 16,
                               "minWidth": undefined,
+                              "overflow": "hidden",
                               "position": "relative",
                               "textAlign": "left",
                               "transform": "none",
@@ -8384,7 +8859,7 @@ Array [
                           >
                             <div>
                               <span
-                                className="css-7"
+                                className="css-8"
                                 onClick={null}
                                 style={
                                   Object {
@@ -8395,13 +8870,91 @@ Array [
                                     "fontVariant": "normal",
                                     "fontWeight": "normal",
                                     "lineHeight": 1,
+                                    "position": "absolute",
                                     "speak": "none",
                                     "textTransform": "none",
+                                    "top": 3,
+                                    "transform": "translateX(-8px)",
                                     "userSelect": "none",
                                   }
                                 }
                               >
                                 
+                              </span>
+                            </div>
+                            <div>
+                              <span
+                                className="css-8"
+                                onClick={null}
+                                style={
+                                  Object {
+                                    "WebkitFontSmoothing": "antialiased",
+                                    "fontFamily": "kb",
+                                    "fontSize": 16,
+                                    "fontStyle": "normal",
+                                    "fontVariant": "normal",
+                                    "fontWeight": "normal",
+                                    "lineHeight": 1,
+                                    "position": "absolute",
+                                    "speak": "none",
+                                    "textTransform": "none",
+                                    "top": 3,
+                                    "transform": "translateX(22px)",
+                                    "userSelect": "none",
+                                  }
+                                }
+                              >
+                                
+                              </span>
+                            </div>
+                            <div>
+                              <span
+                                className="css-8"
+                                onClick={null}
+                                style={
+                                  Object {
+                                    "WebkitFontSmoothing": "antialiased",
+                                    "fontFamily": "kb",
+                                    "fontSize": 16,
+                                    "fontStyle": "normal",
+                                    "fontVariant": "normal",
+                                    "fontWeight": "normal",
+                                    "lineHeight": 1,
+                                    "position": "absolute",
+                                    "speak": "none",
+                                    "textTransform": "none",
+                                    "top": 3,
+                                    "transform": "translateX(22px)",
+                                    "userSelect": "none",
+                                  }
+                                }
+                              >
+                                
+                              </span>
+                            </div>
+                            <div>
+                              <span
+                                className="css-8"
+                                onClick={null}
+                                style={
+                                  Object {
+                                    "WebkitFontSmoothing": "antialiased",
+                                    "fontFamily": "kb",
+                                    "fontSize": 16,
+                                    "fontStyle": "normal",
+                                    "fontVariant": "normal",
+                                    "fontWeight": "normal",
+                                    "lineHeight": 1,
+                                    "position": "absolute",
+                                    "speak": "none",
+                                    "textTransform": "none",
+                                    "top": 3,
+                                    "transform": "translateX(22px)",
+                                    "userSelect": "none",
+                                  }
+                                }
+                              >
+                                
                               </span>
                             </div>
                           </div>
@@ -8437,7 +8990,7 @@ Array [
                     }
                   >
                     <span
-                      className="css-10"
+                      className="css-11"
                     >
                       [mocked]
                     </span>
@@ -8534,7 +9087,7 @@ Array [
                                   >
                                     <div>
                                       <span
-                                        className="css-14"
+                                        className="css-15"
                                       >
                                         5 mollitia natus necessitatibus neque nesciunt nihil nisi nobis non-numquam non-provident non-recusandae nostrum nulla obcaecati odio odit officia officiis omnis optio pariatur perferendis perspiciatis placeat porro possimus praesentium quae quaerat quam quas quasi qui quia quibusdam quidem quis quisquam quo quod quos ratione reiciendis rem repellat repellendus reprehenderit repudiandae rerum saepe sapiente sed sequi similique sint sint sit sit soluta sunt sunt suscipit tempora tempore tenetur totam ullam unde ut vel
                                       </span>
@@ -8548,14 +9101,15 @@ Array [
                               <div
                                 style={
                                   Object {
-                                    "alignItems": "flex-start",
-                                    "bottom": -2,
+                                    "alignItems": "center",
+                                    "display": "flex",
+                                    "flexDirection": "row",
                                     "height": 21,
                                     "justifyContent": "center",
                                     "pointerEvents": "none",
                                     "position": "absolute",
                                     "right": 0,
-                                    "width": 32,
+                                    "top": -1,
                                   }
                                 }
                               />
@@ -8585,6 +9139,8 @@ Array [
                             }
                           >
                             <div
+                              border={0}
+                              className="css-7"
                               onClick={[Function]}
                               onMouseDown={[Function]}
                               onMouseEnter={[Function]}
@@ -8593,13 +9149,16 @@ Array [
                               style={
                                 Object {
                                   "alignItems": "stretch",
-                                  "borderRadius": 0,
+                                  "borderRadius": 12,
+                                  "borderStyle": "solid",
                                   "cursor": "pointer",
                                   "display": "flex",
                                   "flexDirection": "column",
                                   "height": undefined,
                                   "lineHeight": 0,
+                                  "minHeight": 16,
                                   "minWidth": undefined,
+                                  "overflow": "hidden",
                                   "position": "relative",
                                   "textAlign": "left",
                                   "transform": "none",
@@ -8621,7 +9180,7 @@ Array [
                               >
                                 <div>
                                   <span
-                                    className="css-7"
+                                    className="css-8"
                                     onClick={null}
                                     style={
                                       Object {
@@ -8632,8 +9191,11 @@ Array [
                                         "fontVariant": "normal",
                                         "fontWeight": "normal",
                                         "lineHeight": 1,
+                                        "position": "absolute",
                                         "speak": "none",
                                         "textTransform": "none",
+                                        "top": 1,
+                                        "transform": "translateX(-8px)",
                                         "userSelect": "none",
                                       }
                                     }
@@ -8641,12 +9203,87 @@ Array [
                                     
                                   </span>
                                 </div>
+                                <div>
+                                  <span
+                                    className="css-8"
+                                    onClick={null}
+                                    style={
+                                      Object {
+                                        "WebkitFontSmoothing": "antialiased",
+                                        "fontFamily": "kb",
+                                        "fontSize": 16,
+                                        "fontStyle": "normal",
+                                        "fontVariant": "normal",
+                                        "fontWeight": "normal",
+                                        "lineHeight": 1,
+                                        "position": "absolute",
+                                        "speak": "none",
+                                        "textTransform": "none",
+                                        "top": 1,
+                                        "transform": "translateX(22px)",
+                                        "userSelect": "none",
+                                      }
+                                    }
+                                  >
+                                    
+                                  </span>
+                                </div>
+                                <div>
+                                  <span
+                                    className="css-8"
+                                    onClick={null}
+                                    style={
+                                      Object {
+                                        "WebkitFontSmoothing": "antialiased",
+                                        "fontFamily": "kb",
+                                        "fontSize": 16,
+                                        "fontStyle": "normal",
+                                        "fontVariant": "normal",
+                                        "fontWeight": "normal",
+                                        "lineHeight": 1,
+                                        "position": "absolute",
+                                        "speak": "none",
+                                        "textTransform": "none",
+                                        "top": 1,
+                                        "transform": "translateX(22px)",
+                                        "userSelect": "none",
+                                      }
+                                    }
+                                  >
+                                    
+                                  </span>
+                                </div>
+                                <div>
+                                  <span
+                                    className="css-8"
+                                    onClick={null}
+                                    style={
+                                      Object {
+                                        "WebkitFontSmoothing": "antialiased",
+                                        "fontFamily": "kb",
+                                        "fontSize": 16,
+                                        "fontStyle": "normal",
+                                        "fontVariant": "normal",
+                                        "fontWeight": "normal",
+                                        "lineHeight": 1,
+                                        "position": "absolute",
+                                        "speak": "none",
+                                        "textTransform": "none",
+                                        "top": 1,
+                                        "transform": "translateX(22px)",
+                                        "userSelect": "none",
+                                      }
+                                    }
+                                  >
+                                    
+                                  </span>
+                                </div>
                               </div>
                             </div>
                             <div>
                               <div>
                                 <span
-                                  className="css-8"
+                                  className="css-9"
                                   onClick={[Function]}
                                   style={
                                     Object {
@@ -8799,14 +9436,15 @@ Array [
                               <div
                                 style={
                                   Object {
-                                    "alignItems": "flex-start",
-                                    "bottom": -2,
+                                    "alignItems": "center",
+                                    "display": "flex",
+                                    "flexDirection": "row",
                                     "height": 21,
                                     "justifyContent": "center",
                                     "pointerEvents": "none",
                                     "position": "absolute",
                                     "right": 0,
-                                    "width": 32,
+                                    "top": -1,
                                   }
                                 }
                               />
@@ -8836,6 +9474,8 @@ Array [
                             }
                           >
                             <div
+                              border={0}
+                              className="css-7"
                               onClick={[Function]}
                               onMouseDown={[Function]}
                               onMouseEnter={[Function]}
@@ -8844,13 +9484,16 @@ Array [
                               style={
                                 Object {
                                   "alignItems": "stretch",
-                                  "borderRadius": 0,
+                                  "borderRadius": 12,
+                                  "borderStyle": "solid",
                                   "cursor": "pointer",
                                   "display": "flex",
                                   "flexDirection": "column",
                                   "height": undefined,
                                   "lineHeight": 0,
+                                  "minHeight": 16,
                                   "minWidth": undefined,
+                                  "overflow": "hidden",
                                   "position": "relative",
                                   "textAlign": "left",
                                   "transform": "none",
@@ -8872,7 +9515,7 @@ Array [
                               >
                                 <div>
                                   <span
-                                    className="css-7"
+                                    className="css-8"
                                     onClick={null}
                                     style={
                                       Object {
@@ -8883,8 +9526,11 @@ Array [
                                         "fontVariant": "normal",
                                         "fontWeight": "normal",
                                         "lineHeight": 1,
+                                        "position": "absolute",
                                         "speak": "none",
                                         "textTransform": "none",
+                                        "top": 1,
+                                        "transform": "translateX(-8px)",
                                         "userSelect": "none",
                                       }
                                     }
@@ -8892,12 +9538,87 @@ Array [
                                     
                                   </span>
                                 </div>
+                                <div>
+                                  <span
+                                    className="css-8"
+                                    onClick={null}
+                                    style={
+                                      Object {
+                                        "WebkitFontSmoothing": "antialiased",
+                                        "fontFamily": "kb",
+                                        "fontSize": 16,
+                                        "fontStyle": "normal",
+                                        "fontVariant": "normal",
+                                        "fontWeight": "normal",
+                                        "lineHeight": 1,
+                                        "position": "absolute",
+                                        "speak": "none",
+                                        "textTransform": "none",
+                                        "top": 1,
+                                        "transform": "translateX(22px)",
+                                        "userSelect": "none",
+                                      }
+                                    }
+                                  >
+                                    
+                                  </span>
+                                </div>
+                                <div>
+                                  <span
+                                    className="css-8"
+                                    onClick={null}
+                                    style={
+                                      Object {
+                                        "WebkitFontSmoothing": "antialiased",
+                                        "fontFamily": "kb",
+                                        "fontSize": 16,
+                                        "fontStyle": "normal",
+                                        "fontVariant": "normal",
+                                        "fontWeight": "normal",
+                                        "lineHeight": 1,
+                                        "position": "absolute",
+                                        "speak": "none",
+                                        "textTransform": "none",
+                                        "top": 1,
+                                        "transform": "translateX(22px)",
+                                        "userSelect": "none",
+                                      }
+                                    }
+                                  >
+                                    
+                                  </span>
+                                </div>
+                                <div>
+                                  <span
+                                    className="css-8"
+                                    onClick={null}
+                                    style={
+                                      Object {
+                                        "WebkitFontSmoothing": "antialiased",
+                                        "fontFamily": "kb",
+                                        "fontSize": 16,
+                                        "fontStyle": "normal",
+                                        "fontVariant": "normal",
+                                        "fontWeight": "normal",
+                                        "lineHeight": 1,
+                                        "position": "absolute",
+                                        "speak": "none",
+                                        "textTransform": "none",
+                                        "top": 1,
+                                        "transform": "translateX(22px)",
+                                        "userSelect": "none",
+                                      }
+                                    }
+                                  >
+                                    
+                                  </span>
+                                </div>
                               </div>
                             </div>
                             <div>
                               <div>
                                 <span
-                                  className="css-8"
+                                  className="css-9"
                                   onClick={[Function]}
                                   style={
                                     Object {
@@ -9051,14 +9772,15 @@ Array [
                               <div
                                 style={
                                   Object {
-                                    "alignItems": "flex-start",
-                                    "bottom": -2,
+                                    "alignItems": "center",
+                                    "display": "flex",
+                                    "flexDirection": "row",
                                     "height": 21,
                                     "justifyContent": "center",
                                     "pointerEvents": "none",
                                     "position": "absolute",
                                     "right": 0,
-                                    "width": 32,
+                                    "top": -1,
                                   }
                                 }
                               />
@@ -9088,6 +9810,8 @@ Array [
                             }
                           >
                             <div
+                              border={0}
+                              className="css-7"
                               onClick={[Function]}
                               onMouseDown={[Function]}
                               onMouseEnter={[Function]}
@@ -9096,13 +9820,16 @@ Array [
                               style={
                                 Object {
                                   "alignItems": "stretch",
-                                  "borderRadius": 0,
+                                  "borderRadius": 12,
+                                  "borderStyle": "solid",
                                   "cursor": "pointer",
                                   "display": "flex",
                                   "flexDirection": "column",
                                   "height": undefined,
                                   "lineHeight": 0,
+                                  "minHeight": 16,
                                   "minWidth": undefined,
+                                  "overflow": "hidden",
                                   "position": "relative",
                                   "textAlign": "left",
                                   "transform": "none",
@@ -9124,7 +9851,7 @@ Array [
                               >
                                 <div>
                                   <span
-                                    className="css-7"
+                                    className="css-8"
                                     onClick={null}
                                     style={
                                       Object {
@@ -9135,8 +9862,11 @@ Array [
                                         "fontVariant": "normal",
                                         "fontWeight": "normal",
                                         "lineHeight": 1,
+                                        "position": "absolute",
                                         "speak": "none",
                                         "textTransform": "none",
+                                        "top": 1,
+                                        "transform": "translateX(-8px)",
                                         "userSelect": "none",
                                       }
                                     }
@@ -9144,12 +9874,87 @@ Array [
                                     
                                   </span>
                                 </div>
+                                <div>
+                                  <span
+                                    className="css-8"
+                                    onClick={null}
+                                    style={
+                                      Object {
+                                        "WebkitFontSmoothing": "antialiased",
+                                        "fontFamily": "kb",
+                                        "fontSize": 16,
+                                        "fontStyle": "normal",
+                                        "fontVariant": "normal",
+                                        "fontWeight": "normal",
+                                        "lineHeight": 1,
+                                        "position": "absolute",
+                                        "speak": "none",
+                                        "textTransform": "none",
+                                        "top": 1,
+                                        "transform": "translateX(22px)",
+                                        "userSelect": "none",
+                                      }
+                                    }
+                                  >
+                                    
+                                  </span>
+                                </div>
+                                <div>
+                                  <span
+                                    className="css-8"
+                                    onClick={null}
+                                    style={
+                                      Object {
+                                        "WebkitFontSmoothing": "antialiased",
+                                        "fontFamily": "kb",
+                                        "fontSize": 16,
+                                        "fontStyle": "normal",
+                                        "fontVariant": "normal",
+                                        "fontWeight": "normal",
+                                        "lineHeight": 1,
+                                        "position": "absolute",
+                                        "speak": "none",
+                                        "textTransform": "none",
+                                        "top": 1,
+                                        "transform": "translateX(22px)",
+                                        "userSelect": "none",
+                                      }
+                                    }
+                                  >
+                                    
+                                  </span>
+                                </div>
+                                <div>
+                                  <span
+                                    className="css-8"
+                                    onClick={null}
+                                    style={
+                                      Object {
+                                        "WebkitFontSmoothing": "antialiased",
+                                        "fontFamily": "kb",
+                                        "fontSize": 16,
+                                        "fontStyle": "normal",
+                                        "fontVariant": "normal",
+                                        "fontWeight": "normal",
+                                        "lineHeight": 1,
+                                        "position": "absolute",
+                                        "speak": "none",
+                                        "textTransform": "none",
+                                        "top": 1,
+                                        "transform": "translateX(22px)",
+                                        "userSelect": "none",
+                                      }
+                                    }
+                                  >
+                                    
+                                  </span>
+                                </div>
                               </div>
                             </div>
                             <div>
                               <div>
                                 <span
-                                  className="css-8"
+                                  className="css-9"
                                   onClick={[Function]}
                                   style={
                                     Object {
@@ -9302,14 +10107,15 @@ Array [
                               <div
                                 style={
                                   Object {
-                                    "alignItems": "flex-start",
-                                    "bottom": -2,
+                                    "alignItems": "center",
+                                    "display": "flex",
+                                    "flexDirection": "row",
                                     "height": 21,
                                     "justifyContent": "center",
                                     "pointerEvents": "none",
                                     "position": "absolute",
                                     "right": 0,
-                                    "width": 32,
+                                    "top": -1,
                                   }
                                 }
                               />
@@ -9339,6 +10145,8 @@ Array [
                             }
                           >
                             <div
+                              border={0}
+                              className="css-7"
                               onClick={[Function]}
                               onMouseDown={[Function]}
                               onMouseEnter={[Function]}
@@ -9347,13 +10155,16 @@ Array [
                               style={
                                 Object {
                                   "alignItems": "stretch",
-                                  "borderRadius": 0,
+                                  "borderRadius": 12,
+                                  "borderStyle": "solid",
                                   "cursor": "pointer",
                                   "display": "flex",
                                   "flexDirection": "column",
                                   "height": undefined,
                                   "lineHeight": 0,
+                                  "minHeight": 16,
                                   "minWidth": undefined,
+                                  "overflow": "hidden",
                                   "position": "relative",
                                   "textAlign": "left",
                                   "transform": "none",
@@ -9375,7 +10186,7 @@ Array [
                               >
                                 <div>
                                   <span
-                                    className="css-7"
+                                    className="css-8"
                                     onClick={null}
                                     style={
                                       Object {
@@ -9386,8 +10197,11 @@ Array [
                                         "fontVariant": "normal",
                                         "fontWeight": "normal",
                                         "lineHeight": 1,
+                                        "position": "absolute",
                                         "speak": "none",
                                         "textTransform": "none",
+                                        "top": 1,
+                                        "transform": "translateX(-8px)",
                                         "userSelect": "none",
                                       }
                                     }
@@ -9395,12 +10209,87 @@ Array [
                                     
                                   </span>
                                 </div>
+                                <div>
+                                  <span
+                                    className="css-8"
+                                    onClick={null}
+                                    style={
+                                      Object {
+                                        "WebkitFontSmoothing": "antialiased",
+                                        "fontFamily": "kb",
+                                        "fontSize": 16,
+                                        "fontStyle": "normal",
+                                        "fontVariant": "normal",
+                                        "fontWeight": "normal",
+                                        "lineHeight": 1,
+                                        "position": "absolute",
+                                        "speak": "none",
+                                        "textTransform": "none",
+                                        "top": 1,
+                                        "transform": "translateX(22px)",
+                                        "userSelect": "none",
+                                      }
+                                    }
+                                  >
+                                    
+                                  </span>
+                                </div>
+                                <div>
+                                  <span
+                                    className="css-8"
+                                    onClick={null}
+                                    style={
+                                      Object {
+                                        "WebkitFontSmoothing": "antialiased",
+                                        "fontFamily": "kb",
+                                        "fontSize": 16,
+                                        "fontStyle": "normal",
+                                        "fontVariant": "normal",
+                                        "fontWeight": "normal",
+                                        "lineHeight": 1,
+                                        "position": "absolute",
+                                        "speak": "none",
+                                        "textTransform": "none",
+                                        "top": 1,
+                                        "transform": "translateX(22px)",
+                                        "userSelect": "none",
+                                      }
+                                    }
+                                  >
+                                    
+                                  </span>
+                                </div>
+                                <div>
+                                  <span
+                                    className="css-8"
+                                    onClick={null}
+                                    style={
+                                      Object {
+                                        "WebkitFontSmoothing": "antialiased",
+                                        "fontFamily": "kb",
+                                        "fontSize": 16,
+                                        "fontStyle": "normal",
+                                        "fontVariant": "normal",
+                                        "fontWeight": "normal",
+                                        "lineHeight": 1,
+                                        "position": "absolute",
+                                        "speak": "none",
+                                        "textTransform": "none",
+                                        "top": 1,
+                                        "transform": "translateX(22px)",
+                                        "userSelect": "none",
+                                      }
+                                    }
+                                  >
+                                    
+                                  </span>
+                                </div>
                               </div>
                             </div>
                             <div>
                               <div>
                                 <span
-                                  className="css-8"
+                                  className="css-9"
                                   onClick={[Function]}
                                   style={
                                     Object {
@@ -9462,7 +10351,7 @@ Array [
                           onMouseOver={[Function]}
                         >
                           <div
-                            className="css-11"
+                            className="css-7"
                             onClick={[Function]}
                             onMouseDown={[Function]}
                             onMouseEnter={[Function]}
@@ -9472,6 +10361,7 @@ Array [
                             style={
                               Object {
                                 "alignItems": "stretch",
+                                "backgroundColor": "#ffffff",
                                 "borderRadius": 12,
                                 "borderStyle": "solid",
                                 "borderWidth": 2,
@@ -9562,7 +10452,7 @@ Array [
                                 }
                               />
                               <span
-                                className="css-13"
+                                className="css-12"
                               >
                                 1
                               </span>
@@ -9578,7 +10468,8 @@ Array [
                           }
                         />
                         <div
-                          className="css-11"
+                          border={1}
+                          className="css-13"
                           onClick={[Function]}
                           onMouseDown={[Function]}
                           onMouseEnter={[Function]}
@@ -9587,6 +10478,7 @@ Array [
                           style={
                             Object {
                               "alignItems": "stretch",
+                              "backgroundColor": "#ffffff",
                               "borderRadius": 12,
                               "borderStyle": "solid",
                               "borderWidth": 2,
@@ -9595,7 +10487,9 @@ Array [
                               "flexDirection": "column",
                               "height": 24,
                               "lineHeight": 0,
+                              "minHeight": 16,
                               "minWidth": undefined,
+                              "overflow": "hidden",
                               "position": "relative",
                               "textAlign": "left",
                               "transform": "none",
@@ -9621,7 +10515,7 @@ Array [
                           >
                             <div>
                               <span
-                                className="css-7"
+                                className="css-8"
                                 onClick={null}
                                 style={
                                   Object {
@@ -9632,13 +10526,91 @@ Array [
                                     "fontVariant": "normal",
                                     "fontWeight": "normal",
                                     "lineHeight": 1,
+                                    "position": "absolute",
                                     "speak": "none",
                                     "textTransform": "none",
+                                    "top": 3,
+                                    "transform": "translateX(-8px)",
                                     "userSelect": "none",
                                   }
                                 }
                               >
                                 
+                              </span>
+                            </div>
+                            <div>
+                              <span
+                                className="css-8"
+                                onClick={null}
+                                style={
+                                  Object {
+                                    "WebkitFontSmoothing": "antialiased",
+                                    "fontFamily": "kb",
+                                    "fontSize": 16,
+                                    "fontStyle": "normal",
+                                    "fontVariant": "normal",
+                                    "fontWeight": "normal",
+                                    "lineHeight": 1,
+                                    "position": "absolute",
+                                    "speak": "none",
+                                    "textTransform": "none",
+                                    "top": 3,
+                                    "transform": "translateX(22px)",
+                                    "userSelect": "none",
+                                  }
+                                }
+                              >
+                                
+                              </span>
+                            </div>
+                            <div>
+                              <span
+                                className="css-8"
+                                onClick={null}
+                                style={
+                                  Object {
+                                    "WebkitFontSmoothing": "antialiased",
+                                    "fontFamily": "kb",
+                                    "fontSize": 16,
+                                    "fontStyle": "normal",
+                                    "fontVariant": "normal",
+                                    "fontWeight": "normal",
+                                    "lineHeight": 1,
+                                    "position": "absolute",
+                                    "speak": "none",
+                                    "textTransform": "none",
+                                    "top": 3,
+                                    "transform": "translateX(22px)",
+                                    "userSelect": "none",
+                                  }
+                                }
+                              >
+                                
+                              </span>
+                            </div>
+                            <div>
+                              <span
+                                className="css-8"
+                                onClick={null}
+                                style={
+                                  Object {
+                                    "WebkitFontSmoothing": "antialiased",
+                                    "fontFamily": "kb",
+                                    "fontSize": 16,
+                                    "fontStyle": "normal",
+                                    "fontVariant": "normal",
+                                    "fontWeight": "normal",
+                                    "lineHeight": 1,
+                                    "position": "absolute",
+                                    "speak": "none",
+                                    "textTransform": "none",
+                                    "top": 3,
+                                    "transform": "translateX(22px)",
+                                    "userSelect": "none",
+                                  }
+                                }
+                              >
+                                
                               </span>
                             </div>
                           </div>
@@ -9764,14 +10736,15 @@ Array [
                               <div
                                 style={
                                   Object {
-                                    "alignItems": "flex-start",
-                                    "bottom": -2,
+                                    "alignItems": "center",
+                                    "display": "flex",
+                                    "flexDirection": "row",
                                     "height": 21,
                                     "justifyContent": "center",
                                     "pointerEvents": "none",
                                     "position": "absolute",
                                     "right": 0,
-                                    "width": 32,
+                                    "top": -1,
                                   }
                                 }
                               />
@@ -9801,6 +10774,8 @@ Array [
                             }
                           >
                             <div
+                              border={0}
+                              className="css-7"
                               onClick={[Function]}
                               onMouseDown={[Function]}
                               onMouseEnter={[Function]}
@@ -9809,13 +10784,16 @@ Array [
                               style={
                                 Object {
                                   "alignItems": "stretch",
-                                  "borderRadius": 0,
+                                  "borderRadius": 12,
+                                  "borderStyle": "solid",
                                   "cursor": "pointer",
                                   "display": "flex",
                                   "flexDirection": "column",
                                   "height": undefined,
                                   "lineHeight": 0,
+                                  "minHeight": 16,
                                   "minWidth": undefined,
+                                  "overflow": "hidden",
                                   "position": "relative",
                                   "textAlign": "left",
                                   "transform": "none",
@@ -9837,7 +10815,7 @@ Array [
                               >
                                 <div>
                                   <span
-                                    className="css-7"
+                                    className="css-8"
                                     onClick={null}
                                     style={
                                       Object {
@@ -9848,8 +10826,11 @@ Array [
                                         "fontVariant": "normal",
                                         "fontWeight": "normal",
                                         "lineHeight": 1,
+                                        "position": "absolute",
                                         "speak": "none",
                                         "textTransform": "none",
+                                        "top": 1,
+                                        "transform": "translateX(-8px)",
                                         "userSelect": "none",
                                       }
                                     }
@@ -9857,12 +10838,87 @@ Array [
                                     
                                   </span>
                                 </div>
+                                <div>
+                                  <span
+                                    className="css-8"
+                                    onClick={null}
+                                    style={
+                                      Object {
+                                        "WebkitFontSmoothing": "antialiased",
+                                        "fontFamily": "kb",
+                                        "fontSize": 16,
+                                        "fontStyle": "normal",
+                                        "fontVariant": "normal",
+                                        "fontWeight": "normal",
+                                        "lineHeight": 1,
+                                        "position": "absolute",
+                                        "speak": "none",
+                                        "textTransform": "none",
+                                        "top": 1,
+                                        "transform": "translateX(22px)",
+                                        "userSelect": "none",
+                                      }
+                                    }
+                                  >
+                                    
+                                  </span>
+                                </div>
+                                <div>
+                                  <span
+                                    className="css-8"
+                                    onClick={null}
+                                    style={
+                                      Object {
+                                        "WebkitFontSmoothing": "antialiased",
+                                        "fontFamily": "kb",
+                                        "fontSize": 16,
+                                        "fontStyle": "normal",
+                                        "fontVariant": "normal",
+                                        "fontWeight": "normal",
+                                        "lineHeight": 1,
+                                        "position": "absolute",
+                                        "speak": "none",
+                                        "textTransform": "none",
+                                        "top": 1,
+                                        "transform": "translateX(22px)",
+                                        "userSelect": "none",
+                                      }
+                                    }
+                                  >
+                                    
+                                  </span>
+                                </div>
+                                <div>
+                                  <span
+                                    className="css-8"
+                                    onClick={null}
+                                    style={
+                                      Object {
+                                        "WebkitFontSmoothing": "antialiased",
+                                        "fontFamily": "kb",
+                                        "fontSize": 16,
+                                        "fontStyle": "normal",
+                                        "fontVariant": "normal",
+                                        "fontWeight": "normal",
+                                        "lineHeight": 1,
+                                        "position": "absolute",
+                                        "speak": "none",
+                                        "textTransform": "none",
+                                        "top": 1,
+                                        "transform": "translateX(22px)",
+                                        "userSelect": "none",
+                                      }
+                                    }
+                                  >
+                                    
+                                  </span>
+                                </div>
                               </div>
                             </div>
                             <div>
                               <div>
                                 <span
-                                  className="css-8"
+                                  className="css-9"
                                   onClick={[Function]}
                                   style={
                                     Object {
@@ -10015,14 +11071,15 @@ Array [
                               <div
                                 style={
                                   Object {
-                                    "alignItems": "flex-start",
-                                    "bottom": -2,
+                                    "alignItems": "center",
+                                    "display": "flex",
+                                    "flexDirection": "row",
                                     "height": 21,
                                     "justifyContent": "center",
                                     "pointerEvents": "none",
                                     "position": "absolute",
                                     "right": 0,
-                                    "width": 32,
+                                    "top": -1,
                                   }
                                 }
                               />
@@ -10052,6 +11109,8 @@ Array [
                             }
                           >
                             <div
+                              border={0}
+                              className="css-7"
                               onClick={[Function]}
                               onMouseDown={[Function]}
                               onMouseEnter={[Function]}
@@ -10060,13 +11119,16 @@ Array [
                               style={
                                 Object {
                                   "alignItems": "stretch",
-                                  "borderRadius": 0,
+                                  "borderRadius": 12,
+                                  "borderStyle": "solid",
                                   "cursor": "pointer",
                                   "display": "flex",
                                   "flexDirection": "column",
                                   "height": undefined,
                                   "lineHeight": 0,
+                                  "minHeight": 16,
                                   "minWidth": undefined,
+                                  "overflow": "hidden",
                                   "position": "relative",
                                   "textAlign": "left",
                                   "transform": "none",
@@ -10088,7 +11150,7 @@ Array [
                               >
                                 <div>
                                   <span
-                                    className="css-7"
+                                    className="css-8"
                                     onClick={null}
                                     style={
                                       Object {
@@ -10099,8 +11161,11 @@ Array [
                                         "fontVariant": "normal",
                                         "fontWeight": "normal",
                                         "lineHeight": 1,
+                                        "position": "absolute",
                                         "speak": "none",
                                         "textTransform": "none",
+                                        "top": 1,
+                                        "transform": "translateX(-8px)",
                                         "userSelect": "none",
                                       }
                                     }
@@ -10108,12 +11173,87 @@ Array [
                                     
                                   </span>
                                 </div>
+                                <div>
+                                  <span
+                                    className="css-8"
+                                    onClick={null}
+                                    style={
+                                      Object {
+                                        "WebkitFontSmoothing": "antialiased",
+                                        "fontFamily": "kb",
+                                        "fontSize": 16,
+                                        "fontStyle": "normal",
+                                        "fontVariant": "normal",
+                                        "fontWeight": "normal",
+                                        "lineHeight": 1,
+                                        "position": "absolute",
+                                        "speak": "none",
+                                        "textTransform": "none",
+                                        "top": 1,
+                                        "transform": "translateX(22px)",
+                                        "userSelect": "none",
+                                      }
+                                    }
+                                  >
+                                    
+                                  </span>
+                                </div>
+                                <div>
+                                  <span
+                                    className="css-8"
+                                    onClick={null}
+                                    style={
+                                      Object {
+                                        "WebkitFontSmoothing": "antialiased",
+                                        "fontFamily": "kb",
+                                        "fontSize": 16,
+                                        "fontStyle": "normal",
+                                        "fontVariant": "normal",
+                                        "fontWeight": "normal",
+                                        "lineHeight": 1,
+                                        "position": "absolute",
+                                        "speak": "none",
+                                        "textTransform": "none",
+                                        "top": 1,
+                                        "transform": "translateX(22px)",
+                                        "userSelect": "none",
+                                      }
+                                    }
+                                  >
+                                    
+                                  </span>
+                                </div>
+                                <div>
+                                  <span
+                                    className="css-8"
+                                    onClick={null}
+                                    style={
+                                      Object {
+                                        "WebkitFontSmoothing": "antialiased",
+                                        "fontFamily": "kb",
+                                        "fontSize": 16,
+                                        "fontStyle": "normal",
+                                        "fontVariant": "normal",
+                                        "fontWeight": "normal",
+                                        "lineHeight": 1,
+                                        "position": "absolute",
+                                        "speak": "none",
+                                        "textTransform": "none",
+                                        "top": 1,
+                                        "transform": "translateX(22px)",
+                                        "userSelect": "none",
+                                      }
+                                    }
+                                  >
+                                    
+                                  </span>
+                                </div>
                               </div>
                             </div>
                             <div>
                               <div>
                                 <span
-                                  className="css-8"
+                                  className="css-9"
                                   onClick={[Function]}
                                   style={
                                     Object {

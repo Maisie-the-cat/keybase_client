@@ -279407,6 +279407,8 @@ Array [
                       className="css-15"
                     >
                       1.234 XLM
+                       
+                      lumens
                     </span>
                   </span>
                   <span
@@ -279642,6 +279644,28 @@ Array [
 
 .css-14,
 [data-css-14] {
+  font-size: 13px;
+  line-height: 17px;
+  color: #ffffff;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  font-family: OpenSans;
+  font-weight: 600;
+}
+
+.css-15,
+[data-css-15] {
+  font-size: 13px;
+  line-height: 17px;
+  color: #ffffff;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  font-family: OpenSans;
+  font-weight: 800;
+}
+
+.css-16,
+[data-css-16] {
   font-size: 14px;
   line-height: 18px;
   color: #ffffff;
@@ -279651,7 +279675,6 @@ Array [
   font-weight: 600;
   text-align: center;
   white-space: pre;
-  opacity: 0;
 }
 
 <div
@@ -280101,7 +280124,7 @@ Array [
                 }
               />
               <div
-                onClick={null}
+                onClick={[Function]}
                 onMouseDown={[Function]}
                 onMouseUp={[Function]}
                 style={
@@ -280110,6 +280133,7 @@ Array [
                     "alignSelf": undefined,
                     "backgroundColor": "#3DCCA6",
                     "borderRadius": 50,
+                    "cursor": "pointer",
                     "display": "inline-block",
                     "flexDirection": "column",
                     "flexGrow": 1,
@@ -280119,7 +280143,6 @@ Array [
                     "marginBottom": 16,
                     "marginTop": 16,
                     "minWidth": undefined,
-                    "opacity": 0.3,
                     "paddingLeft": 24,
                     "paddingRight": 24,
                     "position": "relative",
@@ -280142,35 +280165,44 @@ Array [
                     }
                   }
                 >
-                  <span
-                    className="css-14"
-                  />
-                  <div
-                    style={
-                      Object {
-                        "alignItems": "center",
-                        "bottom": 0,
-                        "display": "flex",
-                        "justifyContent": "center",
-                        "left": 0,
-                        "position": "absolute",
-                        "right": 0,
-                        "top": 0,
-                      }
-                    }
-                  >
-                    <img
-                      draggable="false"
+                  <div>
+                    <span
+                      className="css-0"
                       onClick={null}
-                      srcSet="icons/icon-progress-white-static.png 1x, icons/icon-progress-white-static@2x.png 2x"
                       style={
                         Object {
-                          "height": 24,
+                          "WebkitFontSmoothing": "antialiased",
+                          "fontFamily": "kb",
+                          "fontSize": 16,
+                          "fontStyle": "normal",
+                          "fontVariant": "normal",
+                          "fontWeight": "normal",
+                          "lineHeight": 1,
+                          "speak": "none",
+                          "textTransform": "none",
                           "userSelect": "none",
                         }
                       }
-                    />
+                    >
+                      
+                    </span>
                   </div>
+                  <span
+                    className="css-14"
+                  >
+                    Send
+                     
+                    <span
+                      className="css-15"
+                    >
+                      1.234 XLM
+                       
+                      lumens
+                    </span>
+                  </span>
+                  <span
+                    className="css-16"
+                  />
                 </div>
               </div>
               <div
@@ -280988,6 +281020,8 @@ Array [
                       className="css-16"
                     >
                       1.234 XLM
+                       
+                      lumens
                     </span>
                   </span>
                   <span
@@ -281847,6 +281881,8 @@ Array [
                       className="css-17"
                     >
                       1.234 XLM
+                       
+                      lumens
                     </span>
                   </span>
                   <span
@@ -282746,6 +282782,8 @@ Lorem ipsum dolor sit amet, consectetur adipisicing elit.
                       className="css-17"
                     >
                       1.234 XLM
+                       
+                      lumens
                     </span>
                   </span>
                   <span
@@ -283679,6 +283717,8 @@ Lorem ipsum dolor sit amet, consectetur adipisicing elit.
                       className="css-18"
                     >
                       1.234 XLM
+                       
+                      lumens
                     </span>
                   </span>
                   <span
@@ -284542,6 +284582,8 @@ Lorem ipsum dolor sit amet, consectetur adipisicing elit.
                       className="css-17"
                     >
                       1.234 XLM
+                       
+                      lumens
                     </span>
                   </span>
                   <span
@@ -288055,6 +288097,18 @@ Array [
 
 .css-7,
 [data-css-7] {
+  font-size: 12px;
+  line-height: 16px;
+  color: rgba(0, 0, 0, 0.40);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  font-family: OpenSans;
+  font-weight: 400;
+  text-align: center;
+}
+
+.css-8,
+[data-css-8] {
   font-size: 14px;
   line-height: 18px;
   color: #ffffff;
@@ -288064,18 +288118,6 @@ Array [
   font-weight: 600;
   text-align: center;
   white-space: pre;
-}
-
-.css-8,
-[data-css-8] {
-  font-size: 13px;
-  line-height: 17px;
-  color: rgba(0, 0, 0, 0.75);
-  -webkit-font-smoothing: antialiased;
-  text-rendering: optimizeLegibility;
-  font-family: OpenSans;
-  font-weight: 400;
-  text-align: center;
 }
 
 .css-9,
@@ -288710,6 +288752,9 @@ Array [
                   }
                 }
               >
+                <span
+                  className="css-7"
+                />
                 <div
                   style={
                     Object {
@@ -288788,7 +288833,7 @@ Array [
                         </span>
                       </div>
                       <span
-                        className="css-7"
+                        className="css-8"
                       >
                         Send
                       </span>
@@ -288805,13 +288850,7 @@ Array [
                       "justifyContent": "flex-start",
                     }
                   }
-                >
-                  <span
-                    className="css-8"
-                  >
-                    Available
-                  </span>
-                </div>
+                />
               </div>
             </div>
           </div>
@@ -290571,11 +290610,23 @@ exports[`Storyshots Wallets/SendForm/Footer Disabled 1`] = `
 Array [
   .css-0,
 [data-css-0] {
-  color: #ffffff;
+  font-size: 12px;
+  line-height: 16px;
+  color: rgba(0, 0, 0, 0.40);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  font-family: OpenSans;
+  font-weight: 400;
+  text-align: center;
 }
 
 .css-1,
 [data-css-1] {
+  color: #ffffff;
+}
+
+.css-2,
+[data-css-2] {
   font-size: 14px;
   line-height: 18px;
   color: #ffffff;
@@ -290585,18 +290636,6 @@ Array [
   font-weight: 600;
   text-align: center;
   white-space: pre;
-}
-
-.css-2,
-[data-css-2] {
-  font-size: 13px;
-  line-height: 17px;
-  color: rgba(0, 0, 0, 0.75);
-  -webkit-font-smoothing: antialiased;
-  text-rendering: optimizeLegibility;
-  font-family: OpenSans;
-  font-weight: 400;
-  text-align: center;
 }
 
 <div
@@ -290626,6 +290665,9 @@ Array [
           }
         }
       >
+        <span
+          className="css-0"
+        />
         <div
           style={
             Object {
@@ -290682,7 +290724,7 @@ Array [
             >
               <div>
                 <span
-                  className="css-0"
+                  className="css-1"
                   onClick={null}
                   style={
                     Object {
@@ -290705,7 +290747,7 @@ Array [
                 </span>
               </div>
               <span
-                className="css-1"
+                className="css-2"
               >
                 Send
               </span>
@@ -290722,13 +290764,7 @@ Array [
               "justifyContent": "flex-start",
             }
           }
-        >
-          <span
-            className="css-2"
-          >
-            Available
-          </span>
-        </div>
+        />
       </div>
     </div>
     <div
@@ -290758,11 +290794,23 @@ exports[`Storyshots Wallets/SendForm/Footer Disabled with request 1`] = `
 Array [
   .css-0,
 [data-css-0] {
-  color: #ffffff;
+  font-size: 12px;
+  line-height: 16px;
+  color: rgba(0, 0, 0, 0.40);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  font-family: OpenSans;
+  font-weight: 400;
+  text-align: center;
 }
 
 .css-1,
 [data-css-1] {
+  color: #ffffff;
+}
+
+.css-2,
+[data-css-2] {
   font-size: 14px;
   line-height: 18px;
   color: #ffffff;
@@ -290772,18 +290820,6 @@ Array [
   font-weight: 600;
   text-align: center;
   white-space: pre;
-}
-
-.css-2,
-[data-css-2] {
-  font-size: 13px;
-  line-height: 17px;
-  color: rgba(0, 0, 0, 0.75);
-  -webkit-font-smoothing: antialiased;
-  text-rendering: optimizeLegibility;
-  font-family: OpenSans;
-  font-weight: 400;
-  text-align: center;
 }
 
 <div
@@ -290813,6 +290849,9 @@ Array [
           }
         }
       >
+        <span
+          className="css-0"
+        />
         <div
           style={
             Object {
@@ -290869,7 +290908,7 @@ Array [
             >
               <div>
                 <span
-                  className="css-0"
+                  className="css-1"
                   onClick={null}
                   style={
                     Object {
@@ -290892,7 +290931,7 @@ Array [
                 </span>
               </div>
               <span
-                className="css-1"
+                className="css-2"
               >
                 Request
               </span>
@@ -290942,7 +290981,7 @@ Array [
             >
               <div>
                 <span
-                  className="css-0"
+                  className="css-1"
                   onClick={null}
                   style={
                     Object {
@@ -290965,7 +291004,7 @@ Array [
                 </span>
               </div>
               <span
-                className="css-1"
+                className="css-2"
               >
                 Send
               </span>
@@ -290982,13 +291021,7 @@ Array [
               "justifyContent": "flex-start",
             }
           }
-        >
-          <span
-            className="css-2"
-          >
-            Available
-          </span>
-        </div>
+        />
       </div>
     </div>
     <div
@@ -291018,11 +291051,23 @@ exports[`Storyshots Wallets/SendForm/Footer Normal send 1`] = `
 Array [
   .css-0,
 [data-css-0] {
-  color: #ffffff;
+  font-size: 12px;
+  line-height: 16px;
+  color: rgba(0, 0, 0, 0.40);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  font-family: OpenSans;
+  font-weight: 400;
+  text-align: center;
 }
 
 .css-1,
 [data-css-1] {
+  color: #ffffff;
+}
+
+.css-2,
+[data-css-2] {
   font-size: 14px;
   line-height: 18px;
   color: #ffffff;
@@ -291032,18 +291077,6 @@ Array [
   font-weight: 600;
   text-align: center;
   white-space: pre;
-}
-
-.css-2,
-[data-css-2] {
-  font-size: 13px;
-  line-height: 17px;
-  color: rgba(0, 0, 0, 0.75);
-  -webkit-font-smoothing: antialiased;
-  text-rendering: optimizeLegibility;
-  font-family: OpenSans;
-  font-weight: 400;
-  text-align: center;
 }
 
 <div
@@ -291073,6 +291106,9 @@ Array [
           }
         }
       >
+        <span
+          className="css-0"
+        />
         <div
           style={
             Object {
@@ -291129,7 +291165,7 @@ Array [
             >
               <div>
                 <span
-                  className="css-0"
+                  className="css-1"
                   onClick={null}
                   style={
                     Object {
@@ -291152,7 +291188,7 @@ Array [
                 </span>
               </div>
               <span
-                className="css-1"
+                className="css-2"
               >
                 Send
               </span>
@@ -291169,13 +291205,7 @@ Array [
               "justifyContent": "flex-start",
             }
           }
-        >
-          <span
-            className="css-2"
-          >
-            Available
-          </span>
-        </div>
+        />
       </div>
     </div>
     <div
@@ -291205,11 +291235,23 @@ exports[`Storyshots Wallets/SendForm/Footer Send with request 1`] = `
 Array [
   .css-0,
 [data-css-0] {
-  color: #ffffff;
+  font-size: 12px;
+  line-height: 16px;
+  color: rgba(0, 0, 0, 0.40);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  font-family: OpenSans;
+  font-weight: 400;
+  text-align: center;
 }
 
 .css-1,
 [data-css-1] {
+  color: #ffffff;
+}
+
+.css-2,
+[data-css-2] {
   font-size: 14px;
   line-height: 18px;
   color: #ffffff;
@@ -291219,18 +291261,6 @@ Array [
   font-weight: 600;
   text-align: center;
   white-space: pre;
-}
-
-.css-2,
-[data-css-2] {
-  font-size: 13px;
-  line-height: 17px;
-  color: rgba(0, 0, 0, 0.75);
-  -webkit-font-smoothing: antialiased;
-  text-rendering: optimizeLegibility;
-  font-family: OpenSans;
-  font-weight: 400;
-  text-align: center;
 }
 
 <div
@@ -291260,6 +291290,9 @@ Array [
           }
         }
       >
+        <span
+          className="css-0"
+        />
         <div
           style={
             Object {
@@ -291316,7 +291349,7 @@ Array [
             >
               <div>
                 <span
-                  className="css-0"
+                  className="css-1"
                   onClick={null}
                   style={
                     Object {
@@ -291339,7 +291372,7 @@ Array [
                 </span>
               </div>
               <span
-                className="css-1"
+                className="css-2"
               >
                 Request
               </span>
@@ -291389,7 +291422,7 @@ Array [
             >
               <div>
                 <span
-                  className="css-0"
+                  className="css-1"
                   onClick={null}
                   style={
                     Object {
@@ -291412,7 +291445,7 @@ Array [
                 </span>
               </div>
               <span
-                className="css-1"
+                className="css-2"
               >
                 Send
               </span>
@@ -291429,13 +291462,7 @@ Array [
               "justifyContent": "flex-start",
             }
           }
-        >
-          <span
-            className="css-2"
-          >
-            Available
-          </span>
-        </div>
+        />
       </div>
     </div>
     <div
@@ -293231,7 +293258,7 @@ Array [
             <span
               className="css-1"
             >
-              This Stellar address is incorrect
+              Stellar address incorrect
             </span>
           </div>
         </div>

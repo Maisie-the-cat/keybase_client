@@ -234831,6 +234831,35 @@ exports[`Storyshots Provision/GPGSign GPGSign 1`] = `
 Array [
   .css-0,
 [data-css-0] {
+  color: rgba(0, 0, 0, 0.40);
+}
+
+.css-1,
+[data-css-1] {
+  font-size: 13px;
+  line-height: 17px;
+  color: #4C8EFF;
+  cursor: pointer;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  font-family: OpenSans;
+  font-weight: 400;
+}
+
+.css-2,
+[data-css-2] {
+  font-size: 16px;
+  line-height: 20px;
+  color: rgba(0, 0, 0, 0.75);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  font-family: OpenSans;
+  font-weight: 600;
+  margin-top: 36px;
+}
+
+.css-3,
+[data-css-3] {
   font-size: 13px;
   line-height: 17px;
   color: rgba(0, 0, 0, 0.75);
@@ -234838,6 +234867,39 @@ Array [
   text-rendering: optimizeLegibility;
   font-family: OpenSans;
   font-weight: 400;
+  margin-bottom: 30px;
+}
+
+.css-4,
+[data-css-4] {
+  font-size: 16px;
+  line-height: 20px;
+  color: #4C8EFF;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  font-family: OpenSans;
+  font-weight: 600;
+}
+
+.css-5,
+[data-css-5] {
+  font-size: 12px;
+  line-height: 16px;
+  color: rgba(0, 0, 0, 0.40);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  font-family: OpenSans;
+  font-weight: 400;
+}
+
+.css-6,
+[data-css-6] {
+  font-size: 13px;
+  line-height: 20px;
+  color: #A8CCFF;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  font-family: Source Code Pro;
 }
 
 <div
@@ -234848,11 +234910,665 @@ Array [
       }
     }
   >
-    <span
-      className="css-0"
+    <div
+      style={
+        Object {
+          "alignItems": "flex-start",
+          "display": "flex",
+          "flex": 1,
+          "flexDirection": "column",
+          "justifyContent": "flex-start",
+          "padding": 64,
+        }
+      }
     >
-      TODO
-    </span>
+      <div
+        onClick={[Function]}
+        style={
+          Object {
+            "alignItems": "center",
+            "cursor": "pointer",
+            "display": "flex",
+            "flexDirection": "row",
+            "position": "absolute",
+            "zIndex": 9999,
+          }
+        }
+      >
+        <div>
+          <span
+            className="css-0"
+            onClick={null}
+            style={
+              Object {
+                "WebkitFontSmoothing": "antialiased",
+                "fontFamily": "kb",
+                "fontSize": 16,
+                "fontStyle": "normal",
+                "fontVariant": "normal",
+                "fontWeight": "normal",
+                "lineHeight": "initial",
+                "marginRight": 6,
+                "speak": "none",
+                "textTransform": "none",
+                "userSelect": "none",
+                "verticalAlign": "bottom",
+              }
+            }
+          >
+            
+          </span>
+        </div>
+        <span
+          className="css-1 hover-underline"
+          onClick={[Function]}
+        >
+          Back
+        </span>
+      </div>
+      <div
+        style={
+          Object {
+            "alignItems": "center",
+            "alignSelf": "stretch",
+            "display": "flex",
+            "flex": 1,
+            "flexDirection": "column",
+            "height": "100%",
+            "width": "100%",
+          }
+        }
+      >
+        <style>
+          
+  .register-row { background-color: #ffffff; }
+  .register-row:hover { background-color: #EBF2FC; }
+
+  .register-row .register-background {  }
+  .register-row:hover .register-background { opacity: 0 }
+
+  .register-row:hover .register-icon { transform: translateX(15px)}
+
+
+        </style>
+        <span
+          className="css-2"
+        >
+          Let's sign your installation of keybase with GPG
+        </span>
+        <span
+          className="css-3"
+        >
+          Allow Keybase to run PGP commands?
+        </span>
+        <div
+          style={
+            Object {
+              "alignItems": "center",
+              "alignSelf": "center",
+              "display": "flex",
+              "flexDirection": "column",
+              "justifyContent": "center",
+              "maxWidth": 750,
+            }
+          }
+        >
+          <div
+            className="register-row"
+            onClick={[Function]}
+            style={
+              Object {
+                "alignItems": "center",
+                "cursor": "pointer",
+                "display": "flex",
+                "flexDirection": "row",
+                "maxHeight": 100,
+                "minHeight": 100,
+                "padding": 20,
+                "transition": "background 0.1s ease-out",
+              }
+            }
+          >
+            <div
+              style={
+                Object {
+                  "alignItems": "center",
+                  "display": "flex",
+                  "flexDirection": "row",
+                  "justifyContent": "center",
+                  "marginRight": 25,
+                  "maxHeight": 80,
+                  "maxWidth": 80,
+                  "minHeight": 80,
+                  "minWidth": 80,
+                  "position": "relative",
+                }
+              }
+            >
+              <div
+                className="register-background"
+                style={
+                  Object {
+                    "backgroundColor": "#f0f0f0",
+                    "borderRadius": 40,
+                    "left": 0,
+                    "maxHeight": 80,
+                    "maxWidth": 80,
+                    "minHeight": 80,
+                    "minWidth": 80,
+                    "position": "absolute",
+                    "top": 0,
+                    "transition": "opacity 0.1s ease-out",
+                  }
+                }
+              />
+              <img
+                className="register-icon"
+                draggable="false"
+                onClick={null}
+                srcSet="icons/icon-GPG-export.png 1x, icons/icon-GPG-export@2x.png 2x"
+                style={
+                  Object {
+                    "color": "rgba(0, 0, 0, 0.75)",
+                    "height": "inherit",
+                    "textAlign": "center",
+                    "transition": "transform 0.1s ease-out",
+                    "userSelect": "none",
+                    "width": "inherit",
+                    "zIndex": 1,
+                  }
+                }
+              />
+            </div>
+            <div>
+              <span
+                className="css-4"
+              >
+                Export your secret key from GPG
+              </span>
+              <span
+                className="css-5"
+              />
+              <p>
+                <span
+                  className="css-5"
+                >
+                  This copies your PGP pair into Keybase's local encrypted keyring. Later, you can
+                   
+                </span>
+                <span
+                  className="css-6"
+                >
+                  keybase pgp sign
+                </span>
+                <span
+                  className="css-5"
+                >
+                   and 
+                </span>
+                <span
+                  className="css-6"
+                >
+                  keybase pgp decrypt
+                </span>
+                <span
+                  className="css-5"
+                >
+                   messages and files.
+                </span>
+              </p>
+            </div>
+          </div>
+          <div
+            className="register-row"
+            onClick={[Function]}
+            style={
+              Object {
+                "alignItems": "center",
+                "cursor": "pointer",
+                "display": "flex",
+                "flexDirection": "row",
+                "maxHeight": 100,
+                "minHeight": 100,
+                "padding": 20,
+                "transition": "background 0.1s ease-out",
+              }
+            }
+          >
+            <div
+              style={
+                Object {
+                  "alignItems": "center",
+                  "display": "flex",
+                  "flexDirection": "row",
+                  "justifyContent": "center",
+                  "marginRight": 25,
+                  "maxHeight": 80,
+                  "maxWidth": 80,
+                  "minHeight": 80,
+                  "minWidth": 80,
+                  "position": "relative",
+                }
+              }
+            >
+              <div
+                className="register-background"
+                style={
+                  Object {
+                    "backgroundColor": "#f0f0f0",
+                    "borderRadius": 40,
+                    "left": 0,
+                    "maxHeight": 80,
+                    "maxWidth": 80,
+                    "minHeight": 80,
+                    "minWidth": 80,
+                    "position": "absolute",
+                    "top": 0,
+                    "transition": "opacity 0.1s ease-out",
+                  }
+                }
+              />
+              <img
+                className="register-icon"
+                draggable="false"
+                onClick={null}
+                srcSet="icons/icon-terminal-48.png 1x, icons/icon-terminal-48@2x.png 2x"
+                style={
+                  Object {
+                    "color": "rgba(0, 0, 0, 0.75)",
+                    "height": "inherit",
+                    "textAlign": "center",
+                    "transition": "transform 0.1s ease-out",
+                    "userSelect": "none",
+                    "width": "inherit",
+                    "zIndex": 1,
+                  }
+                }
+              />
+            </div>
+            <div>
+              <span
+                className="css-4"
+              >
+                One-time shell to GPG
+              </span>
+              <span
+                className="css-5"
+              />
+              <p>
+                <span
+                  className="css-5"
+                >
+                  Keybase can ask GPG to sign this install. You won't be able to use
+                   
+                </span>
+                <span
+                  className="css-6"
+                >
+                  keybase pgp
+                </span>
+                <span
+                  className="css-5"
+                >
+                   commands on this computer.
+                </span>
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div
+      id="modal-root"
+    />
+  </div>,
+  <div
+    pointerEvents="box-none"
+    style={
+      Object {
+        "position": "absolute",
+      }
+    }
+  />,
+]
+`;
+
+exports[`Storyshots Provision/GPGSign GPGSign with import error 1`] = `
+Array [
+  .css-0,
+[data-css-0] {
+  color: rgba(0, 0, 0, 0.40);
+}
+
+.css-1,
+[data-css-1] {
+  font-size: 13px;
+  line-height: 17px;
+  color: #4C8EFF;
+  cursor: pointer;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  font-family: OpenSans;
+  font-weight: 400;
+}
+
+.css-2,
+[data-css-2] {
+  font-size: 16px;
+  line-height: 20px;
+  color: rgba(0, 0, 0, 0.75);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  font-family: OpenSans;
+  font-weight: 600;
+  margin-top: 36px;
+}
+
+.css-3,
+[data-css-3] {
+  font-size: 13px;
+  line-height: 17px;
+  color: #ff4d61;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  font-family: OpenSans;
+  font-weight: 400;
+}
+
+.css-4,
+[data-css-4] {
+  font-size: 13px;
+  line-height: 17px;
+  color: rgba(0, 0, 0, 0.75);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  font-family: OpenSans;
+  font-weight: 400;
+}
+
+.css-5,
+[data-css-5] {
+  font-size: 13px;
+  line-height: 17px;
+  color: rgba(0, 0, 0, 0.75);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  font-family: OpenSans;
+  font-weight: 400;
+  margin-bottom: 30px;
+}
+
+.css-6,
+[data-css-6] {
+  font-size: 16px;
+  line-height: 20px;
+  color: #4C8EFF;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  font-family: OpenSans;
+  font-weight: 600;
+}
+
+.css-7,
+[data-css-7] {
+  font-size: 12px;
+  line-height: 16px;
+  color: rgba(0, 0, 0, 0.40);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  font-family: OpenSans;
+  font-weight: 400;
+}
+
+.css-8,
+[data-css-8] {
+  font-size: 13px;
+  line-height: 20px;
+  color: #A8CCFF;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  font-family: Source Code Pro;
+}
+
+<div
+    style={
+      Object {
+        "height": "100%",
+        "width": "100%",
+      }
+    }
+  >
+    <div
+      style={
+        Object {
+          "alignItems": "flex-start",
+          "display": "flex",
+          "flex": 1,
+          "flexDirection": "column",
+          "justifyContent": "flex-start",
+          "padding": 64,
+        }
+      }
+    >
+      <div
+        onClick={[Function]}
+        style={
+          Object {
+            "alignItems": "center",
+            "cursor": "pointer",
+            "display": "flex",
+            "flexDirection": "row",
+            "position": "absolute",
+            "zIndex": 9999,
+          }
+        }
+      >
+        <div>
+          <span
+            className="css-0"
+            onClick={null}
+            style={
+              Object {
+                "WebkitFontSmoothing": "antialiased",
+                "fontFamily": "kb",
+                "fontSize": 16,
+                "fontStyle": "normal",
+                "fontVariant": "normal",
+                "fontWeight": "normal",
+                "lineHeight": "initial",
+                "marginRight": 6,
+                "speak": "none",
+                "textTransform": "none",
+                "userSelect": "none",
+                "verticalAlign": "bottom",
+              }
+            }
+          >
+            
+          </span>
+        </div>
+        <span
+          className="css-1 hover-underline"
+          onClick={[Function]}
+        >
+          Back
+        </span>
+      </div>
+      <div
+        style={
+          Object {
+            "alignItems": "center",
+            "alignSelf": "stretch",
+            "display": "flex",
+            "flex": 1,
+            "flexDirection": "column",
+            "height": "100%",
+            "width": "100%",
+          }
+        }
+      >
+        <style>
+          
+  .register-row { background-color: #ffffff; }
+  .register-row:hover { background-color: #EBF2FC; }
+
+  .register-row .register-background {  }
+  .register-row:hover .register-background { opacity: 0 }
+
+  .register-row:hover .register-icon { transform: translateX(15px)}
+
+
+        </style>
+        <div
+          style={
+            Object {
+              "alignItems": "center",
+              "alignSelf": "center",
+              "display": "flex",
+              "flexDirection": "column",
+              "justifyContent": "center",
+            }
+          }
+        >
+          <span
+            className="css-2"
+          >
+            There was an error importing your pgp key:
+            
+
+          </span>
+          <span
+            className="css-3"
+          >
+            Too many failures
+          </span>
+          <span
+            className="css-4"
+          >
+            You can try asking gpg to sign this install instead.
+          </span>
+        </div>
+        <span
+          className="css-2"
+        >
+          Let's sign your installation of keybase with GPG
+        </span>
+        <span
+          className="css-5"
+        >
+          Allow Keybase to run PGP commands?
+        </span>
+        <div
+          style={
+            Object {
+              "alignItems": "center",
+              "alignSelf": "center",
+              "display": "flex",
+              "flexDirection": "column",
+              "justifyContent": "center",
+              "maxWidth": 750,
+            }
+          }
+        >
+          <div
+            className="register-row"
+            onClick={[Function]}
+            style={
+              Object {
+                "alignItems": "center",
+                "cursor": "pointer",
+                "display": "flex",
+                "flexDirection": "row",
+                "maxHeight": 100,
+                "minHeight": 100,
+                "padding": 20,
+                "transition": "background 0.1s ease-out",
+              }
+            }
+          >
+            <div
+              style={
+                Object {
+                  "alignItems": "center",
+                  "display": "flex",
+                  "flexDirection": "row",
+                  "justifyContent": "center",
+                  "marginRight": 25,
+                  "maxHeight": 80,
+                  "maxWidth": 80,
+                  "minHeight": 80,
+                  "minWidth": 80,
+                  "position": "relative",
+                }
+              }
+            >
+              <div
+                className="register-background"
+                style={
+                  Object {
+                    "backgroundColor": "#f0f0f0",
+                    "borderRadius": 40,
+                    "left": 0,
+                    "maxHeight": 80,
+                    "maxWidth": 80,
+                    "minHeight": 80,
+                    "minWidth": 80,
+                    "position": "absolute",
+                    "top": 0,
+                    "transition": "opacity 0.1s ease-out",
+                  }
+                }
+              />
+              <img
+                className="register-icon"
+                draggable="false"
+                onClick={null}
+                srcSet="icons/icon-terminal-48.png 1x, icons/icon-terminal-48@2x.png 2x"
+                style={
+                  Object {
+                    "color": "rgba(0, 0, 0, 0.75)",
+                    "height": "inherit",
+                    "textAlign": "center",
+                    "transition": "transform 0.1s ease-out",
+                    "userSelect": "none",
+                    "width": "inherit",
+                    "zIndex": 1,
+                  }
+                }
+              />
+            </div>
+            <div>
+              <span
+                className="css-6"
+              >
+                One-time shell to GPG
+              </span>
+              <span
+                className="css-7"
+              />
+              <p>
+                <span
+                  className="css-7"
+                >
+                  Keybase can ask GPG to sign this install. You won't be able to use
+                   
+                </span>
+                <span
+                  className="css-8"
+                >
+                  keybase pgp
+                </span>
+                <span
+                  className="css-7"
+                >
+                   commands on this computer.
+                </span>
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
     <div
       id="modal-root"
     />

@@ -22,6 +22,20 @@ const (
 	ERROR
 )
 
+type AssertionParseError struct {
+	err string
+}
+
+func (e AssertionParseError) Error() string {
+	return e.err
+}
+
+func NewAssertionParseError(s string, a ...interface{}) AssertionParseError {
+	return AssertionParseError{
+		err: fmt.Sprintf(s, a...),
+	}
+}
+
 type Token struct {
 	Typ   int
 	value []byte

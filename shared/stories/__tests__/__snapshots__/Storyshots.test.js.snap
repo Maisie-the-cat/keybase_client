@@ -113999,7 +113999,7 @@ Array [
               10 KB
             </span>
             <div
-              onClick={[Function]}
+              onClick={null}
               onMouseDown={[Function]}
               onMouseUp={[Function]}
               style={
@@ -114008,7 +114008,6 @@ Array [
                   "alignSelf": "center",
                   "backgroundColor": "#e6e6e6",
                   "borderRadius": 50,
-                  "cursor": "pointer",
                   "display": "inline-block",
                   "flexDirection": "column",
                   "height": 32,
@@ -362279,17 +362278,6 @@ Array [
   font-weight: 600;
 }
 
-.css-8,
-[data-css-8] {
-  font-size: 11px;
-  line-height: 15px;
-  color: rgba(0, 0, 0, 0.40);
-  -webkit-font-smoothing: antialiased;
-  text-rendering: optimizeLegibility;
-  font-family: OpenSans;
-  font-weight: 400;
-}
-
 <div
     style={
       Object {
@@ -362764,7 +362752,7 @@ Array [
                 }
               >
                 <span
-                  className="css-8"
+                  className="css-3"
                 >
                   You don’t have any history with this account.
                 </span>
@@ -364221,7 +364209,6 @@ Array [
   text-rendering: optimizeLegibility;
   font-family: OpenSans;
   font-weight: 600;
-  padding: 16px;
 }
 
 .css-1,
@@ -364286,13 +364273,13 @@ Array [
 
 .css-7,
 [data-css-7] {
-  font-size: 16px;
-  line-height: 20px;
+  font-size: 13px;
+  line-height: 17px;
   color: rgba(0, 0, 0, 0.75);
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
   font-family: OpenSans;
-  font-weight: 600;
+  font-weight: 400;
 }
 
 .css-8,
@@ -364360,9 +364347,10 @@ Array [
 
 .css-14,
 [data-css-14] {
-  font-size: 13px;
-  line-height: 17px;
+  font-size: 14px;
+  line-height: 18px;
   color: #ff4d61;
+  cursor: pointer;
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
   font-family: OpenSans;
@@ -364419,17 +364407,46 @@ Array [
           }
         }
       >
+        <div
+          style={
+            Object {
+              "flexShrink": 0,
+              "height": 16,
+            }
+          }
+        />
         <span
           className="css-0"
         >
           Settings
         </span>
+        <div
+          style={
+            Object {
+              "flexShrink": 0,
+              "height": 16,
+            }
+          }
+        />
       </div>
-      <span
-        className="css-1"
+      <div
+        style={
+          Object {
+            "alignItems": "stretch",
+            "alignSelf": "flex-start",
+            "display": "flex",
+            "flexDirection": "column",
+            "justifyContent": "flex-start",
+            "marginBottom": 8,
+          }
+        }
       >
-        Account name
-      </span>
+        <span
+          className="css-1"
+        >
+          Account name
+        </span>
+      </div>
       <div
         onMouseDown={[Function]}
         onMouseUp={[Function]}
@@ -364482,11 +364499,24 @@ Array [
           </span>
         </div>
       </div>
-      <span
-        className="css-1"
+      <div
+        style={
+          Object {
+            "alignItems": "stretch",
+            "alignSelf": "flex-start",
+            "display": "flex",
+            "flexDirection": "column",
+            "justifyContent": "flex-start",
+            "marginBottom": 8,
+          }
+        }
       >
-        Identity
-      </span>
+        <span
+          className="css-1"
+        >
+          Identity
+        </span>
+      </div>
       <div
         style={
           Object {
@@ -364504,7 +364534,7 @@ Array [
             Object {
               "flexShrink": 0,
               "height": 32,
-              "marginRight": 4,
+              "marginRight": 8,
               "position": "relative",
               "userSelect": "none",
               "width": 32,
@@ -364541,15 +364571,29 @@ Array [
           </span>
         </div>
       </div>
-      <span
-        className="css-1"
+      <div
+        style={
+          Object {
+            "alignItems": "stretch",
+            "alignSelf": "flex-start",
+            "display": "flex",
+            "flexDirection": "column",
+            "justifyContent": "flex-start",
+            "marginBottom": 8,
+          }
+        }
       >
-        Display currency
-      </span>
+        <span
+          className="css-1"
+        >
+          Display currency
+        </span>
+      </div>
       <div
         style={
           Object {
             "alignItems": "center",
+            "marginBottom": 4,
             "width": 270,
           }
         }
@@ -364629,64 +364673,80 @@ Array [
         - when sending or receiving Lumens
       </span>
       <div
-        onClick={[Function]}
-        onMouseDown={[Function]}
-        onMouseUp={[Function]}
         style={
           Object {
-            "alignItems": "center",
-            "borderRadius": 0,
-            "cursor": "pointer",
+            "alignItems": "stretch",
+            "borderColor": "rgba(0, 0, 0, 0.10)",
+            "borderStyle": "solid",
+            "borderTopWidth": 1,
             "display": "flex",
-            "flexDirection": "row",
-            "height": undefined,
-            "justifyContent": "center",
-            "lineHeight": 0,
-            "marginTop": 16,
-            "minWidth": undefined,
-            "position": "relative",
-            "textAlign": "left",
-            "transform": "none",
-            "transition": "none",
+            "flexDirection": "column",
+            "justifyContent": "flex-start",
+            "marginTop": 24,
+            "paddingTop": 16,
+            "width": "100%",
           }
         }
       >
-        <div>
-          <span
-            className="css-13"
-            onClick={null}
-            style={
-              Object {
-                "WebkitFontSmoothing": "antialiased",
-                "fontFamily": "kb",
-                "fontSize": 16,
-                "fontStyle": "normal",
-                "fontVariant": "normal",
-                "fontWeight": "normal",
-                "lineHeight": "initial",
-                "marginRight": 8,
-                "opacity": 0.3,
-                "speak": "none",
-                "textTransform": "none",
-                "userSelect": "none",
-                "verticalAlign": "bottom",
-              }
+        <div
+          onClick={[Function]}
+          onMouseDown={[Function]}
+          onMouseUp={[Function]}
+          style={
+            Object {
+              "alignItems": "center",
+              "borderRadius": 0,
+              "cursor": "pointer",
+              "display": "flex",
+              "flexDirection": "row",
+              "height": undefined,
+              "justifyContent": "center",
+              "lineHeight": 0,
+              "minWidth": undefined,
+              "position": "relative",
+              "textAlign": "left",
+              "transform": "none",
+              "transition": "none",
             }
+          }
+        >
+          <div>
+            <span
+              className="css-13"
+              onClick={null}
+              style={
+                Object {
+                  "WebkitFontSmoothing": "antialiased",
+                  "fontFamily": "kb",
+                  "fontSize": 16,
+                  "fontStyle": "normal",
+                  "fontVariant": "normal",
+                  "fontWeight": "normal",
+                  "lineHeight": "initial",
+                  "marginRight": 8,
+                  "opacity": 0.3,
+                  "speak": "none",
+                  "textTransform": "none",
+                  "userSelect": "none",
+                  "verticalAlign": "bottom",
+                }
+              }
+            >
+              
+            </span>
+          </div>
+          <span
+            className="css-14 hover-underline hover-underline"
           >
-            
+            Remove account
           </span>
         </div>
         <span
-          className="css-14 hover-underline"
+          className="css-15"
         >
-          Remove account
+          You can’t remove your default account.
         </span>
       </div>
-      <span
-        className="css-15"
-      >
-        You can’t remove your default account.
-      </span>
     </div>
     <div
       id="modal-root"
@@ -365419,7 +365479,6 @@ Array [
   text-rendering: optimizeLegibility;
   font-family: OpenSans;
   font-weight: 600;
-  padding: 16px;
 }
 
 .css-1,
@@ -365484,13 +365543,13 @@ Array [
 
 .css-7,
 [data-css-7] {
-  font-size: 16px;
-  line-height: 20px;
+  font-size: 13px;
+  line-height: 17px;
   color: rgba(0, 0, 0, 0.75);
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
   font-family: OpenSans;
-  font-weight: 600;
+  font-weight: 400;
 }
 
 .css-8,
@@ -365570,9 +365629,10 @@ Array [
 
 .css-15,
 [data-css-15] {
-  font-size: 13px;
-  line-height: 17px;
+  font-size: 14px;
+  line-height: 18px;
   color: #ff4d61;
+  cursor: pointer;
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
   font-family: OpenSans;
@@ -365616,17 +365676,46 @@ Array [
           }
         }
       >
+        <div
+          style={
+            Object {
+              "flexShrink": 0,
+              "height": 16,
+            }
+          }
+        />
         <span
           className="css-0"
         >
           Settings
         </span>
+        <div
+          style={
+            Object {
+              "flexShrink": 0,
+              "height": 16,
+            }
+          }
+        />
       </div>
-      <span
-        className="css-1"
+      <div
+        style={
+          Object {
+            "alignItems": "stretch",
+            "alignSelf": "flex-start",
+            "display": "flex",
+            "flexDirection": "column",
+            "justifyContent": "flex-start",
+            "marginBottom": 8,
+          }
+        }
       >
-        Account name
-      </span>
+        <span
+          className="css-1"
+        >
+          Account name
+        </span>
+      </div>
       <div
         onMouseDown={[Function]}
         onMouseUp={[Function]}
@@ -365679,11 +365768,24 @@ Array [
           </span>
         </div>
       </div>
-      <span
-        className="css-1"
+      <div
+        style={
+          Object {
+            "alignItems": "stretch",
+            "alignSelf": "flex-start",
+            "display": "flex",
+            "flexDirection": "column",
+            "justifyContent": "flex-start",
+            "marginBottom": 8,
+          }
+        }
       >
-        Identity
-      </span>
+        <span
+          className="css-1"
+        >
+          Identity
+        </span>
+      </div>
       <div
         style={
           Object {
@@ -365701,7 +365803,7 @@ Array [
             Object {
               "flexShrink": 0,
               "height": 32,
-              "marginRight": 4,
+              "marginRight": 8,
               "position": "relative",
               "userSelect": "none",
               "width": 32,
@@ -365744,15 +365846,29 @@ Array [
           </span>
         </div>
       </div>
-      <span
-        className="css-1"
+      <div
+        style={
+          Object {
+            "alignItems": "stretch",
+            "alignSelf": "flex-start",
+            "display": "flex",
+            "flexDirection": "column",
+            "justifyContent": "flex-start",
+            "marginBottom": 8,
+          }
+        }
       >
-        Display currency
-      </span>
+        <span
+          className="css-1"
+        >
+          Display currency
+        </span>
+      </div>
       <div
         style={
           Object {
             "alignItems": "center",
+            "marginBottom": 4,
             "width": 270,
           }
         }
@@ -365832,57 +365948,73 @@ Array [
         - when sending or receiving Lumens
       </span>
       <div
-        onClick={[Function]}
-        onMouseDown={[Function]}
-        onMouseUp={[Function]}
         style={
           Object {
-            "alignItems": "center",
-            "borderRadius": 0,
-            "cursor": "pointer",
+            "alignItems": "stretch",
+            "borderColor": "rgba(0, 0, 0, 0.10)",
+            "borderStyle": "solid",
+            "borderTopWidth": 1,
             "display": "flex",
-            "flexDirection": "row",
-            "height": undefined,
-            "justifyContent": "center",
-            "lineHeight": 0,
-            "marginTop": 16,
-            "minWidth": undefined,
-            "position": "relative",
-            "textAlign": "left",
-            "transform": "none",
-            "transition": "none",
+            "flexDirection": "column",
+            "justifyContent": "flex-start",
+            "marginTop": 24,
+            "paddingTop": 16,
+            "width": "100%",
           }
         }
       >
-        <div>
-          <span
-            className="css-14"
-            onClick={null}
-            style={
-              Object {
-                "WebkitFontSmoothing": "antialiased",
-                "fontFamily": "kb",
-                "fontSize": 16,
-                "fontStyle": "normal",
-                "fontVariant": "normal",
-                "fontWeight": "normal",
-                "lineHeight": "initial",
-                "marginRight": 8,
-                "speak": "none",
-                "textTransform": "none",
-                "userSelect": "none",
-                "verticalAlign": "bottom",
-              }
+        <div
+          onClick={[Function]}
+          onMouseDown={[Function]}
+          onMouseUp={[Function]}
+          style={
+            Object {
+              "alignItems": "center",
+              "borderRadius": 0,
+              "cursor": "pointer",
+              "display": "flex",
+              "flexDirection": "row",
+              "height": undefined,
+              "justifyContent": "center",
+              "lineHeight": 0,
+              "minWidth": undefined,
+              "position": "relative",
+              "textAlign": "left",
+              "transform": "none",
+              "transition": "none",
             }
+          }
+        >
+          <div>
+            <span
+              className="css-14"
+              onClick={null}
+              style={
+                Object {
+                  "WebkitFontSmoothing": "antialiased",
+                  "fontFamily": "kb",
+                  "fontSize": 16,
+                  "fontStyle": "normal",
+                  "fontVariant": "normal",
+                  "fontWeight": "normal",
+                  "lineHeight": "initial",
+                  "marginRight": 8,
+                  "speak": "none",
+                  "textTransform": "none",
+                  "userSelect": "none",
+                  "verticalAlign": "bottom",
+                }
+              }
+            >
+              
+            </span>
+          </div>
+          <span
+            className="css-15 hover-underline hover-underline"
           >
-            
+            Remove account
           </span>
         </div>
-        <span
-          className="css-15 hover-underline"
-        >
-          Remove account
-        </span>
       </div>
     </div>
     <div
@@ -365911,7 +366043,6 @@ Array [
   text-rendering: optimizeLegibility;
   font-family: OpenSans;
   font-weight: 600;
-  padding: 16px;
 }
 
 .css-1,
@@ -365976,13 +366107,13 @@ Array [
 
 .css-7,
 [data-css-7] {
-  font-size: 16px;
-  line-height: 20px;
+  font-size: 13px;
+  line-height: 17px;
   color: rgba(0, 0, 0, 0.75);
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
   font-family: OpenSans;
-  font-weight: 600;
+  font-weight: 400;
 }
 
 .css-8,
@@ -366050,9 +366181,10 @@ Array [
 
 .css-14,
 [data-css-14] {
-  font-size: 13px;
-  line-height: 17px;
+  font-size: 14px;
+  line-height: 18px;
   color: #ff4d61;
+  cursor: pointer;
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
   font-family: OpenSans;
@@ -366109,17 +366241,46 @@ Array [
           }
         }
       >
+        <div
+          style={
+            Object {
+              "flexShrink": 0,
+              "height": 16,
+            }
+          }
+        />
         <span
           className="css-0"
         >
           Settings
         </span>
+        <div
+          style={
+            Object {
+              "flexShrink": 0,
+              "height": 16,
+            }
+          }
+        />
       </div>
-      <span
-        className="css-1"
+      <div
+        style={
+          Object {
+            "alignItems": "stretch",
+            "alignSelf": "flex-start",
+            "display": "flex",
+            "flexDirection": "column",
+            "justifyContent": "flex-start",
+            "marginBottom": 8,
+          }
+        }
       >
-        Account name
-      </span>
+        <span
+          className="css-1"
+        >
+          Account name
+        </span>
+      </div>
       <div
         onMouseDown={[Function]}
         onMouseUp={[Function]}
@@ -366172,11 +366333,24 @@ Array [
           </span>
         </div>
       </div>
-      <span
-        className="css-1"
+      <div
+        style={
+          Object {
+            "alignItems": "stretch",
+            "alignSelf": "flex-start",
+            "display": "flex",
+            "flexDirection": "column",
+            "justifyContent": "flex-start",
+            "marginBottom": 8,
+          }
+        }
       >
-        Identity
-      </span>
+        <span
+          className="css-1"
+        >
+          Identity
+        </span>
+      </div>
       <div
         style={
           Object {
@@ -366194,7 +366368,7 @@ Array [
             Object {
               "flexShrink": 0,
               "height": 32,
-              "marginRight": 4,
+              "marginRight": 8,
               "position": "relative",
               "userSelect": "none",
               "width": 32,
@@ -366231,15 +366405,29 @@ Array [
           </span>
         </div>
       </div>
-      <span
-        className="css-1"
+      <div
+        style={
+          Object {
+            "alignItems": "stretch",
+            "alignSelf": "flex-start",
+            "display": "flex",
+            "flexDirection": "column",
+            "justifyContent": "flex-start",
+            "marginBottom": 8,
+          }
+        }
       >
-        Display currency
-      </span>
+        <span
+          className="css-1"
+        >
+          Display currency
+        </span>
+      </div>
       <div
         style={
           Object {
             "alignItems": "center",
+            "marginBottom": 4,
             "width": 270,
           }
         }
@@ -366319,64 +366507,80 @@ Array [
         - when sending or receiving Lumens
       </span>
       <div
-        onClick={[Function]}
-        onMouseDown={[Function]}
-        onMouseUp={[Function]}
         style={
           Object {
-            "alignItems": "center",
-            "borderRadius": 0,
-            "cursor": "pointer",
+            "alignItems": "stretch",
+            "borderColor": "rgba(0, 0, 0, 0.10)",
+            "borderStyle": "solid",
+            "borderTopWidth": 1,
             "display": "flex",
-            "flexDirection": "row",
-            "height": undefined,
-            "justifyContent": "center",
-            "lineHeight": 0,
-            "marginTop": 16,
-            "minWidth": undefined,
-            "position": "relative",
-            "textAlign": "left",
-            "transform": "none",
-            "transition": "none",
+            "flexDirection": "column",
+            "justifyContent": "flex-start",
+            "marginTop": 24,
+            "paddingTop": 16,
+            "width": "100%",
           }
         }
       >
-        <div>
-          <span
-            className="css-13"
-            onClick={null}
-            style={
-              Object {
-                "WebkitFontSmoothing": "antialiased",
-                "fontFamily": "kb",
-                "fontSize": 16,
-                "fontStyle": "normal",
-                "fontVariant": "normal",
-                "fontWeight": "normal",
-                "lineHeight": "initial",
-                "marginRight": 8,
-                "opacity": 0.3,
-                "speak": "none",
-                "textTransform": "none",
-                "userSelect": "none",
-                "verticalAlign": "bottom",
-              }
+        <div
+          onClick={[Function]}
+          onMouseDown={[Function]}
+          onMouseUp={[Function]}
+          style={
+            Object {
+              "alignItems": "center",
+              "borderRadius": 0,
+              "cursor": "pointer",
+              "display": "flex",
+              "flexDirection": "row",
+              "height": undefined,
+              "justifyContent": "center",
+              "lineHeight": 0,
+              "minWidth": undefined,
+              "position": "relative",
+              "textAlign": "left",
+              "transform": "none",
+              "transition": "none",
             }
+          }
+        >
+          <div>
+            <span
+              className="css-13"
+              onClick={null}
+              style={
+                Object {
+                  "WebkitFontSmoothing": "antialiased",
+                  "fontFamily": "kb",
+                  "fontSize": 16,
+                  "fontStyle": "normal",
+                  "fontVariant": "normal",
+                  "fontWeight": "normal",
+                  "lineHeight": "initial",
+                  "marginRight": 8,
+                  "opacity": 0.3,
+                  "speak": "none",
+                  "textTransform": "none",
+                  "userSelect": "none",
+                  "verticalAlign": "bottom",
+                }
+              }
+            >
+              
+            </span>
+          </div>
+          <span
+            className="css-14 hover-underline hover-underline"
           >
-            
+            Remove account
           </span>
         </div>
         <span
-          className="css-14 hover-underline"
+          className="css-15"
         >
-          Remove account
+          You can’t remove your default account.
         </span>
       </div>
-      <span
-        className="css-15"
-      >
-        You can’t remove your default account.
-      </span>
     </div>
     <div
       id="modal-root"
@@ -366404,7 +366608,6 @@ Array [
   text-rendering: optimizeLegibility;
   font-family: OpenSans;
   font-weight: 600;
-  padding: 16px;
 }
 
 .css-1,
@@ -366469,13 +366672,13 @@ Array [
 
 .css-7,
 [data-css-7] {
-  font-size: 16px;
-  line-height: 20px;
+  font-size: 13px;
+  line-height: 17px;
   color: rgba(0, 0, 0, 0.75);
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
   font-family: OpenSans;
-  font-weight: 600;
+  font-weight: 400;
 }
 
 .css-8,
@@ -366555,9 +366758,10 @@ Array [
 
 .css-15,
 [data-css-15] {
-  font-size: 13px;
-  line-height: 17px;
+  font-size: 14px;
+  line-height: 18px;
   color: #ff4d61;
+  cursor: pointer;
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
   font-family: OpenSans;
@@ -366601,17 +366805,46 @@ Array [
           }
         }
       >
+        <div
+          style={
+            Object {
+              "flexShrink": 0,
+              "height": 16,
+            }
+          }
+        />
         <span
           className="css-0"
         >
           Settings
         </span>
+        <div
+          style={
+            Object {
+              "flexShrink": 0,
+              "height": 16,
+            }
+          }
+        />
       </div>
-      <span
-        className="css-1"
+      <div
+        style={
+          Object {
+            "alignItems": "stretch",
+            "alignSelf": "flex-start",
+            "display": "flex",
+            "flexDirection": "column",
+            "justifyContent": "flex-start",
+            "marginBottom": 8,
+          }
+        }
       >
-        Account name
-      </span>
+        <span
+          className="css-1"
+        >
+          Account name
+        </span>
+      </div>
       <div
         onMouseDown={[Function]}
         onMouseUp={[Function]}
@@ -366664,11 +366897,24 @@ Array [
           </span>
         </div>
       </div>
-      <span
-        className="css-1"
+      <div
+        style={
+          Object {
+            "alignItems": "stretch",
+            "alignSelf": "flex-start",
+            "display": "flex",
+            "flexDirection": "column",
+            "justifyContent": "flex-start",
+            "marginBottom": 8,
+          }
+        }
       >
-        Identity
-      </span>
+        <span
+          className="css-1"
+        >
+          Identity
+        </span>
+      </div>
       <div
         style={
           Object {
@@ -366686,7 +366932,7 @@ Array [
             Object {
               "flexShrink": 0,
               "height": 32,
-              "marginRight": 4,
+              "marginRight": 8,
               "position": "relative",
               "userSelect": "none",
               "width": 32,
@@ -366729,15 +366975,29 @@ Array [
           </span>
         </div>
       </div>
-      <span
-        className="css-1"
+      <div
+        style={
+          Object {
+            "alignItems": "stretch",
+            "alignSelf": "flex-start",
+            "display": "flex",
+            "flexDirection": "column",
+            "justifyContent": "flex-start",
+            "marginBottom": 8,
+          }
+        }
       >
-        Display currency
-      </span>
+        <span
+          className="css-1"
+        >
+          Display currency
+        </span>
+      </div>
       <div
         style={
           Object {
             "alignItems": "center",
+            "marginBottom": 4,
             "width": 270,
           }
         }
@@ -366817,57 +367077,73 @@ Array [
         - when sending or receiving Lumens
       </span>
       <div
-        onClick={[Function]}
-        onMouseDown={[Function]}
-        onMouseUp={[Function]}
         style={
           Object {
-            "alignItems": "center",
-            "borderRadius": 0,
-            "cursor": "pointer",
+            "alignItems": "stretch",
+            "borderColor": "rgba(0, 0, 0, 0.10)",
+            "borderStyle": "solid",
+            "borderTopWidth": 1,
             "display": "flex",
-            "flexDirection": "row",
-            "height": undefined,
-            "justifyContent": "center",
-            "lineHeight": 0,
-            "marginTop": 16,
-            "minWidth": undefined,
-            "position": "relative",
-            "textAlign": "left",
-            "transform": "none",
-            "transition": "none",
+            "flexDirection": "column",
+            "justifyContent": "flex-start",
+            "marginTop": 24,
+            "paddingTop": 16,
+            "width": "100%",
           }
         }
       >
-        <div>
-          <span
-            className="css-14"
-            onClick={null}
-            style={
-              Object {
-                "WebkitFontSmoothing": "antialiased",
-                "fontFamily": "kb",
-                "fontSize": 16,
-                "fontStyle": "normal",
-                "fontVariant": "normal",
-                "fontWeight": "normal",
-                "lineHeight": "initial",
-                "marginRight": 8,
-                "speak": "none",
-                "textTransform": "none",
-                "userSelect": "none",
-                "verticalAlign": "bottom",
-              }
+        <div
+          onClick={[Function]}
+          onMouseDown={[Function]}
+          onMouseUp={[Function]}
+          style={
+            Object {
+              "alignItems": "center",
+              "borderRadius": 0,
+              "cursor": "pointer",
+              "display": "flex",
+              "flexDirection": "row",
+              "height": undefined,
+              "justifyContent": "center",
+              "lineHeight": 0,
+              "minWidth": undefined,
+              "position": "relative",
+              "textAlign": "left",
+              "transform": "none",
+              "transition": "none",
             }
+          }
+        >
+          <div>
+            <span
+              className="css-14"
+              onClick={null}
+              style={
+                Object {
+                  "WebkitFontSmoothing": "antialiased",
+                  "fontFamily": "kb",
+                  "fontSize": 16,
+                  "fontStyle": "normal",
+                  "fontVariant": "normal",
+                  "fontWeight": "normal",
+                  "lineHeight": "initial",
+                  "marginRight": 8,
+                  "speak": "none",
+                  "textTransform": "none",
+                  "userSelect": "none",
+                  "verticalAlign": "bottom",
+                }
+              }
+            >
+              
+            </span>
+          </div>
+          <span
+            className="css-15 hover-underline hover-underline"
           >
-            
+            Remove account
           </span>
         </div>
-        <span
-          className="css-15 hover-underline"
-        >
-          Remove account
-        </span>
       </div>
     </div>
     <div

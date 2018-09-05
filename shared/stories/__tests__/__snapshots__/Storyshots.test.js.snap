@@ -143716,6 +143716,46 @@ Array [
 
 .css-4,
 [data-css-4] {
+  color: rgba(0, 0, 0, 0.10);
+}
+
+.css-5,
+[data-css-5] {
+  font-size: 12px;
+  line-height: 16px;
+  color: rgba(0, 0, 0, 0.40);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  font-family: OpenSans;
+  font-weight: 400;
+  text-align: center;
+}
+
+.css-6,
+[data-css-6] {
+  font-size: 12px;
+  line-height: 16px;
+  color: rgba(0, 0, 0, 0.60);
+  cursor: pointer;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  font-family: OpenSans;
+  font-weight: 400;
+}
+
+.css-7,
+[data-css-7] {
+  font-size: 12px;
+  line-height: 16px;
+  color: rgba(0, 0, 0, 0.40);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  font-family: OpenSans;
+  font-weight: 400;
+}
+
+.css-8,
+[data-css-8] {
   font-size: 14px;
   line-height: 18px;
   color: rgba(0, 0, 0, 0.75);
@@ -143727,8 +143767,8 @@ Array [
   white-space: pre;
 }
 
-.css-5,
-[data-css-5] {
+.css-9,
+[data-css-9] {
   font-size: 14px;
   line-height: 18px;
   color: #ffffff;
@@ -143887,6 +143927,137 @@ Array [
         <div
           style={
             Object {
+              "alignItems": "center",
+              "alignSelf": "center",
+              "display": "flex",
+              "flexDirection": "column",
+              "justifyContent": "flex-start",
+              "marginBottom": 8,
+              "marginTop": 24,
+            }
+          }
+        >
+          <div
+            style={
+              Object {
+                "alignItems": "center",
+                "alignSelf": "center",
+                "display": "flex",
+                "flexDirection": "row",
+                "justifyContent": "flex-start",
+              }
+            }
+          >
+            <div
+              style={
+                Object {
+                  "backgroundColor": "rgba(0, 0, 0, 0.10)",
+                  "height": 1,
+                  "width": 24,
+                }
+              }
+            />
+            <div
+              style={
+                Object {
+                  "flexShrink": 0,
+                  "width": 8,
+                }
+              }
+            />
+            <div>
+              <span
+                className="css-4"
+                onClick={null}
+                style={
+                  Object {
+                    "WebkitFontSmoothing": "antialiased",
+                    "fontFamily": "kb",
+                    "fontSize": 16,
+                    "fontStyle": "normal",
+                    "fontVariant": "normal",
+                    "fontWeight": "normal",
+                    "lineHeight": 1,
+                    "speak": "none",
+                    "textTransform": "none",
+                    "userSelect": "none",
+                  }
+                }
+              >
+                
+              </span>
+            </div>
+            <div
+              style={
+                Object {
+                  "flexShrink": 0,
+                  "width": 8,
+                }
+              }
+            />
+            <div
+              style={
+                Object {
+                  "backgroundColor": "rgba(0, 0, 0, 0.10)",
+                  "height": 1,
+                  "width": 24,
+                }
+              }
+            />
+          </div>
+          <div
+            style={
+              Object {
+                "flexShrink": 0,
+                "height": 4,
+              }
+            }
+          />
+          <div
+            style={
+              Object {
+                "alignItems": "stretch",
+                "alignSelf": "center",
+                "display": "flex",
+                "flexDirection": "column",
+                "justifyContent": "flex-start",
+                "textAlign": "center",
+              }
+            }
+          >
+            <span
+              className="css-5"
+            >
+              You can find your Facebook username at
+            </span>
+            <div
+              style={
+                Object {
+                  "alignItems": "stretch",
+                  "alignSelf": "center",
+                  "display": "flex",
+                  "flexDirection": "row",
+                  "justifyContent": "flex-start",
+                }
+              }
+            >
+              <span
+                className="css-6 hover-underline"
+                onClick={[Function]}
+              >
+                http://www.facebook.com/settings
+              </span>
+              <span
+                className="css-7"
+              >
+                .
+              </span>
+            </div>
+          </div>
+        </div>
+        <div
+          style={
+            Object {
               "display": "flex",
               "flexDirection": "row",
               "marginTop": 32,
@@ -143933,7 +144104,7 @@ Array [
               }
             >
               <span
-                className="css-4"
+                className="css-8"
               >
                 Cancel
               </span>
@@ -143978,7 +144149,7 @@ Array [
               }
             >
               <span
-                className="css-5"
+                className="css-9"
               >
                 Continue
               </span>
@@ -144354,17 +144525,6 @@ Array [
 
 .css-3,
 [data-css-3] {
-  font-size: 13px;
-  line-height: 17px;
-  color: rgba(71, 31, 17, 0.6);
-  -webkit-font-smoothing: antialiased;
-  text-rendering: optimizeLegibility;
-  font-family: OpenSans;
-  font-weight: 600;
-}
-
-.css-4,
-[data-css-4] {
   font-size: 12px;
   line-height: 16px;
   color: #4C8EFF;
@@ -144375,6 +144535,17 @@ Array [
   text-align: center;
   min-height: 16px;
   display: block;
+}
+
+.css-4,
+[data-css-4] {
+  font-size: 12px;
+  line-height: 16px;
+  color: rgba(71, 31, 17, 0.6);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  font-family: OpenSans;
+  font-weight: 600;
 }
 
 .css-5,
@@ -144498,31 +144669,6 @@ Array [
           style={
             Object {
               "alignItems": "center",
-              "backgroundColor": "#fff75a",
-              "borderRadius": 3,
-              "display": "flex",
-              "flexDirection": "column",
-              "marginBottom": -8,
-              "marginTop": 16,
-              "paddingBottom": 12,
-              "paddingLeft": 16,
-              "paddingRight": 16,
-              "paddingTop": 12,
-            }
-          }
-        >
-          <span
-            className="css-3"
-          >
-            • You must have karma ≥ 2
-            <br />
-            • You must enter your uSeRName with exact case
-          </span>
-        </div>
-        <div
-          style={
-            Object {
-              "alignItems": "center",
               "alignSelf": "center",
               "display": "flex",
               "flexDirection": "column",
@@ -144536,7 +144682,7 @@ Array [
             ::-webkit-input-placeholder { color: rgba(0,0,0,.4); }
           </style>
           <span
-            className="css-4"
+            className="css-3"
           />
           <input
             autoFocus={true}
@@ -144571,6 +144717,32 @@ Array [
             type="text"
             value=""
           />
+        </div>
+        <div
+          style={
+            Object {
+              "alignItems": "center",
+              "backgroundColor": "#fff75a",
+              "borderRadius": 3,
+              "display": "flex",
+              "flexDirection": "column",
+              "marginBottom": -8,
+              "marginTop": 16,
+              "minWidth": 460,
+              "paddingBottom": 12,
+              "paddingLeft": 16,
+              "paddingRight": 16,
+              "paddingTop": 12,
+            }
+          }
+        >
+          <span
+            className="css-4"
+          >
+            • You must have karma ≥ 2
+            <br />
+            • You must enter your uSeRName with exact case
+          </span>
         </div>
         <div
           style={

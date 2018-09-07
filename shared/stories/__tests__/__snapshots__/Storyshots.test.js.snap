@@ -530,7 +530,18 @@ Array [
 
 exports[`Storyshots Chat/Conversation/Account payments Loading 1`] = `
 Array [
-  <div
+  .css-0,
+[data-css-0] {
+  font-size: 12px;
+  line-height: 16px;
+  color: rgba(0, 0, 0, 0.40);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  font-family: OpenSans;
+  font-weight: 400;
+}
+
+<div
     style={
       Object {
         "height": "100%",
@@ -556,18 +567,44 @@ Array [
           }
         }
       >
-        <img
-          draggable="false"
-          onClick={null}
-          srcSet="icons/icon-progress-grey-static.png 1x, icons/icon-progress-grey-static@2x.png 2x"
+        <div
           style={
             Object {
-              "height": 17,
-              "userSelect": "none",
-              "width": 17,
+              "alignItems": "center",
+              "display": "flex",
+              "flex": 1,
+              "flexDirection": "row",
+              "justifyContent": "flex-start",
+              "width": "100%",
             }
           }
-        />
+        >
+          <img
+            draggable="false"
+            onClick={null}
+            srcSet="icons/icon-progress-grey-static.png 1x, icons/icon-progress-grey-static@2x.png 2x"
+            style={
+              Object {
+                "height": 17,
+                "userSelect": "none",
+                "width": 17,
+              }
+            }
+          />
+          <div
+            style={
+              Object {
+                "flexShrink": 0,
+                "width": 8,
+              }
+            }
+          />
+          <span
+            className="css-0"
+          >
+            loading Stellar ledger...
+          </span>
+        </div>
       </div>
     </div>
     <div

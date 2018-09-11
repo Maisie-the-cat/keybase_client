@@ -62924,13 +62924,13 @@ Array [
   display: flex;
   flex-direction: row;
   cursor: pointer;
-  padding-right: 16px;
   align-items: center;
   border-color: rgba(0, 0, 0, 0.10);
   border-radius: 100px;
   border-style: solid;
   border-width: 1px;
   color: rgba(0, 0, 0, 0.40);
+  padding-right: 16px;
   width: 100%;
   -webkit-box-orient: horizontal;
   -webkit-box-direction: normal;
@@ -62959,6 +62959,30 @@ Array [
   text-rendering: optimizeLegibility;
   font-family: OpenSans;
   font-weight: 600;
+}
+
+.css-4,
+[data-css-4] {
+  display: -webkit-box;
+  display: -moz-box;
+  display: -ms-flexbox;
+  display: -webkit-flex;
+  display: flex;
+  flex-direction: row;
+  opacity: 0.3;
+  align-items: center;
+  border-color: rgba(0, 0, 0, 0.10);
+  border-radius: 100px;
+  border-style: solid;
+  border-width: 1px;
+  color: rgba(0, 0, 0, 0.40);
+  padding-right: 16px;
+  width: 100%;
+  -webkit-box-orient: horizontal;
+  -webkit-box-direction: normal;
+  -webkit-flex-direction: row;
+  -webkit-box-align: center;
+  -webkit-align-items: center;
 }
 
 <div
@@ -62993,6 +63017,7 @@ Array [
       >
         <div
           className="css-0"
+          disabled={false}
           onClick={[Function]}
         >
           <div
@@ -63041,7 +63066,63 @@ Array [
       >
         <div
           className="css-0"
+          disabled={false}
           onClick={[Function]}
+        >
+          <div
+            style={
+              Object {
+                "alignItems": "center",
+                "display": "flex",
+                "justifyContent": "center",
+                "minHeight": 32,
+                "width": "100%",
+              }
+            }
+          >
+            <span
+              className="css-3"
+            >
+              Pick a value
+            </span>
+          </div>
+          <div>
+            <span
+              className="css-2"
+              onClick={null}
+              style={
+                Object {
+                  "WebkitFontSmoothing": "antialiased",
+                  "fontFamily": "kb",
+                  "fontSize": 8,
+                  "fontStyle": "normal",
+                  "fontVariant": "normal",
+                  "fontWeight": "normal",
+                  "lineHeight": 1,
+                  "marginTop": -8,
+                  "speak": "none",
+                  "textTransform": "none",
+                  "userSelect": "none",
+                }
+              }
+            >
+              
+            </span>
+          </div>
+        </div>
+      </div>
+      <div
+        style={
+          Object {
+            "marginTop": 100,
+            "width": 270,
+          }
+        }
+      >
+        <div
+          className="css-4"
+          disabled={true}
+          onClick={null}
         >
           <div
             style={
@@ -124981,13 +125062,13 @@ Array [
   display: flex;
   flex-direction: row;
   cursor: pointer;
-  padding-right: 16px;
   align-items: center;
   border-color: rgba(0, 0, 0, 0.10);
   border-radius: 100px;
   border-style: solid;
   border-width: 1px;
   color: rgba(0, 0, 0, 0.40);
+  padding-right: 16px;
   width: 100%;
   -webkit-box-orient: horizontal;
   -webkit-box-direction: normal;
@@ -125143,6 +125224,7 @@ Array [
             >
               <div
                 className="css-2"
+                disabled={false}
                 onClick={[Function]}
               >
                 <div
@@ -335758,13 +335840,13 @@ Array [
   display: flex;
   flex-direction: row;
   cursor: pointer;
-  padding-right: 16px;
   align-items: center;
   border-color: rgba(0, 0, 0, 0.10);
   border-radius: 100px;
   border-style: solid;
   border-width: 1px;
   color: rgba(0, 0, 0, 0.40);
+  padding-right: 16px;
   width: 100%;
   -webkit-box-orient: horizontal;
   -webkit-box-direction: normal;
@@ -335895,6 +335977,7 @@ Array [
           >
             <div
               className="css-1"
+              disabled={false}
               onClick={[Function]}
             >
               <div
@@ -336008,6 +336091,7 @@ Array [
           >
             <div
               className="css-1"
+              disabled={false}
               onClick={[Function]}
             >
               <div
@@ -336125,13 +336209,13 @@ Array [
   display: flex;
   flex-direction: row;
   cursor: pointer;
-  padding-right: 16px;
   align-items: center;
   border-color: rgba(0, 0, 0, 0.10);
   border-radius: 100px;
   border-style: solid;
   border-width: 1px;
   color: rgba(0, 0, 0, 0.40);
+  padding-right: 16px;
   width: 100%;
   -webkit-box-orient: horizontal;
   -webkit-box-direction: normal;
@@ -336264,6 +336348,7 @@ Array [
           >
             <div
               className="css-1"
+              disabled={false}
               onClick={[Function]}
             >
               <div
@@ -360986,13 +361071,13 @@ Array [
   display: flex;
   flex-direction: row;
   cursor: pointer;
-  padding-right: 16px;
   align-items: center;
   border-color: rgba(0, 0, 0, 0.10);
   border-radius: 100px;
   border-style: solid;
   border-width: 1px;
   color: rgba(0, 0, 0, 0.40);
+  padding-right: 16px;
   width: 100%;
   -webkit-box-orient: horizontal;
   -webkit-box-direction: normal;
@@ -361330,68 +361415,100 @@ Array [
           style={
             Object {
               "alignItems": "center",
-              "marginBottom": 4,
-              "width": 270,
+              "display": "flex",
+              "flexDirection": "row",
+              "justifyContent": "flex-start",
+              "width": "100%",
             }
           }
         >
           <div
-            className="css-11"
-            onClick={[Function]}
+            style={
+              Object {
+                "alignItems": "center",
+                "marginBottom": 4,
+                "width": 270,
+              }
+            }
           >
             <div
-              style={
-                Object {
-                  "alignItems": "center",
-                  "display": "flex",
-                  "justifyContent": "center",
-                  "minHeight": 32,
-                  "width": "100%",
-                }
-              }
+              className="css-11"
+              disabled={false}
+              onClick={[Function]}
             >
               <div
                 style={
                   Object {
                     "alignItems": "center",
                     "display": "flex",
-                    "flexDirection": "column",
                     "justifyContent": "center",
+                    "minHeight": 32,
                     "width": "100%",
                   }
                 }
               >
-                <span
-                  className="css-13"
+                <div
+                  style={
+                    Object {
+                      "alignItems": "center",
+                      "display": "flex",
+                      "flexDirection": "column",
+                      "justifyContent": "center",
+                      "width": "100%",
+                    }
+                  }
                 >
-                  XLM
+                  <span
+                    className="css-13"
+                  >
+                    XLM
+                  </span>
+                </div>
+              </div>
+              <div>
+                <span
+                  className="css-14"
+                  onClick={null}
+                  style={
+                    Object {
+                      "WebkitFontSmoothing": "antialiased",
+                      "fontFamily": "kb",
+                      "fontSize": 8,
+                      "fontStyle": "normal",
+                      "fontVariant": "normal",
+                      "fontWeight": "normal",
+                      "lineHeight": 1,
+                      "marginTop": -8,
+                      "speak": "none",
+                      "textTransform": "none",
+                      "userSelect": "none",
+                    }
+                  }
+                >
+                  
                 </span>
               </div>
             </div>
-            <div>
-              <span
-                className="css-14"
-                onClick={null}
-                style={
-                  Object {
-                    "WebkitFontSmoothing": "antialiased",
-                    "fontFamily": "kb",
-                    "fontSize": 8,
-                    "fontStyle": "normal",
-                    "fontVariant": "normal",
-                    "fontWeight": "normal",
-                    "lineHeight": 1,
-                    "marginTop": -8,
-                    "speak": "none",
-                    "textTransform": "none",
-                    "userSelect": "none",
-                  }
-                }
-              >
-                
-              </span>
-            </div>
           </div>
+          <div
+            style={
+              Object {
+                "flexShrink": 0,
+                "width": 8,
+              }
+            }
+          />
+          <div
+            style={
+              Object {
+                "alignItems": "center",
+                "display": "flex",
+                "flexDirection": "row",
+                "height": 24,
+                "justifyContent": "center",
+              }
+            }
+          />
         </div>
         <span
           className="css-10"
@@ -361603,13 +361720,13 @@ Array [
   display: flex;
   flex-direction: row;
   cursor: pointer;
-  padding-right: 16px;
   align-items: center;
   border-color: rgba(0, 0, 0, 0.10);
   border-radius: 100px;
   border-style: solid;
   border-width: 1px;
   color: rgba(0, 0, 0, 0.40);
+  padding-right: 16px;
   width: 100%;
   -webkit-box-orient: horizontal;
   -webkit-box-direction: normal;
@@ -361934,68 +362051,100 @@ Array [
           style={
             Object {
               "alignItems": "center",
-              "marginBottom": 4,
-              "width": 270,
+              "display": "flex",
+              "flexDirection": "row",
+              "justifyContent": "flex-start",
+              "width": "100%",
             }
           }
         >
           <div
-            className="css-10"
-            onClick={[Function]}
+            style={
+              Object {
+                "alignItems": "center",
+                "marginBottom": 4,
+                "width": 270,
+              }
+            }
           >
             <div
-              style={
-                Object {
-                  "alignItems": "center",
-                  "display": "flex",
-                  "justifyContent": "center",
-                  "minHeight": 32,
-                  "width": "100%",
-                }
-              }
+              className="css-10"
+              disabled={false}
+              onClick={[Function]}
             >
               <div
                 style={
                   Object {
                     "alignItems": "center",
                     "display": "flex",
-                    "flexDirection": "column",
                     "justifyContent": "center",
+                    "minHeight": 32,
                     "width": "100%",
                   }
                 }
               >
-                <span
-                  className="css-12"
+                <div
+                  style={
+                    Object {
+                      "alignItems": "center",
+                      "display": "flex",
+                      "flexDirection": "column",
+                      "justifyContent": "center",
+                      "width": "100%",
+                    }
+                  }
                 >
-                  USD ($)
+                  <span
+                    className="css-12"
+                  >
+                    USD ($)
+                  </span>
+                </div>
+              </div>
+              <div>
+                <span
+                  className="css-13"
+                  onClick={null}
+                  style={
+                    Object {
+                      "WebkitFontSmoothing": "antialiased",
+                      "fontFamily": "kb",
+                      "fontSize": 8,
+                      "fontStyle": "normal",
+                      "fontVariant": "normal",
+                      "fontWeight": "normal",
+                      "lineHeight": 1,
+                      "marginTop": -8,
+                      "speak": "none",
+                      "textTransform": "none",
+                      "userSelect": "none",
+                    }
+                  }
+                >
+                  
                 </span>
               </div>
             </div>
-            <div>
-              <span
-                className="css-13"
-                onClick={null}
-                style={
-                  Object {
-                    "WebkitFontSmoothing": "antialiased",
-                    "fontFamily": "kb",
-                    "fontSize": 8,
-                    "fontStyle": "normal",
-                    "fontVariant": "normal",
-                    "fontWeight": "normal",
-                    "lineHeight": 1,
-                    "marginTop": -8,
-                    "speak": "none",
-                    "textTransform": "none",
-                    "userSelect": "none",
-                  }
-                }
-              >
-                
-              </span>
-            </div>
           </div>
+          <div
+            style={
+              Object {
+                "flexShrink": 0,
+                "width": 8,
+              }
+            }
+          />
+          <div
+            style={
+              Object {
+                "alignItems": "center",
+                "display": "flex",
+                "flexDirection": "row",
+                "height": 24,
+                "justifyContent": "center",
+              }
+            }
+          />
         </div>
         <span
           className="css-8"

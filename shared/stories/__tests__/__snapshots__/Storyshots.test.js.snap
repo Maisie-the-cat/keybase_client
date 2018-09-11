@@ -123718,6 +123718,11 @@ Array [
   text-rendering: optimizeLegibility;
   font-family: OpenSans;
   font-weight: 600;
+  max-width: 60%;
+  white-space: nowrap;
+  overflow: hidden;
+  text-align: center;
+  text-overflow: ellipsis;
 }
 
 .css-1,
@@ -123746,8 +123751,8 @@ Array [
           "alignItems": "center",
           "display": "flex",
           "flexDirection": "column",
-          "height": 40,
           "justifyContent": "center",
+          "maxHeight": 40,
           "position": "relative",
         }
       }

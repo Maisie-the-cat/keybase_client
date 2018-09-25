@@ -39427,24 +39427,33 @@ exports[`Storyshots Chat/Inbox Empty 1`] = `
 Array [
   .css-0,
 [data-css-0] {
-  color: rgba(0, 0, 0, 0.40);
+  color: rgba(0, 0, 0, 0.20);
 }
 
 .css-1,
 [data-css-1] {
-  font-size: 14px;
-  line-height: 18px;
-  color: #4C8EFF;
-  cursor: pointer;
+  font-size: 13px;
+  line-height: 17px;
+  color: rgba(0, 0, 0, 0.40);
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
   font-family: OpenSans;
-  font-weight: 600;
-  margin: 8px;
+  font-weight: 400;
+  margin-left: 8px;
 }
 
 .css-2,
 [data-css-2] {
+  color: #4C8EFF;
+}
+
+.css-2:hover,
+[data-css-2]:hover {
+  color: rgba(0, 0, 0, 0.75);
+}
+
+.css-4,
+[data-css-4] {
   display: -webkit-box;
   display: -moz-box;
   display: -ms-flexbox;
@@ -39470,14 +39479,14 @@ Array [
   -webkit-justify-content: flex-start;
 }
 
-.css-2:hover,
-[data-css-2]:hover {
+.css-4:hover,
+[data-css-4]:hover {
   border-bottom-color: #f0f0f0;
   border-top-color: #f0f0f0;
 }
 
-.css-4,
-[data-css-4] {
+.css-6,
+[data-css-6] {
   font-size: 12px;
   line-height: 16px;
   color: rgba(0, 0, 0, 0.40);
@@ -39516,7 +39525,7 @@ Array [
             "backgroundColor": "#F2F4F7",
             "display": "flex",
             "flexDirection": "row",
-            "justifyContent": "center",
+            "justifyContent": "space-between",
             "minHeight": 48,
             "paddingLeft": 16,
             "paddingRight": 16,
@@ -39531,12 +39540,16 @@ Array [
           style={
             Object {
               "alignItems": "center",
-              "borderRadius": 0,
-              "cursor": "pointer",
+              "backgroundColor": "rgba(0, 0, 0, 0.10)",
+              "borderRadius": 19,
+              "cursor": "text",
               "display": "flex",
               "flexDirection": "row",
-              "height": undefined,
+              "flexGrow": 1,
+              "height": 24,
+              "justifyContent": "center",
               "lineHeight": 0,
+              "marginRight": 16,
               "minWidth": undefined,
               "position": "relative",
               "textAlign": "left",
@@ -39552,26 +39565,49 @@ Array [
               style={
                 Object {
                   "WebkitFontSmoothing": "antialiased",
-                  "color": "#4C8EFF",
                   "fontFamily": "kb",
                   "fontSize": 16,
                   "fontStyle": "normal",
                   "fontVariant": "normal",
                   "fontWeight": "normal",
                   "lineHeight": 1,
+                  "marginLeft": 8,
                   "speak": "none",
                   "textTransform": "none",
                   "userSelect": "none",
                 }
               }
             >
-              
+              
             </span>
           </div>
           <span
-            className="css-1 hover-underline"
+            className="css-1"
           >
-            Start a new chat
+            Jump to chat
+          </span>
+        </div>
+        <div>
+          <span
+            className="css-2"
+            onClick={[Function]}
+            style={
+              Object {
+                "WebkitFontSmoothing": "antialiased",
+                "cursor": "pointer",
+                "fontFamily": "kb",
+                "fontSize": 16,
+                "fontStyle": "normal",
+                "fontVariant": "normal",
+                "fontWeight": "normal",
+                "lineHeight": 1,
+                "speak": "none",
+                "textTransform": "none",
+                "userSelect": "none",
+              }
+            }
+          >
+            
           </span>
         </div>
       </div>
@@ -39617,7 +39653,7 @@ Array [
         title="Make a new team"
       >
         <div
-          className="css-2"
+          className="css-4"
         >
           <div
             style={
@@ -39630,7 +39666,7 @@ Array [
             }
           >
             <span
-              className="css-4"
+              className="css-6"
             >
               Build a team!
             </span>

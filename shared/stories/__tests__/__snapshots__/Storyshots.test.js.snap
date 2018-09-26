@@ -96290,39 +96290,1203 @@ Array [
     <div
       style={
         Object {
-          "padding": 20,
+          "height": "100%",
+          "overflow": "auto",
+          "width": "100%",
         }
       }
     >
-      <style>
-        ::-webkit-input-placeholder { color: rgba(0, 0, 0, 0.40); }
-                 ::-webkit-outer-spin-button, ::-webkit-inner-spin-button {-webkit-appearance: none; margin: 0;}
-      </style>
-      <input
-        onBlur={[Function]}
-        onChange={[Function]}
-        onClick={[Function]}
-        onCompositionEnd={[Function]}
-        onCompositionStart={[Function]}
-        onFocus={[Function]}
-        onKeyDown={[Function]}
-        onKeyUp={[Function]}
-        style={
-          Object {
-            "WebkitFontSmoothing": "antialiased",
-            "borderColor": "rgba(0, 0, 0, 0.10)",
-            "borderStyle": "solid",
-            "borderWidth": 1,
-            "color": "rgba(0, 0, 0, 0.75)",
-            "fontFamily": "OpenSans",
-            "fontSize": 13,
-            "fontWeight": 400,
-            "lineHeight": "unset",
-            "outline": "none",
-            "textRendering": "optimizeLegibility",
+      <div>
+        <div
+          style={
+            Object {
+              "padding": 20,
+            }
           }
+        >
+          <style>
+            ::-webkit-input-placeholder { color: rgba(0, 0, 0, 0.40); }
+                 ::-webkit-outer-spin-button, ::-webkit-inner-spin-button {-webkit-appearance: none; margin: 0;}
+          </style>
+          <input
+            onBlur={[Function]}
+            onChange={[Function]}
+            onClick={[Function]}
+            onCompositionEnd={[Function]}
+            onCompositionStart={[Function]}
+            onFocus={[Function]}
+            onKeyDown={[Function]}
+            onKeyUp={[Function]}
+            style={
+              Object {
+                "WebkitFontSmoothing": "antialiased",
+                "borderColor": "rgba(0, 0, 0, 0.10)",
+                "borderStyle": "solid",
+                "borderWidth": 1,
+                "color": "rgba(0, 0, 0, 0.75)",
+                "fontFamily": "OpenSans",
+                "fontSize": 13,
+                "fontWeight": 400,
+                "lineHeight": "unset",
+                "outline": "none",
+                "textRendering": "optimizeLegibility",
+              }
+            }
+          />
+        </div>
+      </div>
+    </div>
+    <div
+      id="modal-root"
+    />
+  </div>,
+  <div
+    pointerEvents="box-none"
+    style={
+      Object {
+        "position": "absolute",
+      }
+    }
+  />,
+]
+`;
+
+exports[`Storyshots Common/Plain input Controlled input playground (multiline) 1`] = `
+Array [
+  .css-0,
+[data-css-0] {
+  font-size: 13px;
+  line-height: 17px;
+  color: rgba(0, 0, 0, 0.75);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  font-family: OpenSans;
+  font-weight: 400;
+}
+
+.css-1,
+[data-css-1] {
+  font-size: 14px;
+  line-height: 18px;
+  color: rgba(0, 0, 0, 0.75);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  font-family: OpenSans;
+  font-weight: 600;
+  text-align: center;
+  white-space: pre;
+}
+
+<div
+    style={
+      Object {
+        "height": "100%",
+        "width": "100%",
+      }
+    }
+  >
+    <div
+      style={
+        Object {
+          "height": "100%",
+          "overflow": "auto",
+          "width": "100%",
         }
-      />
+      }
+    >
+      <div>
+        <div
+          style={
+            Object {
+              "padding": 20,
+            }
+          }
+        >
+          <div
+            style={
+              Object {
+                "alignItems": "stretch",
+                "display": "flex",
+                "flexDirection": "column",
+                "justifyContent": "flex-start",
+                "padding": 16,
+                "width": "100%",
+              }
+            }
+          >
+            <span
+              className="css-0"
+            >
+              Basic controlled inputs
+            </span>
+            <div
+              style={
+                Object {
+                  "flexShrink": 0,
+                  "height": 16,
+                }
+              }
+            />
+            <style>
+              ::-webkit-input-placeholder { color: rgba(0, 0, 0, 0.40); }
+                 ::-webkit-outer-spin-button, ::-webkit-inner-spin-button {-webkit-appearance: none; margin: 0;}
+            </style>
+            <textarea
+              onBlur={[Function]}
+              onChange={[Function]}
+              onClick={[Function]}
+              onCompositionEnd={[Function]}
+              onCompositionStart={[Function]}
+              onFocus={[Function]}
+              onKeyDown={[Function]}
+              onKeyUp={[Function]}
+              placeholder="type=\\"text\\""
+              rows={2}
+              style={
+                Object {
+                  "WebkitFontSmoothing": "antialiased",
+                  "borderColor": "rgba(0, 0, 0, 0.10)",
+                  "borderStyle": "solid",
+                  "borderWidth": 1,
+                  "color": "rgba(0, 0, 0, 0.75)",
+                  "fontFamily": "OpenSans",
+                  "fontSize": 13,
+                  "fontWeight": 400,
+                  "height": "initial",
+                  "lineHeight": "17px",
+                  "minHeight": 26,
+                  "outline": "none",
+                  "overflowY": "hidden",
+                  "paddingBottom": 0,
+                  "paddingTop": 0,
+                  "resize": "none",
+                  "textRendering": "optimizeLegibility",
+                  "width": "100%",
+                }
+              }
+              value=""
+            />
+            <div
+              style={
+                Object {
+                  "flexShrink": 0,
+                  "height": 16,
+                }
+              }
+            />
+            <style>
+              ::-webkit-input-placeholder { color: rgba(0, 0, 0, 0.40); }
+                 ::-webkit-outer-spin-button, ::-webkit-inner-spin-button {-webkit-appearance: none; margin: 0;}
+            </style>
+            <textarea
+              onBlur={[Function]}
+              onChange={[Function]}
+              onClick={[Function]}
+              onCompositionEnd={[Function]}
+              onCompositionStart={[Function]}
+              onFocus={[Function]}
+              onKeyDown={[Function]}
+              onKeyUp={[Function]}
+              placeholder="type=\\"password\\""
+              rows={2}
+              style={
+                Object {
+                  "WebkitFontSmoothing": "antialiased",
+                  "borderColor": "rgba(0, 0, 0, 0.10)",
+                  "borderStyle": "solid",
+                  "borderWidth": 1,
+                  "color": "rgba(0, 0, 0, 0.75)",
+                  "fontFamily": "OpenSans",
+                  "fontSize": 13,
+                  "fontWeight": 400,
+                  "height": "initial",
+                  "lineHeight": "17px",
+                  "minHeight": 26,
+                  "outline": "none",
+                  "overflowY": "hidden",
+                  "paddingBottom": 0,
+                  "paddingTop": 0,
+                  "resize": "none",
+                  "textRendering": "optimizeLegibility",
+                  "width": "100%",
+                }
+              }
+              value=""
+            />
+            <div
+              style={
+                Object {
+                  "flexShrink": 0,
+                  "height": 16,
+                }
+              }
+            />
+            <style>
+              ::-webkit-input-placeholder { color: rgba(0, 0, 0, 0.40); }
+                 ::-webkit-outer-spin-button, ::-webkit-inner-spin-button {-webkit-appearance: none; margin: 0;}
+            </style>
+            <textarea
+              onBlur={[Function]}
+              onChange={[Function]}
+              onClick={[Function]}
+              onCompositionEnd={[Function]}
+              onCompositionStart={[Function]}
+              onFocus={[Function]}
+              onKeyDown={[Function]}
+              onKeyUp={[Function]}
+              placeholder="type=\\"number\\" (desktop only)"
+              rows={2}
+              style={
+                Object {
+                  "WebkitFontSmoothing": "antialiased",
+                  "borderColor": "rgba(0, 0, 0, 0.10)",
+                  "borderStyle": "solid",
+                  "borderWidth": 1,
+                  "color": "rgba(0, 0, 0, 0.75)",
+                  "fontFamily": "OpenSans",
+                  "fontSize": 13,
+                  "fontWeight": 400,
+                  "height": "initial",
+                  "lineHeight": "17px",
+                  "minHeight": 26,
+                  "outline": "none",
+                  "overflowY": "hidden",
+                  "paddingBottom": 0,
+                  "paddingTop": 0,
+                  "resize": "none",
+                  "textRendering": "optimizeLegibility",
+                  "width": "100%",
+                }
+              }
+              value=""
+            />
+            <div
+              style={
+                Object {
+                  "flexShrink": 0,
+                  "height": 16,
+                }
+              }
+            />
+            <div
+              style={
+                Object {
+                  "alignItems": "stretch",
+                  "display": "flex",
+                  "flexDirection": "column",
+                  "justifyContent": "flex-start",
+                  "width": "100%",
+                }
+              }
+            >
+              <span
+                className="css-0"
+              >
+                Live mutations
+              </span>
+              <div
+                style={
+                  Object {
+                    "flexShrink": 0,
+                    "height": 16,
+                  }
+                }
+              />
+              <style>
+                ::-webkit-input-placeholder { color: rgba(0, 0, 0, 0.40); }
+                 ::-webkit-outer-spin-button, ::-webkit-inner-spin-button {-webkit-appearance: none; margin: 0;}
+              </style>
+              <textarea
+                onBlur={[Function]}
+                onChange={[Function]}
+                onClick={[Function]}
+                onCompositionEnd={[Function]}
+                onCompositionStart={[Function]}
+                onFocus={[Function]}
+                onKeyDown={[Function]}
+                onKeyUp={[Function]}
+                rows={2}
+                style={
+                  Object {
+                    "WebkitFontSmoothing": "antialiased",
+                    "borderColor": "rgba(0, 0, 0, 0.10)",
+                    "borderStyle": "solid",
+                    "borderWidth": 1,
+                    "color": "rgba(0, 0, 0, 0.75)",
+                    "fontFamily": "OpenSans",
+                    "fontSize": 13,
+                    "fontWeight": 400,
+                    "height": "initial",
+                    "lineHeight": "17px",
+                    "minHeight": 26,
+                    "outline": "none",
+                    "overflowY": "hidden",
+                    "paddingBottom": 0,
+                    "paddingTop": 0,
+                    "resize": "none",
+                    "textRendering": "optimizeLegibility",
+                    "width": "100%",
+                  }
+                }
+                value=""
+              />
+              <div
+                style={
+                  Object {
+                    "flexShrink": 0,
+                    "height": 16,
+                  }
+                }
+              />
+              <div
+                style={
+                  Object {
+                    "alignItems": "center",
+                    "display": "flex",
+                    "flexDirection": "row",
+                    "justifyContent": "center",
+                    "minHeight": 64,
+                    "width": "100%",
+                  }
+                }
+              >
+                <div
+                  onClick={[Function]}
+                  onMouseDown={[Function]}
+                  onMouseUp={[Function]}
+                  style={
+                    Object {
+                      "alignItems": "center",
+                      "alignSelf": "center",
+                      "backgroundColor": "#e6e6e6",
+                      "borderRadius": 50,
+                      "cursor": "pointer",
+                      "display": "inline-block",
+                      "flexDirection": "column",
+                      "height": 32,
+                      "justifyContent": "center",
+                      "lineHeight": "inherit",
+                      "minWidth": undefined,
+                      "paddingLeft": 24,
+                      "paddingRight": 24,
+                      "position": "relative",
+                      "textAlign": "left",
+                      "transform": "none",
+                      "transition": "none",
+                    }
+                  }
+                >
+                  <div
+                    style={
+                      Object {
+                        "alignItems": "center",
+                        "display": "flex",
+                        "flexDirection": "row",
+                        "height": "100%",
+                        "justifyContent": "center",
+                        "position": "relative",
+                      }
+                    }
+                  >
+                    <span
+                      className="css-1"
+                    >
+                      Set value
+                    </span>
+                  </div>
+                </div>
+                <div
+                  style={
+                    Object {
+                      "height": 8,
+                      "width": 8,
+                    }
+                  }
+                />
+                <div
+                  onClick={[Function]}
+                  onMouseDown={[Function]}
+                  onMouseUp={[Function]}
+                  style={
+                    Object {
+                      "alignItems": "center",
+                      "alignSelf": "center",
+                      "backgroundColor": "#e6e6e6",
+                      "borderRadius": 50,
+                      "cursor": "pointer",
+                      "display": "inline-block",
+                      "flexDirection": "column",
+                      "height": 32,
+                      "justifyContent": "center",
+                      "lineHeight": "inherit",
+                      "minWidth": undefined,
+                      "paddingLeft": 24,
+                      "paddingRight": 24,
+                      "position": "relative",
+                      "textAlign": "left",
+                      "transform": "none",
+                      "transition": "none",
+                    }
+                  }
+                >
+                  <div
+                    style={
+                      Object {
+                        "alignItems": "center",
+                        "display": "flex",
+                        "flexDirection": "row",
+                        "height": "100%",
+                        "justifyContent": "center",
+                        "position": "relative",
+                      }
+                    }
+                  >
+                    <span
+                      className="css-1"
+                    >
+                      Set selection
+                    </span>
+                  </div>
+                </div>
+                <div
+                  style={
+                    Object {
+                      "height": 8,
+                      "width": 8,
+                    }
+                  }
+                />
+                <div
+                  onClick={[Function]}
+                  onMouseDown={[Function]}
+                  onMouseUp={[Function]}
+                  style={
+                    Object {
+                      "alignItems": "center",
+                      "alignSelf": "center",
+                      "backgroundColor": "#e6e6e6",
+                      "borderRadius": 50,
+                      "cursor": "pointer",
+                      "display": "inline-block",
+                      "flexDirection": "column",
+                      "height": 32,
+                      "justifyContent": "center",
+                      "lineHeight": "inherit",
+                      "minWidth": undefined,
+                      "paddingLeft": 24,
+                      "paddingRight": 24,
+                      "position": "relative",
+                      "textAlign": "left",
+                      "transform": "none",
+                      "transition": "none",
+                    }
+                  }
+                >
+                  <div
+                    style={
+                      Object {
+                        "alignItems": "center",
+                        "display": "flex",
+                        "flexDirection": "row",
+                        "height": "100%",
+                        "justifyContent": "center",
+                        "position": "relative",
+                      }
+                    }
+                  >
+                    <span
+                      className="css-1"
+                    >
+                      Run test
+                    </span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div
+              style={
+                Object {
+                  "flexShrink": 0,
+                  "height": 16,
+                }
+              }
+            />
+            <div
+              style={
+                Object {
+                  "alignItems": "stretch",
+                  "display": "flex",
+                  "flexDirection": "column",
+                  "justifyContent": "flex-start",
+                  "width": "100%",
+                }
+              }
+            >
+              <style>
+                ::-webkit-input-placeholder { color: rgba(0, 0, 0, 0.40); }
+                 ::-webkit-outer-spin-button, ::-webkit-inner-spin-button {-webkit-appearance: none; margin: 0;}
+              </style>
+              <textarea
+                onBlur={[Function]}
+                onChange={[Function]}
+                onClick={[Function]}
+                onCompositionEnd={[Function]}
+                onCompositionStart={[Function]}
+                onFocus={[Function]}
+                onKeyDown={[Function]}
+                onKeyUp={[Function]}
+                rows={2}
+                style={
+                  Object {
+                    "WebkitFontSmoothing": "antialiased",
+                    "borderColor": "rgba(0, 0, 0, 0.10)",
+                    "borderStyle": "solid",
+                    "borderWidth": 1,
+                    "color": "rgba(0, 0, 0, 0.75)",
+                    "fontFamily": "OpenSans",
+                    "fontSize": 13,
+                    "fontWeight": 400,
+                    "height": "initial",
+                    "lineHeight": "17px",
+                    "minHeight": 26,
+                    "outline": "none",
+                    "overflowY": "hidden",
+                    "paddingBottom": 0,
+                    "paddingTop": 0,
+                    "resize": "none",
+                    "textRendering": "optimizeLegibility",
+                    "width": "100%",
+                  }
+                }
+                value=""
+              />
+              <div
+                style={
+                  Object {
+                    "flexShrink": 0,
+                    "height": 16,
+                  }
+                }
+              />
+              <div
+                style={
+                  Object {
+                    "alignItems": "center",
+                    "display": "flex",
+                    "flexDirection": "row",
+                    "justifyContent": "center",
+                    "minHeight": 64,
+                    "width": "100%",
+                  }
+                }
+              >
+                <div
+                  onClick={[Function]}
+                  onMouseDown={[Function]}
+                  onMouseUp={[Function]}
+                  style={
+                    Object {
+                      "alignItems": "center",
+                      "alignSelf": "center",
+                      "backgroundColor": "#e6e6e6",
+                      "borderRadius": 50,
+                      "cursor": "pointer",
+                      "display": "inline-block",
+                      "flexDirection": "column",
+                      "height": 32,
+                      "justifyContent": "center",
+                      "lineHeight": "inherit",
+                      "minWidth": undefined,
+                      "paddingLeft": 24,
+                      "paddingRight": 24,
+                      "position": "relative",
+                      "textAlign": "left",
+                      "transform": "none",
+                      "transition": "none",
+                    }
+                  }
+                >
+                  <div
+                    style={
+                      Object {
+                        "alignItems": "center",
+                        "display": "flex",
+                        "flexDirection": "row",
+                        "height": "100%",
+                        "justifyContent": "center",
+                        "position": "relative",
+                      }
+                    }
+                  >
+                    <span
+                      className="css-1"
+                    >
+                      Insert 'foo' (Enter)
+                    </span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div
+      id="modal-root"
+    />
+  </div>,
+  <div
+    pointerEvents="box-none"
+    style={
+      Object {
+        "position": "absolute",
+      }
+    }
+  />,
+]
+`;
+
+exports[`Storyshots Common/Plain input Controlled input playground 1`] = `
+Array [
+  .css-0,
+[data-css-0] {
+  font-size: 13px;
+  line-height: 17px;
+  color: rgba(0, 0, 0, 0.75);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  font-family: OpenSans;
+  font-weight: 400;
+}
+
+.css-1,
+[data-css-1] {
+  font-size: 14px;
+  line-height: 18px;
+  color: rgba(0, 0, 0, 0.75);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  font-family: OpenSans;
+  font-weight: 600;
+  text-align: center;
+  white-space: pre;
+}
+
+<div
+    style={
+      Object {
+        "height": "100%",
+        "width": "100%",
+      }
+    }
+  >
+    <div
+      style={
+        Object {
+          "height": "100%",
+          "overflow": "auto",
+          "width": "100%",
+        }
+      }
+    >
+      <div>
+        <div
+          style={
+            Object {
+              "padding": 20,
+            }
+          }
+        >
+          <div
+            style={
+              Object {
+                "alignItems": "stretch",
+                "display": "flex",
+                "flexDirection": "column",
+                "justifyContent": "flex-start",
+                "padding": 16,
+                "width": "100%",
+              }
+            }
+          >
+            <span
+              className="css-0"
+            >
+              Basic controlled inputs
+            </span>
+            <div
+              style={
+                Object {
+                  "flexShrink": 0,
+                  "height": 16,
+                }
+              }
+            />
+            <style>
+              ::-webkit-input-placeholder { color: rgba(0, 0, 0, 0.40); }
+                 ::-webkit-outer-spin-button, ::-webkit-inner-spin-button {-webkit-appearance: none; margin: 0;}
+            </style>
+            <input
+              onBlur={[Function]}
+              onChange={[Function]}
+              onClick={[Function]}
+              onCompositionEnd={[Function]}
+              onCompositionStart={[Function]}
+              onFocus={[Function]}
+              onKeyDown={[Function]}
+              onKeyUp={[Function]}
+              placeholder="type=\\"text\\""
+              style={
+                Object {
+                  "WebkitFontSmoothing": "antialiased",
+                  "borderColor": "rgba(0, 0, 0, 0.10)",
+                  "borderStyle": "solid",
+                  "borderWidth": 1,
+                  "color": "rgba(0, 0, 0, 0.75)",
+                  "fontFamily": "OpenSans",
+                  "fontSize": 13,
+                  "fontWeight": 400,
+                  "lineHeight": "unset",
+                  "outline": "none",
+                  "textRendering": "optimizeLegibility",
+                }
+              }
+              value=""
+            />
+            <div
+              style={
+                Object {
+                  "flexShrink": 0,
+                  "height": 16,
+                }
+              }
+            />
+            <style>
+              ::-webkit-input-placeholder { color: rgba(0, 0, 0, 0.40); }
+                 ::-webkit-outer-spin-button, ::-webkit-inner-spin-button {-webkit-appearance: none; margin: 0;}
+            </style>
+            <input
+              onBlur={[Function]}
+              onChange={[Function]}
+              onClick={[Function]}
+              onCompositionEnd={[Function]}
+              onCompositionStart={[Function]}
+              onFocus={[Function]}
+              onKeyDown={[Function]}
+              onKeyUp={[Function]}
+              placeholder="type=\\"password\\""
+              style={
+                Object {
+                  "WebkitFontSmoothing": "antialiased",
+                  "borderColor": "rgba(0, 0, 0, 0.10)",
+                  "borderStyle": "solid",
+                  "borderWidth": 1,
+                  "color": "rgba(0, 0, 0, 0.75)",
+                  "fontFamily": "OpenSans",
+                  "fontSize": 13,
+                  "fontWeight": 400,
+                  "lineHeight": "unset",
+                  "outline": "none",
+                  "textRendering": "optimizeLegibility",
+                }
+              }
+              type="password"
+              value=""
+            />
+            <div
+              style={
+                Object {
+                  "flexShrink": 0,
+                  "height": 16,
+                }
+              }
+            />
+            <style>
+              ::-webkit-input-placeholder { color: rgba(0, 0, 0, 0.40); }
+                 ::-webkit-outer-spin-button, ::-webkit-inner-spin-button {-webkit-appearance: none; margin: 0;}
+            </style>
+            <input
+              onBlur={[Function]}
+              onChange={[Function]}
+              onClick={[Function]}
+              onCompositionEnd={[Function]}
+              onCompositionStart={[Function]}
+              onFocus={[Function]}
+              onKeyDown={[Function]}
+              onKeyUp={[Function]}
+              placeholder="type=\\"number\\" (desktop only)"
+              style={
+                Object {
+                  "WebkitFontSmoothing": "antialiased",
+                  "borderColor": "rgba(0, 0, 0, 0.10)",
+                  "borderStyle": "solid",
+                  "borderWidth": 1,
+                  "color": "rgba(0, 0, 0, 0.75)",
+                  "fontFamily": "OpenSans",
+                  "fontSize": 13,
+                  "fontWeight": 400,
+                  "lineHeight": "unset",
+                  "outline": "none",
+                  "textRendering": "optimizeLegibility",
+                }
+              }
+              type="number"
+              value=""
+            />
+            <div
+              style={
+                Object {
+                  "flexShrink": 0,
+                  "height": 16,
+                }
+              }
+            />
+            <div
+              style={
+                Object {
+                  "alignItems": "stretch",
+                  "display": "flex",
+                  "flexDirection": "column",
+                  "justifyContent": "flex-start",
+                  "width": "100%",
+                }
+              }
+            >
+              <span
+                className="css-0"
+              >
+                Live mutations
+              </span>
+              <div
+                style={
+                  Object {
+                    "flexShrink": 0,
+                    "height": 16,
+                  }
+                }
+              />
+              <style>
+                ::-webkit-input-placeholder { color: rgba(0, 0, 0, 0.40); }
+                 ::-webkit-outer-spin-button, ::-webkit-inner-spin-button {-webkit-appearance: none; margin: 0;}
+              </style>
+              <input
+                onBlur={[Function]}
+                onChange={[Function]}
+                onClick={[Function]}
+                onCompositionEnd={[Function]}
+                onCompositionStart={[Function]}
+                onFocus={[Function]}
+                onKeyDown={[Function]}
+                onKeyUp={[Function]}
+                style={
+                  Object {
+                    "WebkitFontSmoothing": "antialiased",
+                    "borderColor": "rgba(0, 0, 0, 0.10)",
+                    "borderStyle": "solid",
+                    "borderWidth": 1,
+                    "color": "rgba(0, 0, 0, 0.75)",
+                    "fontFamily": "OpenSans",
+                    "fontSize": 13,
+                    "fontWeight": 400,
+                    "lineHeight": "unset",
+                    "outline": "none",
+                    "textRendering": "optimizeLegibility",
+                  }
+                }
+                value=""
+              />
+              <div
+                style={
+                  Object {
+                    "flexShrink": 0,
+                    "height": 16,
+                  }
+                }
+              />
+              <div
+                style={
+                  Object {
+                    "alignItems": "center",
+                    "display": "flex",
+                    "flexDirection": "row",
+                    "justifyContent": "center",
+                    "minHeight": 64,
+                    "width": "100%",
+                  }
+                }
+              >
+                <div
+                  onClick={[Function]}
+                  onMouseDown={[Function]}
+                  onMouseUp={[Function]}
+                  style={
+                    Object {
+                      "alignItems": "center",
+                      "alignSelf": "center",
+                      "backgroundColor": "#e6e6e6",
+                      "borderRadius": 50,
+                      "cursor": "pointer",
+                      "display": "inline-block",
+                      "flexDirection": "column",
+                      "height": 32,
+                      "justifyContent": "center",
+                      "lineHeight": "inherit",
+                      "minWidth": undefined,
+                      "paddingLeft": 24,
+                      "paddingRight": 24,
+                      "position": "relative",
+                      "textAlign": "left",
+                      "transform": "none",
+                      "transition": "none",
+                    }
+                  }
+                >
+                  <div
+                    style={
+                      Object {
+                        "alignItems": "center",
+                        "display": "flex",
+                        "flexDirection": "row",
+                        "height": "100%",
+                        "justifyContent": "center",
+                        "position": "relative",
+                      }
+                    }
+                  >
+                    <span
+                      className="css-1"
+                    >
+                      Set value
+                    </span>
+                  </div>
+                </div>
+                <div
+                  style={
+                    Object {
+                      "height": 8,
+                      "width": 8,
+                    }
+                  }
+                />
+                <div
+                  onClick={[Function]}
+                  onMouseDown={[Function]}
+                  onMouseUp={[Function]}
+                  style={
+                    Object {
+                      "alignItems": "center",
+                      "alignSelf": "center",
+                      "backgroundColor": "#e6e6e6",
+                      "borderRadius": 50,
+                      "cursor": "pointer",
+                      "display": "inline-block",
+                      "flexDirection": "column",
+                      "height": 32,
+                      "justifyContent": "center",
+                      "lineHeight": "inherit",
+                      "minWidth": undefined,
+                      "paddingLeft": 24,
+                      "paddingRight": 24,
+                      "position": "relative",
+                      "textAlign": "left",
+                      "transform": "none",
+                      "transition": "none",
+                    }
+                  }
+                >
+                  <div
+                    style={
+                      Object {
+                        "alignItems": "center",
+                        "display": "flex",
+                        "flexDirection": "row",
+                        "height": "100%",
+                        "justifyContent": "center",
+                        "position": "relative",
+                      }
+                    }
+                  >
+                    <span
+                      className="css-1"
+                    >
+                      Set selection
+                    </span>
+                  </div>
+                </div>
+                <div
+                  style={
+                    Object {
+                      "height": 8,
+                      "width": 8,
+                    }
+                  }
+                />
+                <div
+                  onClick={[Function]}
+                  onMouseDown={[Function]}
+                  onMouseUp={[Function]}
+                  style={
+                    Object {
+                      "alignItems": "center",
+                      "alignSelf": "center",
+                      "backgroundColor": "#e6e6e6",
+                      "borderRadius": 50,
+                      "cursor": "pointer",
+                      "display": "inline-block",
+                      "flexDirection": "column",
+                      "height": 32,
+                      "justifyContent": "center",
+                      "lineHeight": "inherit",
+                      "minWidth": undefined,
+                      "paddingLeft": 24,
+                      "paddingRight": 24,
+                      "position": "relative",
+                      "textAlign": "left",
+                      "transform": "none",
+                      "transition": "none",
+                    }
+                  }
+                >
+                  <div
+                    style={
+                      Object {
+                        "alignItems": "center",
+                        "display": "flex",
+                        "flexDirection": "row",
+                        "height": "100%",
+                        "justifyContent": "center",
+                        "position": "relative",
+                      }
+                    }
+                  >
+                    <span
+                      className="css-1"
+                    >
+                      Run test
+                    </span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div
+              style={
+                Object {
+                  "flexShrink": 0,
+                  "height": 16,
+                }
+              }
+            />
+            <div
+              style={
+                Object {
+                  "alignItems": "stretch",
+                  "display": "flex",
+                  "flexDirection": "column",
+                  "justifyContent": "flex-start",
+                  "width": "100%",
+                }
+              }
+            >
+              <style>
+                ::-webkit-input-placeholder { color: rgba(0, 0, 0, 0.40); }
+                 ::-webkit-outer-spin-button, ::-webkit-inner-spin-button {-webkit-appearance: none; margin: 0;}
+              </style>
+              <input
+                onBlur={[Function]}
+                onChange={[Function]}
+                onClick={[Function]}
+                onCompositionEnd={[Function]}
+                onCompositionStart={[Function]}
+                onFocus={[Function]}
+                onKeyDown={[Function]}
+                onKeyUp={[Function]}
+                style={
+                  Object {
+                    "WebkitFontSmoothing": "antialiased",
+                    "borderColor": "rgba(0, 0, 0, 0.10)",
+                    "borderStyle": "solid",
+                    "borderWidth": 1,
+                    "color": "rgba(0, 0, 0, 0.75)",
+                    "fontFamily": "OpenSans",
+                    "fontSize": 13,
+                    "fontWeight": 400,
+                    "lineHeight": "unset",
+                    "outline": "none",
+                    "textRendering": "optimizeLegibility",
+                  }
+                }
+                value=""
+              />
+              <div
+                style={
+                  Object {
+                    "flexShrink": 0,
+                    "height": 16,
+                  }
+                }
+              />
+              <div
+                style={
+                  Object {
+                    "alignItems": "center",
+                    "display": "flex",
+                    "flexDirection": "row",
+                    "justifyContent": "center",
+                    "minHeight": 64,
+                    "width": "100%",
+                  }
+                }
+              >
+                <div
+                  onClick={[Function]}
+                  onMouseDown={[Function]}
+                  onMouseUp={[Function]}
+                  style={
+                    Object {
+                      "alignItems": "center",
+                      "alignSelf": "center",
+                      "backgroundColor": "#e6e6e6",
+                      "borderRadius": 50,
+                      "cursor": "pointer",
+                      "display": "inline-block",
+                      "flexDirection": "column",
+                      "height": 32,
+                      "justifyContent": "center",
+                      "lineHeight": "inherit",
+                      "minWidth": undefined,
+                      "paddingLeft": 24,
+                      "paddingRight": 24,
+                      "position": "relative",
+                      "textAlign": "left",
+                      "transform": "none",
+                      "transition": "none",
+                    }
+                  }
+                >
+                  <div
+                    style={
+                      Object {
+                        "alignItems": "center",
+                        "display": "flex",
+                        "flexDirection": "row",
+                        "height": "100%",
+                        "justifyContent": "center",
+                        "position": "relative",
+                      }
+                    }
+                  >
+                    <span
+                      className="css-1"
+                    >
+                      Insert 'foo' (Enter)
+                    </span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
     </div>
     <div
       id="modal-root"
@@ -96352,39 +97516,51 @@ Array [
     <div
       style={
         Object {
-          "padding": 20,
+          "height": "100%",
+          "overflow": "auto",
+          "width": "100%",
         }
       }
     >
-      <style>
-        ::-webkit-input-placeholder { color: rgba(0, 0, 0, 0.40); }
-                 ::-webkit-outer-spin-button, ::-webkit-inner-spin-button {-webkit-appearance: none; margin: 0;}
-      </style>
-      <input
-        onBlur={[Function]}
-        onChange={[Function]}
-        onClick={[Function]}
-        onCompositionEnd={[Function]}
-        onCompositionStart={[Function]}
-        onFocus={[Function]}
-        onKeyDown={[Function]}
-        onKeyUp={[Function]}
-        style={
-          Object {
-            "WebkitFontSmoothing": "antialiased",
-            "borderColor": "rgba(0, 0, 0, 0.10)",
-            "borderStyle": "solid",
-            "borderWidth": 1,
-            "color": "rgba(0, 0, 0, 0.75)",
-            "fontFamily": "OpenSans",
-            "fontSize": 13,
-            "fontWeight": 800,
-            "lineHeight": "unset",
-            "outline": "none",
-            "textRendering": "optimizeLegibility",
+      <div>
+        <div
+          style={
+            Object {
+              "padding": 20,
+            }
           }
-        }
-      />
+        >
+          <style>
+            ::-webkit-input-placeholder { color: rgba(0, 0, 0, 0.40); }
+                 ::-webkit-outer-spin-button, ::-webkit-inner-spin-button {-webkit-appearance: none; margin: 0;}
+          </style>
+          <input
+            onBlur={[Function]}
+            onChange={[Function]}
+            onClick={[Function]}
+            onCompositionEnd={[Function]}
+            onCompositionStart={[Function]}
+            onFocus={[Function]}
+            onKeyDown={[Function]}
+            onKeyUp={[Function]}
+            style={
+              Object {
+                "WebkitFontSmoothing": "antialiased",
+                "borderColor": "rgba(0, 0, 0, 0.10)",
+                "borderStyle": "solid",
+                "borderWidth": 1,
+                "color": "rgba(0, 0, 0, 0.75)",
+                "fontFamily": "OpenSans",
+                "fontSize": 13,
+                "fontWeight": 800,
+                "lineHeight": "unset",
+                "outline": "none",
+                "textRendering": "optimizeLegibility",
+              }
+            }
+          />
+        </div>
+      </div>
     </div>
     <div
       id="modal-root"
@@ -96425,96 +97601,108 @@ Array [
     <div
       style={
         Object {
-          "padding": 20,
+          "height": "100%",
+          "overflow": "auto",
+          "width": "100%",
         }
       }
     >
-      <div
-        style={
-          Object {
-            "alignItems": "stretch",
-            "display": "flex",
-            "flexDirection": "column",
-            "justifyContent": "flex-start",
-            "width": "100%",
-          }
-        }
-      >
+      <div>
         <div
           style={
             Object {
-              "alignItems": "stretch",
-              "backgroundColor": "#ff6f21",
-              "display": "flex",
-              "flexDirection": "row",
-              "justifyContent": "flex-start",
-              "padding": 10,
-              "width": "100%",
+              "padding": 20,
             }
           }
         >
-          <style>
-            ::-webkit-input-placeholder { color: rgba(0, 0, 0, 0.40); }
-                 ::-webkit-outer-spin-button, ::-webkit-inner-spin-button {-webkit-appearance: none; margin: 0;}
-          </style>
-          <input
-            onBlur={[Function]}
-            onChange={[Function]}
-            onClick={[Function]}
-            onCompositionEnd={[Function]}
-            onCompositionStart={[Function]}
-            onFocus={[Function]}
-            onKeyDown={[Function]}
-            onKeyUp={[Function]}
+          <div
             style={
               Object {
-                "WebkitFontSmoothing": "antialiased",
-                "borderColor": "rgba(0, 0, 0, 0.10)",
-                "borderStyle": "solid",
-                "borderWidth": 1,
-                "color": "rgba(0, 0, 0, 0.75)",
-                "flex": 1,
-                "fontFamily": "OpenSans",
-                "fontSize": 13,
-                "fontWeight": 400,
-                "lineHeight": "unset",
-                "minWidth": 0,
-                "outline": "none",
-                "textRendering": "optimizeLegibility",
+                "alignItems": "stretch",
+                "display": "flex",
+                "flexDirection": "column",
+                "justifyContent": "flex-start",
                 "width": "100%",
               }
             }
-          />
-          <div
-            style={
-              Object {
-                "flexShrink": 0,
-                "width": 16,
+          >
+            <div
+              style={
+                Object {
+                  "alignItems": "stretch",
+                  "backgroundColor": "#ff6f21",
+                  "display": "flex",
+                  "flexDirection": "row",
+                  "justifyContent": "flex-start",
+                  "padding": 10,
+                  "width": "100%",
+                }
               }
-            }
-          />
-          <div
-            style={
-              Object {
-                "backgroundColor": "#3DCCA6",
-                "width": 200,
+            >
+              <style>
+                ::-webkit-input-placeholder { color: rgba(0, 0, 0, 0.40); }
+                 ::-webkit-outer-spin-button, ::-webkit-inner-spin-button {-webkit-appearance: none; margin: 0;}
+              </style>
+              <input
+                onBlur={[Function]}
+                onChange={[Function]}
+                onClick={[Function]}
+                onCompositionEnd={[Function]}
+                onCompositionStart={[Function]}
+                onFocus={[Function]}
+                onKeyDown={[Function]}
+                onKeyUp={[Function]}
+                style={
+                  Object {
+                    "WebkitFontSmoothing": "antialiased",
+                    "borderColor": "rgba(0, 0, 0, 0.10)",
+                    "borderStyle": "solid",
+                    "borderWidth": 1,
+                    "color": "rgba(0, 0, 0, 0.75)",
+                    "flex": 1,
+                    "fontFamily": "OpenSans",
+                    "fontSize": 13,
+                    "fontWeight": 400,
+                    "lineHeight": "unset",
+                    "minWidth": 0,
+                    "outline": "none",
+                    "textRendering": "optimizeLegibility",
+                    "width": "100%",
+                  }
+                }
+              />
+              <div
+                style={
+                  Object {
+                    "flexShrink": 0,
+                    "width": 16,
+                  }
+                }
+              />
+              <div
+                style={
+                  Object {
+                    "backgroundColor": "#3DCCA6",
+                    "width": 200,
+                  }
+                }
+              />
+            </div>
+            <div
+              style={
+                Object {
+                  "flexShrink": 0,
+                  "height": 24,
+                }
               }
-            }
-          />
+            />
+            <span
+              className="css-0"
+            >
+              Resize your window to see the text input flex
+            </span>
+          </div>
         </div>
-        <div
-          style={
-            Object {
-              "flexShrink": 0,
-              "height": 24,
-            }
-          }
-        />
-        <span
-          className="css-0"
-        >
-          Resize your window to see the text input flex
-        </span>
       </div>
     </div>
     <div
@@ -96545,39 +97733,51 @@ Array [
     <div
       style={
         Object {
-          "padding": 20,
+          "height": "100%",
+          "overflow": "auto",
+          "width": "100%",
         }
       }
     >
-      <style>
-        ::-webkit-input-placeholder { color: rgba(0, 0, 0, 0.40); }
-                 ::-webkit-outer-spin-button, ::-webkit-inner-spin-button {-webkit-appearance: none; margin: 0;}
-      </style>
-      <input
-        onBlur={[Function]}
-        onChange={[Function]}
-        onClick={[Function]}
-        onCompositionEnd={[Function]}
-        onCompositionStart={[Function]}
-        onFocus={[Function]}
-        onKeyDown={[Function]}
-        onKeyUp={[Function]}
-        style={
-          Object {
-            "WebkitFontSmoothing": "antialiased",
-            "borderColor": "rgba(0, 0, 0, 0.10)",
-            "borderStyle": "solid",
-            "borderWidth": 1,
-            "color": "rgba(0, 0, 0, 0.75)",
-            "fontFamily": "OpenSans",
-            "fontSize": 24,
-            "fontWeight": 700,
-            "lineHeight": "unset",
-            "outline": "none",
-            "textRendering": "optimizeLegibility",
+      <div>
+        <div
+          style={
+            Object {
+              "padding": 20,
+            }
           }
-        }
-      />
+        >
+          <style>
+            ::-webkit-input-placeholder { color: rgba(0, 0, 0, 0.40); }
+                 ::-webkit-outer-spin-button, ::-webkit-inner-spin-button {-webkit-appearance: none; margin: 0;}
+          </style>
+          <input
+            onBlur={[Function]}
+            onChange={[Function]}
+            onClick={[Function]}
+            onCompositionEnd={[Function]}
+            onCompositionStart={[Function]}
+            onFocus={[Function]}
+            onKeyDown={[Function]}
+            onKeyUp={[Function]}
+            style={
+              Object {
+                "WebkitFontSmoothing": "antialiased",
+                "borderColor": "rgba(0, 0, 0, 0.10)",
+                "borderStyle": "solid",
+                "borderWidth": 1,
+                "color": "rgba(0, 0, 0, 0.75)",
+                "fontFamily": "OpenSans",
+                "fontSize": 24,
+                "fontWeight": 700,
+                "lineHeight": "unset",
+                "outline": "none",
+                "textRendering": "optimizeLegibility",
+              }
+            }
+          />
+        </div>
+      </div>
     </div>
     <div
       id="modal-root"
@@ -96607,47 +97807,59 @@ Array [
     <div
       style={
         Object {
-          "padding": 20,
+          "height": "100%",
+          "overflow": "auto",
+          "width": "100%",
         }
       }
     >
-      <style>
-        ::-webkit-input-placeholder { color: rgba(0, 0, 0, 0.40); }
-                 ::-webkit-outer-spin-button, ::-webkit-inner-spin-button {-webkit-appearance: none; margin: 0;}
-      </style>
-      <textarea
-        onBlur={[Function]}
-        onChange={[Function]}
-        onClick={[Function]}
-        onCompositionEnd={[Function]}
-        onCompositionStart={[Function]}
-        onFocus={[Function]}
-        onKeyDown={[Function]}
-        onKeyUp={[Function]}
-        rows={2}
-        style={
-          Object {
-            "WebkitFontSmoothing": "antialiased",
-            "borderColor": "rgba(0, 0, 0, 0.10)",
-            "borderStyle": "solid",
-            "borderWidth": 1,
-            "color": "rgba(0, 0, 0, 0.75)",
-            "fontFamily": "OpenSans",
-            "fontSize": 13,
-            "fontWeight": 400,
-            "height": "initial",
-            "lineHeight": "17px",
-            "minHeight": 26,
-            "outline": "none",
-            "overflowY": "hidden",
-            "paddingBottom": 0,
-            "paddingTop": 0,
-            "resize": "none",
-            "textRendering": "optimizeLegibility",
-            "width": "100%",
+      <div>
+        <div
+          style={
+            Object {
+              "padding": 20,
+            }
           }
-        }
-      />
+        >
+          <style>
+            ::-webkit-input-placeholder { color: rgba(0, 0, 0, 0.40); }
+                 ::-webkit-outer-spin-button, ::-webkit-inner-spin-button {-webkit-appearance: none; margin: 0;}
+          </style>
+          <textarea
+            onBlur={[Function]}
+            onChange={[Function]}
+            onClick={[Function]}
+            onCompositionEnd={[Function]}
+            onCompositionStart={[Function]}
+            onFocus={[Function]}
+            onKeyDown={[Function]}
+            onKeyUp={[Function]}
+            rows={2}
+            style={
+              Object {
+                "WebkitFontSmoothing": "antialiased",
+                "borderColor": "rgba(0, 0, 0, 0.10)",
+                "borderStyle": "solid",
+                "borderWidth": 1,
+                "color": "rgba(0, 0, 0, 0.75)",
+                "fontFamily": "OpenSans",
+                "fontSize": 13,
+                "fontWeight": 400,
+                "height": "initial",
+                "lineHeight": "17px",
+                "minHeight": 26,
+                "outline": "none",
+                "overflowY": "hidden",
+                "paddingBottom": 0,
+                "paddingTop": 0,
+                "resize": "none",
+                "textRendering": "optimizeLegibility",
+                "width": "100%",
+              }
+            }
+          />
+        </div>
+      </div>
     </div>
     <div
       id="modal-root"
@@ -96677,47 +97889,59 @@ Array [
     <div
       style={
         Object {
-          "padding": 20,
+          "height": "100%",
+          "overflow": "auto",
+          "width": "100%",
         }
       }
     >
-      <style>
-        ::-webkit-input-placeholder { color: rgba(0, 0, 0, 0.40); }
-                 ::-webkit-outer-spin-button, ::-webkit-inner-spin-button {-webkit-appearance: none; margin: 0;}
-      </style>
-      <textarea
-        onBlur={[Function]}
-        onChange={[Function]}
-        onClick={[Function]}
-        onCompositionEnd={[Function]}
-        onCompositionStart={[Function]}
-        onFocus={[Function]}
-        onKeyDown={[Function]}
-        onKeyUp={[Function]}
-        rows={4}
-        style={
-          Object {
-            "WebkitFontSmoothing": "antialiased",
-            "borderColor": "rgba(0, 0, 0, 0.10)",
-            "borderStyle": "solid",
-            "borderWidth": 1,
-            "color": "rgba(0, 0, 0, 0.75)",
-            "fontFamily": "OpenSans",
-            "fontSize": 13,
-            "fontWeight": 400,
-            "height": "initial",
-            "lineHeight": "17px",
-            "maxHeight": 136,
-            "minHeight": 52,
-            "outline": "none",
-            "paddingBottom": 0,
-            "paddingTop": 0,
-            "resize": "none",
-            "textRendering": "optimizeLegibility",
-            "width": "100%",
+      <div>
+        <div
+          style={
+            Object {
+              "padding": 20,
+            }
           }
-        }
-      />
+        >
+          <style>
+            ::-webkit-input-placeholder { color: rgba(0, 0, 0, 0.40); }
+                 ::-webkit-outer-spin-button, ::-webkit-inner-spin-button {-webkit-appearance: none; margin: 0;}
+          </style>
+          <textarea
+            onBlur={[Function]}
+            onChange={[Function]}
+            onClick={[Function]}
+            onCompositionEnd={[Function]}
+            onCompositionStart={[Function]}
+            onFocus={[Function]}
+            onKeyDown={[Function]}
+            onKeyUp={[Function]}
+            rows={4}
+            style={
+              Object {
+                "WebkitFontSmoothing": "antialiased",
+                "borderColor": "rgba(0, 0, 0, 0.10)",
+                "borderStyle": "solid",
+                "borderWidth": 1,
+                "color": "rgba(0, 0, 0, 0.75)",
+                "fontFamily": "OpenSans",
+                "fontSize": 13,
+                "fontWeight": 400,
+                "height": "initial",
+                "lineHeight": "17px",
+                "maxHeight": 136,
+                "minHeight": 52,
+                "outline": "none",
+                "paddingBottom": 0,
+                "paddingTop": 0,
+                "resize": "none",
+                "textRendering": "optimizeLegibility",
+                "width": "100%",
+              }
+            }
+          />
+        </div>
+      </div>
     </div>
     <div
       id="modal-root"
@@ -96747,40 +97971,52 @@ Array [
     <div
       style={
         Object {
-          "padding": 20,
+          "height": "100%",
+          "overflow": "auto",
+          "width": "100%",
         }
       }
     >
-      <style>
-        ::-webkit-input-placeholder { color: rgba(0, 0, 0, 0.40); }
-                 ::-webkit-outer-spin-button, ::-webkit-inner-spin-button {-webkit-appearance: none; margin: 0;}
-      </style>
-      <input
-        onBlur={[Function]}
-        onChange={[Function]}
-        onClick={[Function]}
-        onCompositionEnd={[Function]}
-        onCompositionStart={[Function]}
-        onFocus={[Function]}
-        onKeyDown={[Function]}
-        onKeyUp={[Function]}
-        style={
-          Object {
-            "WebkitFontSmoothing": "antialiased",
-            "borderColor": "rgba(0, 0, 0, 0.10)",
-            "borderStyle": "solid",
-            "borderWidth": 1,
-            "color": "rgba(0, 0, 0, 0.75)",
-            "fontFamily": "OpenSans",
-            "fontSize": 13,
-            "fontWeight": 400,
-            "lineHeight": "unset",
-            "outline": "none",
-            "textRendering": "optimizeLegibility",
+      <div>
+        <div
+          style={
+            Object {
+              "padding": 20,
+            }
           }
-        }
-        type="number"
-      />
+        >
+          <style>
+            ::-webkit-input-placeholder { color: rgba(0, 0, 0, 0.40); }
+                 ::-webkit-outer-spin-button, ::-webkit-inner-spin-button {-webkit-appearance: none; margin: 0;}
+          </style>
+          <input
+            onBlur={[Function]}
+            onChange={[Function]}
+            onClick={[Function]}
+            onCompositionEnd={[Function]}
+            onCompositionStart={[Function]}
+            onFocus={[Function]}
+            onKeyDown={[Function]}
+            onKeyUp={[Function]}
+            style={
+              Object {
+                "WebkitFontSmoothing": "antialiased",
+                "borderColor": "rgba(0, 0, 0, 0.10)",
+                "borderStyle": "solid",
+                "borderWidth": 1,
+                "color": "rgba(0, 0, 0, 0.75)",
+                "fontFamily": "OpenSans",
+                "fontSize": 13,
+                "fontWeight": 400,
+                "lineHeight": "unset",
+                "outline": "none",
+                "textRendering": "optimizeLegibility",
+              }
+            }
+            type="number"
+          />
+        </div>
+      </div>
     </div>
     <div
       id="modal-root"
@@ -96810,40 +98046,52 @@ Array [
     <div
       style={
         Object {
-          "padding": 20,
+          "height": "100%",
+          "overflow": "auto",
+          "width": "100%",
         }
       }
     >
-      <style>
-        ::-webkit-input-placeholder { color: rgba(0, 0, 0, 0.40); }
-                 ::-webkit-outer-spin-button, ::-webkit-inner-spin-button {-webkit-appearance: none; margin: 0;}
-      </style>
-      <input
-        onBlur={[Function]}
-        onChange={[Function]}
-        onClick={[Function]}
-        onCompositionEnd={[Function]}
-        onCompositionStart={[Function]}
-        onFocus={[Function]}
-        onKeyDown={[Function]}
-        onKeyUp={[Function]}
-        style={
-          Object {
-            "WebkitFontSmoothing": "antialiased",
-            "borderColor": "rgba(0, 0, 0, 0.10)",
-            "borderStyle": "solid",
-            "borderWidth": 1,
-            "color": "rgba(0, 0, 0, 0.75)",
-            "fontFamily": "OpenSans",
-            "fontSize": 13,
-            "fontWeight": 400,
-            "lineHeight": "unset",
-            "outline": "none",
-            "textRendering": "optimizeLegibility",
+      <div>
+        <div
+          style={
+            Object {
+              "padding": 20,
+            }
           }
-        }
-        type="password"
-      />
+        >
+          <style>
+            ::-webkit-input-placeholder { color: rgba(0, 0, 0, 0.40); }
+                 ::-webkit-outer-spin-button, ::-webkit-inner-spin-button {-webkit-appearance: none; margin: 0;}
+          </style>
+          <input
+            onBlur={[Function]}
+            onChange={[Function]}
+            onClick={[Function]}
+            onCompositionEnd={[Function]}
+            onCompositionStart={[Function]}
+            onFocus={[Function]}
+            onKeyDown={[Function]}
+            onKeyUp={[Function]}
+            style={
+              Object {
+                "WebkitFontSmoothing": "antialiased",
+                "borderColor": "rgba(0, 0, 0, 0.10)",
+                "borderStyle": "solid",
+                "borderWidth": 1,
+                "color": "rgba(0, 0, 0, 0.75)",
+                "fontFamily": "OpenSans",
+                "fontSize": 13,
+                "fontWeight": 400,
+                "lineHeight": "unset",
+                "outline": "none",
+                "textRendering": "optimizeLegibility",
+              }
+            }
+            type="password"
+          />
+        </div>
+      </div>
     </div>
     <div
       id="modal-root"
@@ -96873,40 +98121,52 @@ Array [
     <div
       style={
         Object {
-          "padding": 20,
+          "height": "100%",
+          "overflow": "auto",
+          "width": "100%",
         }
       }
     >
-      <style>
-        ::-webkit-input-placeholder { color: blue; }
-                 ::-webkit-outer-spin-button, ::-webkit-inner-spin-button {-webkit-appearance: none; margin: 0;}
-      </style>
-      <input
-        onBlur={[Function]}
-        onChange={[Function]}
-        onClick={[Function]}
-        onCompositionEnd={[Function]}
-        onCompositionStart={[Function]}
-        onFocus={[Function]}
-        onKeyDown={[Function]}
-        onKeyUp={[Function]}
-        placeholder="I'm blue!"
-        style={
-          Object {
-            "WebkitFontSmoothing": "antialiased",
-            "borderColor": "rgba(0, 0, 0, 0.10)",
-            "borderStyle": "solid",
-            "borderWidth": 1,
-            "color": "rgba(0, 0, 0, 0.75)",
-            "fontFamily": "OpenSans",
-            "fontSize": 13,
-            "fontWeight": 400,
-            "lineHeight": "unset",
-            "outline": "none",
-            "textRendering": "optimizeLegibility",
+      <div>
+        <div
+          style={
+            Object {
+              "padding": 20,
+            }
           }
-        }
-      />
+        >
+          <style>
+            ::-webkit-input-placeholder { color: blue; }
+                 ::-webkit-outer-spin-button, ::-webkit-inner-spin-button {-webkit-appearance: none; margin: 0;}
+          </style>
+          <input
+            onBlur={[Function]}
+            onChange={[Function]}
+            onClick={[Function]}
+            onCompositionEnd={[Function]}
+            onCompositionStart={[Function]}
+            onFocus={[Function]}
+            onKeyDown={[Function]}
+            onKeyUp={[Function]}
+            placeholder="I'm blue!"
+            style={
+              Object {
+                "WebkitFontSmoothing": "antialiased",
+                "borderColor": "rgba(0, 0, 0, 0.10)",
+                "borderStyle": "solid",
+                "borderWidth": 1,
+                "color": "rgba(0, 0, 0, 0.75)",
+                "fontFamily": "OpenSans",
+                "fontSize": 13,
+                "fontWeight": 400,
+                "lineHeight": "unset",
+                "outline": "none",
+                "textRendering": "optimizeLegibility",
+              }
+            }
+          />
+        </div>
+      </div>
     </div>
     <div
       id="modal-root"
@@ -219953,6 +221213,7 @@ Array [
                 "width": "100%",
               }
             }
+            value=""
           />
           <div
             style={
@@ -220284,6 +221545,7 @@ Array [
                 "width": "100%",
               }
             }
+            value=""
           />
           <div
             style={
@@ -221440,6 +222702,7 @@ Array [
                 "width": "100%",
               }
             }
+            value=""
           />
           <div
             style={
@@ -222935,6 +224198,7 @@ Array [
                 "width": "100%",
               }
             }
+            value=""
           />
           <div
             style={
@@ -224430,6 +225694,7 @@ Array [
                 "width": "100%",
               }
             }
+            value=""
           />
           <div
             style={
@@ -225127,6 +226392,7 @@ Array [
                 "width": "100%",
               }
             }
+            value=""
           />
           <div
             style={
@@ -226352,6 +227618,7 @@ Array [
                 "width": "100%",
               }
             }
+            value=""
           />
           <div
             style={
@@ -227936,6 +229203,7 @@ Array [
                 "width": "100%",
               }
             }
+            value=""
           />
           <div
             style={
@@ -229355,6 +230623,7 @@ Array [
                 "width": "100%",
               }
             }
+            value=""
           />
           <div
             style={
@@ -231026,6 +232295,7 @@ Array [
                 "width": "100%",
               }
             }
+            value=""
           />
           <div
             style={
@@ -236048,6 +237318,7 @@ Array [
                 "width": "100%",
               }
             }
+            value=""
           />
         </div>
         <div
@@ -236382,6 +237653,7 @@ Array [
                 "width": "100%",
               }
             }
+            value=""
           />
         </div>
         <div
@@ -333264,6 +334536,7 @@ input.lighterPlaceholder::placeholder {
                       }
                     }
                     type="number"
+                    value="3.4289000"
                   />
                   <div
                     style={
@@ -334312,6 +335585,7 @@ input.lighterPlaceholder::placeholder {
                       }
                     }
                     type="number"
+                    value="3.4289000"
                   />
                   <div
                     style={
@@ -334897,6 +336171,7 @@ Array [
               }
             }
             type="number"
+            value=""
           />
           <div
             style={
@@ -334945,6 +336220,240 @@ Array [
             className="css-2"
           >
             Issuer: Abc.def
+          </span>
+          <div
+            style={
+              Object {
+                "flexShrink": 0,
+                "width": 4,
+              }
+            }
+          />
+          <div>
+            <span
+              className="css-3"
+              onClick={[Function]}
+              style={
+                Object {
+                  "WebkitFontSmoothing": "antialiased",
+                  "cursor": "pointer",
+                  "fontFamily": "kb",
+                  "fontSize": 12,
+                  "fontStyle": "normal",
+                  "fontVariant": "normal",
+                  "fontWeight": "normal",
+                  "lineHeight": 1,
+                  "speak": "none",
+                  "textTransform": "none",
+                  "userSelect": "none",
+                }
+              }
+            >
+              
+            </span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div
+      id="modal-root"
+    />
+  </div>,
+  <div
+    pointerEvents="box-none"
+    style={
+      Object {
+        "position": "absolute",
+      }
+    }
+  />,
+]
+`;
+
+exports[`Storyshots Wallets/SendForm/Asset input Prefilled XLM 1`] = `
+Array [
+  .css-0,
+[data-css-0] {
+  font-size: 24px;
+  line-height: 28px;
+  color: #845cdb;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  font-family: OpenSans;
+  font-weight: 800;
+}
+
+.css-1,
+[data-css-1] {
+  font-size: 12px;
+  line-height: 16px;
+  color: #4C8EFF;
+  cursor: pointer;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  font-family: OpenSans;
+  font-weight: 400;
+}
+
+.css-2,
+[data-css-2] {
+  font-size: 12px;
+  line-height: 16px;
+  color: rgba(0, 0, 0, 0.40);
+  user-select: text;
+  cursor: text;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  font-family: OpenSans;
+  font-weight: 400;
+  margin-left: 1px;
+  -webkit-user-select: text;
+  -moz-user-select: text;
+  -ms-user-select: text;
+}
+
+.css-3,
+[data-css-3] {
+  color: rgba(0, 0, 0, 0.40);
+}
+
+.css-3:hover,
+[data-css-3]:hover {
+  color: rgba(0, 0, 0, 0.75);
+}
+
+<div
+    style={
+      Object {
+        "height": "100%",
+        "width": "100%",
+      }
+    }
+  >
+    <div
+      style={
+        Object {
+          "maxWidth": 500,
+          "padding": 20,
+        }
+      }
+    >
+      <div
+        style={
+          Object {
+            "alignItems": "flex-start",
+            "display": "flex",
+            "flexDirection": "column",
+            "justifyContent": "flex-start",
+            "paddingBottom": 8,
+            "paddingLeft": 16,
+            "paddingRight": 16,
+            "paddingTop": 8,
+            "width": "100%",
+          }
+        }
+      >
+        <div
+          style={
+            Object {
+              "alignItems": "center",
+              "alignSelf": "center",
+              "borderColor": "rgba(0, 0, 0, 0.10)",
+              "borderRadius": 4,
+              "borderStyle": "solid",
+              "borderWidth": 0,
+              "display": "flex",
+              "flexDirection": "row",
+              "justifyContent": "flex-start",
+              "margin": 0,
+              "padding": 4,
+              "paddingLeft": 0,
+              "paddingTop": 0,
+              "width": "100%",
+            }
+          }
+        >
+          <style>
+            ::-webkit-input-placeholder { color: rgba(132, 92, 219, 0.4); }
+                 ::-webkit-outer-spin-button, ::-webkit-inner-spin-button {-webkit-appearance: none; margin: 0;}
+          </style>
+          <input
+            onBlur={[Function]}
+            onChange={[Function]}
+            onCompositionEnd={[Function]}
+            onCompositionStart={[Function]}
+            onFocus={[Function]}
+            onKeyDown={[Function]}
+            onKeyUp={[Function]}
+            placeholder="0.0000000"
+            style={
+              Object {
+                "WebkitFontSmoothing": "antialiased",
+                "borderWidth": 0,
+                "color": "#845cdb",
+                "flex": 1,
+                "fontFamily": "OpenSans",
+                "fontSize": 24,
+                "fontWeight": 800,
+                "lineHeight": "unset",
+                "minWidth": 0,
+                "outline": "none",
+                "position": "relative",
+                "textRendering": "optimizeLegibility",
+                "top": -8,
+                "width": "100%",
+              }
+            }
+            type="number"
+            value="3.4289000"
+          />
+          <div
+            style={
+              Object {
+                "alignItems": "flex-end",
+                "alignSelf": "center",
+                "display": "flex",
+                "flexDirection": "column",
+                "justifyContent": "flex-start",
+              }
+            }
+          >
+            <span
+              className="css-0"
+            >
+              XLM
+            </span>
+            <span
+              className="css-1 hover-underline"
+              onClick={[Function]}
+            >
+              Change
+            </span>
+          </div>
+        </div>
+        <div
+          style={
+            Object {
+              "flexShrink": 0,
+              "height": 4,
+            }
+          }
+        />
+        <div
+          style={
+            Object {
+              "alignItems": "stretch",
+              "display": "flex",
+              "flexDirection": "row",
+              "justifyContent": "flex-start",
+              "width": "100%",
+            }
+          }
+        >
+          <span
+            className="css-2"
+          >
+            1 XLM = $0.2303
           </span>
           <div
             style={
@@ -335177,6 +336686,7 @@ Array [
               }
             }
             type="number"
+            value=""
           />
           <div
             style={
@@ -335430,6 +336940,7 @@ Array [
               }
             }
             type="number"
+            value=""
           />
           <div
             style={
@@ -335685,6 +337196,7 @@ Array [
               }
             }
             type="number"
+            value=""
           />
           <div
             style={
@@ -335963,6 +337475,7 @@ Array [
               }
             }
             type="number"
+            value=""
           />
           <div
             style={
@@ -336218,6 +337731,7 @@ Array [
               }
             }
             type="number"
+            value=""
           />
           <div
             style={

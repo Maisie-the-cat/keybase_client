@@ -275259,6 +275259,7 @@ Array [
             Object {
               "alignItems": "center",
               "display": "flex",
+              "flexDirection": "row",
             }
           }
         />
@@ -275336,6 +275337,7 @@ Array [
             Object {
               "alignItems": "center",
               "display": "flex",
+              "flexDirection": "row",
             }
           }
         />
@@ -275595,6 +275597,7 @@ Array [
                           Object {
                             "alignItems": "center",
                             "display": "flex",
+                            "flexDirection": "row",
                           }
                         }
                       >
@@ -275721,6 +275724,7 @@ Array [
                           Object {
                             "alignItems": "center",
                             "display": "flex",
+                            "flexDirection": "row",
                           }
                         }
                       >
@@ -276198,6 +276202,7 @@ Array [
                           Object {
                             "alignItems": "center",
                             "display": "flex",
+                            "flexDirection": "row",
                           }
                         }
                       >
@@ -276324,6 +276329,7 @@ Array [
                           Object {
                             "alignItems": "center",
                             "display": "flex",
+                            "flexDirection": "row",
                           }
                         }
                       >
@@ -276825,6 +276831,7 @@ Array [
                           Object {
                             "alignItems": "center",
                             "display": "flex",
+                            "flexDirection": "row",
                           }
                         }
                       >
@@ -276951,6 +276958,7 @@ Array [
                           Object {
                             "alignItems": "center",
                             "display": "flex",
+                            "flexDirection": "row",
                           }
                         }
                       >
@@ -277428,6 +277436,7 @@ Array [
                           Object {
                             "alignItems": "center",
                             "display": "flex",
+                            "flexDirection": "row",
                           }
                         }
                       >
@@ -277554,6 +277563,7 @@ Array [
                           Object {
                             "alignItems": "center",
                             "display": "flex",
+                            "flexDirection": "row",
                           }
                         }
                       >
@@ -278078,6 +278088,7 @@ Array [
                           Object {
                             "alignItems": "center",
                             "display": "flex",
+                            "flexDirection": "row",
                           }
                         }
                       >
@@ -278204,6 +278215,7 @@ Array [
                           Object {
                             "alignItems": "center",
                             "display": "flex",
+                            "flexDirection": "row",
                           }
                         }
                       >
@@ -278365,7 +278377,6 @@ Lorem ipsum dolor sit amet, consectetur adipisicing elit.
 
                     </span>
                   </div>
-                   
                   <div
                     style={
                       Object {
@@ -278799,6 +278810,7 @@ Array [
                           Object {
                             "alignItems": "center",
                             "display": "flex",
+                            "flexDirection": "row",
                           }
                         }
                       >
@@ -278925,6 +278937,7 @@ Array [
                           Object {
                             "alignItems": "center",
                             "display": "flex",
+                            "flexDirection": "row",
                           }
                         }
                       >
@@ -279086,7 +279099,6 @@ Lorem ipsum dolor sit amet, consectetur adipisicing elit.
 
                     </span>
                   </div>
-                   
                   <div
                     style={
                       Object {
@@ -279496,6 +279508,7 @@ Array [
                           Object {
                             "alignItems": "center",
                             "display": "flex",
+                            "flexDirection": "row",
                           }
                         }
                       >
@@ -279622,6 +279635,7 @@ Array [
                           Object {
                             "alignItems": "center",
                             "display": "flex",
+                            "flexDirection": "row",
                           }
                         }
                       >
@@ -279783,7 +279797,6 @@ Lorem ipsum dolor sit amet, consectetur adipisicing elit.
 
                     </span>
                   </div>
-                   
                 </div>
               </div>
             </div>
@@ -279971,6 +279984,7 @@ Array [
               Object {
                 "alignItems": "center",
                 "display": "flex",
+                "flexDirection": "row",
               }
             }
           >
@@ -280118,6 +280132,7 @@ Array [
               Object {
                 "alignItems": "center",
                 "display": "flex",
+                "flexDirection": "row",
               }
             }
           >
@@ -280303,6 +280318,7 @@ Array [
               Object {
                 "alignItems": "center",
                 "display": "flex",
+                "flexDirection": "row",
               }
             }
           >
@@ -280450,6 +280466,7 @@ Array [
               Object {
                 "alignItems": "center",
                 "display": "flex",
+                "flexDirection": "row",
               }
             }
           >
@@ -280603,6 +280620,7 @@ Array [
               Object {
                 "alignItems": "center",
                 "display": "flex",
+                "flexDirection": "row",
               }
             }
           >
@@ -280750,6 +280768,7 @@ Array [
               Object {
                 "alignItems": "center",
                 "display": "flex",
+                "flexDirection": "row",
               }
             }
           >
@@ -282422,8 +282441,9 @@ Array [
                     "borderBottomColor": "rgba(0, 0, 0, 0.10)",
                     "borderBottomStyle": "solid",
                     "borderBottomWidth": "1px",
-                    "borderTopLeftRadius": "4px",
-                    "borderTopRightRadius": "4px",
+                    "borderTopLeftRadius": 4,
+                    "borderTopRightRadius": 4,
+                    "flexShrink": 0,
                     "justifyContent": "center",
                     "position": "relative",
                   }
@@ -282434,7 +282454,6 @@ Array [
                   style={
                     Object {
                       "alignItems": "center",
-                      "bottom": 14,
                       "cursor": "pointer",
                       "display": "flex",
                       "flexDirection": "row",
@@ -283183,8 +283202,9 @@ Array [
                   Object {
                     "alignSelf": "flex-end",
                     "backgroundColor": "#704eba",
-                    "borderTopLeftRadius": "4px",
-                    "borderTopRightRadius": "4px",
+                    "borderTopLeftRadius": 4,
+                    "borderTopRightRadius": 4,
+                    "flexShrink": 0,
                     "justifyContent": "center",
                     "position": "relative",
                   }
@@ -283205,263 +283225,282 @@ Array [
               </div>
             </div>
             <div
-              className="box2_vertical box2_fullHeight box2_fullWidth"
+              className="box2_vertical box2_fullWidth"
+              style={
+                Object {
+                  "flexGrow": 1,
+                  "flexShrink": 1,
+                }
+              }
             >
               <div
-                className="box2_vertical box2_fullWidth"
-                style={
-                  Object {
-                    "alignItems": "flex-start",
-                    "paddingBottom": 8,
-                    "paddingLeft": 16,
-                    "paddingRight": 16,
-                    "paddingTop": 8,
-                  }
-                }
-              >
-                <div
-                  className="box2_horizontal box2_centered"
-                  style={
-                    Object {
-                      "alignItems": "center",
-                      "borderColor": "rgba(0, 0, 0, 0.10)",
-                      "borderRadius": 4,
-                      "borderStyle": "solid",
-                      "borderWidth": 0,
-                      "margin": 0,
-                      "padding": 4,
-                      "paddingLeft": 0,
-                      "paddingTop": 0,
-                      "width": "100%",
-                    }
-                  }
-                >
-                  <style>
-                    ::-webkit-input-placeholder { color: rgba(132, 92, 219, 0.4); }
-                 ::-webkit-outer-spin-button, ::-webkit-inner-spin-button {-webkit-appearance: none; margin: 0;}
-                  </style>
-                  <input
-                    onBlur={[Function]}
-                    onChange={[Function]}
-                    onCompositionEnd={[Function]}
-                    onCompositionStart={[Function]}
-                    onFocus={[Function]}
-                    onKeyDown={[Function]}
-                    onKeyUp={[Function]}
-                    placeholder="0.0000000"
-                    style={
-                      Object {
-                        "WebkitFontSmoothing": "antialiased",
-                        "borderWidth": 0,
-                        "color": "#845cdb",
-                        "flex": 1,
-                        "fontFamily": "OpenSans",
-                        "fontSize": 24,
-                        "fontWeight": 800,
-                        "lineHeight": "unset",
-                        "minWidth": 0,
-                        "outline": "none",
-                        "position": "relative",
-                        "textRendering": "optimizeLegibility",
-                        "top": -8,
-                        "width": "100%",
-                      }
-                    }
-                    type="text"
-                    value="3.4289000"
-                  />
-                  <div
-                    className="box2_vertical box2_centered"
-                    style={
-                      Object {
-                        "alignItems": "flex-end",
-                      }
-                    }
-                  >
-                    <span
-                      className="text_HeaderBigExtrabold"
-                      style={
-                        Object {
-                          "color": "#845cdb",
-                        }
-                      }
-                    >
-                      XLM
-                    </span>
-                    <span
-                      className="text_BodySmallPrimaryLink hover-underline"
-                      onClick={[Function]}
-                      style={
-                        Object {
-                          "cursor": "pointer",
-                        }
-                      }
-                    >
-                      Change
-                    </span>
-                  </div>
-                </div>
-                <div
-                  className="box2_gap_vertical_xtiny"
-                />
-                <div
-                  className="box2_vertical box2_fullWidth"
-                >
-                  <span
-                    className="text_BodySmall"
-                    style={
-                      Object {
-                        "color": "#ff4d61",
-                      }
-                    }
-                  >
-                    <span
-                      className="text_BodySmallError"
-                      style={
-                        Object {
-                          "color": "#ff4d61",
-                        }
-                      }
-                    >
-                      
-                    </span>
-                  </span>
-                </div>
-                <div
-                  className="box2_gap_vertical_xtiny"
-                />
-                <div
-                  className="box2_horizontal box2_fullWidth"
-                >
-                  <span
-                    className="text_BodySmall"
-                    style={
-                      Object {
-                        "cursor": "text",
-                        "marginLeft": 1,
-                        "userSelect": "text",
-                      }
-                    }
-                  >
-                    1 XLM = $0.2303
-                  </span>
-                </div>
-              </div>
-              <div
-                style={
-                  Object {
-                    "backgroundColor": "rgba(0, 0, 0, 0.10)",
-                    "flex": 1,
-                    "maxHeight": 1,
-                    "minHeight": 1,
-                  }
-                }
-              />
-              <div
-                className="box2_vertical box2_fullWidth"
-                style={
-                  Object {
-                    "marginTop": 8,
-                    "paddingLeft": 16,
-                    "paddingRight": 16,
-                  }
-                }
-              >
-                <div
-                  className="box2_horizontal box2_fullWidth"
-                >
-                  <style>
-                    ::-webkit-input-placeholder { color: rgba(0, 0, 0, 0.20); }
-                 ::-webkit-outer-spin-button, ::-webkit-inner-spin-button {-webkit-appearance: none; margin: 0;}
-                  </style>
-                  <textarea
-                    maxLength={500}
-                    onBlur={[Function]}
-                    onChange={[Function]}
-                    onCompositionEnd={[Function]}
-                    onCompositionStart={[Function]}
-                    onFocus={[Function]}
-                    onKeyDown={[Function]}
-                    onKeyUp={[Function]}
-                    placeholder="Add an encrypted note (in Keybase)"
-                    rows={3}
-                    style={
-                      Object {
-                        "WebkitFontSmoothing": "antialiased",
-                        "borderWidth": 0,
-                        "color": "rgba(0, 0, 0, 0.75)",
-                        "fontFamily": "OpenSans",
-                        "fontSize": 13,
-                        "fontWeight": 400,
-                        "height": "initial",
-                        "lineHeight": "17px",
-                        "maxHeight": 136,
-                        "minHeight": 39,
-                        "outline": "none",
-                        "padding": 0,
-                        "paddingBottom": 0,
-                        "paddingTop": 0,
-                        "resize": "none",
-                        "textRendering": "optimizeLegibility",
-                        "width": "100%",
-                      }
-                    }
-                  />
-                </div>
-                <div
-                  className="box2_horizontal box2_fullWidth"
-                  style={
-                    Object {
-                      "alignItems": "center",
-                    }
-                  }
-                >
-                  <div
-                    className="box2_horizontal box2_centered"
-                    style={
-                      Object {
-                        "flex": 1,
-                      }
-                    }
-                  />
-                  <div
-                    style={
-                      Object {
-                        "alignSelf": "flex-end",
-                      }
-                    }
-                  >
-                    <span
-                      className="icon color_black_40 hover_color_black_75"
-                      onClick={[Function]}
-                      style={
-                        Object {
-                          "alignSelf": "flex-end",
-                          "cursor": "pointer",
-                        }
-                      }
-                    >
-                      
-                    </span>
-                  </div>
-                </div>
-              </div>
-              <div
-                style={
-                  Object {
-                    "backgroundColor": "rgba(0, 0, 0, 0.10)",
-                    "flex": 1,
-                    "marginTop": 8,
-                    "maxHeight": 1,
-                    "minHeight": 1,
-                  }
-                }
-              />
-              <div
-                className="box2_vertical box2_fullWidth"
                 style={
                   Object {
                     "flexGrow": 1,
+                    "flexShrink": 1,
+                    "minHeight": "100%",
+                    "overflow": "auto",
+                    "width": "100%",
+                  }
+                }
+              >
+                <div>
+                  <div
+                    className="box2_vertical box2_fullWidth"
+                    style={
+                      Object {
+                        "alignItems": "flex-start",
+                        "paddingBottom": 8,
+                        "paddingLeft": 16,
+                        "paddingRight": 16,
+                        "paddingTop": 8,
+                      }
+                    }
+                  >
+                    <div
+                      className="box2_horizontal box2_centered"
+                      style={
+                        Object {
+                          "alignItems": "center",
+                          "borderColor": "rgba(0, 0, 0, 0.10)",
+                          "borderRadius": 4,
+                          "borderStyle": "solid",
+                          "borderWidth": 0,
+                          "margin": 0,
+                          "padding": 4,
+                          "paddingLeft": 0,
+                          "paddingTop": 0,
+                          "width": "100%",
+                        }
+                      }
+                    >
+                      <style>
+                        ::-webkit-input-placeholder { color: rgba(132, 92, 219, 0.4); }
+                 ::-webkit-outer-spin-button, ::-webkit-inner-spin-button {-webkit-appearance: none; margin: 0;}
+                      </style>
+                      <input
+                        onBlur={[Function]}
+                        onChange={[Function]}
+                        onCompositionEnd={[Function]}
+                        onCompositionStart={[Function]}
+                        onFocus={[Function]}
+                        onKeyDown={[Function]}
+                        onKeyUp={[Function]}
+                        placeholder="0.0000000"
+                        style={
+                          Object {
+                            "WebkitFontSmoothing": "antialiased",
+                            "borderWidth": 0,
+                            "color": "#845cdb",
+                            "flex": 1,
+                            "fontFamily": "OpenSans",
+                            "fontSize": 24,
+                            "fontWeight": 800,
+                            "lineHeight": "unset",
+                            "minWidth": 0,
+                            "outline": "none",
+                            "position": "relative",
+                            "textRendering": "optimizeLegibility",
+                            "top": -8,
+                            "width": "100%",
+                          }
+                        }
+                        type="text"
+                        value="3.4289000"
+                      />
+                      <div
+                        className="box2_vertical box2_centered"
+                        style={
+                          Object {
+                            "alignItems": "flex-end",
+                          }
+                        }
+                      >
+                        <span
+                          className="text_HeaderBigExtrabold"
+                          style={
+                            Object {
+                              "color": "#845cdb",
+                            }
+                          }
+                        >
+                          XLM
+                        </span>
+                        <span
+                          className="text_BodySmallPrimaryLink hover-underline"
+                          onClick={[Function]}
+                          style={
+                            Object {
+                              "cursor": "pointer",
+                            }
+                          }
+                        >
+                          Change
+                        </span>
+                      </div>
+                    </div>
+                    <div
+                      className="box2_gap_vertical_xtiny"
+                    />
+                    <div
+                      className="box2_vertical box2_fullWidth"
+                    >
+                      <span
+                        className="text_BodySmall"
+                        style={
+                          Object {
+                            "color": "#ff4d61",
+                          }
+                        }
+                      >
+                        <span
+                          className="text_BodySmallError"
+                          style={
+                            Object {
+                              "color": "#ff4d61",
+                            }
+                          }
+                        >
+                          
+                        </span>
+                      </span>
+                    </div>
+                    <div
+                      className="box2_gap_vertical_xtiny"
+                    />
+                    <div
+                      className="box2_horizontal box2_fullWidth"
+                    >
+                      <span
+                        className="text_BodySmall"
+                        style={
+                          Object {
+                            "cursor": "text",
+                            "marginLeft": 1,
+                            "userSelect": "text",
+                          }
+                        }
+                      >
+                        1 XLM = $0.2303
+                      </span>
+                    </div>
+                  </div>
+                  <div
+                    style={
+                      Object {
+                        "backgroundColor": "rgba(0, 0, 0, 0.10)",
+                        "flex": 1,
+                        "maxHeight": 1,
+                        "minHeight": 1,
+                      }
+                    }
+                  />
+                  <div
+                    className="box2_vertical box2_fullWidth"
+                    style={
+                      Object {
+                        "marginTop": 8,
+                        "paddingLeft": 16,
+                        "paddingRight": 16,
+                      }
+                    }
+                  >
+                    <div
+                      className="box2_horizontal box2_fullWidth"
+                    >
+                      <style>
+                        ::-webkit-input-placeholder { color: rgba(0, 0, 0, 0.20); }
+                 ::-webkit-outer-spin-button, ::-webkit-inner-spin-button {-webkit-appearance: none; margin: 0;}
+                      </style>
+                      <textarea
+                        maxLength={500}
+                        onBlur={[Function]}
+                        onChange={[Function]}
+                        onCompositionEnd={[Function]}
+                        onCompositionStart={[Function]}
+                        onFocus={[Function]}
+                        onKeyDown={[Function]}
+                        onKeyUp={[Function]}
+                        placeholder="Add an encrypted note (in Keybase)"
+                        rows={3}
+                        style={
+                          Object {
+                            "WebkitFontSmoothing": "antialiased",
+                            "borderWidth": 0,
+                            "color": "rgba(0, 0, 0, 0.75)",
+                            "fontFamily": "OpenSans",
+                            "fontSize": 13,
+                            "fontWeight": 400,
+                            "height": "initial",
+                            "lineHeight": "17px",
+                            "maxHeight": 136,
+                            "minHeight": 39,
+                            "outline": "none",
+                            "padding": 0,
+                            "paddingBottom": 0,
+                            "paddingTop": 0,
+                            "resize": "none",
+                            "textRendering": "optimizeLegibility",
+                            "width": "100%",
+                          }
+                        }
+                      />
+                    </div>
+                    <div
+                      className="box2_horizontal box2_fullWidth"
+                      style={
+                        Object {
+                          "alignItems": "center",
+                        }
+                      }
+                    >
+                      <div
+                        className="box2_horizontal box2_centered"
+                        style={
+                          Object {
+                            "flex": 1,
+                          }
+                        }
+                      />
+                      <div
+                        style={
+                          Object {
+                            "alignSelf": "flex-end",
+                          }
+                        }
+                      >
+                        <span
+                          className="icon color_black_40 hover_color_black_75"
+                          onClick={[Function]}
+                          style={
+                            Object {
+                              "alignSelf": "flex-end",
+                              "cursor": "pointer",
+                            }
+                          }
+                        >
+                          
+                        </span>
+                      </div>
+                    </div>
+                  </div>
+                  <div
+                    style={
+                      Object {
+                        "backgroundColor": "rgba(0, 0, 0, 0.10)",
+                        "flex": 1,
+                        "marginTop": 8,
+                        "maxHeight": 1,
+                        "minHeight": 1,
+                      }
+                    }
+                  />
+                </div>
+              </div>
+              <div
+                className="box2_vertical box2_fullWidth"
+                style={
+                  Object {
                     "flexShrink": 0,
                     "justifyContent": "flex-end",
                   }
@@ -283472,8 +283511,8 @@ Array [
                   style={
                     Object {
                       "backgroundColor": "#F7F9FC",
-                      "borderBottomLeftRadius": "4px",
-                      "borderBottomRightRadius": "4px",
+                      "borderBottomLeftRadius": 4,
+                      "borderBottomRightRadius": 4,
                     }
                   }
                 >
@@ -283485,11 +283524,9 @@ Array [
                       Object {
                         "alignItems": "stretch",
                         "display": "flex",
-                        "flex": 1,
                         "flexDirection": "row",
                         "justifyContent": "center",
                         "minHeight": 0,
-                        "paddingBottom": 8,
                         "paddingLeft": 16,
                         "paddingRight": 16,
                         "width": "100%",
@@ -283727,8 +283764,9 @@ Array [
                   Object {
                     "alignSelf": "flex-end",
                     "backgroundColor": "#704eba",
-                    "borderTopLeftRadius": "4px",
-                    "borderTopRightRadius": "4px",
+                    "borderTopLeftRadius": 4,
+                    "borderTopRightRadius": 4,
+                    "flexShrink": 0,
                     "justifyContent": "center",
                     "position": "relative",
                   }
@@ -283749,322 +283787,341 @@ Array [
               </div>
             </div>
             <div
-              className="box2_vertical box2_fullHeight box2_fullWidth"
+              className="box2_vertical box2_fullWidth"
+              style={
+                Object {
+                  "flexGrow": 1,
+                  "flexShrink": 1,
+                }
+              }
             >
               <div
-                className="box2_vertical box2_fullWidth"
-                style={
-                  Object {
-                    "alignItems": "flex-start",
-                    "paddingBottom": 8,
-                    "paddingLeft": 16,
-                    "paddingRight": 16,
-                    "paddingTop": 8,
-                  }
-                }
-              >
-                <div
-                  className="box2_horizontal box2_centered"
-                  style={
-                    Object {
-                      "alignItems": "center",
-                      "borderColor": "rgba(0, 0, 0, 0.10)",
-                      "borderRadius": 4,
-                      "borderStyle": "solid",
-                      "borderWidth": 0,
-                      "margin": 0,
-                      "padding": 4,
-                      "paddingLeft": 0,
-                      "paddingTop": 0,
-                      "width": "100%",
-                    }
-                  }
-                >
-                  <style>
-                    ::-webkit-input-placeholder { color: rgba(132, 92, 219, 0.4); }
-                 ::-webkit-outer-spin-button, ::-webkit-inner-spin-button {-webkit-appearance: none; margin: 0;}
-                  </style>
-                  <input
-                    onBlur={[Function]}
-                    onChange={[Function]}
-                    onCompositionEnd={[Function]}
-                    onCompositionStart={[Function]}
-                    onFocus={[Function]}
-                    onKeyDown={[Function]}
-                    onKeyUp={[Function]}
-                    placeholder="0.0000000"
-                    style={
-                      Object {
-                        "WebkitFontSmoothing": "antialiased",
-                        "borderWidth": 0,
-                        "color": "#845cdb",
-                        "flex": 1,
-                        "fontFamily": "OpenSans",
-                        "fontSize": 24,
-                        "fontWeight": 800,
-                        "lineHeight": "unset",
-                        "minWidth": 0,
-                        "outline": "none",
-                        "position": "relative",
-                        "textRendering": "optimizeLegibility",
-                        "top": -8,
-                        "width": "100%",
-                      }
-                    }
-                    type="text"
-                    value="3.4289000"
-                  />
-                  <div
-                    className="box2_vertical box2_centered"
-                    style={
-                      Object {
-                        "alignItems": "flex-end",
-                      }
-                    }
-                  >
-                    <span
-                      className="text_HeaderBigExtrabold"
-                      style={
-                        Object {
-                          "color": "#845cdb",
-                        }
-                      }
-                    >
-                      XLM
-                    </span>
-                    <span
-                      className="text_BodySmallPrimaryLink hover-underline"
-                      onClick={[Function]}
-                      style={
-                        Object {
-                          "cursor": "pointer",
-                        }
-                      }
-                    >
-                      Change
-                    </span>
-                  </div>
-                </div>
-                <div
-                  className="box2_gap_vertical_xtiny"
-                />
-                <div
-                  className="box2_vertical box2_fullWidth"
-                >
-                  <span
-                    className="text_BodySmall"
-                    style={
-                      Object {
-                        "color": "#ff4d61",
-                      }
-                    }
-                  >
-                    <span
-                      className="text_BodySmallError"
-                      style={
-                        Object {
-                          "color": "#ff4d61",
-                        }
-                      }
-                    >
-                      
-                    </span>
-                  </span>
-                </div>
-                <div
-                  className="box2_gap_vertical_xtiny"
-                />
-                <div
-                  className="box2_horizontal box2_fullWidth"
-                >
-                  <span
-                    className="text_BodySmall"
-                    style={
-                      Object {
-                        "cursor": "text",
-                        "marginLeft": 1,
-                        "userSelect": "text",
-                      }
-                    }
-                  >
-                    1 XLM = $0.2303
-                  </span>
-                </div>
-              </div>
-              <div
-                style={
-                  Object {
-                    "backgroundColor": "rgba(0, 0, 0, 0.10)",
-                    "flex": 1,
-                    "maxHeight": 1,
-                    "minHeight": 1,
-                  }
-                }
-              />
-              <div
-                className="box2_vertical box2_fullWidth"
-                style={
-                  Object {
-                    "marginTop": 8,
-                    "paddingLeft": 16,
-                    "paddingRight": 16,
-                  }
-                }
-              >
-                <div
-                  className="box2_horizontal box2_fullWidth"
-                >
-                  <style>
-                    ::-webkit-input-placeholder { color: rgba(0, 0, 0, 0.20); }
-                 ::-webkit-outer-spin-button, ::-webkit-inner-spin-button {-webkit-appearance: none; margin: 0;}
-                  </style>
-                  <textarea
-                    maxLength={500}
-                    onBlur={[Function]}
-                    onChange={[Function]}
-                    onCompositionEnd={[Function]}
-                    onCompositionStart={[Function]}
-                    onFocus={[Function]}
-                    onKeyDown={[Function]}
-                    onKeyUp={[Function]}
-                    placeholder="Add an encrypted note (in Keybase)"
-                    rows={3}
-                    style={
-                      Object {
-                        "WebkitFontSmoothing": "antialiased",
-                        "borderWidth": 0,
-                        "color": "rgba(0, 0, 0, 0.75)",
-                        "fontFamily": "OpenSans",
-                        "fontSize": 13,
-                        "fontWeight": 400,
-                        "height": "initial",
-                        "lineHeight": "17px",
-                        "maxHeight": 136,
-                        "minHeight": 39,
-                        "outline": "none",
-                        "padding": 0,
-                        "paddingBottom": 0,
-                        "paddingTop": 0,
-                        "resize": "none",
-                        "textRendering": "optimizeLegibility",
-                        "width": "100%",
-                      }
-                    }
-                  />
-                </div>
-                <div
-                  className="box2_horizontal box2_fullWidth"
-                  style={
-                    Object {
-                      "alignItems": "center",
-                    }
-                  }
-                >
-                  <div
-                    className="box2_horizontal box2_centered"
-                    style={
-                      Object {
-                        "flex": 1,
-                      }
-                    }
-                  />
-                  <div
-                    style={
-                      Object {
-                        "alignSelf": "flex-end",
-                      }
-                    }
-                  >
-                    <span
-                      className="icon color_black_40 hover_color_black_75"
-                      onClick={[Function]}
-                      style={
-                        Object {
-                          "alignSelf": "flex-end",
-                          "cursor": "pointer",
-                        }
-                      }
-                    >
-                      
-                    </span>
-                  </div>
-                </div>
-              </div>
-              <div
-                style={
-                  Object {
-                    "backgroundColor": "rgba(0, 0, 0, 0.10)",
-                    "flex": 1,
-                    "marginTop": 8,
-                    "maxHeight": 1,
-                    "minHeight": 1,
-                  }
-                }
-              />
-              <div
-                className="box2_vertical box2_fullWidth"
-                style={
-                  Object {
-                    "marginTop": 8,
-                    "paddingLeft": 16,
-                    "paddingRight": 16,
-                  }
-                }
-              >
-                <style>
-                  ::-webkit-input-placeholder { color: rgba(0, 0, 0, 0.20); }
-                 ::-webkit-outer-spin-button, ::-webkit-inner-spin-button {-webkit-appearance: none; margin: 0;}
-                </style>
-                <textarea
-                  maxLength={28}
-                  onBlur={[Function]}
-                  onChange={[Function]}
-                  onCompositionEnd={[Function]}
-                  onCompositionStart={[Function]}
-                  onFocus={[Function]}
-                  onKeyDown={[Function]}
-                  onKeyUp={[Function]}
-                  placeholder="Add a public memo (on Stellar)"
-                  rows={2}
-                  style={
-                    Object {
-                      "WebkitFontSmoothing": "antialiased",
-                      "borderWidth": 0,
-                      "color": "rgba(0, 0, 0, 0.75)",
-                      "fontFamily": "OpenSans",
-                      "fontSize": 13,
-                      "fontWeight": 400,
-                      "height": "initial",
-                      "lineHeight": "17px",
-                      "maxHeight": 102,
-                      "minHeight": 26,
-                      "outline": "none",
-                      "padding": 0,
-                      "paddingBottom": 0,
-                      "paddingTop": 0,
-                      "resize": "none",
-                      "textRendering": "optimizeLegibility",
-                      "width": "100%",
-                    }
-                  }
-                />
-              </div>
-              <div
-                style={
-                  Object {
-                    "backgroundColor": "rgba(0, 0, 0, 0.10)",
-                    "flex": 1,
-                    "marginTop": 8,
-                    "maxHeight": 1,
-                    "minHeight": 1,
-                  }
-                }
-              />
-              <div
-                className="box2_vertical box2_fullWidth"
                 style={
                   Object {
                     "flexGrow": 1,
+                    "flexShrink": 1,
+                    "minHeight": "100%",
+                    "overflow": "auto",
+                    "width": "100%",
+                  }
+                }
+              >
+                <div>
+                  <div
+                    className="box2_vertical box2_fullWidth"
+                    style={
+                      Object {
+                        "alignItems": "flex-start",
+                        "paddingBottom": 8,
+                        "paddingLeft": 16,
+                        "paddingRight": 16,
+                        "paddingTop": 8,
+                      }
+                    }
+                  >
+                    <div
+                      className="box2_horizontal box2_centered"
+                      style={
+                        Object {
+                          "alignItems": "center",
+                          "borderColor": "rgba(0, 0, 0, 0.10)",
+                          "borderRadius": 4,
+                          "borderStyle": "solid",
+                          "borderWidth": 0,
+                          "margin": 0,
+                          "padding": 4,
+                          "paddingLeft": 0,
+                          "paddingTop": 0,
+                          "width": "100%",
+                        }
+                      }
+                    >
+                      <style>
+                        ::-webkit-input-placeholder { color: rgba(132, 92, 219, 0.4); }
+                 ::-webkit-outer-spin-button, ::-webkit-inner-spin-button {-webkit-appearance: none; margin: 0;}
+                      </style>
+                      <input
+                        onBlur={[Function]}
+                        onChange={[Function]}
+                        onCompositionEnd={[Function]}
+                        onCompositionStart={[Function]}
+                        onFocus={[Function]}
+                        onKeyDown={[Function]}
+                        onKeyUp={[Function]}
+                        placeholder="0.0000000"
+                        style={
+                          Object {
+                            "WebkitFontSmoothing": "antialiased",
+                            "borderWidth": 0,
+                            "color": "#845cdb",
+                            "flex": 1,
+                            "fontFamily": "OpenSans",
+                            "fontSize": 24,
+                            "fontWeight": 800,
+                            "lineHeight": "unset",
+                            "minWidth": 0,
+                            "outline": "none",
+                            "position": "relative",
+                            "textRendering": "optimizeLegibility",
+                            "top": -8,
+                            "width": "100%",
+                          }
+                        }
+                        type="text"
+                        value="3.4289000"
+                      />
+                      <div
+                        className="box2_vertical box2_centered"
+                        style={
+                          Object {
+                            "alignItems": "flex-end",
+                          }
+                        }
+                      >
+                        <span
+                          className="text_HeaderBigExtrabold"
+                          style={
+                            Object {
+                              "color": "#845cdb",
+                            }
+                          }
+                        >
+                          XLM
+                        </span>
+                        <span
+                          className="text_BodySmallPrimaryLink hover-underline"
+                          onClick={[Function]}
+                          style={
+                            Object {
+                              "cursor": "pointer",
+                            }
+                          }
+                        >
+                          Change
+                        </span>
+                      </div>
+                    </div>
+                    <div
+                      className="box2_gap_vertical_xtiny"
+                    />
+                    <div
+                      className="box2_vertical box2_fullWidth"
+                    >
+                      <span
+                        className="text_BodySmall"
+                        style={
+                          Object {
+                            "color": "#ff4d61",
+                          }
+                        }
+                      >
+                        <span
+                          className="text_BodySmallError"
+                          style={
+                            Object {
+                              "color": "#ff4d61",
+                            }
+                          }
+                        >
+                          
+                        </span>
+                      </span>
+                    </div>
+                    <div
+                      className="box2_gap_vertical_xtiny"
+                    />
+                    <div
+                      className="box2_horizontal box2_fullWidth"
+                    >
+                      <span
+                        className="text_BodySmall"
+                        style={
+                          Object {
+                            "cursor": "text",
+                            "marginLeft": 1,
+                            "userSelect": "text",
+                          }
+                        }
+                      >
+                        1 XLM = $0.2303
+                      </span>
+                    </div>
+                  </div>
+                  <div
+                    style={
+                      Object {
+                        "backgroundColor": "rgba(0, 0, 0, 0.10)",
+                        "flex": 1,
+                        "maxHeight": 1,
+                        "minHeight": 1,
+                      }
+                    }
+                  />
+                  <div
+                    className="box2_vertical box2_fullWidth"
+                    style={
+                      Object {
+                        "marginTop": 8,
+                        "paddingLeft": 16,
+                        "paddingRight": 16,
+                      }
+                    }
+                  >
+                    <div
+                      className="box2_horizontal box2_fullWidth"
+                    >
+                      <style>
+                        ::-webkit-input-placeholder { color: rgba(0, 0, 0, 0.20); }
+                 ::-webkit-outer-spin-button, ::-webkit-inner-spin-button {-webkit-appearance: none; margin: 0;}
+                      </style>
+                      <textarea
+                        maxLength={500}
+                        onBlur={[Function]}
+                        onChange={[Function]}
+                        onCompositionEnd={[Function]}
+                        onCompositionStart={[Function]}
+                        onFocus={[Function]}
+                        onKeyDown={[Function]}
+                        onKeyUp={[Function]}
+                        placeholder="Add an encrypted note (in Keybase)"
+                        rows={3}
+                        style={
+                          Object {
+                            "WebkitFontSmoothing": "antialiased",
+                            "borderWidth": 0,
+                            "color": "rgba(0, 0, 0, 0.75)",
+                            "fontFamily": "OpenSans",
+                            "fontSize": 13,
+                            "fontWeight": 400,
+                            "height": "initial",
+                            "lineHeight": "17px",
+                            "maxHeight": 136,
+                            "minHeight": 39,
+                            "outline": "none",
+                            "padding": 0,
+                            "paddingBottom": 0,
+                            "paddingTop": 0,
+                            "resize": "none",
+                            "textRendering": "optimizeLegibility",
+                            "width": "100%",
+                          }
+                        }
+                      />
+                    </div>
+                    <div
+                      className="box2_horizontal box2_fullWidth"
+                      style={
+                        Object {
+                          "alignItems": "center",
+                        }
+                      }
+                    >
+                      <div
+                        className="box2_horizontal box2_centered"
+                        style={
+                          Object {
+                            "flex": 1,
+                          }
+                        }
+                      />
+                      <div
+                        style={
+                          Object {
+                            "alignSelf": "flex-end",
+                          }
+                        }
+                      >
+                        <span
+                          className="icon color_black_40 hover_color_black_75"
+                          onClick={[Function]}
+                          style={
+                            Object {
+                              "alignSelf": "flex-end",
+                              "cursor": "pointer",
+                            }
+                          }
+                        >
+                          
+                        </span>
+                      </div>
+                    </div>
+                  </div>
+                  <div
+                    style={
+                      Object {
+                        "backgroundColor": "rgba(0, 0, 0, 0.10)",
+                        "flex": 1,
+                        "marginTop": 8,
+                        "maxHeight": 1,
+                        "minHeight": 1,
+                      }
+                    }
+                  />
+                  <div
+                    className="box2_vertical box2_fullWidth"
+                    style={
+                      Object {
+                        "marginTop": 8,
+                        "paddingLeft": 16,
+                        "paddingRight": 16,
+                      }
+                    }
+                  >
+                    <style>
+                      ::-webkit-input-placeholder { color: rgba(0, 0, 0, 0.20); }
+                 ::-webkit-outer-spin-button, ::-webkit-inner-spin-button {-webkit-appearance: none; margin: 0;}
+                    </style>
+                    <textarea
+                      maxLength={28}
+                      onBlur={[Function]}
+                      onChange={[Function]}
+                      onCompositionEnd={[Function]}
+                      onCompositionStart={[Function]}
+                      onFocus={[Function]}
+                      onKeyDown={[Function]}
+                      onKeyUp={[Function]}
+                      placeholder="Add a public memo (on Stellar)"
+                      rows={2}
+                      style={
+                        Object {
+                          "WebkitFontSmoothing": "antialiased",
+                          "borderWidth": 0,
+                          "color": "rgba(0, 0, 0, 0.75)",
+                          "fontFamily": "OpenSans",
+                          "fontSize": 13,
+                          "fontWeight": 400,
+                          "height": "initial",
+                          "lineHeight": "17px",
+                          "maxHeight": 102,
+                          "minHeight": 26,
+                          "outline": "none",
+                          "padding": 0,
+                          "paddingBottom": 0,
+                          "paddingTop": 0,
+                          "resize": "none",
+                          "textRendering": "optimizeLegibility",
+                          "width": "100%",
+                        }
+                      }
+                    />
+                  </div>
+                  <div
+                    style={
+                      Object {
+                        "backgroundColor": "rgba(0, 0, 0, 0.10)",
+                        "flex": 1,
+                        "marginTop": 8,
+                        "maxHeight": 1,
+                        "minHeight": 1,
+                      }
+                    }
+                  />
+                </div>
+              </div>
+              <div
+                className="box2_vertical box2_fullWidth"
+                style={
+                  Object {
                     "flexShrink": 0,
                     "justifyContent": "flex-end",
                   }
@@ -284075,8 +284132,8 @@ Array [
                   style={
                     Object {
                       "backgroundColor": "#F7F9FC",
-                      "borderBottomLeftRadius": "4px",
-                      "borderBottomRightRadius": "4px",
+                      "borderBottomLeftRadius": 4,
+                      "borderBottomRightRadius": 4,
                     }
                   }
                 >
@@ -284088,11 +284145,9 @@ Array [
                       Object {
                         "alignItems": "stretch",
                         "display": "flex",
-                        "flex": 1,
                         "flexDirection": "row",
                         "justifyContent": "center",
                         "minHeight": 0,
-                        "paddingBottom": 8,
                         "paddingLeft": 16,
                         "paddingRight": 16,
                         "width": "100%",
@@ -285932,7 +285987,6 @@ Array [
         className="box2_vertical box2_fullWidth"
         style={
           Object {
-            "flexGrow": 1,
             "flexShrink": 0,
             "justifyContent": "flex-end",
           }
@@ -285943,8 +285997,8 @@ Array [
           style={
             Object {
               "backgroundColor": "#F7F9FC",
-              "borderBottomLeftRadius": "4px",
-              "borderBottomRightRadius": "4px",
+              "borderBottomLeftRadius": 4,
+              "borderBottomRightRadius": 4,
             }
           }
         >
@@ -285956,11 +286010,9 @@ Array [
               Object {
                 "alignItems": "stretch",
                 "display": "flex",
-                "flex": 1,
                 "flexDirection": "row",
                 "justifyContent": "center",
                 "minHeight": 0,
-                "paddingBottom": 8,
                 "paddingLeft": 16,
                 "paddingRight": 16,
                 "width": "100%",
@@ -286086,7 +286138,6 @@ Array [
         className="box2_vertical box2_fullWidth"
         style={
           Object {
-            "flexGrow": 1,
             "flexShrink": 0,
             "justifyContent": "flex-end",
           }
@@ -286097,8 +286148,8 @@ Array [
           style={
             Object {
               "backgroundColor": "#F7F9FC",
-              "borderBottomLeftRadius": "4px",
-              "borderBottomRightRadius": "4px",
+              "borderBottomLeftRadius": 4,
+              "borderBottomRightRadius": 4,
             }
           }
         >
@@ -286110,11 +286161,9 @@ Array [
               Object {
                 "alignItems": "stretch",
                 "display": "flex",
-                "flex": 1,
                 "flexDirection": "row",
                 "justifyContent": "center",
                 "minHeight": 0,
-                "paddingBottom": 8,
                 "paddingLeft": 16,
                 "paddingRight": 16,
                 "width": "100%",
@@ -286316,7 +286365,6 @@ Array [
         className="box2_vertical box2_fullWidth"
         style={
           Object {
-            "flexGrow": 1,
             "flexShrink": 0,
             "justifyContent": "flex-end",
           }
@@ -286327,8 +286375,8 @@ Array [
           style={
             Object {
               "backgroundColor": "#F7F9FC",
-              "borderBottomLeftRadius": "4px",
-              "borderBottomRightRadius": "4px",
+              "borderBottomLeftRadius": 4,
+              "borderBottomRightRadius": 4,
             }
           }
         >
@@ -286340,11 +286388,9 @@ Array [
               Object {
                 "alignItems": "stretch",
                 "display": "flex",
-                "flex": 1,
                 "flexDirection": "row",
                 "justifyContent": "center",
                 "minHeight": 0,
-                "paddingBottom": 8,
                 "paddingLeft": 16,
                 "paddingRight": 16,
                 "width": "100%",
@@ -286470,7 +286516,6 @@ Array [
         className="box2_vertical box2_fullWidth"
         style={
           Object {
-            "flexGrow": 1,
             "flexShrink": 0,
             "justifyContent": "flex-end",
           }
@@ -286481,8 +286526,8 @@ Array [
           style={
             Object {
               "backgroundColor": "#F7F9FC",
-              "borderBottomLeftRadius": "4px",
-              "borderBottomRightRadius": "4px",
+              "borderBottomLeftRadius": 4,
+              "borderBottomRightRadius": 4,
             }
           }
         >
@@ -286494,11 +286539,9 @@ Array [
               Object {
                 "alignItems": "stretch",
                 "display": "flex",
-                "flex": 1,
                 "flexDirection": "row",
                 "justifyContent": "center",
                 "minHeight": 0,
-                "paddingBottom": 8,
                 "paddingLeft": 16,
                 "paddingRight": 16,
                 "width": "100%",
@@ -286700,7 +286743,6 @@ Array [
         className="box2_vertical box2_fullWidth"
         style={
           Object {
-            "flexGrow": 1,
             "flexShrink": 0,
             "justifyContent": "flex-end",
           }
@@ -286711,8 +286753,8 @@ Array [
           style={
             Object {
               "backgroundColor": "#F7F9FC",
-              "borderBottomLeftRadius": "4px",
-              "borderBottomRightRadius": "4px",
+              "borderBottomLeftRadius": 4,
+              "borderBottomRightRadius": 4,
             }
           }
         >
@@ -286748,11 +286790,9 @@ Array [
               Object {
                 "alignItems": "stretch",
                 "display": "flex",
-                "flex": 1,
                 "flexDirection": "row",
                 "justifyContent": "center",
                 "minHeight": 0,
-                "paddingBottom": 8,
                 "paddingLeft": 16,
                 "paddingRight": 16,
                 "width": "100%",
@@ -287764,6 +287804,7 @@ Array [
         style={
           Object {
             "alignItems": "center",
+            "height": 52,
             "maxWidth": "100%",
             "paddingBottom": 8,
             "paddingLeft": 16,
@@ -287797,6 +287838,7 @@ Array [
               Object {
                 "alignItems": "center",
                 "display": "flex",
+                "flexDirection": "row",
               }
             }
           >
@@ -287950,6 +287992,7 @@ Array [
           Object {
             "alignItems": "center",
             "maxWidth": "100%",
+            "minHeight": 48,
             "paddingBottom": 0,
             "paddingLeft": 16,
             "paddingRight": 8,
@@ -287981,21 +288024,24 @@ Array [
               Object {
                 "alignItems": "center",
                 "display": "flex",
+                "flexDirection": "row",
               }
             }
           >
             <div
-              className="box2_vertical box2_fullWidth"
+              className="box2_horizontal box2_fullWidth"
             >
               <div
                 style={
                   Object {
+                    "alignSelf": "center",
                     "borderBottomColor": "rgba(0, 0, 0, 0.10)",
-                    "borderBottomWidth": 1,
+                    "borderBottomWidth": 0,
                     "borderStyle": "solid",
                     "borderWidth": 0,
                     "display": "flex",
                     "flexDirection": "column",
+                    "flexGrow": 1,
                     "paddingLeft": 0,
                   }
                 }
@@ -288163,6 +288209,214 @@ input.lighterPlaceholder::placeholder {
 ]
 `;
 
+exports[`Storyshots Wallets/SendForm/Participants To Keybase user chris 1`] = `
+Array [
+  <div
+    style={
+      Object {
+        "height": "100%",
+        "width": "100%",
+      }
+    }
+  >
+    <div
+      className="box2_vertical box2_fullWidth"
+    >
+      <div
+        className="box2_horizontal box2_fullWidth"
+        style={
+          Object {
+            "alignItems": "center",
+            "height": 48,
+            "maxWidth": "100%",
+            "paddingBottom": 8,
+            "paddingLeft": 16,
+            "paddingRight": 8,
+            "paddingTop": 8,
+          }
+        }
+      >
+        <span
+          className="text_BodyTinySemibold"
+          style={
+            Object {
+              "color": "#4C8EFF",
+              "marginRight": 8,
+            }
+          }
+        >
+          To
+          :
+        </span>
+        <div
+          style={
+            Object {
+              "width": "100%",
+            }
+          }
+        >
+          <div
+            style={
+              Object {
+                "alignItems": "center",
+                "display": "flex",
+                "flexDirection": "row",
+              }
+            }
+          >
+            <div
+              className="box2_horizontal box2_fullWidth box2_centeredChildren"
+            >
+              <div
+                onClick={[Function]}
+                onMouseDown={[Function]}
+                onMouseUp={[Function]}
+                style={
+                  Object {
+                    "alignItems": "center",
+                    "borderRadius": 0,
+                    "cursor": "pointer",
+                    "display": "flex",
+                    "flexDirection": "row",
+                    "flexGrow": 1,
+                    "height": undefined,
+                    "lineHeight": 0,
+                    "minWidth": undefined,
+                    "position": "relative",
+                    "textAlign": "left",
+                    "transform": "none",
+                    "transition": "none",
+                  }
+                }
+              >
+                <div
+                  className="avatar avatar-user-size-32"
+                  style={
+                    Object {
+                      "marginRight": 8,
+                    }
+                  }
+                >
+                  <div
+                    className="avatar-background avatar-user-size-32"
+                  />
+                  <div
+                    className="avatar-user-image avatar-user-size-32"
+                    style={
+                      Object {
+                        "backgroundImage": "-webkit-image-set(url('icons/icon-placeholder-avatar-256.png') 1x, url('icons/icon-placeholder-avatar-256.png') 2x, url('icons/icon-placeholder-avatar-192.png') 3x)",
+                        "opacity": undefined,
+                      }
+                    }
+                  />
+                </div>
+                <div
+                  style={
+                    Object {
+                      "display": "flex",
+                      "flexDirection": "column",
+                    }
+                  }
+                >
+                  <span
+                    className="text_BodySemibold"
+                    style={
+                      Object {
+                        "display": "flex",
+                        "flexDirection": "row",
+                        "flexWrap": "wrap",
+                        "textDecoration": "inherit",
+                      }
+                    }
+                  >
+                    <span
+                      className="text_BodySemibold"
+                      style={Object {}}
+                    >
+                      <span
+                        className="text_BodySemibold"
+                        style={
+                          Object {
+                            "color": "#4C8EFF",
+                            "textDecoration": "inherit",
+                          }
+                        }
+                      >
+                        chris
+                      </span>
+                    </span>
+                  </span>
+                  <div
+                    style={
+                      Object {
+                        "display": "flex",
+                        "flexDirection": "row",
+                        "maxWidth": "100%",
+                        "width": "100%",
+                      }
+                    }
+                  />
+                </div>
+              </div>
+              <div
+                style={
+                  Object {
+                    "flex": 1,
+                    "marginRight": 8,
+                    "textAlign": "right",
+                  }
+                }
+              >
+                <span
+                  className="icon color_black_20 hover_color_black_75"
+                  onClick={[Function]}
+                  style={
+                    Object {
+                      "cursor": "pointer",
+                    }
+                  }
+                >
+                  
+                </span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div
+        style={
+          Object {
+            "backgroundColor": "rgba(0, 0, 0, 0.10)",
+            "flex": 1,
+            "maxHeight": 1,
+            "minHeight": 1,
+          }
+        }
+      />
+    </div>
+    <div
+      pointerEvents="box-none"
+      style={
+        Object {
+          "position": "absolute",
+        }
+      }
+    />
+    <div
+      id="modal-root"
+    />
+  </div>,
+  <div
+    pointerEvents="box-none"
+    style={
+      Object {
+        "position": "absolute",
+      }
+    }
+  />,
+]
+`;
+
 exports[`Storyshots Wallets/SendForm/Participants To other account (multiple accounts) 1`] = `
 Array [
   .css-0,
@@ -288257,6 +288511,7 @@ Array [
                 Object {
                   "alignItems": "center",
                   "display": "flex",
+                  "flexDirection": "row",
                 }
               }
             >
@@ -288402,6 +288657,7 @@ Array [
                 Object {
                   "alignItems": "center",
                   "display": "flex",
+                  "flexDirection": "row",
                 }
               }
             >
@@ -288546,6 +288802,7 @@ Array [
                 Object {
                   "alignItems": "center",
                   "display": "flex",
+                  "flexDirection": "row",
                 }
               }
             >
@@ -288691,6 +288948,7 @@ Array [
                 Object {
                   "alignItems": "center",
                   "display": "flex",
+                  "flexDirection": "row",
                 }
               }
             >
@@ -288749,6 +289007,7 @@ Array [
                               "height": 20,
                               "marginRight": 16,
                               "userSelect": "none",
+                              "width": 20,
                             }
                           }
                         />
@@ -288847,6 +289106,7 @@ Array [
                 Object {
                   "alignItems": "center",
                   "display": "flex",
+                  "flexDirection": "row",
                 }
               }
             >
@@ -288992,6 +289252,7 @@ Array [
                 Object {
                   "alignItems": "center",
                   "display": "flex",
+                  "flexDirection": "row",
                 }
               }
             >
@@ -289050,6 +289311,7 @@ Array [
                               "height": 20,
                               "marginRight": 16,
                               "userSelect": "none",
+                              "width": 20,
                             }
                           }
                         />
@@ -289200,6 +289462,7 @@ Array [
               Object {
                 "alignItems": "center",
                 "display": "flex",
+                "flexDirection": "row",
               }
             }
           >
@@ -289410,6 +289673,7 @@ Array [
         style={
           Object {
             "alignItems": "center",
+            "height": 52,
             "maxWidth": "100%",
             "paddingBottom": 8,
             "paddingLeft": 16,
@@ -289443,6 +289707,7 @@ Array [
               Object {
                 "alignItems": "center",
                 "display": "flex",
+                "flexDirection": "row",
               }
             }
           >

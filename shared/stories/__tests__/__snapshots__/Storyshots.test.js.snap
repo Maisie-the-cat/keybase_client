@@ -100926,63 +100926,470 @@ Array [
                       bar
                     </span>
                   </div>
+                  <span
+                    className="text_BodySmall"
+                    style={Object {}}
+                  >
+                    Downloading ...
+                  </span>
+                </div>
+              </div>
+              <div
+                style={
+                  Object {
+                    "alignItems": "center",
+                    "display": "flex",
+                    "flexDirection": "row",
+                    "flexShrink": 1,
+                    "justifyContent": "flex-end",
+                  }
+                }
+              >
+                <div>
                   <div
+                    onClick={[Function]}
+                    onMouseDown={[Function]}
+                    onMouseUp={[Function]}
                     style={
                       Object {
+                        "alignItems": "stretch",
+                        "borderRadius": 0,
+                        "cursor": "pointer",
                         "display": "flex",
-                        "flexDirection": "row",
+                        "flexDirection": "column",
+                        "height": undefined,
+                        "lineHeight": 0,
+                        "minWidth": undefined,
+                        "position": "relative",
+                        "textAlign": "left",
+                        "transform": "none",
+                        "transition": "none",
                       }
                     }
                   >
-                    <span
-                      className="text_BodySmall"
-                      style={Object {}}
-                    >
-                      [mocked]
-                    </span>
-                    <span
-                      className="text_BodySmall"
+                    <div>
+                      <span
+                        className="icon color_black_40 fs-path-item-hover-icon"
+                        onClick={null}
+                        style={
+                          Object {
+                            "padding": 8,
+                          }
+                        }
+                      >
+                        
+                      </span>
+                    </div>
+                  </div>
+                </div>
+                <div>
+                  <div
+                    onClick={[Function]}
+                    onMouseDown={[Function]}
+                    onMouseUp={[Function]}
+                    style={
+                      Object {
+                        "alignItems": "stretch",
+                        "borderRadius": 0,
+                        "cursor": "pointer",
+                        "display": "flex",
+                        "flexDirection": "column",
+                        "height": undefined,
+                        "lineHeight": 0,
+                        "minWidth": undefined,
+                        "position": "relative",
+                        "textAlign": "left",
+                        "transform": "none",
+                        "transition": "none",
+                      }
+                    }
+                  >
+                    <div>
+                      <span
+                        className="icon color_black_40"
+                        onClick={null}
+                        style={
+                          Object {
+                            "padding": 8,
+                          }
+                        }
+                      >
+                        
+                      </span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div
+              style={
+                Object {
+                  "backgroundColor": "rgba(0, 0, 0, 0.10)",
+                  "flex": 1,
+                  "marginLeft": 48,
+                  "maxHeight": 1,
+                  "minHeight": 1,
+                }
+              }
+            />
+          </div>
+          <div
+            style={
+              Object {
+                "display": "flex",
+                "flexDirection": "column",
+                "height": 40,
+                "maxHeight": 40,
+                "minHeight": 40,
+              }
+            }
+          >
+            <div
+              className="css-0"
+              style={
+                Object {
+                  "alignItems": "center",
+                  "display": "flex",
+                  "flex": 1,
+                  "flexDirection": "row",
+                  "minWidth": 0,
+                  "paddingLeft": 16,
+                  "paddingRight": 16,
+                }
+              }
+            >
+              <div
+                onClick={[Function]}
+                onMouseDown={[Function]}
+                onMouseUp={[Function]}
+                style={
+                  Object {
+                    "alignItems": "stretch",
+                    "borderRadius": 0,
+                    "cursor": "pointer",
+                    "display": "flex",
+                    "flex": 1,
+                    "flexDirection": "row",
+                    "height": undefined,
+                    "lineHeight": 0,
+                    "minWidth": undefined,
+                    "position": "relative",
+                    "textAlign": "left",
+                    "transform": "none",
+                    "transition": "none",
+                  }
+                }
+              >
+                <div
+                  className="box2_vertical box2_centered"
+                >
+                  <img
+                    draggable="false"
+                    onClick={null}
+                    srcSet="icons/icon-file-private-32.png 1x, icons/icon-file-private-32@2x.png 2x"
+                    style={
+                      Object {
+                        "color": "#3663EA",
+                        "marginRight": 16,
+                        "userSelect": "none",
+                      }
+                    }
+                  />
+                </div>
+                <div
+                  style={
+                    Object {
+                      "display": "flex",
+                      "width": 0,
+                    }
+                  }
+                >
+                  <div
+                    style={
+                      Object {
+                        "left": 20,
+                        "position": "absolute",
+                        "top": 22,
+                        "zIndex": 200,
+                      }
+                    }
+                  >
+                    <img
+                      draggable="false"
+                      onClick={null}
+                      srcSet="icons/icon-addon-file-downloading.png 1x, icons/icon-addon-file-downloading@2x.png 2x"
                       style={
                         Object {
+                          "userSelect": "none",
+                        }
+                      }
+                    />
+                  </div>
+                </div>
+                <div
+                  style={
+                    Object {
+                      "display": "flex",
+                      "flex": 1,
+                      "flexDirection": "column",
+                      "justifyContent": "center",
+                      "minWidth": 0,
+                      "width": 0,
+                    }
+                  }
+                >
+                  <div
+                    className="box2_horizontal box2_fullWidth"
+                  >
+                    <span
+                      className="text_Body"
+                      style={
+                        Object {
+                          "color": "rgba(0, 0, 0, 0.75)",
                           "overflow": "hidden",
                           "textOverflow": "ellipsis",
                           "whiteSpace": "nowrap",
                         }
                       }
                     >
-                       by 
+                      bar
+                    </span>
+                  </div>
+                  <span
+                    className="text_BodySmall"
+                    style={Object {}}
+                  >
+                    Saving ...
+                  </span>
+                </div>
+              </div>
+              <div
+                style={
+                  Object {
+                    "alignItems": "center",
+                    "display": "flex",
+                    "flexDirection": "row",
+                    "flexShrink": 1,
+                    "justifyContent": "flex-end",
+                  }
+                }
+              >
+                <div>
+                  <div
+                    onClick={[Function]}
+                    onMouseDown={[Function]}
+                    onMouseUp={[Function]}
+                    style={
+                      Object {
+                        "alignItems": "stretch",
+                        "borderRadius": 0,
+                        "cursor": "pointer",
+                        "display": "flex",
+                        "flexDirection": "column",
+                        "height": undefined,
+                        "lineHeight": 0,
+                        "minWidth": undefined,
+                        "position": "relative",
+                        "textAlign": "left",
+                        "transform": "none",
+                        "transition": "none",
+                      }
+                    }
+                  >
+                    <div>
                       <span
-                        className="text_BodySmallSecondaryLink hover-underline"
+                        className="icon color_black_40 fs-path-item-hover-icon"
+                        onClick={null}
                         style={
                           Object {
-                            "display": "inline",
-                            "overflow": "hidden",
-                            "textOverflow": "ellipsis",
-                            "whiteSpace": "nowrap",
+                            "padding": 8,
                           }
                         }
                       >
-                        <span
-                          className="text_BodySmallSecondaryLink hover-underline"
-                          style={Object {}}
-                        >
-                          <span
-                            className="text_BodySmallSecondaryLink hover-underline hover-underline"
-                            onClick={[Function]}
-                            style={
-                              Object {
-                                "cursor": "pointer",
-                                "display": "inline",
-                                "textDecoration": "inherit",
-                              }
-                            }
-                          >
-                            alice
-                          </span>
-                        </span>
+                        
                       </span>
+                    </div>
+                  </div>
+                </div>
+                <div>
+                  <div
+                    onClick={[Function]}
+                    onMouseDown={[Function]}
+                    onMouseUp={[Function]}
+                    style={
+                      Object {
+                        "alignItems": "stretch",
+                        "borderRadius": 0,
+                        "cursor": "pointer",
+                        "display": "flex",
+                        "flexDirection": "column",
+                        "height": undefined,
+                        "lineHeight": 0,
+                        "minWidth": undefined,
+                        "position": "relative",
+                        "textAlign": "left",
+                        "transform": "none",
+                        "transition": "none",
+                      }
+                    }
+                  >
+                    <div>
+                      <span
+                        className="icon color_black_40"
+                        onClick={null}
+                        style={
+                          Object {
+                            "padding": 8,
+                          }
+                        }
+                      >
+                        
+                      </span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div
+              style={
+                Object {
+                  "backgroundColor": "rgba(0, 0, 0, 0.10)",
+                  "flex": 1,
+                  "marginLeft": 48,
+                  "maxHeight": 1,
+                  "minHeight": 1,
+                }
+              }
+            />
+          </div>
+          <div
+            style={
+              Object {
+                "display": "flex",
+                "flexDirection": "column",
+                "height": 40,
+                "maxHeight": 40,
+                "minHeight": 40,
+              }
+            }
+          >
+            <div
+              className="css-0"
+              style={
+                Object {
+                  "alignItems": "center",
+                  "display": "flex",
+                  "flex": 1,
+                  "flexDirection": "row",
+                  "minWidth": 0,
+                  "paddingLeft": 16,
+                  "paddingRight": 16,
+                }
+              }
+            >
+              <div
+                onClick={[Function]}
+                onMouseDown={[Function]}
+                onMouseUp={[Function]}
+                style={
+                  Object {
+                    "alignItems": "stretch",
+                    "borderRadius": 0,
+                    "cursor": "pointer",
+                    "display": "flex",
+                    "flex": 1,
+                    "flexDirection": "row",
+                    "height": undefined,
+                    "lineHeight": 0,
+                    "minWidth": undefined,
+                    "position": "relative",
+                    "textAlign": "left",
+                    "transform": "none",
+                    "transition": "none",
+                  }
+                }
+              >
+                <div
+                  className="box2_vertical box2_centered"
+                >
+                  <img
+                    draggable="false"
+                    onClick={null}
+                    srcSet="icons/icon-file-private-32.png 1x, icons/icon-file-private-32@2x.png 2x"
+                    style={
+                      Object {
+                        "color": "#3663EA",
+                        "marginRight": 16,
+                        "userSelect": "none",
+                      }
+                    }
+                  />
+                </div>
+                <div
+                  style={
+                    Object {
+                      "display": "flex",
+                      "width": 0,
+                    }
+                  }
+                >
+                  <div
+                    style={
+                      Object {
+                        "left": 20,
+                        "position": "absolute",
+                        "top": 22,
+                        "zIndex": 200,
+                      }
+                    }
+                  >
+                    <img
+                      draggable="false"
+                      onClick={null}
+                      srcSet="icons/icon-addon-file-downloading.png 1x, icons/icon-addon-file-downloading@2x.png 2x"
+                      style={
+                        Object {
+                          "userSelect": "none",
+                        }
+                      }
+                    />
+                  </div>
+                </div>
+                <div
+                  style={
+                    Object {
+                      "display": "flex",
+                      "flex": 1,
+                      "flexDirection": "column",
+                      "justifyContent": "center",
+                      "minWidth": 0,
+                      "width": 0,
+                    }
+                  }
+                >
+                  <div
+                    className="box2_horizontal box2_fullWidth"
+                  >
+                    <span
+                      className="text_Body"
+                      style={
+                        Object {
+                          "color": "rgba(0, 0, 0, 0.75)",
+                          "overflow": "hidden",
+                          "textOverflow": "ellipsis",
+                          "whiteSpace": "nowrap",
+                        }
+                      }
+                    >
+                      bar
                     </span>
                   </div>
+                  <span
+                    className="text_BodySmall"
+                    style={Object {}}
+                  >
+                    Preparing to send to other app ...
+                  </span>
                 </div>
               </div>
               <div

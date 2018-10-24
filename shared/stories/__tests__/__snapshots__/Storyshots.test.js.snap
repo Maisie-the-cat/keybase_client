@@ -228498,6 +228498,23 @@ Array [
               className="text_BodySmall"
               style={Object {}}
             >
+              purple2_01: rgba(132, 92, 219, 0.01)
+            </span>
+            <div
+              style={
+                Object {
+                  "backgroundColor": "rgba(132, 92, 219, 0.01)",
+                  "height": 60,
+                  "width": 60,
+                }
+              }
+            />
+          </div>
+          <div>
+            <span
+              className="text_BodySmall"
+              style={Object {}}
+            >
               purple2_40: rgba(132, 92, 219, 0.4)
             </span>
             <div
@@ -275330,6 +275347,57 @@ Array [
                 </span>
               </div>
             </div>
+            <div
+              onClick={[Function]}
+              onMouseDown={[Function]}
+              onMouseUp={[Function]}
+              style={
+                Object {
+                  "alignItems": "stretch",
+                  "backgroundColor": "#F7F9FC",
+                  "borderRadius": 0,
+                  "bottom": 0,
+                  "cursor": "pointer",
+                  "display": "flex",
+                  "flexDirection": "column",
+                  "height": 40,
+                  "justifyContent": "center",
+                  "lineHeight": 0,
+                  "minWidth": undefined,
+                  "position": "absolute",
+                  "textAlign": "left",
+                  "transform": "none",
+                  "transition": "none",
+                  "width": "100%",
+                }
+              }
+            >
+              <div
+                className="box2_horizontal box2_centered box2_centeredChildren"
+              >
+                <div>
+                  <span
+                    className="icon color_black_40"
+                    onClick={null}
+                    style={Object {}}
+                  >
+                    
+                  </span>
+                </div>
+                <span
+                  className="text_BodySemibold"
+                  style={
+                    Object {
+                      "paddingLeft": 8,
+                      "position": "relative",
+                      "top": -1,
+                    }
+                  }
+                >
+                  What is Stellar?
+                </span>
+              </div>
+            </div>
           </div>
         </div>
       </div>
@@ -285532,7 +285600,7 @@ Array [
                     <div
                       style={
                         Object {
-                          "marginBottom": 40,
+                          "marginBottom": 0,
                           "marginTop": 16,
                           "overflow": "auto",
                         }
@@ -285543,6 +285611,7 @@ Array [
                           Object {
                             "display": "flex",
                             "flexDirection": "column",
+                            "height": "300px",
                           }
                         }
                       >
@@ -285760,6 +285829,17 @@ Array [
                       </div>
                     </div>
                     <div
+                      style={
+                        Object {
+                          "backgroundImage": "linear-gradient(to bottom, rgba(132, 92, 219, 0.01), #845cdb)",
+                          "height": 40,
+                          "position": "relative",
+                          "top": -30,
+                          "width": "100%",
+                        }
+                      }
+                    />
+                    <div
                       className="box2_vertical box2_fullWidth"
                       style={
                         Object {
@@ -285774,7 +285854,7 @@ Array [
                             "alignItems": "center",
                             "display": "flex",
                             "flexDirection": "column",
-                            "minHeight": 60,
+                            "minHeight": 40,
                             "width": "100%",
                           }
                         }
@@ -285795,7 +285875,7 @@ Array [
                             Object {
                               "alignItems": "center",
                               "alignSelf": undefined,
-                              "backgroundColor": "#e6e6e6",
+                              "backgroundColor": "#ffffff",
                               "borderRadius": 4,
                               "display": "inline-block",
                               "flexDirection": "column",
@@ -285857,7 +285937,7 @@ Array [
                             Object {
                               "alignItems": "center",
                               "alignSelf": undefined,
-                              "backgroundColor": "#845cdb",
+                              "backgroundColor": "rgba(0, 0, 0, 0.20)",
                               "borderRadius": 4,
                               "cursor": "pointer",
                               "display": "inline-block",
@@ -286139,6 +286219,8 @@ Array [
                         srcSet="icons/icon-illustration-stellar-payments-183-188.png 1x, icons/icon-illustration-stellar-payments-183-188@2x.png 2x"
                         style={
                           Object {
+                            "color": "#000000",
+                            "paddingBottom": 24,
                             "userSelect": "none",
                           }
                         }
@@ -286180,7 +286262,7 @@ Array [
                             Object {
                               "alignItems": "center",
                               "alignSelf": undefined,
-                              "backgroundColor": "#e6e6e6",
+                              "backgroundColor": "#ffffff",
                               "borderRadius": 4,
                               "cursor": "pointer",
                               "display": "inline-block",
@@ -286212,11 +286294,23 @@ Array [
                               }
                             }
                           >
+                            <img
+                              draggable="false"
+                              onClick={null}
+                              srcSet="icons/icon-wallet-open-48.png 1x, icons/icon-wallet-open-48@2x.png 2x"
+                              style={
+                                Object {
+                                  "position": "relative",
+                                  "top": -10,
+                                  "userSelect": "none",
+                                }
+                              }
+                            />
                             <span
                               className="text_BodyBig"
                               style={
                                 Object {
-                                  "color": "rgba(0, 0, 0, 0.75)",
+                                  "color": "#704eba",
                                   "textAlign": "center",
                                   "whiteSpace": "pre",
                                 }
@@ -286242,7 +286336,7 @@ Array [
                             Object {
                               "alignItems": "center",
                               "alignSelf": undefined,
-                              "backgroundColor": "#845cdb",
+                              "backgroundColor": "rgba(0, 0, 0, 0.20)",
                               "borderRadius": 4,
                               "cursor": "pointer",
                               "display": "inline-block",

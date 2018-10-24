@@ -274728,7 +274728,7 @@ Array [
                           }
                         >
                           <span
-                            className="text_BodyTinySemibold"
+                            className="text_BodySmallSemibold"
                             style={Object {}}
                           >
                             Your "federated" Stellar address:
@@ -274854,7 +274854,7 @@ Array [
                           }
                         >
                           <span
-                            className="text_BodyTinySemibold"
+                            className="text_BodySmallSemibold"
                             style={Object {}}
                           >
                             Your public Stellar address:
@@ -275254,7 +275254,7 @@ Array [
                           }
                         >
                           <span
-                            className="text_BodyTinySemibold"
+                            className="text_BodySmallSemibold"
                             style={Object {}}
                           >
                             Your public Stellar address:
@@ -359305,19 +359305,32 @@ Array [
       <div
         style={
           Object {
-            "flexGrow": 1,
+            "display": "flex",
+            "flex": 1,
+            "flexDirection": "column",
             "overflow": "auto",
             "width": "100%",
           }
         }
       >
-        <div>
+        <div
+          style={
+            Object {
+              "display": "flex",
+              "flex": 1,
+              "flexDirection": "column",
+              "width": "100%",
+            }
+          }
+        >
           <div
             className="box2_vertical box2_fullWidth"
             style={
               Object {
-                "alignSelf": "flex-start",
                 "backgroundColor": "#ffffff",
+                "display": "flex",
+                "flex": 1,
+                "flexDirection": "column",
                 "paddingBottom": 16,
                 "paddingLeft": 16,
                 "paddingRight": 16,
@@ -359699,76 +359712,77 @@ Array [
             >
               - when sending or receiving Lumens
             </span>
+          </div>
+          <div
+            className="box2_vertical box2_fullWidth"
+            style={
+              Object {
+                "borderColor": "rgba(0, 0, 0, 0.10)",
+                "borderStyle": "solid",
+                "borderTopWidth": 1,
+                "marginTop": "auto",
+                "paddingBottom": 16,
+                "paddingTop": 16,
+              }
+            }
+          >
             <div
-              className="box2_vertical box2_fullWidth"
+              onClick={null}
+              onMouseDown={[Function]}
+              onMouseUp={[Function]}
               style={
                 Object {
-                  "borderColor": "rgba(0, 0, 0, 0.10)",
-                  "borderStyle": "solid",
-                  "borderTopWidth": 1,
-                  "marginTop": 24,
-                  "paddingTop": 16,
+                  "alignItems": "center",
+                  "borderRadius": 0,
+                  "display": "flex",
+                  "flexDirection": "row",
+                  "height": undefined,
+                  "justifyContent": "center",
+                  "lineHeight": 0,
+                  "minWidth": undefined,
+                  "position": "relative",
+                  "textAlign": "left",
+                  "transform": "none",
+                  "transition": "none",
                 }
               }
             >
-              <div
-                onClick={null}
-                onMouseDown={[Function]}
-                onMouseUp={[Function]}
-                style={
-                  Object {
-                    "alignItems": "center",
-                    "borderRadius": 0,
-                    "display": "flex",
-                    "flexDirection": "row",
-                    "height": undefined,
-                    "justifyContent": "center",
-                    "lineHeight": 0,
-                    "minWidth": undefined,
-                    "position": "relative",
-                    "textAlign": "left",
-                    "transform": "none",
-                    "transition": "none",
-                  }
-                }
-              >
-                <div>
-                  <span
-                    className="icon color_red"
-                    onClick={null}
-                    style={
-                      Object {
-                        "marginRight": 8,
-                        "opacity": 0.3,
-                      }
-                    }
-                  >
-                    
-                  </span>
-                </div>
+              <div>
                 <span
-                  className="text_BodySemibold"
+                  className="icon color_red"
+                  onClick={null}
                   style={
                     Object {
-                      "color": "#ff4d61",
+                      "marginRight": 8,
                       "opacity": 0.3,
                     }
                   }
                 >
-                  Remove account
+                  
                 </span>
               </div>
               <span
-                className="text_BodySmall"
+                className="text_BodySemibold"
                 style={
                   Object {
-                    "textAlign": "center",
+                    "color": "#ff4d61",
+                    "opacity": 0.3,
                   }
                 }
               >
-                You can’t remove your default account.
+                Remove account
               </span>
             </div>
+            <span
+              className="text_BodySmall"
+              style={
+                Object {
+                  "textAlign": "center",
+                }
+              }
+            >
+              You can’t remove your default account.
+            </span>
           </div>
         </div>
       </div>
@@ -359921,19 +359935,32 @@ Array [
       <div
         style={
           Object {
-            "flexGrow": 1,
+            "display": "flex",
+            "flex": 1,
+            "flexDirection": "column",
             "overflow": "auto",
             "width": "100%",
           }
         }
       >
-        <div>
+        <div
+          style={
+            Object {
+              "display": "flex",
+              "flex": 1,
+              "flexDirection": "column",
+              "width": "100%",
+            }
+          }
+        >
           <div
             className="box2_vertical box2_fullWidth"
             style={
               Object {
-                "alignSelf": "flex-start",
                 "backgroundColor": "#ffffff",
+                "display": "flex",
+                "flex": 1,
+                "flexDirection": "column",
                 "paddingBottom": 16,
                 "paddingLeft": 16,
                 "paddingRight": 16,
@@ -360321,64 +360348,65 @@ Array [
             >
               - when sending or receiving Lumens
             </span>
+          </div>
+          <div
+            className="box2_vertical box2_fullWidth"
+            style={
+              Object {
+                "borderColor": "rgba(0, 0, 0, 0.10)",
+                "borderStyle": "solid",
+                "borderTopWidth": 1,
+                "marginTop": "auto",
+                "paddingBottom": 16,
+                "paddingTop": 16,
+              }
+            }
+          >
             <div
-              className="box2_vertical box2_fullWidth"
+              onClick={[Function]}
+              onMouseDown={[Function]}
+              onMouseUp={[Function]}
               style={
                 Object {
-                  "borderColor": "rgba(0, 0, 0, 0.10)",
-                  "borderStyle": "solid",
-                  "borderTopWidth": 1,
-                  "marginTop": 24,
-                  "paddingTop": 16,
+                  "alignItems": "center",
+                  "borderRadius": 0,
+                  "cursor": "pointer",
+                  "display": "flex",
+                  "flexDirection": "row",
+                  "height": undefined,
+                  "justifyContent": "center",
+                  "lineHeight": 0,
+                  "minWidth": undefined,
+                  "position": "relative",
+                  "textAlign": "left",
+                  "transform": "none",
+                  "transition": "none",
                 }
               }
             >
-              <div
-                onClick={[Function]}
-                onMouseDown={[Function]}
-                onMouseUp={[Function]}
-                style={
-                  Object {
-                    "alignItems": "center",
-                    "borderRadius": 0,
-                    "cursor": "pointer",
-                    "display": "flex",
-                    "flexDirection": "row",
-                    "height": undefined,
-                    "justifyContent": "center",
-                    "lineHeight": 0,
-                    "minWidth": undefined,
-                    "position": "relative",
-                    "textAlign": "left",
-                    "transform": "none",
-                    "transition": "none",
-                  }
-                }
-              >
-                <div>
-                  <span
-                    className="icon color_red"
-                    onClick={null}
-                    style={
-                      Object {
-                        "marginRight": 8,
-                      }
-                    }
-                  >
-                    
-                  </span>
-                </div>
+              <div>
                 <span
-                  className="text_BodySemibold hover-underline"
+                  className="icon color_red"
+                  onClick={null}
                   style={
                     Object {
-                      "color": "#ff4d61",
+                      "marginRight": 8,
                     }
                   }
                 >
-                  Remove account
+                  
                 </span>
               </div>
+              <span
+                className="text_BodySemibold hover-underline"
+                style={
+                  Object {
+                    "color": "#ff4d61",
+                  }
+                }
+              >
+                Remove account
+              </span>
             </div>
           </div>
         </div>

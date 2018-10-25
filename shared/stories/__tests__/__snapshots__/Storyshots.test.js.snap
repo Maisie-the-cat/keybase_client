@@ -445533,6 +445533,34 @@ Array [
         }
       >
         <div
+          className="box2_horizontal box2_centered box2_centeredChildren"
+          style={
+            Object {
+              "bottom": 0,
+              "flex": 1,
+              "left": 0,
+              "position": "absolute",
+              "right": 0,
+              "top": 0,
+            }
+          }
+        >
+          <div
+            className="box2_vertical box2_centered"
+          >
+            <span
+              className="text_BodyBig"
+              style={
+                Object {
+                  "textAlign": "center",
+                }
+              }
+            >
+              Settings
+            </span>
+          </div>
+        </div>
+        <div
           onClick={[Function]}
           style={
             Object {
@@ -445571,36 +445599,12 @@ Array [
             Back
           </span>
         </div>
-        <div
-          style={
-            Object {
-              "alignItems": "center",
-              "bottom": 0,
-              "display": "flex",
-              "flex": 1,
-              "flexDirection": "row",
-              "justifyContent": "center",
-              "left": 0,
-              "position": "absolute",
-              "right": 0,
-              "top": 0,
-            }
-          }
-        >
-          <span
-            className="text_Header"
-            style={Object {}}
-          >
-            Settings
-          </span>
-        </div>
       </div>
       <div
         style={
           Object {
             "display": "flex",
-            "flex": 1,
-            "flexDirection": "column",
+            "flexGrow": 1,
             "overflow": "auto",
             "width": "100%",
           }
@@ -445609,34 +445613,21 @@ Array [
         <div
           style={
             Object {
-              "display": "flex",
-              "flex": 1,
-              "flexDirection": "column",
-              "width": "100%",
+              "flexGrow": 1,
             }
           }
         >
           <div
-            className="box2_vertical box2_fullWidth"
+            className="box2_vertical box2_fullHeight box2_fullWidth"
             style={
               Object {
+                "alignSelf": "flex-start",
                 "backgroundColor": "#ffffff",
-                "display": "flex",
-                "flex": 1,
-                "flexDirection": "column",
                 "paddingBottom": 16,
-                "paddingLeft": 16,
-                "paddingRight": 16,
                 "paddingTop": 0,
               }
             }
           >
-            <span
-              className="text_BodySmallSemibold"
-              style={Object {}}
-            >
-              Account name
-            </span>
             <div
               onClick={[Function]}
               onMouseDown={[Function]}
@@ -445647,11 +445638,9 @@ Array [
                   "borderRadius": 0,
                   "cursor": "pointer",
                   "display": "flex",
-                  "flexDirection": "row",
+                  "flexDirection": "column",
                   "height": undefined,
-                  "justifyContent": "flex-start",
                   "lineHeight": 0,
-                  "marginBottom": 24,
                   "minWidth": undefined,
                   "position": "relative",
                   "textAlign": "left",
@@ -445660,28 +445649,61 @@ Array [
                 }
               }
             >
-              <span
-                className="text_BodySemibold css-1"
-                style={Object {}}
-              >
-                awesome account
-              </span>
-              <div>
-                <span
-                  className="icon color_black_40"
-                  onClick={null}
-                  style={
-                    Object {
-                      "marginLeft": 4,
-                    }
+              <div
+                className="box2_vertical box2_fullWidth"
+                style={
+                  Object {
+                    "alignSelf": "flex-start",
+                    "marginBottom": 16,
+                    "paddingLeft": 16,
+                    "paddingRight": 16,
                   }
+                }
+              >
+                <span
+                  className="text_BodySmallSemibold"
+                  style={Object {}}
                 >
-                  
+                  Account name
                 </span>
+                <div
+                  className="box2_gap_vertical_xtiny"
+                />
+                <div
+                  className="box2_horizontal box2_fullWidth"
+                >
+                  <span
+                    className="text_BodySemibold css-1"
+                    style={Object {}}
+                  >
+                    awesome account
+                  </span>
+                  <div>
+                    <span
+                      className="icon color_black_40"
+                      onClick={null}
+                      style={
+                        Object {
+                          "marginLeft": 4,
+                        }
+                      }
+                    >
+                      
+                    </span>
+                  </div>
+                </div>
               </div>
             </div>
             <div
               className="box2_vertical box2_fullWidth"
+              style={
+                Object {
+                  "alignSelf": "flex-start",
+                  "marginBottom": 16,
+                  "paddingLeft": 16,
+                  "paddingRight": 16,
+                }
+              }
             >
               <span
                 className="text_BodySmallSemibold"
@@ -445701,7 +445723,6 @@ Array [
                     "backgroundColor": "#EBF2FC",
                     "borderRadius": 4,
                     "flexGrow": 1,
-                    "marginBottom": 24,
                     "maxWidth": "100%",
                     "overflow": "hidden",
                     "paddingLeft": 12,
@@ -445805,66 +445826,77 @@ Array [
               style={
                 Object {
                   "alignSelf": "flex-start",
-                  "marginBottom": 8,
-                }
-              }
-            >
-              <span
-                className="text_BodySmallSemibold"
-                style={Object {}}
-              >
-                Identity
-              </span>
-            </div>
-            <div
-              className="box2_horizontal box2_fullWidth"
-              style={
-                Object {
-                  "marginBottom": 24,
+                  "paddingLeft": 16,
+                  "paddingRight": 16,
                 }
               }
             >
               <div
-                className="avatar avatar-user-size-32"
-                style={Object {}}
-              >
-                <div
-                  className="avatar-background avatar-user-size-32"
-                />
-                <div
-                  className="avatar-user-image avatar-user-size-32"
-                  style={
-                    Object {
-                      "backgroundImage": "-webkit-image-set(url('icons/icon-placeholder-avatar-256.png') 1x, url('icons/icon-placeholder-avatar-256.png') 2x, url('icons/icon-placeholder-avatar-192.png') 3x)",
-                      "opacity": undefined,
-                    }
-                  }
-                />
-              </div>
-              <div
-                className="box2_gap_horizontal_tiny"
-              />
-              <div
-                className="box2_vertical box2_centered"
+                className="box2_vertical box2_fullWidth"
                 style={
                   Object {
-                    "flexGrow": 1,
-                    "flexShrink": 1,
+                    "alignSelf": "flex-start",
+                    "marginBottom": 8,
                   }
                 }
               >
                 <span
-                  className="text_Body"
+                  className="text_BodySmallSemibold"
                   style={Object {}}
                 >
-                  This is your default Keybase account.
+                  Identity
                 </span>
-                <span
-                  className="text_BodySmall"
+              </div>
+              <div
+                className="box2_horizontal box2_fullWidth"
+                style={
+                  Object {
+                    "marginBottom": 24,
+                  }
+                }
+              >
+                <div
+                  className="avatar avatar-user-size-32"
                   style={Object {}}
                 >
-                  All transactions and overall activity are tied to your Keybase identity.
-                </span>
+                  <div
+                    className="avatar-background avatar-user-size-32"
+                  />
+                  <div
+                    className="avatar-user-image avatar-user-size-32"
+                    style={
+                      Object {
+                        "backgroundImage": "-webkit-image-set(url('icons/icon-placeholder-avatar-256.png') 1x, url('icons/icon-placeholder-avatar-256.png') 2x, url('icons/icon-placeholder-avatar-192.png') 3x)",
+                        "opacity": undefined,
+                      }
+                    }
+                  />
+                </div>
+                <div
+                  className="box2_gap_horizontal_tiny"
+                />
+                <div
+                  className="box2_vertical box2_centered"
+                  style={
+                    Object {
+                      "flexGrow": 1,
+                      "flexShrink": 1,
+                    }
+                  }
+                >
+                  <span
+                    className="text_Body"
+                    style={Object {}}
+                  >
+                    This is your default payment account.
+                  </span>
+                  <span
+                    className="text_BodySmall"
+                    style={Object {}}
+                  >
+                    All transactions and overall activity are tied to your Keybase identity.
+                  </span>
+                </div>
               </div>
             </div>
             <div
@@ -445872,210 +445904,228 @@ Array [
               style={
                 Object {
                   "alignSelf": "flex-start",
-                  "marginBottom": 8,
-                }
-              }
-            >
-              <span
-                className="text_BodySmallSemibold"
-                style={Object {}}
-              >
-                Display currency
-              </span>
-            </div>
-            <div
-              className="box2_horizontal box2_fullWidth"
-              style={
-                Object {
-                  "alignItems": "center",
-                  "justifyContent": "flex-start",
+                  "marginBottom": 16,
+                  "paddingLeft": 16,
+                  "paddingRight": 16,
                 }
               }
             >
               <div
+                className="box2_vertical box2_centered"
+                style={
+                  Object {
+                    "alignSelf": "flex-start",
+                    "marginBottom": 8,
+                  }
+                }
+              >
+                <span
+                  className="text_BodySmallSemibold"
+                  style={Object {}}
+                >
+                  Display currency
+                </span>
+              </div>
+              <div
+                className="box2_horizontal box2_fullWidth"
                 style={
                   Object {
                     "alignItems": "center",
-                    "flexShrink": 1,
-                    "marginBottom": 4,
-                    "width": 270,
+                    "justifyContent": "flex-start",
                   }
                 }
               >
                 <div
-                  onClick={[Function]}
-                  onMouseDown={[Function]}
-                  onMouseUp={[Function]}
                   style={
                     Object {
-                      "alignItems": "stretch",
-                      "borderRadius": 0,
-                      "cursor": "pointer",
-                      "display": "flex",
-                      "flexDirection": "column",
-                      "height": undefined,
-                      "lineHeight": 0,
-                      "minWidth": undefined,
-                      "position": "relative",
-                      "textAlign": "left",
-                      "transform": "none",
-                      "transition": "none",
+                      "alignItems": "center",
+                      "flexShrink": 1,
+                      "marginBottom": 4,
+                      "width": 270,
                     }
                   }
                 >
                   <div
-                    className="css-2"
-                    disabled={false}
+                    onClick={[Function]}
+                    onMouseDown={[Function]}
+                    onMouseUp={[Function]}
+                    style={
+                      Object {
+                        "alignItems": "stretch",
+                        "borderRadius": 0,
+                        "cursor": "pointer",
+                        "display": "flex",
+                        "flexDirection": "column",
+                        "height": undefined,
+                        "lineHeight": 0,
+                        "minWidth": undefined,
+                        "position": "relative",
+                        "textAlign": "left",
+                        "transform": "none",
+                        "transition": "none",
+                      }
+                    }
                   >
                     <div
-                      style={
-                        Object {
-                          "alignItems": "center",
-                          "display": "flex",
-                          "justifyContent": "center",
-                          "minHeight": 32,
-                          "width": "100%",
-                        }
-                      }
+                      className="css-2"
+                      disabled={false}
                     >
                       <div
-                        className="box2_vertical box2_fullWidth box2_centeredChildren"
+                        style={
+                          Object {
+                            "alignItems": "center",
+                            "display": "flex",
+                            "justifyContent": "center",
+                            "minHeight": 32,
+                            "width": "100%",
+                          }
+                        }
                       >
+                        <div
+                          className="box2_vertical box2_fullWidth box2_centeredChildren"
+                        >
+                          <span
+                            className="text_BodyBig"
+                            style={
+                              Object {
+                                "textAlign": "center",
+                              }
+                            }
+                          >
+                            XLM
+                          </span>
+                        </div>
+                      </div>
+                      <div>
                         <span
-                          className="text_BodyBig"
+                          className="icon"
+                          onClick={null}
                           style={
                             Object {
-                              "textAlign": "center",
+                              "color": "inherit",
+                              "fontSize": 8,
+                              "hoverColor": "inherit",
+                              "marginTop": -8,
                             }
                           }
                         >
-                          XLM
+                          
                         </span>
                       </div>
                     </div>
-                    <div>
-                      <span
-                        className="icon"
-                        onClick={null}
-                        style={
-                          Object {
-                            "color": "inherit",
-                            "fontSize": 8,
-                            "hoverColor": "inherit",
-                            "marginTop": -8,
-                          }
-                        }
-                      >
-                        
-                      </span>
-                    </div>
                   </div>
                 </div>
+                <div
+                  className="box2_gap_horizontal_tiny"
+                />
+                <div
+                  style={
+                    Object {
+                      "alignItems": "center",
+                      "display": "flex",
+                      "flexDirection": "row",
+                      "height": 24,
+                      "justifyContent": "center",
+                    }
+                  }
+                />
               </div>
-              <div
-                className="box2_gap_horizontal_tiny"
-              />
+              <span
+                className="text_BodySmall"
+                style={Object {}}
+              >
+                The display currency appears:
+              </span>
+              <span
+                className="text_BodySmall"
+                style={Object {}}
+              >
+                - near your Lumens balance
+              </span>
+              <span
+                className="text_BodySmall"
+                style={Object {}}
+              >
+                - when sending or receiving Lumens
+              </span>
+            </div>
+            <div
+              className="box2_vertical box2_fullWidth"
+              style={
+                Object {
+                  "marginTop": "auto",
+                }
+              }
+            >
               <div
                 style={
                   Object {
-                    "alignItems": "center",
-                    "display": "flex",
-                    "flexDirection": "row",
-                    "height": 24,
-                    "justifyContent": "center",
+                    "backgroundColor": "rgba(0, 0, 0, 0.10)",
+                    "flex": 1,
+                    "marginBottom": 16,
+                    "maxHeight": 1,
+                    "minHeight": 1,
                   }
                 }
               />
-            </div>
-            <span
-              className="text_BodySmall"
-              style={Object {}}
-            >
-              The display currency appears:
-            </span>
-            <span
-              className="text_BodySmall"
-              style={Object {}}
-            >
-              - near your Lumens balance
-            </span>
-            <span
-              className="text_BodySmall"
-              style={Object {}}
-            >
-              - when sending or receiving Lumens
-            </span>
-          </div>
-          <div
-            className="box2_vertical box2_fullWidth"
-            style={
-              Object {
-                "borderColor": "rgba(0, 0, 0, 0.10)",
-                "borderStyle": "solid",
-                "borderTopWidth": 1,
-                "marginTop": "auto",
-                "paddingBottom": 16,
-                "paddingTop": 16,
-              }
-            }
-          >
-            <div
-              onClick={null}
-              onMouseDown={[Function]}
-              onMouseUp={[Function]}
-              style={
-                Object {
-                  "alignItems": "center",
-                  "borderRadius": 0,
-                  "display": "flex",
-                  "flexDirection": "row",
-                  "height": undefined,
-                  "justifyContent": "center",
-                  "lineHeight": 0,
-                  "minWidth": undefined,
-                  "position": "relative",
-                  "textAlign": "left",
-                  "transform": "none",
-                  "transition": "none",
+              <div
+                onClick={null}
+                onMouseDown={[Function]}
+                onMouseUp={[Function]}
+                style={
+                  Object {
+                    "alignItems": "center",
+                    "borderRadius": 0,
+                    "display": "flex",
+                    "flexDirection": "row",
+                    "height": undefined,
+                    "justifyContent": "center",
+                    "lineHeight": 0,
+                    "minWidth": undefined,
+                    "position": "relative",
+                    "textAlign": "left",
+                    "transform": "none",
+                    "transition": "none",
+                  }
                 }
-              }
-            >
-              <div>
+              >
+                <div>
+                  <span
+                    className="icon color_red"
+                    onClick={null}
+                    style={
+                      Object {
+                        "marginRight": 8,
+                        "opacity": 0.3,
+                      }
+                    }
+                  >
+                    
+                  </span>
+                </div>
                 <span
-                  className="icon color_red"
-                  onClick={null}
+                  className="text_BodySemibold"
                   style={
                     Object {
-                      "marginRight": 8,
+                      "color": "#ff4d61",
                       "opacity": 0.3,
                     }
                   }
                 >
-                  
+                  Remove account
                 </span>
               </div>
               <span
-                className="text_BodySemibold"
+                className="text_BodySmall"
                 style={
                   Object {
-                    "color": "#ff4d61",
-                    "opacity": 0.3,
+                    "textAlign": "center",
                   }
                 }
               >
-                Remove account
+                You can’t remove your default account.
               </span>
             </div>
-            <span
-              className="text_BodySmall"
-              style={
-                Object {
-                  "textAlign": "center",
-                }
-              }
-            >
-              You can’t remove your default account.
-            </span>
           </div>
         </div>
       </div>
@@ -446163,6 +446213,34 @@ Array [
         }
       >
         <div
+          className="box2_horizontal box2_centered box2_centeredChildren"
+          style={
+            Object {
+              "bottom": 0,
+              "flex": 1,
+              "left": 0,
+              "position": "absolute",
+              "right": 0,
+              "top": 0,
+            }
+          }
+        >
+          <div
+            className="box2_vertical box2_centered"
+          >
+            <span
+              className="text_BodyBig"
+              style={
+                Object {
+                  "textAlign": "center",
+                }
+              }
+            >
+              Settings
+            </span>
+          </div>
+        </div>
+        <div
           onClick={[Function]}
           style={
             Object {
@@ -446201,36 +446279,12 @@ Array [
             Back
           </span>
         </div>
-        <div
-          style={
-            Object {
-              "alignItems": "center",
-              "bottom": 0,
-              "display": "flex",
-              "flex": 1,
-              "flexDirection": "row",
-              "justifyContent": "center",
-              "left": 0,
-              "position": "absolute",
-              "right": 0,
-              "top": 0,
-            }
-          }
-        >
-          <span
-            className="text_Header"
-            style={Object {}}
-          >
-            Settings
-          </span>
-        </div>
       </div>
       <div
         style={
           Object {
             "display": "flex",
-            "flex": 1,
-            "flexDirection": "column",
+            "flexGrow": 1,
             "overflow": "auto",
             "width": "100%",
           }
@@ -446239,34 +446293,21 @@ Array [
         <div
           style={
             Object {
-              "display": "flex",
-              "flex": 1,
-              "flexDirection": "column",
-              "width": "100%",
+              "flexGrow": 1,
             }
           }
         >
           <div
-            className="box2_vertical box2_fullWidth"
+            className="box2_vertical box2_fullHeight box2_fullWidth"
             style={
               Object {
+                "alignSelf": "flex-start",
                 "backgroundColor": "#ffffff",
-                "display": "flex",
-                "flex": 1,
-                "flexDirection": "column",
                 "paddingBottom": 16,
-                "paddingLeft": 16,
-                "paddingRight": 16,
                 "paddingTop": 0,
               }
             }
           >
-            <span
-              className="text_BodySmallSemibold"
-              style={Object {}}
-            >
-              Account name
-            </span>
             <div
               onClick={[Function]}
               onMouseDown={[Function]}
@@ -446277,11 +446318,9 @@ Array [
                   "borderRadius": 0,
                   "cursor": "pointer",
                   "display": "flex",
-                  "flexDirection": "row",
+                  "flexDirection": "column",
                   "height": undefined,
-                  "justifyContent": "flex-start",
                   "lineHeight": 0,
-                  "marginBottom": 24,
                   "minWidth": undefined,
                   "position": "relative",
                   "textAlign": "left",
@@ -446290,28 +446329,61 @@ Array [
                 }
               }
             >
-              <span
-                className="text_BodySemibold css-1"
-                style={Object {}}
-              >
-                some other account
-              </span>
-              <div>
-                <span
-                  className="icon color_black_40"
-                  onClick={null}
-                  style={
-                    Object {
-                      "marginLeft": 4,
-                    }
+              <div
+                className="box2_vertical box2_fullWidth"
+                style={
+                  Object {
+                    "alignSelf": "flex-start",
+                    "marginBottom": 16,
+                    "paddingLeft": 16,
+                    "paddingRight": 16,
                   }
+                }
+              >
+                <span
+                  className="text_BodySmallSemibold"
+                  style={Object {}}
                 >
-                  
+                  Account name
                 </span>
+                <div
+                  className="box2_gap_vertical_xtiny"
+                />
+                <div
+                  className="box2_horizontal box2_fullWidth"
+                >
+                  <span
+                    className="text_BodySemibold css-1"
+                    style={Object {}}
+                  >
+                    some other account
+                  </span>
+                  <div>
+                    <span
+                      className="icon color_black_40"
+                      onClick={null}
+                      style={
+                        Object {
+                          "marginLeft": 4,
+                        }
+                      }
+                    >
+                      
+                    </span>
+                  </div>
+                </div>
               </div>
             </div>
             <div
               className="box2_vertical box2_fullWidth"
+              style={
+                Object {
+                  "alignSelf": "flex-start",
+                  "marginBottom": 16,
+                  "paddingLeft": 16,
+                  "paddingRight": 16,
+                }
+              }
             >
               <span
                 className="text_BodySmallSemibold"
@@ -446331,7 +446403,6 @@ Array [
                     "backgroundColor": "#EBF2FC",
                     "borderRadius": 4,
                     "flexGrow": 1,
-                    "marginBottom": 24,
                     "maxWidth": "100%",
                     "overflow": "hidden",
                     "paddingLeft": 12,
@@ -446435,72 +446506,83 @@ Array [
               style={
                 Object {
                   "alignSelf": "flex-start",
-                  "marginBottom": 8,
+                  "paddingLeft": 16,
+                  "paddingRight": 16,
                 }
               }
             >
-              <span
-                className="text_BodySmallSemibold"
-                style={Object {}}
-              >
-                Identity
-              </span>
-            </div>
-            <div
-              className="box2_horizontal box2_fullWidth"
-              style={
-                Object {
-                  "marginBottom": 24,
-                }
-              }
-            >
-              <img
-                draggable="false"
-                onClick={null}
-                srcSet="icons/icon-placeholder-secret-user-32.png 1x, icons/icon-placeholder-secret-user-32@2x.png 2x"
+              <div
+                className="box2_vertical box2_fullWidth"
                 style={
                   Object {
-                    "height": 32,
-                    "userSelect": "none",
-                    "width": 32,
-                  }
-                }
-              />
-              <div
-                className="box2_gap_horizontal_tiny"
-              />
-              <div
-                className="box2_vertical box2_centered"
-                style={
-                  Object {
-                    "flexGrow": 1,
-                    "flexShrink": 1,
+                    "alignSelf": "flex-start",
+                    "marginBottom": 8,
                   }
                 }
               >
                 <span
-                  className="text_Body"
+                  className="text_BodySmallSemibold"
                   style={Object {}}
                 >
-                  This is a secondary account.
+                  Identity
                 </span>
-                <span
-                  className="text_BodySmall"
-                  style={Object {}}
-                >
-                  Transactions will be tied to your Stellar public address only.
-                </span>
-                <span
-                  className="text_BodySmallPrimaryLink hover-underline"
-                  onClick={[Function]}
+              </div>
+              <div
+                className="box2_horizontal box2_fullWidth"
+                style={
+                  Object {
+                    "marginBottom": 24,
+                  }
+                }
+              >
+                <img
+                  draggable="false"
+                  onClick={null}
+                  srcSet="icons/icon-placeholder-secret-user-32.png 1x, icons/icon-placeholder-secret-user-32@2x.png 2x"
                   style={
                     Object {
-                      "cursor": "pointer",
+                      "height": 32,
+                      "userSelect": "none",
+                      "width": 32,
+                    }
+                  }
+                />
+                <div
+                  className="box2_gap_horizontal_tiny"
+                />
+                <div
+                  className="box2_vertical box2_centered"
+                  style={
+                    Object {
+                      "flexGrow": 1,
+                      "flexShrink": 1,
                     }
                   }
                 >
-                  Set as default Keybase account
-                </span>
+                  <span
+                    className="text_Body"
+                    style={Object {}}
+                  >
+                    This is a secondary account.
+                  </span>
+                  <span
+                    className="text_BodySmall"
+                    style={Object {}}
+                  >
+                    Transactions will be tied to your Stellar public address only.
+                  </span>
+                  <span
+                    className="text_BodySmallPrimaryLink hover-underline"
+                    onClick={[Function]}
+                    style={
+                      Object {
+                        "cursor": "pointer",
+                      }
+                    }
+                  >
+                    Set as default Keybase account
+                  </span>
+                </div>
               </div>
             </div>
             <div
@@ -446508,198 +446590,216 @@ Array [
               style={
                 Object {
                   "alignSelf": "flex-start",
-                  "marginBottom": 8,
-                }
-              }
-            >
-              <span
-                className="text_BodySmallSemibold"
-                style={Object {}}
-              >
-                Display currency
-              </span>
-            </div>
-            <div
-              className="box2_horizontal box2_fullWidth"
-              style={
-                Object {
-                  "alignItems": "center",
-                  "justifyContent": "flex-start",
+                  "marginBottom": 16,
+                  "paddingLeft": 16,
+                  "paddingRight": 16,
                 }
               }
             >
               <div
+                className="box2_vertical box2_centered"
+                style={
+                  Object {
+                    "alignSelf": "flex-start",
+                    "marginBottom": 8,
+                  }
+                }
+              >
+                <span
+                  className="text_BodySmallSemibold"
+                  style={Object {}}
+                >
+                  Display currency
+                </span>
+              </div>
+              <div
+                className="box2_horizontal box2_fullWidth"
                 style={
                   Object {
                     "alignItems": "center",
-                    "flexShrink": 1,
-                    "marginBottom": 4,
-                    "width": 270,
+                    "justifyContent": "flex-start",
                   }
                 }
               >
                 <div
-                  onClick={[Function]}
-                  onMouseDown={[Function]}
-                  onMouseUp={[Function]}
                   style={
                     Object {
-                      "alignItems": "stretch",
-                      "borderRadius": 0,
-                      "cursor": "pointer",
-                      "display": "flex",
-                      "flexDirection": "column",
-                      "height": undefined,
-                      "lineHeight": 0,
-                      "minWidth": undefined,
-                      "position": "relative",
-                      "textAlign": "left",
-                      "transform": "none",
-                      "transition": "none",
+                      "alignItems": "center",
+                      "flexShrink": 1,
+                      "marginBottom": 4,
+                      "width": 270,
                     }
                   }
                 >
                   <div
-                    className="css-2"
-                    disabled={false}
+                    onClick={[Function]}
+                    onMouseDown={[Function]}
+                    onMouseUp={[Function]}
+                    style={
+                      Object {
+                        "alignItems": "stretch",
+                        "borderRadius": 0,
+                        "cursor": "pointer",
+                        "display": "flex",
+                        "flexDirection": "column",
+                        "height": undefined,
+                        "lineHeight": 0,
+                        "minWidth": undefined,
+                        "position": "relative",
+                        "textAlign": "left",
+                        "transform": "none",
+                        "transition": "none",
+                      }
+                    }
                   >
                     <div
-                      style={
-                        Object {
-                          "alignItems": "center",
-                          "display": "flex",
-                          "justifyContent": "center",
-                          "minHeight": 32,
-                          "width": "100%",
-                        }
-                      }
+                      className="css-2"
+                      disabled={false}
                     >
                       <div
-                        className="box2_vertical box2_fullWidth box2_centeredChildren"
+                        style={
+                          Object {
+                            "alignItems": "center",
+                            "display": "flex",
+                            "justifyContent": "center",
+                            "minHeight": 32,
+                            "width": "100%",
+                          }
+                        }
                       >
+                        <div
+                          className="box2_vertical box2_fullWidth box2_centeredChildren"
+                        >
+                          <span
+                            className="text_BodyBig"
+                            style={
+                              Object {
+                                "textAlign": "center",
+                              }
+                            }
+                          >
+                            USD ($)
+                          </span>
+                        </div>
+                      </div>
+                      <div>
                         <span
-                          className="text_BodyBig"
+                          className="icon"
+                          onClick={null}
                           style={
                             Object {
-                              "textAlign": "center",
+                              "color": "inherit",
+                              "fontSize": 8,
+                              "hoverColor": "inherit",
+                              "marginTop": -8,
                             }
                           }
                         >
-                          USD ($)
+                          
                         </span>
                       </div>
                     </div>
-                    <div>
-                      <span
-                        className="icon"
-                        onClick={null}
-                        style={
-                          Object {
-                            "color": "inherit",
-                            "fontSize": 8,
-                            "hoverColor": "inherit",
-                            "marginTop": -8,
-                          }
-                        }
-                      >
-                        
-                      </span>
-                    </div>
                   </div>
                 </div>
+                <div
+                  className="box2_gap_horizontal_tiny"
+                />
+                <div
+                  style={
+                    Object {
+                      "alignItems": "center",
+                      "display": "flex",
+                      "flexDirection": "row",
+                      "height": 24,
+                      "justifyContent": "center",
+                    }
+                  }
+                />
               </div>
+              <span
+                className="text_BodySmall"
+                style={Object {}}
+              >
+                The display currency appears:
+              </span>
+              <span
+                className="text_BodySmall"
+                style={Object {}}
+              >
+                - near your Lumens balance
+              </span>
+              <span
+                className="text_BodySmall"
+                style={Object {}}
+              >
+                - when sending or receiving Lumens
+              </span>
+            </div>
+            <div
+              className="box2_vertical box2_fullWidth"
+              style={
+                Object {
+                  "marginTop": "auto",
+                }
+              }
+            >
               <div
-                className="box2_gap_horizontal_tiny"
+                style={
+                  Object {
+                    "backgroundColor": "rgba(0, 0, 0, 0.10)",
+                    "flex": 1,
+                    "marginBottom": 16,
+                    "maxHeight": 1,
+                    "minHeight": 1,
+                  }
+                }
               />
               <div
+                onClick={[Function]}
+                onMouseDown={[Function]}
+                onMouseUp={[Function]}
                 style={
                   Object {
                     "alignItems": "center",
+                    "borderRadius": 0,
+                    "cursor": "pointer",
                     "display": "flex",
                     "flexDirection": "row",
-                    "height": 24,
+                    "height": undefined,
                     "justifyContent": "center",
-                  }
-                }
-              />
-            </div>
-            <span
-              className="text_BodySmall"
-              style={Object {}}
-            >
-              The display currency appears:
-            </span>
-            <span
-              className="text_BodySmall"
-              style={Object {}}
-            >
-              - near your Lumens balance
-            </span>
-            <span
-              className="text_BodySmall"
-              style={Object {}}
-            >
-              - when sending or receiving Lumens
-            </span>
-          </div>
-          <div
-            className="box2_vertical box2_fullWidth"
-            style={
-              Object {
-                "borderColor": "rgba(0, 0, 0, 0.10)",
-                "borderStyle": "solid",
-                "borderTopWidth": 1,
-                "marginTop": "auto",
-                "paddingBottom": 16,
-                "paddingTop": 16,
-              }
-            }
-          >
-            <div
-              onClick={[Function]}
-              onMouseDown={[Function]}
-              onMouseUp={[Function]}
-              style={
-                Object {
-                  "alignItems": "center",
-                  "borderRadius": 0,
-                  "cursor": "pointer",
-                  "display": "flex",
-                  "flexDirection": "row",
-                  "height": undefined,
-                  "justifyContent": "center",
-                  "lineHeight": 0,
-                  "minWidth": undefined,
-                  "position": "relative",
-                  "textAlign": "left",
-                  "transform": "none",
-                  "transition": "none",
-                }
-              }
-            >
-              <div>
-                <span
-                  className="icon color_red"
-                  onClick={null}
-                  style={
-                    Object {
-                      "marginRight": 8,
-                    }
-                  }
-                >
-                  
-                </span>
-              </div>
-              <span
-                className="text_BodySemibold hover-underline"
-                style={
-                  Object {
-                    "color": "#ff4d61",
+                    "lineHeight": 0,
+                    "minWidth": undefined,
+                    "position": "relative",
+                    "textAlign": "left",
+                    "transform": "none",
+                    "transition": "none",
                   }
                 }
               >
-                Remove account
-              </span>
+                <div>
+                  <span
+                    className="icon color_red"
+                    onClick={null}
+                    style={
+                      Object {
+                        "marginRight": 8,
+                      }
+                    }
+                  >
+                    
+                  </span>
+                </div>
+                <span
+                  className="text_BodySemibold hover-underline"
+                  style={
+                    Object {
+                      "color": "#ff4d61",
+                    }
+                  }
+                >
+                  Remove account
+                </span>
+              </div>
             </div>
           </div>
         </div>

@@ -367474,7 +367474,7 @@ Array [
                     className="text_Header"
                     style={
                       Object {
-                        "marginBottom": 64,
+                        "marginBottom": 24,
                         "textAlign": "center",
                       }
                     }
@@ -367482,11 +367482,34 @@ Array [
                     Secret key
                   </span>
                   <div
+                    className="box2_horizontal box2_centered"
+                    style={
+                      Object {
+                        "backgroundColor": "#fff75a",
+                        "borderRadius": 4,
+                        "marginBottom": 24,
+                        "padding": 12,
+                        "width": "100%",
+                      }
+                    }
+                  >
+                    <span
+                      className="text_BodySmallSemibold"
+                      style={
+                        Object {
+                          "color": "rgba(71, 31, 17, 0.6)",
+                          "textAlign": "center",
+                        }
+                      }
+                    >
+                      Only paste your secret key in 100% safe places. Anyone with this key could steal your Stellar account.
+                    </span>
+                  </div>
+                  <div
                     className="box2_vertical box2_centered"
                     style={
                       Object {
                         "marginBottom": 24,
-                        "maxWidth": 272,
                         "width": "100%",
                       }
                     }
@@ -367603,71 +367626,6 @@ Array [
                         </div>
                       </div>
                     </div>
-                  </div>
-                  <div
-                    className="box2_vertical box2_centered"
-                    style={
-                      Object {
-                        "alignItems": "center",
-                      }
-                    }
-                  >
-                    <div
-                      className="box2_horizontal box2_centered"
-                      style={
-                        Object {
-                          "alignItems": "center",
-                        }
-                      }
-                    >
-                      <div
-                        style={
-                          Object {
-                            "backgroundColor": "rgba(0, 0, 0, 0.10)",
-                            "height": 1,
-                            "width": 24,
-                          }
-                        }
-                      />
-                      <div
-                        className="box2_gap_horizontal_tiny"
-                      />
-                      <div>
-                        <span
-                          className="icon color_black_10"
-                          onClick={null}
-                          style={Object {}}
-                        >
-                          
-                        </span>
-                      </div>
-                      <div
-                        className="box2_gap_horizontal_tiny"
-                      />
-                      <div
-                        style={
-                          Object {
-                            "backgroundColor": "rgba(0, 0, 0, 0.10)",
-                            "height": 1,
-                            "width": 24,
-                          }
-                        }
-                      />
-                    </div>
-                    <div
-                      className="box2_gap_vertical_xtiny"
-                    />
-                    <span
-                      className="text_BodySmall"
-                      style={
-                        Object {
-                          "marginBottom": 24,
-                          "textAlign": "center",
-                        }
-                      }
-                    >
-                      Only paste your secret key in 100% safe places.
-                    </span>
                   </div>
                   <div
                     onClick={[Function]}

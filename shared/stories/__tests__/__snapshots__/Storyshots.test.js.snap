@@ -373321,7 +373321,7 @@ Array [
                 className="box2_gap_horizontal_small"
               />
               <div
-                onClick={[Function]}
+                onClick={null}
                 onMouseDown={[Function]}
                 onMouseUp={[Function]}
                 style={
@@ -373330,7 +373330,6 @@ Array [
                     "alignSelf": undefined,
                     "backgroundColor": "#37BD99",
                     "borderRadius": 4,
-                    "cursor": "pointer",
                     "display": "inline-block",
                     "flexDirection": "column",
                     "flexGrow": 1,
@@ -373340,6 +373339,7 @@ Array [
                     "marginBottom": 16,
                     "marginTop": 16,
                     "minWidth": undefined,
+                    "opacity": 0.3,
                     "paddingLeft": 24,
                     "paddingRight": 24,
                     "position": "relative",
@@ -373362,50 +373362,43 @@ Array [
                     }
                   }
                 >
-                  <div>
-                    <span
-                      className="icon color_white_90_on_white"
-                      onClick={null}
-                      style={
-                        Object {
-                          "marginRight": 4,
-                        }
-                      }
-                    >
-                      
-                    </span>
-                  </div>
                   <span
                     className="text_BodyBig"
                     style={
                       Object {
                         "color": "#ffffff",
-                      }
-                    }
-                  >
-                    Send
-                     
-                    <span
-                      className="text_BodyBigExtrabold"
-                      style={
-                        Object {
-                          "color": "#ffffff",
-                        }
-                      }
-                    >
-                      1.234 XLM
-                    </span>
-                  </span>
-                  <span
-                    className="text_BodyBig"
-                    style={
-                      Object {
-                        "color": "#ffffff",
+                        "opacity": 0,
                         "textAlign": "center",
                         "whiteSpace": "pre",
                       }
                     }
                   />
+                  <div
+                    style={
+                      Object {
+                        "alignItems": "center",
+                        "bottom": 0,
+                        "display": "flex",
+                        "justifyContent": "center",
+                        "left": 0,
+                        "position": "absolute",
+                        "right": 0,
+                        "top": 0,
+                      }
+                    }
+                  >
+                    <img
+                      draggable="false"
+                      onClick={null}
+                      srcSet="icons/icon-progress-white-static.png 1x, icons/icon-progress-white-static@2x.png 2x"
+                      style={
+                        Object {
+                          "height": 24,
+                          "userSelect": "none",
+                        }
+                      }
+                    />
+                  </div>
                 </div>
               </div>
               <div
@@ -378999,6 +378992,7 @@ Array [
                           style={
                             Object {
                               "color": "#ff4d61",
+                              "textAlign": "left",
                               "width": "100%",
                               "wordWrap": "break-word",
                             }

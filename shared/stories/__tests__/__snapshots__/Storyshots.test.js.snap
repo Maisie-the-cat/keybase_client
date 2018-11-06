@@ -366990,8 +366990,9 @@ Array [
               "display": "flex",
               "flex": 1,
               "flexDirection": "column",
-              "height": 525,
+              "height": "525px",
               "maxWidth": "100%",
+              "overflow": "hidden",
               "position": "relative",
             }
           }
@@ -367019,6 +367020,7 @@ Array [
               }
             >
               <div
+                alwaysBounceVertical={false}
                 style={
                   Object {
                     "display": "flex",
@@ -367437,8 +367439,9 @@ Array [
               "display": "flex",
               "flex": 1,
               "flexDirection": "column",
-              "height": 525,
+              "height": "525px",
               "maxWidth": "100%",
+              "overflow": "hidden",
               "position": "relative",
             }
           }
@@ -367466,6 +367469,7 @@ Array [
               }
             >
               <div
+                alwaysBounceVertical={false}
                 style={
                   Object {
                     "display": "flex",
@@ -367804,8 +367808,9 @@ Array [
               "display": "flex",
               "flex": 1,
               "flexDirection": "column",
-              "height": 525,
+              "height": "525px",
               "maxWidth": "100%",
+              "overflow": "hidden",
               "position": "relative",
             }
           }
@@ -367833,6 +367838,7 @@ Array [
               }
             >
               <div
+                alwaysBounceVertical={false}
                 style={
                   Object {
                     "display": "flex",
@@ -368411,8 +368417,9 @@ Array [
               "display": "flex",
               "flex": 1,
               "flexDirection": "column",
-              "height": 525,
+              "height": "525px",
               "maxWidth": "100%",
+              "overflow": "hidden",
               "position": "relative",
             }
           }
@@ -368440,6 +368447,7 @@ Array [
               }
             >
               <div
+                alwaysBounceVertical={false}
                 style={
                   Object {
                     "display": "flex",
@@ -368762,9 +368770,7 @@ Array [
       style={
         Object {
           "flexGrow": 1,
-          "height": "100%",
           "position": "relative",
-          "width": 240,
         }
       }
     >
@@ -368782,439 +368788,461 @@ Array [
         <div
           style={
             Object {
-              "height": "100%",
-              "overflowY": "auto",
-              "width": "100%",
+              "flexGrow": 1,
+              "height": 600,
+              "position": "relative",
+              "width": 240,
             }
           }
         >
           <div
-            className="ReactListMock"
+            style={
+              Object {
+                "bottom": 0,
+                "left": 0,
+                "position": "absolute",
+                "right": 0,
+                "top": 0,
+              }
+            }
           >
             <div
-              onClick={[Function]}
-              onMouseDown={[Function]}
-              onMouseUp={[Function]}
               style={
                 Object {
-                  "alignItems": "stretch",
-                  "borderRadius": 0,
-                  "cursor": "pointer",
-                  "display": "flex",
-                  "flexDirection": "column",
-                  "height": undefined,
-                  "lineHeight": 0,
-                  "minWidth": undefined,
-                  "position": "relative",
-                  "textAlign": "left",
-                  "transform": "none",
-                  "transition": "none",
-                }
-              }
-            >
-              <div
-                className="box2_horizontal box2_fullWidth css-1"
-                style={
-                  Object {
-                    "backgroundColor": "#9f7bec",
-                    "height": 48,
-                  }
-                }
-              >
-                <img
-                  draggable="false"
-                  onClick={null}
-                  srcSet="icons/icon-wallet-open-32.png 1x, icons/icon-wallet-open-32@2x.png 2x"
-                  style={
-                    Object {
-                      "alignSelf": "center",
-                      "color": "rgba(0, 0, 0, 0.75)",
-                      "height": 32,
-                      "marginLeft": 8,
-                      "marginRight": 8,
-                      "userSelect": "none",
-                    }
-                  }
-                />
-                <div
-                  className="box2_vertical box2_centered"
-                  style={
-                    Object {
-                      "overflow": "hidden",
-                      "textOverflow": "ellipsis",
-                      "whiteSpace": "nowrap",
-                    }
-                  }
-                >
-                  <div
-                    className="box2_horizontal box2_fullWidth"
-                  >
-                    <div
-                      className="avatar avatar-user-size-16"
-                      style={
-                        Object {
-                          "marginRight": 4,
-                        }
-                      }
-                    >
-                      <div
-                        className="avatar-background avatar-user-size-16"
-                      />
-                      <div
-                        className="avatar-user-image avatar-user-size-16"
-                        style={
-                          Object {
-                            "backgroundImage": "-webkit-image-set(url('icons/icon-placeholder-avatar-256.png') 1x, url('icons/icon-placeholder-avatar-256.png') 2x, url('icons/icon-placeholder-avatar-192.png') 3x)",
-                            "opacity": undefined,
-                          }
-                        }
-                      />
-                    </div>
-                    <span
-                      className="text_BodySemibold"
-                      style={
-                        Object {
-                          "WebkitFontSmoothing": "antialiased",
-                          "color": "#ffffff",
-                          "fontFamily": "OpenSans",
-                          "fontWeight": 600,
-                          "overflow": "hidden",
-                          "textOverflow": "ellipsis",
-                          "textRendering": "optimizeLegibility",
-                          "whiteSpace": "nowrap",
-                        }
-                      }
-                    >
-                      cecileb's account
-                    </span>
-                  </div>
-                  <span
-                    className="text_BodySmall"
-                    style={
-                      Object {
-                        "color": "#ffffff",
-                        "overflow": "hidden",
-                        "textOverflow": "ellipsis",
-                        "whiteSpace": "nowrap",
-                      }
-                    }
-                  >
-                    280.0871234 XLM + more
-                  </span>
-                </div>
-              </div>
-              <div
-                style={
-                  Object {
-                    "backgroundColor": "rgba(0, 0, 0, 0.10)",
-                    "flex": 1,
-                    "maxHeight": 1,
-                    "minHeight": 1,
-                  }
-                }
-              />
-            </div>
-            <div
-              onClick={[Function]}
-              onMouseDown={[Function]}
-              onMouseUp={[Function]}
-              style={
-                Object {
-                  "alignItems": "stretch",
-                  "borderRadius": 0,
-                  "cursor": "pointer",
-                  "display": "flex",
-                  "flexDirection": "column",
-                  "height": undefined,
-                  "lineHeight": 0,
-                  "minWidth": undefined,
-                  "position": "relative",
-                  "textAlign": "left",
-                  "transform": "none",
-                  "transition": "none",
-                }
-              }
-            >
-              <div
-                className="box2_horizontal box2_fullWidth css-1"
-                style={
-                  Object {
-                    "height": 48,
-                  }
-                }
-              >
-                <img
-                  draggable="false"
-                  onClick={null}
-                  srcSet="icons/icon-wallet-32.png 1x, icons/icon-wallet-32@2x.png 2x"
-                  style={
-                    Object {
-                      "alignSelf": "center",
-                      "color": "rgba(0, 0, 0, 0.75)",
-                      "height": 32,
-                      "marginLeft": 8,
-                      "marginRight": 8,
-                      "userSelect": "none",
-                    }
-                  }
-                />
-                <div
-                  className="box2_vertical box2_centered"
-                  style={
-                    Object {
-                      "overflow": "hidden",
-                      "textOverflow": "ellipsis",
-                      "whiteSpace": "nowrap",
-                    }
-                  }
-                >
-                  <div
-                    className="box2_horizontal box2_fullWidth"
-                  >
-                    <span
-                      className="text_BodySemibold"
-                      style={
-                        Object {
-                          "color": "rgba(0, 0, 0, 0.75)",
-                          "overflow": "hidden",
-                          "textOverflow": "ellipsis",
-                          "whiteSpace": "nowrap",
-                        }
-                      }
-                    >
-                      Second account
-                    </span>
-                  </div>
-                  <span
-                    className="text_BodySmall"
-                    style={
-                      Object {
-                        "overflow": "hidden",
-                        "textOverflow": "ellipsis",
-                        "whiteSpace": "nowrap",
-                      }
-                    }
-                  >
-                    56.9618203 XLM
-                  </span>
-                </div>
-              </div>
-              <div
-                style={
-                  Object {
-                    "backgroundColor": "rgba(0, 0, 0, 0.10)",
-                    "flex": 1,
-                    "maxHeight": 1,
-                    "minHeight": 1,
-                  }
-                }
-              />
-            </div>
-            <div
-              onClick={[Function]}
-              onMouseDown={[Function]}
-              onMouseUp={[Function]}
-              style={
-                Object {
-                  "alignItems": "stretch",
-                  "borderRadius": 0,
-                  "cursor": "pointer",
-                  "display": "flex",
-                  "flexDirection": "column",
-                  "height": undefined,
-                  "lineHeight": 0,
-                  "minWidth": undefined,
-                  "position": "relative",
-                  "textAlign": "left",
-                  "transform": "none",
-                  "transition": "none",
-                }
-              }
-            >
-              <div
-                className="box2_horizontal box2_fullWidth css-1"
-                style={
-                  Object {
-                    "height": 48,
-                  }
-                }
-              >
-                <img
-                  draggable="false"
-                  onClick={null}
-                  srcSet="icons/icon-wallet-32.png 1x, icons/icon-wallet-32@2x.png 2x"
-                  style={
-                    Object {
-                      "alignSelf": "center",
-                      "color": "rgba(0, 0, 0, 0.75)",
-                      "height": 32,
-                      "marginLeft": 8,
-                      "marginRight": 8,
-                      "userSelect": "none",
-                    }
-                  }
-                />
-                <div
-                  className="box2_vertical box2_centered"
-                  style={
-                    Object {
-                      "overflow": "hidden",
-                      "textOverflow": "ellipsis",
-                      "whiteSpace": "nowrap",
-                    }
-                  }
-                >
-                  <div
-                    className="box2_horizontal box2_fullWidth"
-                  >
-                    <span
-                      className="text_BodySemibold"
-                      style={
-                        Object {
-                          "color": "rgba(0, 0, 0, 0.75)",
-                          "overflow": "hidden",
-                          "textOverflow": "ellipsis",
-                          "whiteSpace": "nowrap",
-                        }
-                      }
-                    >
-                      G43289XXXXX34OPMG43289XXXXX34OPM
-                    </span>
-                  </div>
-                  <span
-                    className="text_BodySmall"
-                    style={
-                      Object {
-                        "overflow": "hidden",
-                        "textOverflow": "ellipsis",
-                        "whiteSpace": "nowrap",
-                      }
-                    }
-                  >
-                    56.9618203 XLM
-                  </span>
-                </div>
-              </div>
-              <div
-                style={
-                  Object {
-                    "backgroundColor": "rgba(0, 0, 0, 0.10)",
-                    "flex": 1,
-                    "maxHeight": 1,
-                    "minHeight": 1,
-                  }
-                }
-              />
-            </div>
-            <div
-              onClick={[Function]}
-              onMouseDown={[Function]}
-              onMouseUp={[Function]}
-              style={
-                Object {
-                  "alignItems": "stretch",
-                  "borderRadius": 0,
-                  "cursor": "pointer",
-                  "display": "flex",
-                  "flexDirection": "column",
-                  "height": undefined,
-                  "lineHeight": 0,
-                  "minWidth": undefined,
-                  "position": "relative",
-                  "textAlign": "left",
-                  "transform": "none",
-                  "transition": "none",
-                }
-              }
-            >
-              <div
-                className="box2_horizontal box2_fullWidth hover_background_color_blueGrey2"
-                style={
-                  Object {
-                    "alignItems": "center",
-                    "height": 48,
-                  }
-                }
-              >
-                <img
-                  draggable="false"
-                  onClick={null}
-                  srcSet="icons/icon-wallet-placeholder-add-32.png 1x, icons/icon-wallet-placeholder-add-32@2x.png 2x"
-                  style={
-                    Object {
-                      "height": 32,
-                      "marginLeft": 8,
-                      "marginRight": 8,
-                      "userSelect": "none",
-                      "width": 32,
-                    }
-                  }
-                />
-                <span
-                  className="text_BodySemibold"
-                  style={
-                    Object {
-                      "color": "#704eba",
-                    }
-                  }
-                >
-                  Add an account
-                </span>
-              </div>
-            </div>
-            <div
-              onClick={[Function]}
-              onMouseDown={[Function]}
-              onMouseUp={[Function]}
-              style={
-                Object {
-                  "alignItems": "stretch",
-                  "backgroundColor": "#F7F9FC",
-                  "borderRadius": 0,
-                  "bottom": 0,
-                  "cursor": "pointer",
-                  "display": "flex",
-                  "flexDirection": "column",
-                  "height": 40,
-                  "justifyContent": "center",
-                  "lineHeight": 0,
-                  "minWidth": undefined,
-                  "position": "absolute",
-                  "textAlign": "left",
-                  "transform": "none",
-                  "transition": "none",
+                  "height": "100%",
+                  "overflowY": "auto",
                   "width": "100%",
                 }
               }
             >
               <div
-                className="box2_horizontal box2_centered box2_centeredChildren"
+                className="ReactListMock"
               >
-                <div>
-                  <span
-                    className="icon color_black_40"
-                    onClick={null}
-                    style={Object {}}
-                  >
-                    
-                  </span>
-                </div>
-                <span
-                  className="text_BodySemibold"
+                <div
+                  onClick={[Function]}
+                  onMouseDown={[Function]}
+                  onMouseUp={[Function]}
                   style={
                     Object {
-                      "paddingLeft": 8,
+                      "alignItems": "stretch",
+                      "borderRadius": 0,
+                      "cursor": "pointer",
+                      "display": "flex",
+                      "flexDirection": "column",
+                      "height": undefined,
+                      "lineHeight": 0,
+                      "minWidth": undefined,
                       "position": "relative",
-                      "top": -1,
+                      "textAlign": "left",
+                      "transform": "none",
+                      "transition": "none",
                     }
                   }
                 >
-                  What is Stellar?
-                </span>
+                  <div
+                    className="box2_horizontal box2_fullWidth css-1"
+                    style={
+                      Object {
+                        "backgroundColor": "#9f7bec",
+                        "height": 48,
+                      }
+                    }
+                  >
+                    <img
+                      draggable="false"
+                      onClick={null}
+                      srcSet="icons/icon-wallet-open-32.png 1x, icons/icon-wallet-open-32@2x.png 2x"
+                      style={
+                        Object {
+                          "alignSelf": "center",
+                          "color": "rgba(0, 0, 0, 0.75)",
+                          "height": 32,
+                          "marginLeft": 8,
+                          "marginRight": 8,
+                          "userSelect": "none",
+                        }
+                      }
+                    />
+                    <div
+                      className="box2_vertical box2_centered"
+                      style={
+                        Object {
+                          "overflow": "hidden",
+                          "textOverflow": "ellipsis",
+                          "whiteSpace": "nowrap",
+                        }
+                      }
+                    >
+                      <div
+                        className="box2_horizontal box2_fullWidth"
+                      >
+                        <div
+                          className="avatar avatar-user-size-16"
+                          style={
+                            Object {
+                              "marginRight": 4,
+                            }
+                          }
+                        >
+                          <div
+                            className="avatar-background avatar-user-size-16"
+                          />
+                          <div
+                            className="avatar-user-image avatar-user-size-16"
+                            style={
+                              Object {
+                                "backgroundImage": "-webkit-image-set(url('icons/icon-placeholder-avatar-256.png') 1x, url('icons/icon-placeholder-avatar-256.png') 2x, url('icons/icon-placeholder-avatar-192.png') 3x)",
+                                "opacity": undefined,
+                              }
+                            }
+                          />
+                        </div>
+                        <span
+                          className="text_BodySemibold"
+                          style={
+                            Object {
+                              "WebkitFontSmoothing": "antialiased",
+                              "color": "#ffffff",
+                              "fontFamily": "OpenSans",
+                              "fontWeight": 600,
+                              "overflow": "hidden",
+                              "textOverflow": "ellipsis",
+                              "textRendering": "optimizeLegibility",
+                              "whiteSpace": "nowrap",
+                            }
+                          }
+                        >
+                          cecileb's account
+                        </span>
+                      </div>
+                      <span
+                        className="text_BodySmall"
+                        style={
+                          Object {
+                            "color": "#ffffff",
+                            "overflow": "hidden",
+                            "textOverflow": "ellipsis",
+                            "whiteSpace": "nowrap",
+                          }
+                        }
+                      >
+                        280.0871234 XLM + more
+                      </span>
+                    </div>
+                  </div>
+                  <div
+                    style={
+                      Object {
+                        "backgroundColor": "rgba(0, 0, 0, 0.10)",
+                        "flex": 1,
+                        "maxHeight": 1,
+                        "minHeight": 1,
+                      }
+                    }
+                  />
+                </div>
+                <div
+                  onClick={[Function]}
+                  onMouseDown={[Function]}
+                  onMouseUp={[Function]}
+                  style={
+                    Object {
+                      "alignItems": "stretch",
+                      "borderRadius": 0,
+                      "cursor": "pointer",
+                      "display": "flex",
+                      "flexDirection": "column",
+                      "height": undefined,
+                      "lineHeight": 0,
+                      "minWidth": undefined,
+                      "position": "relative",
+                      "textAlign": "left",
+                      "transform": "none",
+                      "transition": "none",
+                    }
+                  }
+                >
+                  <div
+                    className="box2_horizontal box2_fullWidth css-1"
+                    style={
+                      Object {
+                        "height": 48,
+                      }
+                    }
+                  >
+                    <img
+                      draggable="false"
+                      onClick={null}
+                      srcSet="icons/icon-wallet-32.png 1x, icons/icon-wallet-32@2x.png 2x"
+                      style={
+                        Object {
+                          "alignSelf": "center",
+                          "color": "rgba(0, 0, 0, 0.75)",
+                          "height": 32,
+                          "marginLeft": 8,
+                          "marginRight": 8,
+                          "userSelect": "none",
+                        }
+                      }
+                    />
+                    <div
+                      className="box2_vertical box2_centered"
+                      style={
+                        Object {
+                          "overflow": "hidden",
+                          "textOverflow": "ellipsis",
+                          "whiteSpace": "nowrap",
+                        }
+                      }
+                    >
+                      <div
+                        className="box2_horizontal box2_fullWidth"
+                      >
+                        <span
+                          className="text_BodySemibold"
+                          style={
+                            Object {
+                              "color": "rgba(0, 0, 0, 0.75)",
+                              "overflow": "hidden",
+                              "textOverflow": "ellipsis",
+                              "whiteSpace": "nowrap",
+                            }
+                          }
+                        >
+                          Second account
+                        </span>
+                      </div>
+                      <span
+                        className="text_BodySmall"
+                        style={
+                          Object {
+                            "overflow": "hidden",
+                            "textOverflow": "ellipsis",
+                            "whiteSpace": "nowrap",
+                          }
+                        }
+                      >
+                        56.9618203 XLM
+                      </span>
+                    </div>
+                  </div>
+                  <div
+                    style={
+                      Object {
+                        "backgroundColor": "rgba(0, 0, 0, 0.10)",
+                        "flex": 1,
+                        "maxHeight": 1,
+                        "minHeight": 1,
+                      }
+                    }
+                  />
+                </div>
+                <div
+                  onClick={[Function]}
+                  onMouseDown={[Function]}
+                  onMouseUp={[Function]}
+                  style={
+                    Object {
+                      "alignItems": "stretch",
+                      "borderRadius": 0,
+                      "cursor": "pointer",
+                      "display": "flex",
+                      "flexDirection": "column",
+                      "height": undefined,
+                      "lineHeight": 0,
+                      "minWidth": undefined,
+                      "position": "relative",
+                      "textAlign": "left",
+                      "transform": "none",
+                      "transition": "none",
+                    }
+                  }
+                >
+                  <div
+                    className="box2_horizontal box2_fullWidth css-1"
+                    style={
+                      Object {
+                        "height": 48,
+                      }
+                    }
+                  >
+                    <img
+                      draggable="false"
+                      onClick={null}
+                      srcSet="icons/icon-wallet-32.png 1x, icons/icon-wallet-32@2x.png 2x"
+                      style={
+                        Object {
+                          "alignSelf": "center",
+                          "color": "rgba(0, 0, 0, 0.75)",
+                          "height": 32,
+                          "marginLeft": 8,
+                          "marginRight": 8,
+                          "userSelect": "none",
+                        }
+                      }
+                    />
+                    <div
+                      className="box2_vertical box2_centered"
+                      style={
+                        Object {
+                          "overflow": "hidden",
+                          "textOverflow": "ellipsis",
+                          "whiteSpace": "nowrap",
+                        }
+                      }
+                    >
+                      <div
+                        className="box2_horizontal box2_fullWidth"
+                      >
+                        <span
+                          className="text_BodySemibold"
+                          style={
+                            Object {
+                              "color": "rgba(0, 0, 0, 0.75)",
+                              "overflow": "hidden",
+                              "textOverflow": "ellipsis",
+                              "whiteSpace": "nowrap",
+                            }
+                          }
+                        >
+                          G43289XXXXX34OPMG43289XXXXX34OPM
+                        </span>
+                      </div>
+                      <span
+                        className="text_BodySmall"
+                        style={
+                          Object {
+                            "overflow": "hidden",
+                            "textOverflow": "ellipsis",
+                            "whiteSpace": "nowrap",
+                          }
+                        }
+                      >
+                        56.9618203 XLM
+                      </span>
+                    </div>
+                  </div>
+                  <div
+                    style={
+                      Object {
+                        "backgroundColor": "rgba(0, 0, 0, 0.10)",
+                        "flex": 1,
+                        "maxHeight": 1,
+                        "minHeight": 1,
+                      }
+                    }
+                  />
+                </div>
+                <div
+                  onClick={[Function]}
+                  onMouseDown={[Function]}
+                  onMouseUp={[Function]}
+                  style={
+                    Object {
+                      "alignItems": "stretch",
+                      "borderRadius": 0,
+                      "cursor": "pointer",
+                      "display": "flex",
+                      "flexDirection": "column",
+                      "height": undefined,
+                      "lineHeight": 0,
+                      "minWidth": undefined,
+                      "position": "relative",
+                      "textAlign": "left",
+                      "transform": "none",
+                      "transition": "none",
+                    }
+                  }
+                >
+                  <div
+                    className="box2_horizontal box2_fullWidth hover_background_color_blueGrey2"
+                    style={
+                      Object {
+                        "alignItems": "center",
+                        "height": 48,
+                      }
+                    }
+                  >
+                    <img
+                      draggable="false"
+                      onClick={null}
+                      srcSet="icons/icon-wallet-placeholder-add-32.png 1x, icons/icon-wallet-placeholder-add-32@2x.png 2x"
+                      style={
+                        Object {
+                          "height": 32,
+                          "marginLeft": 8,
+                          "marginRight": 8,
+                          "userSelect": "none",
+                          "width": 32,
+                        }
+                      }
+                    />
+                    <span
+                      className="text_BodySemibold"
+                      style={
+                        Object {
+                          "color": "#704eba",
+                        }
+                      }
+                    >
+                      Add an account
+                    </span>
+                  </div>
+                </div>
               </div>
             </div>
           </div>
         </div>
+      </div>
+    </div>
+    <div
+      onClick={[Function]}
+      onMouseDown={[Function]}
+      onMouseUp={[Function]}
+      style={
+        Object {
+          "alignItems": "stretch",
+          "backgroundColor": "#F7F9FC",
+          "borderRadius": 0,
+          "cursor": "pointer",
+          "display": "flex",
+          "flexDirection": "column",
+          "height": 40,
+          "justifyContent": "center",
+          "lineHeight": 0,
+          "minWidth": undefined,
+          "position": "relative",
+          "textAlign": "left",
+          "transform": "none",
+          "transition": "none",
+          "width": "100%",
+        }
+      }
+    >
+      <div
+        className="box2_horizontal box2_centered box2_centeredChildren"
+      >
+        <div>
+          <span
+            className="icon color_black_40"
+            onClick={null}
+            style={Object {}}
+          >
+            
+          </span>
+        </div>
+        <span
+          className="text_BodySemibold"
+          style={
+            Object {
+              "paddingLeft": 8,
+              "position": "relative",
+              "top": -1,
+            }
+          }
+        >
+          What is Stellar?
+        </span>
       </div>
     </div>
     <div
@@ -370793,8 +370821,9 @@ Array [
               "display": "flex",
               "flex": 1,
               "flexDirection": "column",
-              "height": 525,
+              "height": "525px",
               "maxWidth": "100%",
+              "overflow": "hidden",
               "position": "relative",
             }
           }
@@ -370822,6 +370851,7 @@ Array [
               }
             >
               <div
+                alwaysBounceVertical={false}
                 style={
                   Object {
                     "display": "flex",
@@ -371015,141 +371045,6 @@ Array [
                       </span>
                     </div>
                   </div>
-                  <div
-                    className="box2_vertical box2_fullWidth"
-                    style={
-                      Object {
-                        "flex": 1,
-                        "justifyContent": "flex-end",
-                      }
-                    }
-                  >
-                    <div
-                      style={
-                        Object {
-                          "alignItems": "center",
-                          "display": "flex",
-                          "flexDirection": "row",
-                          "justifyContent": "center",
-                          "minHeight": 0,
-                          "width": "100%",
-                        }
-                      }
-                    >
-                      <div
-                        onClick={[Function]}
-                        onMouseDown={[Function]}
-                        onMouseUp={[Function]}
-                        style={
-                          Object {
-                            "alignItems": "center",
-                            "alignSelf": "center",
-                            "backgroundColor": "#e6e6e6",
-                            "borderRadius": 4,
-                            "cursor": "pointer",
-                            "display": "inline-block",
-                            "flexDirection": "column",
-                            "height": 32,
-                            "justifyContent": "center",
-                            "lineHeight": "inherit",
-                            "minWidth": undefined,
-                            "paddingLeft": 24,
-                            "paddingRight": 24,
-                            "position": "relative",
-                            "textAlign": "left",
-                            "transform": "none",
-                            "transition": "none",
-                          }
-                        }
-                      >
-                        <div
-                          style={
-                            Object {
-                              "alignItems": "center",
-                              "display": "flex",
-                              "flexDirection": "row",
-                              "height": "100%",
-                              "justifyContent": "center",
-                              "position": "relative",
-                            }
-                          }
-                        >
-                          <span
-                            className="text_BodyBig"
-                            style={
-                              Object {
-                                "color": "rgba(0, 0, 0, 0.75)",
-                                "textAlign": "center",
-                                "whiteSpace": "pre",
-                              }
-                            }
-                          >
-                            Cancel
-                          </span>
-                        </div>
-                      </div>
-                      <div
-                        style={
-                          Object {
-                            "height": 8,
-                            "width": 8,
-                          }
-                        }
-                      />
-                      <div
-                        onClick={null}
-                        onMouseDown={[Function]}
-                        onMouseUp={[Function]}
-                        style={
-                          Object {
-                            "alignItems": "center",
-                            "alignSelf": "center",
-                            "backgroundColor": "#845cdb",
-                            "borderRadius": 4,
-                            "display": "inline-block",
-                            "flexDirection": "column",
-                            "height": 32,
-                            "justifyContent": "center",
-                            "lineHeight": "inherit",
-                            "minWidth": undefined,
-                            "opacity": 0.3,
-                            "paddingLeft": 24,
-                            "paddingRight": 24,
-                            "position": "relative",
-                            "textAlign": "left",
-                            "transform": "none",
-                            "transition": "none",
-                          }
-                        }
-                      >
-                        <div
-                          style={
-                            Object {
-                              "alignItems": "center",
-                              "display": "flex",
-                              "flexDirection": "row",
-                              "height": "100%",
-                              "justifyContent": "center",
-                              "position": "relative",
-                            }
-                          }
-                        >
-                          <span
-                            className="text_BodyBig"
-                            style={
-                              Object {
-                                "color": "#ffffff",
-                                "textAlign": "center",
-                                "whiteSpace": "pre",
-                              }
-                            }
-                          >
-                            Done
-                          </span>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
                 </div>
               </div>
             </div>
@@ -371240,8 +371135,9 @@ Array [
               "display": "flex",
               "flex": 1,
               "flexDirection": "column",
-              "height": 525,
+              "height": "525px",
               "maxWidth": "100%",
+              "overflow": "hidden",
               "position": "relative",
             }
           }
@@ -371269,6 +371165,7 @@ Array [
               }
             >
               <div
+                alwaysBounceVertical={false}
                 style={
                   Object {
                     "display": "flex",
@@ -371478,141 +371375,6 @@ Array [
                       </span>
                     </div>
                   </div>
-                  <div
-                    className="box2_vertical box2_fullWidth"
-                    style={
-                      Object {
-                        "flex": 1,
-                        "justifyContent": "flex-end",
-                      }
-                    }
-                  >
-                    <div
-                      style={
-                        Object {
-                          "alignItems": "center",
-                          "display": "flex",
-                          "flexDirection": "row",
-                          "justifyContent": "center",
-                          "minHeight": 0,
-                          "width": "100%",
-                        }
-                      }
-                    >
-                      <div
-                        onClick={[Function]}
-                        onMouseDown={[Function]}
-                        onMouseUp={[Function]}
-                        style={
-                          Object {
-                            "alignItems": "center",
-                            "alignSelf": "center",
-                            "backgroundColor": "#e6e6e6",
-                            "borderRadius": 4,
-                            "cursor": "pointer",
-                            "display": "inline-block",
-                            "flexDirection": "column",
-                            "height": 32,
-                            "justifyContent": "center",
-                            "lineHeight": "inherit",
-                            "minWidth": undefined,
-                            "paddingLeft": 24,
-                            "paddingRight": 24,
-                            "position": "relative",
-                            "textAlign": "left",
-                            "transform": "none",
-                            "transition": "none",
-                          }
-                        }
-                      >
-                        <div
-                          style={
-                            Object {
-                              "alignItems": "center",
-                              "display": "flex",
-                              "flexDirection": "row",
-                              "height": "100%",
-                              "justifyContent": "center",
-                              "position": "relative",
-                            }
-                          }
-                        >
-                          <span
-                            className="text_BodyBig"
-                            style={
-                              Object {
-                                "color": "rgba(0, 0, 0, 0.75)",
-                                "textAlign": "center",
-                                "whiteSpace": "pre",
-                              }
-                            }
-                          >
-                            Cancel
-                          </span>
-                        </div>
-                      </div>
-                      <div
-                        style={
-                          Object {
-                            "height": 8,
-                            "width": 8,
-                          }
-                        }
-                      />
-                      <div
-                        onClick={[Function]}
-                        onMouseDown={[Function]}
-                        onMouseUp={[Function]}
-                        style={
-                          Object {
-                            "alignItems": "center",
-                            "alignSelf": "center",
-                            "backgroundColor": "#845cdb",
-                            "borderRadius": 4,
-                            "cursor": "pointer",
-                            "display": "inline-block",
-                            "flexDirection": "column",
-                            "height": 32,
-                            "justifyContent": "center",
-                            "lineHeight": "inherit",
-                            "minWidth": undefined,
-                            "paddingLeft": 24,
-                            "paddingRight": 24,
-                            "position": "relative",
-                            "textAlign": "left",
-                            "transform": "none",
-                            "transition": "none",
-                          }
-                        }
-                      >
-                        <div
-                          style={
-                            Object {
-                              "alignItems": "center",
-                              "display": "flex",
-                              "flexDirection": "row",
-                              "height": "100%",
-                              "justifyContent": "center",
-                              "position": "relative",
-                            }
-                          }
-                        >
-                          <span
-                            className="text_BodyBig"
-                            style={
-                              Object {
-                                "color": "#ffffff",
-                                "textAlign": "center",
-                                "whiteSpace": "pre",
-                              }
-                            }
-                          >
-                            Done
-                          </span>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
                 </div>
               </div>
             </div>
@@ -371703,8 +371465,9 @@ Array [
               "display": "flex",
               "flex": 1,
               "flexDirection": "column",
-              "height": 525,
+              "height": "525px",
               "maxWidth": "100%",
+              "overflow": "hidden",
               "position": "relative",
             }
           }
@@ -371732,6 +371495,7 @@ Array [
               }
             >
               <div
+                alwaysBounceVertical={false}
                 style={
                   Object {
                     "display": "flex",
@@ -371923,141 +371687,6 @@ Array [
                       >
                         Your account name is encrypted and only visible to you.
                       </span>
-                    </div>
-                  </div>
-                  <div
-                    className="box2_vertical box2_fullWidth"
-                    style={
-                      Object {
-                        "flex": 1,
-                        "justifyContent": "flex-end",
-                      }
-                    }
-                  >
-                    <div
-                      style={
-                        Object {
-                          "alignItems": "center",
-                          "display": "flex",
-                          "flexDirection": "row",
-                          "justifyContent": "center",
-                          "minHeight": 0,
-                          "width": "100%",
-                        }
-                      }
-                    >
-                      <div
-                        onClick={[Function]}
-                        onMouseDown={[Function]}
-                        onMouseUp={[Function]}
-                        style={
-                          Object {
-                            "alignItems": "center",
-                            "alignSelf": "center",
-                            "backgroundColor": "#e6e6e6",
-                            "borderRadius": 4,
-                            "cursor": "pointer",
-                            "display": "inline-block",
-                            "flexDirection": "column",
-                            "height": 32,
-                            "justifyContent": "center",
-                            "lineHeight": "inherit",
-                            "minWidth": undefined,
-                            "paddingLeft": 24,
-                            "paddingRight": 24,
-                            "position": "relative",
-                            "textAlign": "left",
-                            "transform": "none",
-                            "transition": "none",
-                          }
-                        }
-                      >
-                        <div
-                          style={
-                            Object {
-                              "alignItems": "center",
-                              "display": "flex",
-                              "flexDirection": "row",
-                              "height": "100%",
-                              "justifyContent": "center",
-                              "position": "relative",
-                            }
-                          }
-                        >
-                          <span
-                            className="text_BodyBig"
-                            style={
-                              Object {
-                                "color": "rgba(0, 0, 0, 0.75)",
-                                "textAlign": "center",
-                                "whiteSpace": "pre",
-                              }
-                            }
-                          >
-                            Cancel
-                          </span>
-                        </div>
-                      </div>
-                      <div
-                        style={
-                          Object {
-                            "height": 8,
-                            "width": 8,
-                          }
-                        }
-                      />
-                      <div
-                        onClick={[Function]}
-                        onMouseDown={[Function]}
-                        onMouseUp={[Function]}
-                        style={
-                          Object {
-                            "alignItems": "center",
-                            "alignSelf": "center",
-                            "backgroundColor": "#845cdb",
-                            "borderRadius": 4,
-                            "cursor": "pointer",
-                            "display": "inline-block",
-                            "flexDirection": "column",
-                            "height": 32,
-                            "justifyContent": "center",
-                            "lineHeight": "inherit",
-                            "minWidth": undefined,
-                            "paddingLeft": 24,
-                            "paddingRight": 24,
-                            "position": "relative",
-                            "textAlign": "left",
-                            "transform": "none",
-                            "transition": "none",
-                          }
-                        }
-                      >
-                        <div
-                          style={
-                            Object {
-                              "alignItems": "center",
-                              "display": "flex",
-                              "flexDirection": "row",
-                              "height": "100%",
-                              "justifyContent": "center",
-                              "position": "relative",
-                            }
-                          }
-                        >
-                          <span
-                            className="text_BodyBig"
-                            style={
-                              Object {
-                                "color": "#ffffff",
-                                "textAlign": "center",
-                                "whiteSpace": "pre",
-                              }
-                            }
-                          >
-                            Done
-                          </span>
-                        </div>
-                      </div>
                     </div>
                   </div>
                 </div>
@@ -377854,8 +377483,9 @@ Array [
                 "display": "flex",
                 "flex": 1,
                 "flexDirection": "column",
-                "height": 525,
+                "height": "525px",
                 "maxWidth": "100%",
+                "overflow": "hidden",
                 "position": "relative",
               }
             }
@@ -377883,6 +377513,7 @@ Array [
                 }
               >
                 <div
+                  alwaysBounceVertical={false}
                   style={
                     Object {
                       "display": "flex",
@@ -378291,7 +377922,6 @@ Array [
       }
     >
       <div
-        onClick={[Function]}
         style={
           Object {
             "alignItems": "center",
@@ -378325,8 +377955,8 @@ Array [
         >
           <div>
             <span
-              className="icon color_white_90_on_white hover_color_black_60"
-              onClick={[Function]}
+              className="icon color_white_90_on_white"
+              onClick={null}
               style={
                 Object {
                   "cursor": "pointer",
@@ -378348,8 +377978,9 @@ Array [
                 "display": "flex",
                 "flex": 1,
                 "flexDirection": "column",
-                "height": 525,
+                "height": "525px",
                 "maxWidth": "100%",
+                "overflow": "hidden",
                 "position": "relative",
               }
             }
@@ -378432,6 +378063,7 @@ Array [
                 }
               >
                 <div
+                  alwaysBounceVertical={false}
                   style={
                     Object {
                       "display": "flex",
@@ -378860,8 +378492,9 @@ Array [
                 "display": "flex",
                 "flex": 1,
                 "flexDirection": "column",
-                "height": 525,
+                "height": "525px",
                 "maxWidth": "100%",
+                "overflow": "hidden",
                 "position": "relative",
               }
             }
@@ -378889,6 +378522,7 @@ Array [
                 }
               >
                 <div
+                  alwaysBounceVertical={false}
                   style={
                     Object {
                       "display": "flex",
@@ -379370,8 +379004,9 @@ Array [
                 "display": "flex",
                 "flex": 1,
                 "flexDirection": "column",
-                "height": 525,
+                "height": "525px",
                 "maxWidth": "100%",
+                "overflow": "hidden",
                 "position": "relative",
               }
             }
@@ -379399,6 +379034,7 @@ Array [
                 }
               >
                 <div
+                  alwaysBounceVertical={false}
                   style={
                     Object {
                       "display": "flex",
@@ -379942,8 +379578,9 @@ Array [
                 "display": "flex",
                 "flex": 1,
                 "flexDirection": "column",
-                "height": 525,
+                "height": "525px",
                 "maxWidth": "100%",
+                "overflow": "hidden",
                 "position": "relative",
               }
             }
@@ -379971,6 +379608,7 @@ Array [
                 }
               >
                 <div
+                  alwaysBounceVertical={false}
                   style={
                     Object {
                       "display": "flex",
@@ -449395,8 +449033,9 @@ Array [
               "display": "flex",
               "flex": 1,
               "flexDirection": "column",
-              "height": 525,
+              "height": "525px",
               "maxWidth": "100%",
+              "overflow": "hidden",
               "position": "relative",
             }
           }
@@ -449424,6 +449063,7 @@ Array [
               }
             >
               <div
+                alwaysBounceVertical={false}
                 style={
                   Object {
                     "display": "flex",
@@ -449437,7 +449077,7 @@ Array [
                   style={
                     Object {
                       "backgroundColor": "#fff75a",
-                      "borderRadius": 4,
+                      "borderRadius": "inherit",
                       "flexGrow": 1,
                       "paddingBottom": 64,
                       "paddingLeft": 24,
@@ -449752,8 +449392,9 @@ Array [
               "display": "flex",
               "flex": 1,
               "flexDirection": "column",
-              "height": 525,
+              "height": "525px",
               "maxWidth": "100%",
+              "overflow": "hidden",
               "position": "relative",
             }
           }
@@ -449781,6 +449422,7 @@ Array [
               }
             >
               <div
+                alwaysBounceVertical={false}
                 style={
                   Object {
                     "display": "flex",
@@ -449794,7 +449436,7 @@ Array [
                   style={
                     Object {
                       "backgroundColor": "#fff75a",
-                      "borderRadius": 4,
+                      "borderRadius": "inherit",
                       "flexGrow": 1,
                       "paddingBottom": 64,
                       "paddingLeft": 24,
@@ -450082,8 +449724,9 @@ Array [
               "display": "flex",
               "flex": 1,
               "flexDirection": "column",
-              "height": 525,
+              "height": "525px",
               "maxWidth": "100%",
+              "overflow": "hidden",
               "position": "relative",
             }
           }
@@ -450111,6 +449754,7 @@ Array [
               }
             >
               <div
+                alwaysBounceVertical={false}
                 style={
                   Object {
                     "display": "flex",
@@ -450124,7 +449768,7 @@ Array [
                   style={
                     Object {
                       "backgroundColor": "#fff75a",
-                      "borderRadius": 4,
+                      "borderRadius": "inherit",
                       "flexGrow": 1,
                       "paddingBottom": 64,
                       "paddingLeft": 24,
@@ -450412,8 +450056,9 @@ Array [
               "display": "flex",
               "flex": 1,
               "flexDirection": "column",
-              "height": 525,
+              "height": "525px",
               "maxWidth": "100%",
+              "overflow": "hidden",
               "position": "relative",
             }
           }
@@ -450441,6 +450086,7 @@ Array [
               }
             >
               <div
+                alwaysBounceVertical={false}
                 style={
                   Object {
                     "display": "flex",
@@ -450748,8 +450394,9 @@ Array [
               "display": "flex",
               "flex": 1,
               "flexDirection": "column",
-              "height": 525,
+              "height": "525px",
               "maxWidth": "100%",
+              "overflow": "hidden",
               "position": "relative",
             }
           }
@@ -450777,6 +450424,7 @@ Array [
               }
             >
               <div
+                alwaysBounceVertical={false}
                 style={
                   Object {
                     "display": "flex",
@@ -451084,8 +450732,9 @@ Array [
               "display": "flex",
               "flex": 1,
               "flexDirection": "column",
-              "height": 525,
+              "height": "525px",
               "maxWidth": "100%",
+              "overflow": "hidden",
               "position": "relative",
             }
           }
@@ -451113,6 +450762,7 @@ Array [
               }
             >
               <div
+                alwaysBounceVertical={false}
                 style={
                   Object {
                     "display": "flex",
@@ -451184,6 +450834,7 @@ Array [
                         "marginBottom": 24,
                         "marginLeft": 16,
                         "marginRight": 16,
+                        "textAlign": "center",
                       }
                     }
                   >

@@ -368584,119 +368584,117 @@ Array [
                     }
                   }
                 >
-                  <img
-                    draggable="false"
-                    onClick={null}
-                    srcSet="icons/icon-wallet-add-48.png 1x, icons/icon-wallet-add-48@2x.png 2x"
-                    style={
-                      Object {
-                        "height": 48,
-                        "userSelect": "none",
-                        "width": 48,
-                      }
-                    }
-                  />
-                  <span
-                    className="text_Header"
-                    style={
-                      Object {
-                        "marginBottom": 24,
-                        "marginTop": 24,
-                      }
-                    }
-                  >
-                    Name your account
-                  </span>
                   <div
                     className="box2_vertical box2_fullWidth"
                     style={
                       Object {
-                        "alignItems": "flex-start",
-                        "width": "100%",
+                        "flex": 1,
                       }
                     }
                   >
-                    <span
-                      className="text_BodySmallSemibold"
-                      style={
-                        Object {
-                          "color": "#4C8EFF",
-                        }
-                      }
-                    >
-                      Account name
-                    </span>
                     <div
-                      className="box2_gap_vertical_xtiny"
+                      className="box2_gap_vertical_medium"
                     />
                     <div
+                      className="box2_vertical box2_centered box2_centeredChildren"
+                    >
+                      <img
+                        draggable="false"
+                        onClick={null}
+                        srcSet="icons/icon-wallet-add-48.png 1x, icons/icon-wallet-add-48@2x.png 2x"
+                        style={
+                          Object {
+                            "userSelect": "none",
+                          }
+                        }
+                      />
+                      <span
+                        className="text_Header"
+                        style={Object {}}
+                      >
+                        Name your account
+                      </span>
+                    </div>
+                    <div
+                      className="box2_gap_vertical_medium"
+                    />
+                    <div
+                      className="box2_vertical box2_fullWidth"
                       style={
                         Object {
-                          "alignItems": "center",
-                          "display": "flex",
-                          "flexDirection": "column",
-                          "margin": 0,
-                          "marginBottom": 16,
-                          "marginTop": 16,
+                          "alignItems": "flex-start",
                           "width": "100%",
                         }
                       }
                     >
-                      <style>
-                        ::-webkit-input-placeholder { color: rgba(0,0,0,.4); }
-                      </style>
-                      <input
-                        autoFocus={true}
-                        maxlength={24}
-                        onBlur={[Function]}
-                        onChange={[Function]}
-                        onCompositionEnd={[Function]}
-                        onCompositionStart={[Function]}
-                        onFocus={[Function]}
-                        onKeyDown={[Function]}
-                        onKeyUp={[Function]}
+                      <span
+                        className="text_BodySmallSemibold"
                         style={
                           Object {
-                            "WebkitFontSmoothing": "antialiased",
-                            "backgroundColor": "rgba(0, 0, 0, 0)",
-                            "border": "none",
-                            "borderBottom": "1px solid rgba(0, 0, 0, 0)",
+                            "color": "#4C8EFF",
+                          }
+                        }
+                      >
+                        Account name
+                      </span>
+                      <div
+                        className="box2_gap_vertical_xtiny"
+                      />
+                      <div
+                        className="box2_horizontal box2_centered"
+                        style={
+                          Object {
+                            "alignItems": "center",
                             "borderColor": "rgba(0, 0, 0, 0.10)",
                             "borderRadius": 4,
                             "borderStyle": "solid",
                             "borderWidth": 1,
-                            "color": "rgba(0, 0, 0, 0.75)",
-                            "flex": 1,
-                            "fontFamily": "OpenSans",
-                            "fontSize": 16,
-                            "fontWeight": 600,
-                            "height": 28,
-                            "lineHeight": "20px",
-                            "maxWidth": 460,
-                            "minWidth": 0,
-                            "outlineWidth": 0,
+                            "margin": 0,
                             "padding": 4,
-                            "textAlign": "left",
-                            "textRendering": "optimizeLegibility",
                             "width": "100%",
                           }
                         }
-                        type="text"
-                        value=""
-                      />
+                      >
+                        <style>
+                          ::-webkit-input-placeholder { color: rgba(0, 0, 0, 0.40); }
+                 ::-webkit-outer-spin-button, ::-webkit-inner-spin-button {-webkit-appearance: none; margin: 0;}
+                        </style>
+                        <input
+                          autoFocus={true}
+                          maxLength={24}
+                          onBlur={[Function]}
+                          onChange={[Function]}
+                          onCompositionEnd={[Function]}
+                          onCompositionStart={[Function]}
+                          onFocus={[Function]}
+                          onKeyDown={[Function]}
+                          onKeyUp={[Function]}
+                          style={
+                            Object {
+                              "WebkitFontSmoothing": "antialiased",
+                              "borderWidth": 0,
+                              "color": "rgba(0, 0, 0, 0.75)",
+                              "flex": 1,
+                              "fontFamily": "OpenSans",
+                              "fontSize": 13,
+                              "fontWeight": 600,
+                              "lineHeight": "unset",
+                              "margin": 0,
+                              "minWidth": 0,
+                              "outline": "none",
+                              "textRendering": "optimizeLegibility",
+                              "width": "100%",
+                            }
+                          }
+                          value=""
+                        />
+                      </div>
                     </div>
-                  </div>
-                  <div
-                    className="box2_vertical box2_centered"
-                    style={
-                      Object {
-                        "alignItems": "center",
-                        "marginTop": 24,
-                      }
-                    }
-                  >
                     <div
-                      className="box2_horizontal box2_centered"
+                      className="box2_gap_vertical_medium"
+                    />
+                    <div
+                      className="box2_vertical box2_centered"
                       style={
                         Object {
                           "alignItems": "center",
@@ -368704,55 +368702,64 @@ Array [
                       }
                     >
                       <div
+                        className="box2_horizontal box2_centered"
                         style={
                           Object {
-                            "backgroundColor": "rgba(0, 0, 0, 0.10)",
-                            "height": 1,
-                            "width": 24,
-                          }
-                        }
-                      />
-                      <div
-                        className="box2_gap_horizontal_tiny"
-                      />
-                      <div>
-                        <span
-                          className="icon color_black_10"
-                          onClick={null}
-                          style={Object {}}
-                        >
-                          
-                        </span>
-                      </div>
-                      <div
-                        className="box2_gap_horizontal_tiny"
-                      />
-                      <div
-                        style={
-                          Object {
-                            "backgroundColor": "rgba(0, 0, 0, 0.10)",
-                            "height": 1,
-                            "width": 24,
-                          }
-                        }
-                      />
-                    </div>
-                    <div
-                      className="box2_gap_vertical_xtiny"
-                    />
-                    <div
-                      className="box2_vertical box2_fullWidth"
-                    >
-                      <span
-                        className="text_BodySmall"
-                        style={
-                          Object {
-                            "textAlign": "center",
+                            "alignItems": "center",
                           }
                         }
                       >
-                        Your account name is encrypted and only visible to you.
-                      </span>
+                        <div
+                          style={
+                            Object {
+                              "backgroundColor": "rgba(0, 0, 0, 0.10)",
+                              "height": 1,
+                              "width": 24,
+                            }
+                          }
+                        />
+                        <div
+                          className="box2_gap_horizontal_tiny"
+                        />
+                        <div>
+                          <span
+                            className="icon color_black_10"
+                            onClick={null}
+                            style={Object {}}
+                          >
+                            
+                          </span>
+                        </div>
+                        <div
+                          className="box2_gap_horizontal_tiny"
+                        />
+                        <div
+                          style={
+                            Object {
+                              "backgroundColor": "rgba(0, 0, 0, 0.10)",
+                              "height": 1,
+                              "width": 24,
+                            }
+                          }
+                        />
+                      </div>
+                      <div
+                        className="box2_gap_vertical_xtiny"
+                      />
+                      <div
+                        className="box2_vertical box2_fullWidth"
+                      >
+                        <span
+                          className="text_BodySmall"
+                          style={
+                            Object {
+                              "textAlign": "center",
+                            }
+                          }
+                        >
+                          Your account name is encrypted and only visible to you.
+                        </span>
+                      </div>
                     </div>
                   </div>
                   <div
@@ -368888,6 +368895,413 @@ Array [
                           </span>
                         </div>
                       </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div
+      id="modal-root"
+    />
+  </div>,
+  <div
+    pointerEvents="box-none"
+    style={
+      Object {
+        "position": "absolute",
+      }
+    }
+  />,
+]
+`;
+
+exports[`Storyshots Wallets Export secret key (loading) 1`] = `
+Array [
+  <div
+    style={
+      Object {
+        "height": "100%",
+        "width": "100%",
+      }
+    }
+  >
+    <div
+      onClick={[Function]}
+      style={
+        Object {
+          "alignItems": "center",
+          "background": "rgba(0, 0, 0, 0.60)",
+          "bottom": 0,
+          "display": "flex",
+          "flexDirection": "column",
+          "justifyContent": "center",
+          "left": 0,
+          "paddingBottom": 16,
+          "paddingLeft": 40,
+          "paddingRight": 40,
+          "paddingTop": 16,
+          "position": "absolute",
+          "right": 0,
+          "top": 0,
+          "zIndex": 30,
+        }
+      }
+    >
+      <div
+        style={
+          Object {
+            "display": "flex",
+            "flexDirection": "row",
+            "maxHeight": "100%",
+            "maxWidth": "100%",
+            "position": "relative",
+          }
+        }
+      >
+        <div>
+          <span
+            className="icon color_white_90_on_white hover_color_black_60"
+            onClick={[Function]}
+            style={
+              Object {
+                "cursor": "pointer",
+                "position": "absolute",
+                "right": -22,
+              }
+            }
+          >
+            
+          </span>
+        </div>
+        <div
+          onClick={[Function]}
+          style={
+            Object {
+              "background": "#ffffff",
+              "borderRadius": 4,
+              "boxShadow": "0 2px 5px 0 rgba(0, 0, 0, 0.20)",
+              "display": "flex",
+              "flex": 1,
+              "flexDirection": "column",
+              "height": "525px",
+              "maxWidth": "100%",
+              "overflow": "hidden",
+              "position": "relative",
+            }
+          }
+        >
+          <div
+            className="box2_vertical box2_centered"
+            style={
+              Object {
+                "borderRadius": 4,
+                "height": 525,
+                "width": 360,
+              }
+            }
+          >
+            <div
+              style={
+                Object {
+                  "display": "flex",
+                  "flexDirection": "column",
+                  "flexGrow": 1,
+                  "height": "100%",
+                  "overflow": "auto",
+                  "width": "100%",
+                }
+              }
+            >
+              <div
+                alwaysBounceVertical={false}
+                style={
+                  Object {
+                    "display": "flex",
+                    "flexDirection": "column",
+                    "flexGrow": 1,
+                  }
+                }
+              >
+                <div
+                  className="box2_vertical box2_fullHeight box2_fullWidth box2_centeredChildren"
+                  style={
+                    Object {
+                      "borderRadius": "inherit",
+                      "flexGrow": 1,
+                      "paddingBottom": 64,
+                      "paddingLeft": 24,
+                      "paddingRight": 24,
+                      "paddingTop": 64,
+                      "textAlign": "center",
+                    }
+                  }
+                >
+                  <img
+                    draggable="false"
+                    onClick={null}
+                    srcSet="icons/icon-wallet-secret-key-48.png 1x, icons/icon-wallet-secret-key-48@2x.png 2x"
+                    style={
+                      Object {
+                        "marginBottom": 16,
+                        "userSelect": "none",
+                      }
+                    }
+                  />
+                  <span
+                    className="text_BodySmallSemibold"
+                    style={Object {}}
+                  >
+                    Money for Sneakers
+                  </span>
+                  <span
+                    className="text_Header"
+                    style={
+                      Object {
+                        "marginBottom": 24,
+                        "textAlign": "center",
+                      }
+                    }
+                  >
+                    Secret key
+                  </span>
+                  <div
+                    className="box2_horizontal box2_centered"
+                    style={
+                      Object {
+                        "backgroundColor": "#fff75a",
+                        "borderRadius": 4,
+                        "marginBottom": 24,
+                        "padding": 12,
+                        "width": "100%",
+                      }
+                    }
+                  >
+                    <span
+                      className="text_BodySmallSemibold"
+                      style={
+                        Object {
+                          "color": "rgba(71, 31, 17, 0.6)",
+                          "textAlign": "center",
+                        }
+                      }
+                    >
+                      Only paste your secret key in 100% safe places. Anyone with this key could steal your Stellar account.
+                    </span>
+                  </div>
+                  <div
+                    className="box2_vertical box2_fullWidth"
+                    style={
+                      Object {
+                        "marginBottom": 24,
+                        "position": "relative",
+                      }
+                    }
+                  >
+                    <div
+                      className="box2_horizontal box2_centered"
+                      style={
+                        Object {
+                          "alignItems": "center",
+                          "backgroundColor": "#EBF2FC",
+                          "borderRadius": 4,
+                          "flexGrow": 1,
+                          "maxWidth": 460,
+                          "overflow": "hidden",
+                          "paddingLeft": 12,
+                          "position": "relative",
+                          "width": "100%",
+                        }
+                      }
+                    >
+                      <span
+                        className="text_Body"
+                        style={
+                          Object {
+                            "WebkitFontSmoothing": "antialiased",
+                            "color": "#4C8EFF",
+                            "cursor": "text",
+                            "flexGrow": 1,
+                            "flexShrink": 1,
+                            "fontFamily": "Source Code Pro",
+                            "fontSize": 13,
+                            "fontWeight": 600,
+                            "minWidth": 0,
+                            "textAlign": "left",
+                            "textRendering": "optimizeLegibility",
+                            "userSelect": "all",
+                            "wordBreak": "break-all",
+                          }
+                        }
+                      >
+                        •••••••••••• 
+                        <span
+                          className="text_BodySmallPrimaryLink hover-underline"
+                          onClick={[Function]}
+                          style={
+                            Object {
+                              "cursor": "pointer",
+                              "marginLeft": 8,
+                            }
+                          }
+                        >
+                          Reveal
+                        </span>
+                      </span>
+                      <div
+                        onClick={[Function]}
+                        onMouseDown={[Function]}
+                        onMouseUp={[Function]}
+                        style={
+                          Object {
+                            "alignItems": "center",
+                            "alignSelf": "center",
+                            "backgroundColor": "#4C8EFF",
+                            "borderRadius": 4,
+                            "cursor": "pointer",
+                            "display": "inline-block",
+                            "flexDirection": "column",
+                            "height": 32,
+                            "justifyContent": "center",
+                            "lineHeight": "inherit",
+                            "minWidth": undefined,
+                            "paddingBottom": 6,
+                            "paddingLeft": 17,
+                            "paddingRight": 17,
+                            "paddingTop": 6,
+                            "position": "relative",
+                            "textAlign": "left",
+                            "transform": "none",
+                            "transition": "none",
+                          }
+                        }
+                      >
+                        <div
+                          style={
+                            Object {
+                              "alignItems": "center",
+                              "display": "flex",
+                              "flexDirection": "row",
+                              "height": "100%",
+                              "justifyContent": "center",
+                              "position": "relative",
+                            }
+                          }
+                        >
+                          <div>
+                            <span
+                              className="icon color_white_90_on_white"
+                              onClick={null}
+                              style={Object {}}
+                            >
+                              
+                            </span>
+                          </div>
+                          <span
+                            className="text_BodyBig"
+                            style={
+                              Object {
+                                "color": "#ffffff",
+                                "textAlign": "center",
+                                "whiteSpace": "pre",
+                              }
+                            }
+                          />
+                        </div>
+                      </div>
+                    </div>
+                    <div
+                      className="box2_horizontal box2_fullWidth"
+                      style={
+                        Object {
+                          "alignItems": "center",
+                          "backgroundColor": "rgba(255, 255, 255, 0.90)",
+                          "bottom": 0,
+                          "display": "flex",
+                          "justifyContent": "center",
+                          "left": 0,
+                          "position": "absolute",
+                          "right": 0,
+                          "top": 0,
+                        }
+                      }
+                    >
+                      <img
+                        draggable="false"
+                        onClick={null}
+                        srcSet="icons/icon-progress-grey-static.png 1x, icons/icon-progress-grey-static@2x.png 2x"
+                        style={
+                          Object {
+                            "height": 17,
+                            "userSelect": "none",
+                            "width": 17,
+                          }
+                        }
+                      />
+                      <div
+                        className="box2_gap_horizontal_tiny"
+                      />
+                      <span
+                        className="text_BodySmall"
+                        style={Object {}}
+                      >
+                        fetching and decrypting secret key...
+                      </span>
+                    </div>
+                  </div>
+                  <div
+                    onClick={[Function]}
+                    onMouseDown={[Function]}
+                    onMouseUp={[Function]}
+                    style={
+                      Object {
+                        "alignItems": "center",
+                        "alignSelf": "center",
+                        "backgroundColor": "#e6e6e6",
+                        "borderRadius": 4,
+                        "cursor": "pointer",
+                        "display": "inline-block",
+                        "flexDirection": "column",
+                        "height": 32,
+                        "justifyContent": "center",
+                        "lineHeight": "inherit",
+                        "minWidth": undefined,
+                        "paddingLeft": 24,
+                        "paddingRight": 24,
+                        "position": "relative",
+                        "textAlign": "left",
+                        "transform": "none",
+                        "transition": "none",
+                      }
+                    }
+                  >
+                    <div
+                      style={
+                        Object {
+                          "alignItems": "center",
+                          "display": "flex",
+                          "flexDirection": "row",
+                          "height": "100%",
+                          "justifyContent": "center",
+                          "position": "relative",
+                        }
+                      }
+                    >
+                      <span
+                        className="text_BodyBig"
+                        style={
+                          Object {
+                            "color": "rgba(0, 0, 0, 0.75)",
+                            "textAlign": "center",
+                            "whiteSpace": "pre",
+                          }
+                        }
+                      >
+                        Close
+                      </span>
                     </div>
                   </div>
                 </div>
@@ -369086,11 +369500,11 @@ Array [
                     </span>
                   </div>
                   <div
-                    className="box2_vertical box2_centered"
+                    className="box2_vertical box2_fullWidth"
                     style={
                       Object {
                         "marginBottom": 24,
-                        "width": "100%",
+                        "position": "relative",
                       }
                     }
                   >
@@ -372501,119 +372915,117 @@ Array [
                     }
                   }
                 >
-                  <img
-                    draggable="false"
-                    onClick={null}
-                    srcSet="icons/icon-wallet-add-48.png 1x, icons/icon-wallet-add-48@2x.png 2x"
-                    style={
-                      Object {
-                        "height": 48,
-                        "userSelect": "none",
-                        "width": 48,
-                      }
-                    }
-                  />
-                  <span
-                    className="text_Header"
-                    style={
-                      Object {
-                        "marginBottom": 24,
-                        "marginTop": 24,
-                      }
-                    }
-                  >
-                    Name your account
-                  </span>
                   <div
                     className="box2_vertical box2_fullWidth"
                     style={
                       Object {
-                        "alignItems": "flex-start",
-                        "width": "100%",
+                        "flex": 1,
                       }
                     }
                   >
-                    <span
-                      className="text_BodySmallSemibold"
-                      style={
-                        Object {
-                          "color": "#4C8EFF",
-                        }
-                      }
-                    >
-                      Account name
-                    </span>
                     <div
-                      className="box2_gap_vertical_xtiny"
+                      className="box2_gap_vertical_medium"
                     />
                     <div
+                      className="box2_vertical box2_centered box2_centeredChildren"
+                    >
+                      <img
+                        draggable="false"
+                        onClick={null}
+                        srcSet="icons/icon-wallet-add-48.png 1x, icons/icon-wallet-add-48@2x.png 2x"
+                        style={
+                          Object {
+                            "userSelect": "none",
+                          }
+                        }
+                      />
+                      <span
+                        className="text_Header"
+                        style={Object {}}
+                      >
+                        Name your account
+                      </span>
+                    </div>
+                    <div
+                      className="box2_gap_vertical_medium"
+                    />
+                    <div
+                      className="box2_vertical box2_fullWidth"
                       style={
                         Object {
-                          "alignItems": "center",
-                          "display": "flex",
-                          "flexDirection": "column",
-                          "margin": 0,
-                          "marginBottom": 16,
-                          "marginTop": 16,
+                          "alignItems": "flex-start",
                           "width": "100%",
                         }
                       }
                     >
-                      <style>
-                        ::-webkit-input-placeholder { color: rgba(0,0,0,.4); }
-                      </style>
-                      <input
-                        autoFocus={true}
-                        maxlength={24}
-                        onBlur={[Function]}
-                        onChange={[Function]}
-                        onCompositionEnd={[Function]}
-                        onCompositionStart={[Function]}
-                        onFocus={[Function]}
-                        onKeyDown={[Function]}
-                        onKeyUp={[Function]}
+                      <span
+                        className="text_BodySmallSemibold"
                         style={
                           Object {
-                            "WebkitFontSmoothing": "antialiased",
-                            "backgroundColor": "rgba(0, 0, 0, 0)",
-                            "border": "none",
-                            "borderBottom": "1px solid rgba(0, 0, 0, 0)",
+                            "color": "#4C8EFF",
+                          }
+                        }
+                      >
+                        Account name
+                      </span>
+                      <div
+                        className="box2_gap_vertical_xtiny"
+                      />
+                      <div
+                        className="box2_horizontal box2_centered"
+                        style={
+                          Object {
+                            "alignItems": "center",
                             "borderColor": "rgba(0, 0, 0, 0.10)",
                             "borderRadius": 4,
                             "borderStyle": "solid",
                             "borderWidth": 1,
-                            "color": "rgba(0, 0, 0, 0.75)",
-                            "flex": 1,
-                            "fontFamily": "OpenSans",
-                            "fontSize": 16,
-                            "fontWeight": 600,
-                            "height": 28,
-                            "lineHeight": "20px",
-                            "maxWidth": 460,
-                            "minWidth": 0,
-                            "outlineWidth": 0,
+                            "margin": 0,
                             "padding": 4,
-                            "textAlign": "left",
-                            "textRendering": "optimizeLegibility",
                             "width": "100%",
                           }
                         }
-                        type="text"
-                        value=""
-                      />
+                      >
+                        <style>
+                          ::-webkit-input-placeholder { color: rgba(0, 0, 0, 0.40); }
+                 ::-webkit-outer-spin-button, ::-webkit-inner-spin-button {-webkit-appearance: none; margin: 0;}
+                        </style>
+                        <input
+                          autoFocus={true}
+                          maxLength={24}
+                          onBlur={[Function]}
+                          onChange={[Function]}
+                          onCompositionEnd={[Function]}
+                          onCompositionStart={[Function]}
+                          onFocus={[Function]}
+                          onKeyDown={[Function]}
+                          onKeyUp={[Function]}
+                          style={
+                            Object {
+                              "WebkitFontSmoothing": "antialiased",
+                              "borderWidth": 0,
+                              "color": "rgba(0, 0, 0, 0.75)",
+                              "flex": 1,
+                              "fontFamily": "OpenSans",
+                              "fontSize": 13,
+                              "fontWeight": 600,
+                              "lineHeight": "unset",
+                              "margin": 0,
+                              "minWidth": 0,
+                              "outline": "none",
+                              "textRendering": "optimizeLegibility",
+                              "width": "100%",
+                            }
+                          }
+                          value=""
+                        />
+                      </div>
                     </div>
-                  </div>
-                  <div
-                    className="box2_vertical box2_centered"
-                    style={
-                      Object {
-                        "alignItems": "center",
-                        "marginTop": 24,
-                      }
-                    }
-                  >
                     <div
-                      className="box2_horizontal box2_centered"
+                      className="box2_gap_vertical_medium"
+                    />
+                    <div
+                      className="box2_vertical box2_centered"
                       style={
                         Object {
                           "alignItems": "center",
@@ -372621,55 +373033,64 @@ Array [
                       }
                     >
                       <div
+                        className="box2_horizontal box2_centered"
                         style={
                           Object {
-                            "backgroundColor": "rgba(0, 0, 0, 0.10)",
-                            "height": 1,
-                            "width": 24,
-                          }
-                        }
-                      />
-                      <div
-                        className="box2_gap_horizontal_tiny"
-                      />
-                      <div>
-                        <span
-                          className="icon color_black_10"
-                          onClick={null}
-                          style={Object {}}
-                        >
-                          
-                        </span>
-                      </div>
-                      <div
-                        className="box2_gap_horizontal_tiny"
-                      />
-                      <div
-                        style={
-                          Object {
-                            "backgroundColor": "rgba(0, 0, 0, 0.10)",
-                            "height": 1,
-                            "width": 24,
-                          }
-                        }
-                      />
-                    </div>
-                    <div
-                      className="box2_gap_vertical_xtiny"
-                    />
-                    <div
-                      className="box2_vertical box2_fullWidth"
-                    >
-                      <span
-                        className="text_BodySmall"
-                        style={
-                          Object {
-                            "textAlign": "center",
+                            "alignItems": "center",
                           }
                         }
                       >
-                        Your account name is encrypted and only visible to you.
-                      </span>
+                        <div
+                          style={
+                            Object {
+                              "backgroundColor": "rgba(0, 0, 0, 0.10)",
+                              "height": 1,
+                              "width": 24,
+                            }
+                          }
+                        />
+                        <div
+                          className="box2_gap_horizontal_tiny"
+                        />
+                        <div>
+                          <span
+                            className="icon color_black_10"
+                            onClick={null}
+                            style={Object {}}
+                          >
+                            
+                          </span>
+                        </div>
+                        <div
+                          className="box2_gap_horizontal_tiny"
+                        />
+                        <div
+                          style={
+                            Object {
+                              "backgroundColor": "rgba(0, 0, 0, 0.10)",
+                              "height": 1,
+                              "width": 24,
+                            }
+                          }
+                        />
+                      </div>
+                      <div
+                        className="box2_gap_vertical_xtiny"
+                      />
+                      <div
+                        className="box2_vertical box2_fullWidth"
+                      >
+                        <span
+                          className="text_BodySmall"
+                          style={
+                            Object {
+                              "textAlign": "center",
+                            }
+                          }
+                        >
+                          Your account name is encrypted and only visible to you.
+                        </span>
+                      </div>
                     </div>
                   </div>
                 </div>
@@ -372815,135 +373236,133 @@ Array [
                     }
                   }
                 >
-                  <img
-                    draggable="false"
-                    onClick={null}
-                    srcSet="icons/icon-wallet-add-48.png 1x, icons/icon-wallet-add-48@2x.png 2x"
-                    style={
-                      Object {
-                        "height": 48,
-                        "userSelect": "none",
-                        "width": 48,
-                      }
-                    }
-                  />
-                  <span
-                    className="text_Header"
-                    style={
-                      Object {
-                        "marginBottom": 24,
-                        "marginTop": 24,
-                      }
-                    }
-                  >
-                    Name your account
-                  </span>
                   <div
                     className="box2_vertical box2_fullWidth"
                     style={
                       Object {
-                        "alignItems": "flex-start",
-                        "width": "100%",
+                        "flex": 1,
                       }
                     }
                   >
-                    <span
-                      className="text_BodySmallSemibold"
-                      style={
-                        Object {
-                          "color": "#4C8EFF",
-                        }
-                      }
-                    >
-                      Account name
-                    </span>
                     <div
-                      className="box2_gap_vertical_xtiny"
+                      className="box2_gap_vertical_medium"
                     />
                     <div
+                      className="box2_vertical box2_centered box2_centeredChildren"
+                    >
+                      <img
+                        draggable="false"
+                        onClick={null}
+                        srcSet="icons/icon-wallet-add-48.png 1x, icons/icon-wallet-add-48@2x.png 2x"
+                        style={
+                          Object {
+                            "userSelect": "none",
+                          }
+                        }
+                      />
+                      <span
+                        className="text_Header"
+                        style={Object {}}
+                      >
+                        Name your account
+                      </span>
+                    </div>
+                    <div
+                      className="box2_gap_vertical_medium"
+                    />
+                    <div
+                      className="box2_vertical box2_fullWidth"
                       style={
                         Object {
-                          "alignItems": "center",
-                          "display": "flex",
-                          "flexDirection": "column",
-                          "margin": 0,
-                          "marginBottom": 16,
-                          "marginTop": 16,
+                          "alignItems": "flex-start",
                           "width": "100%",
                         }
                       }
                     >
-                      <style>
-                        ::-webkit-input-placeholder { color: rgba(0,0,0,.4); }
-                      </style>
-                      <input
-                        autoFocus={true}
-                        maxlength={24}
-                        onBlur={[Function]}
-                        onChange={[Function]}
-                        onCompositionEnd={[Function]}
-                        onCompositionStart={[Function]}
-                        onFocus={[Function]}
-                        onKeyDown={[Function]}
-                        onKeyUp={[Function]}
+                      <span
+                        className="text_BodySmallSemibold"
                         style={
                           Object {
-                            "WebkitFontSmoothing": "antialiased",
-                            "backgroundColor": "rgba(0, 0, 0, 0)",
-                            "border": "none",
-                            "borderBottom": "1px solid rgba(0, 0, 0, 0)",
+                            "color": "#4C8EFF",
+                          }
+                        }
+                      >
+                        Account name
+                      </span>
+                      <div
+                        className="box2_gap_vertical_xtiny"
+                      />
+                      <div
+                        className="box2_horizontal box2_centered"
+                        style={
+                          Object {
+                            "alignItems": "center",
                             "borderColor": "rgba(0, 0, 0, 0.10)",
                             "borderRadius": 4,
                             "borderStyle": "solid",
                             "borderWidth": 1,
-                            "color": "rgba(0, 0, 0, 0.75)",
-                            "flex": 1,
-                            "fontFamily": "OpenSans",
-                            "fontSize": 16,
-                            "fontWeight": 600,
-                            "height": 28,
-                            "lineHeight": "20px",
-                            "maxWidth": 460,
-                            "minWidth": 0,
-                            "outlineWidth": 0,
+                            "margin": 0,
                             "padding": 4,
-                            "textAlign": "left",
-                            "textRendering": "optimizeLegibility",
                             "width": "100%",
                           }
                         }
-                        type="text"
-                        value="this is too long"
+                      >
+                        <style>
+                          ::-webkit-input-placeholder { color: rgba(0, 0, 0, 0.40); }
+                 ::-webkit-outer-spin-button, ::-webkit-inner-spin-button {-webkit-appearance: none; margin: 0;}
+                        </style>
+                        <input
+                          autoFocus={true}
+                          maxLength={24}
+                          onBlur={[Function]}
+                          onChange={[Function]}
+                          onCompositionEnd={[Function]}
+                          onCompositionStart={[Function]}
+                          onFocus={[Function]}
+                          onKeyDown={[Function]}
+                          onKeyUp={[Function]}
+                          style={
+                            Object {
+                              "WebkitFontSmoothing": "antialiased",
+                              "borderWidth": 0,
+                              "color": "rgba(0, 0, 0, 0.75)",
+                              "flex": 1,
+                              "fontFamily": "OpenSans",
+                              "fontSize": 13,
+                              "fontWeight": 600,
+                              "lineHeight": "unset",
+                              "margin": 0,
+                              "minWidth": 0,
+                              "outline": "none",
+                              "textRendering": "optimizeLegibility",
+                              "width": "100%",
+                            }
+                          }
+                          value="this is too long"
+                        />
+                      </div>
+                      <div
+                        className="box2_gap_vertical_xtiny"
                       />
+                      <span
+                        className="text_BodySmall"
+                        style={
+                          Object {
+                            "color": "#ff4d61",
+                            "textAlign": "left",
+                            "width": "100%",
+                            "wordWrap": "break-word",
+                          }
+                        }
+                      >
+                        Error: name too long
+                      </span>
                     </div>
                     <div
-                      className="box2_gap_vertical_xtiny"
+                      className="box2_gap_vertical_medium"
                     />
-                    <span
-                      className="text_BodySmall"
-                      style={
-                        Object {
-                          "color": "#ff4d61",
-                          "textAlign": "left",
-                          "width": "100%",
-                          "wordWrap": "break-word",
-                        }
-                      }
-                    >
-                      Error: name too long
-                    </span>
-                  </div>
-                  <div
-                    className="box2_vertical box2_centered"
-                    style={
-                      Object {
-                        "alignItems": "center",
-                        "marginTop": 24,
-                      }
-                    }
-                  >
                     <div
-                      className="box2_horizontal box2_centered"
+                      className="box2_vertical box2_centered"
                       style={
                         Object {
                           "alignItems": "center",
@@ -372951,55 +373370,64 @@ Array [
                       }
                     >
                       <div
+                        className="box2_horizontal box2_centered"
                         style={
                           Object {
-                            "backgroundColor": "rgba(0, 0, 0, 0.10)",
-                            "height": 1,
-                            "width": 24,
-                          }
-                        }
-                      />
-                      <div
-                        className="box2_gap_horizontal_tiny"
-                      />
-                      <div>
-                        <span
-                          className="icon color_black_10"
-                          onClick={null}
-                          style={Object {}}
-                        >
-                          
-                        </span>
-                      </div>
-                      <div
-                        className="box2_gap_horizontal_tiny"
-                      />
-                      <div
-                        style={
-                          Object {
-                            "backgroundColor": "rgba(0, 0, 0, 0.10)",
-                            "height": 1,
-                            "width": 24,
-                          }
-                        }
-                      />
-                    </div>
-                    <div
-                      className="box2_gap_vertical_xtiny"
-                    />
-                    <div
-                      className="box2_vertical box2_fullWidth"
-                    >
-                      <span
-                        className="text_BodySmall"
-                        style={
-                          Object {
-                            "textAlign": "center",
+                            "alignItems": "center",
                           }
                         }
                       >
-                        Your account name is encrypted and only visible to you.
-                      </span>
+                        <div
+                          style={
+                            Object {
+                              "backgroundColor": "rgba(0, 0, 0, 0.10)",
+                              "height": 1,
+                              "width": 24,
+                            }
+                          }
+                        />
+                        <div
+                          className="box2_gap_horizontal_tiny"
+                        />
+                        <div>
+                          <span
+                            className="icon color_black_10"
+                            onClick={null}
+                            style={Object {}}
+                          >
+                            
+                          </span>
+                        </div>
+                        <div
+                          className="box2_gap_horizontal_tiny"
+                        />
+                        <div
+                          style={
+                            Object {
+                              "backgroundColor": "rgba(0, 0, 0, 0.10)",
+                              "height": 1,
+                              "width": 24,
+                            }
+                          }
+                        />
+                      </div>
+                      <div
+                        className="box2_gap_vertical_xtiny"
+                      />
+                      <div
+                        className="box2_vertical box2_fullWidth"
+                      >
+                        <span
+                          className="text_BodySmall"
+                          style={
+                            Object {
+                              "textAlign": "center",
+                            }
+                          }
+                        >
+                          Your account name is encrypted and only visible to you.
+                        </span>
+                      </div>
                     </div>
                   </div>
                 </div>
@@ -373145,119 +373573,117 @@ Array [
                     }
                   }
                 >
-                  <img
-                    draggable="false"
-                    onClick={null}
-                    srcSet="icons/icon-wallet-add-48.png 1x, icons/icon-wallet-add-48@2x.png 2x"
-                    style={
-                      Object {
-                        "height": 48,
-                        "userSelect": "none",
-                        "width": 48,
-                      }
-                    }
-                  />
-                  <span
-                    className="text_Header"
-                    style={
-                      Object {
-                        "marginBottom": 24,
-                        "marginTop": 24,
-                      }
-                    }
-                  >
-                    Name your account
-                  </span>
                   <div
                     className="box2_vertical box2_fullWidth"
                     style={
                       Object {
-                        "alignItems": "flex-start",
-                        "width": "100%",
+                        "flex": 1,
                       }
                     }
                   >
-                    <span
-                      className="text_BodySmallSemibold"
-                      style={
-                        Object {
-                          "color": "#4C8EFF",
-                        }
-                      }
-                    >
-                      Account name
-                    </span>
                     <div
-                      className="box2_gap_vertical_xtiny"
+                      className="box2_gap_vertical_medium"
                     />
                     <div
+                      className="box2_vertical box2_centered box2_centeredChildren"
+                    >
+                      <img
+                        draggable="false"
+                        onClick={null}
+                        srcSet="icons/icon-wallet-add-48.png 1x, icons/icon-wallet-add-48@2x.png 2x"
+                        style={
+                          Object {
+                            "userSelect": "none",
+                          }
+                        }
+                      />
+                      <span
+                        className="text_Header"
+                        style={Object {}}
+                      >
+                        Name your account
+                      </span>
+                    </div>
+                    <div
+                      className="box2_gap_vertical_medium"
+                    />
+                    <div
+                      className="box2_vertical box2_fullWidth"
                       style={
                         Object {
-                          "alignItems": "center",
-                          "display": "flex",
-                          "flexDirection": "column",
-                          "margin": 0,
-                          "marginBottom": 16,
-                          "marginTop": 16,
+                          "alignItems": "flex-start",
                           "width": "100%",
                         }
                       }
                     >
-                      <style>
-                        ::-webkit-input-placeholder { color: rgba(0,0,0,.4); }
-                      </style>
-                      <input
-                        autoFocus={true}
-                        maxlength={24}
-                        onBlur={[Function]}
-                        onChange={[Function]}
-                        onCompositionEnd={[Function]}
-                        onCompositionStart={[Function]}
-                        onFocus={[Function]}
-                        onKeyDown={[Function]}
-                        onKeyUp={[Function]}
+                      <span
+                        className="text_BodySmallSemibold"
                         style={
                           Object {
-                            "WebkitFontSmoothing": "antialiased",
-                            "backgroundColor": "rgba(0, 0, 0, 0)",
-                            "border": "none",
-                            "borderBottom": "1px solid rgba(0, 0, 0, 0)",
+                            "color": "#4C8EFF",
+                          }
+                        }
+                      >
+                        Account name
+                      </span>
+                      <div
+                        className="box2_gap_vertical_xtiny"
+                      />
+                      <div
+                        className="box2_horizontal box2_centered"
+                        style={
+                          Object {
+                            "alignItems": "center",
                             "borderColor": "rgba(0, 0, 0, 0.10)",
                             "borderRadius": 4,
                             "borderStyle": "solid",
                             "borderWidth": 1,
-                            "color": "rgba(0, 0, 0, 0.75)",
-                            "flex": 1,
-                            "fontFamily": "OpenSans",
-                            "fontSize": 16,
-                            "fontWeight": 600,
-                            "height": 28,
-                            "lineHeight": "20px",
-                            "maxWidth": 460,
-                            "minWidth": 0,
-                            "outlineWidth": 0,
+                            "margin": 0,
                             "padding": 4,
-                            "textAlign": "left",
-                            "textRendering": "optimizeLegibility",
                             "width": "100%",
                           }
                         }
-                        type="text"
-                        value="mikem's third account"
-                      />
+                      >
+                        <style>
+                          ::-webkit-input-placeholder { color: rgba(0, 0, 0, 0.40); }
+                 ::-webkit-outer-spin-button, ::-webkit-inner-spin-button {-webkit-appearance: none; margin: 0;}
+                        </style>
+                        <input
+                          autoFocus={true}
+                          maxLength={24}
+                          onBlur={[Function]}
+                          onChange={[Function]}
+                          onCompositionEnd={[Function]}
+                          onCompositionStart={[Function]}
+                          onFocus={[Function]}
+                          onKeyDown={[Function]}
+                          onKeyUp={[Function]}
+                          style={
+                            Object {
+                              "WebkitFontSmoothing": "antialiased",
+                              "borderWidth": 0,
+                              "color": "rgba(0, 0, 0, 0.75)",
+                              "flex": 1,
+                              "fontFamily": "OpenSans",
+                              "fontSize": 13,
+                              "fontWeight": 600,
+                              "lineHeight": "unset",
+                              "margin": 0,
+                              "minWidth": 0,
+                              "outline": "none",
+                              "textRendering": "optimizeLegibility",
+                              "width": "100%",
+                            }
+                          }
+                          value="mikem's third account"
+                        />
+                      </div>
                     </div>
-                  </div>
-                  <div
-                    className="box2_vertical box2_centered"
-                    style={
-                      Object {
-                        "alignItems": "center",
-                        "marginTop": 24,
-                      }
-                    }
-                  >
                     <div
-                      className="box2_horizontal box2_centered"
+                      className="box2_gap_vertical_medium"
+                    />
+                    <div
+                      className="box2_vertical box2_centered"
                       style={
                         Object {
                           "alignItems": "center",
@@ -373265,55 +373691,64 @@ Array [
                       }
                     >
                       <div
+                        className="box2_horizontal box2_centered"
                         style={
                           Object {
-                            "backgroundColor": "rgba(0, 0, 0, 0.10)",
-                            "height": 1,
-                            "width": 24,
-                          }
-                        }
-                      />
-                      <div
-                        className="box2_gap_horizontal_tiny"
-                      />
-                      <div>
-                        <span
-                          className="icon color_black_10"
-                          onClick={null}
-                          style={Object {}}
-                        >
-                          
-                        </span>
-                      </div>
-                      <div
-                        className="box2_gap_horizontal_tiny"
-                      />
-                      <div
-                        style={
-                          Object {
-                            "backgroundColor": "rgba(0, 0, 0, 0.10)",
-                            "height": 1,
-                            "width": 24,
-                          }
-                        }
-                      />
-                    </div>
-                    <div
-                      className="box2_gap_vertical_xtiny"
-                    />
-                    <div
-                      className="box2_vertical box2_fullWidth"
-                    >
-                      <span
-                        className="text_BodySmall"
-                        style={
-                          Object {
-                            "textAlign": "center",
+                            "alignItems": "center",
                           }
                         }
                       >
-                        Your account name is encrypted and only visible to you.
-                      </span>
+                        <div
+                          style={
+                            Object {
+                              "backgroundColor": "rgba(0, 0, 0, 0.10)",
+                              "height": 1,
+                              "width": 24,
+                            }
+                          }
+                        />
+                        <div
+                          className="box2_gap_horizontal_tiny"
+                        />
+                        <div>
+                          <span
+                            className="icon color_black_10"
+                            onClick={null}
+                            style={Object {}}
+                          >
+                            
+                          </span>
+                        </div>
+                        <div
+                          className="box2_gap_horizontal_tiny"
+                        />
+                        <div
+                          style={
+                            Object {
+                              "backgroundColor": "rgba(0, 0, 0, 0.10)",
+                              "height": 1,
+                              "width": 24,
+                            }
+                          }
+                        />
+                      </div>
+                      <div
+                        className="box2_gap_vertical_xtiny"
+                      />
+                      <div
+                        className="box2_vertical box2_fullWidth"
+                      >
+                        <span
+                          className="text_BodySmall"
+                          style={
+                            Object {
+                              "textAlign": "center",
+                            }
+                          }
+                        >
+                          Your account name is encrypted and only visible to you.
+                        </span>
+                      </div>
                     </div>
                   </div>
                 </div>
@@ -379156,31 +379591,42 @@ Array [
                     }
                   >
                     <div
-                      className="box2_vertical box2_fullWidth box2_centeredChildren"
+                      className="box2_vertical box2_fullWidth"
+                      style={
+                        Object {
+                          "flex": 1,
+                        }
+                      }
                     >
-                      <img
-                        draggable="false"
-                        onClick={null}
-                        srcSet="icons/icon-wallet-add-48.png 1x, icons/icon-wallet-add-48@2x.png 2x"
-                        style={
-                          Object {
-                            "height": 48,
-                            "userSelect": "none",
-                            "width": 48,
-                          }
-                        }
+                      <div
+                        className="box2_gap_vertical_medium"
                       />
-                      <span
-                        className="text_Header"
-                        style={
-                          Object {
-                            "marginBottom": 24,
-                            "marginTop": 24,
-                          }
-                        }
+                      <div
+                        className="box2_vertical box2_centered box2_centeredChildren"
                       >
-                        Link an existing account
-                      </span>
+                        <img
+                          draggable="false"
+                          onClick={null}
+                          srcSet="icons/icon-wallet-add-48.png 1x, icons/icon-wallet-add-48@2x.png 2x"
+                          style={
+                            Object {
+                              "userSelect": "none",
+                            }
+                          }
+                        />
+                        <div
+                          className="box2_gap_vertical_medium"
+                        />
+                        <span
+                          className="text_Header"
+                          style={Object {}}
+                        >
+                          Link an existing account
+                        </span>
+                      </div>
+                      <div
+                        className="box2_gap_vertical_medium"
+                      />
                       <div
                         className="box2_vertical box2_fullWidth"
                         style={
@@ -379204,23 +379650,27 @@ Array [
                           className="box2_gap_vertical_xtiny"
                         />
                         <div
+                          className="box2_horizontal box2_centered"
                           style={
                             Object {
                               "alignItems": "center",
-                              "display": "flex",
-                              "flexDirection": "column",
+                              "borderColor": "rgba(0, 0, 0, 0.10)",
+                              "borderRadius": 4,
+                              "borderStyle": "solid",
+                              "borderWidth": 1,
                               "margin": 0,
-                              "marginBottom": 16,
-                              "marginTop": 16,
+                              "padding": 4,
                               "width": "100%",
                             }
                           }
                         >
                           <style>
-                            ::-webkit-input-placeholder { color: rgba(0,0,0,.4); }
+                            ::-webkit-input-placeholder { color: rgba(0, 0, 0, 0.40); }
+                 ::-webkit-outer-spin-button, ::-webkit-inner-spin-button {-webkit-appearance: none; margin: 0;}
                           </style>
                           <textarea
                             autoFocus={true}
+                            maxLength={56}
                             onBlur={[Function]}
                             onChange={[Function]}
                             onCompositionEnd={[Function]}
@@ -379232,32 +379682,22 @@ Array [
                             style={
                               Object {
                                 "WebkitFontSmoothing": "antialiased",
-                                "backgroundColor": "rgba(0, 0, 0, 0)",
-                                "border": "none",
-                                "borderBottom": "1px solid rgba(0, 0, 0, 0)",
-                                "borderColor": "rgba(0, 0, 0, 0.10)",
-                                "borderRadius": 4,
-                                "borderStyle": "solid",
-                                "borderWidth": 1,
+                                "borderWidth": 0,
                                 "color": "rgba(0, 0, 0, 0.75)",
-                                "flex": 1,
                                 "fontFamily": "OpenSans",
-                                "fontSize": 16,
+                                "fontSize": 13,
                                 "fontWeight": 600,
                                 "height": "initial",
-                                "lineHeight": "20px",
-                                "maxHeight": 41,
-                                "minHeight": 41,
-                                "minWidth": 0,
-                                "outlineWidth": 0,
-                                "padding": 4,
+                                "lineHeight": "17px",
+                                "margin": 0,
+                                "maxHeight": 34,
+                                "minHeight": 26,
+                                "outline": "none",
                                 "paddingBottom": 0,
                                 "paddingTop": 0,
                                 "resize": "none",
-                                "textAlign": "left",
                                 "textRendering": "optimizeLegibility",
                                 "width": "100%",
-                                "wrap": "off",
                               }
                             }
                             value=""
@@ -379265,11 +379705,13 @@ Array [
                         </div>
                       </div>
                       <div
+                        className="box2_gap_vertical_medium"
+                      />
+                      <div
                         className="box2_vertical box2_centered"
                         style={
                           Object {
                             "alignItems": "center",
-                            "marginTop": 24,
                           }
                         }
                       >
@@ -379335,20 +379777,21 @@ Array [
                             }
                           >
                             Example:
-                            <span
-                              className="text_BodySmall"
-                              style={
-                                Object {
-                                  "WebkitBoxOrient": "vertical",
-                                  "WebkitLineClamp": 1,
-                                  "display": "-webkit-box",
-                                  "overflow": "hidden",
-                                  "textOverflow": "ellipsis",
-                                }
+                          </span>
+                          <span
+                            className="text_BodySmall"
+                            style={
+                              Object {
+                                "WebkitBoxOrient": "vertical",
+                                "WebkitLineClamp": 1,
+                                "display": "-webkit-box",
+                                "overflow": "hidden",
+                                "textAlign": "center",
+                                "textOverflow": "ellipsis",
                               }
-                            >
-                              SDNBUWJ34218239OAOPAMBCLDLSNBSC7632
-                            </span>
+                            }
+                          >
+                            SDNBUWJ34218239OAOPAMBCLDLSNBSC7632
                           </span>
                           <span
                             className="text_BodySmall"
@@ -379705,119 +380148,117 @@ Array [
                       }
                     }
                   >
-                    <img
-                      draggable="false"
-                      onClick={null}
-                      srcSet="icons/icon-wallet-add-48.png 1x, icons/icon-wallet-add-48@2x.png 2x"
-                      style={
-                        Object {
-                          "height": 48,
-                          "userSelect": "none",
-                          "width": 48,
-                        }
-                      }
-                    />
-                    <span
-                      className="text_Header"
-                      style={
-                        Object {
-                          "marginBottom": 24,
-                          "marginTop": 24,
-                        }
-                      }
-                    >
-                      Name your account
-                    </span>
                     <div
                       className="box2_vertical box2_fullWidth"
                       style={
                         Object {
-                          "alignItems": "flex-start",
-                          "width": "100%",
+                          "flex": 1,
                         }
                       }
                     >
-                      <span
-                        className="text_BodySmallSemibold"
-                        style={
-                          Object {
-                            "color": "#4C8EFF",
-                          }
-                        }
-                      >
-                        Account name
-                      </span>
                       <div
-                        className="box2_gap_vertical_xtiny"
+                        className="box2_gap_vertical_medium"
                       />
                       <div
+                        className="box2_vertical box2_centered box2_centeredChildren"
+                      >
+                        <img
+                          draggable="false"
+                          onClick={null}
+                          srcSet="icons/icon-wallet-add-48.png 1x, icons/icon-wallet-add-48@2x.png 2x"
+                          style={
+                            Object {
+                              "userSelect": "none",
+                            }
+                          }
+                        />
+                        <span
+                          className="text_Header"
+                          style={Object {}}
+                        >
+                          Name your account
+                        </span>
+                      </div>
+                      <div
+                        className="box2_gap_vertical_medium"
+                      />
+                      <div
+                        className="box2_vertical box2_fullWidth"
                         style={
                           Object {
-                            "alignItems": "center",
-                            "display": "flex",
-                            "flexDirection": "column",
-                            "margin": 0,
-                            "marginBottom": 16,
-                            "marginTop": 16,
+                            "alignItems": "flex-start",
                             "width": "100%",
                           }
                         }
                       >
-                        <style>
-                          ::-webkit-input-placeholder { color: rgba(0,0,0,.4); }
-                        </style>
-                        <input
-                          autoFocus={true}
-                          maxlength={24}
-                          onBlur={[Function]}
-                          onChange={[Function]}
-                          onCompositionEnd={[Function]}
-                          onCompositionStart={[Function]}
-                          onFocus={[Function]}
-                          onKeyDown={[Function]}
-                          onKeyUp={[Function]}
+                        <span
+                          className="text_BodySmallSemibold"
                           style={
                             Object {
-                              "WebkitFontSmoothing": "antialiased",
-                              "backgroundColor": "rgba(0, 0, 0, 0)",
-                              "border": "none",
-                              "borderBottom": "1px solid rgba(0, 0, 0, 0)",
+                              "color": "#4C8EFF",
+                            }
+                          }
+                        >
+                          Account name
+                        </span>
+                        <div
+                          className="box2_gap_vertical_xtiny"
+                        />
+                        <div
+                          className="box2_horizontal box2_centered"
+                          style={
+                            Object {
+                              "alignItems": "center",
                               "borderColor": "rgba(0, 0, 0, 0.10)",
                               "borderRadius": 4,
                               "borderStyle": "solid",
                               "borderWidth": 1,
-                              "color": "rgba(0, 0, 0, 0.75)",
-                              "flex": 1,
-                              "fontFamily": "OpenSans",
-                              "fontSize": 16,
-                              "fontWeight": 600,
-                              "height": 28,
-                              "lineHeight": "20px",
-                              "maxWidth": 460,
-                              "minWidth": 0,
-                              "outlineWidth": 0,
+                              "margin": 0,
                               "padding": 4,
-                              "textAlign": "left",
-                              "textRendering": "optimizeLegibility",
                               "width": "100%",
                             }
                           }
-                          type="text"
-                          value=""
-                        />
+                        >
+                          <style>
+                            ::-webkit-input-placeholder { color: rgba(0, 0, 0, 0.40); }
+                 ::-webkit-outer-spin-button, ::-webkit-inner-spin-button {-webkit-appearance: none; margin: 0;}
+                          </style>
+                          <input
+                            autoFocus={true}
+                            maxLength={24}
+                            onBlur={[Function]}
+                            onChange={[Function]}
+                            onCompositionEnd={[Function]}
+                            onCompositionStart={[Function]}
+                            onFocus={[Function]}
+                            onKeyDown={[Function]}
+                            onKeyUp={[Function]}
+                            style={
+                              Object {
+                                "WebkitFontSmoothing": "antialiased",
+                                "borderWidth": 0,
+                                "color": "rgba(0, 0, 0, 0.75)",
+                                "flex": 1,
+                                "fontFamily": "OpenSans",
+                                "fontSize": 13,
+                                "fontWeight": 600,
+                                "lineHeight": "unset",
+                                "margin": 0,
+                                "minWidth": 0,
+                                "outline": "none",
+                                "textRendering": "optimizeLegibility",
+                                "width": "100%",
+                              }
+                            }
+                            value=""
+                          />
+                        </div>
                       </div>
-                    </div>
-                    <div
-                      className="box2_vertical box2_centered"
-                      style={
-                        Object {
-                          "alignItems": "center",
-                          "marginTop": 24,
-                        }
-                      }
-                    >
                       <div
-                        className="box2_horizontal box2_centered"
+                        className="box2_gap_vertical_medium"
+                      />
+                      <div
+                        className="box2_vertical box2_centered"
                         style={
                           Object {
                             "alignItems": "center",
@@ -379825,55 +380266,64 @@ Array [
                         }
                       >
                         <div
+                          className="box2_horizontal box2_centered"
                           style={
                             Object {
-                              "backgroundColor": "rgba(0, 0, 0, 0.10)",
-                              "height": 1,
-                              "width": 24,
-                            }
-                          }
-                        />
-                        <div
-                          className="box2_gap_horizontal_tiny"
-                        />
-                        <div>
-                          <span
-                            className="icon color_black_10"
-                            onClick={null}
-                            style={Object {}}
-                          >
-                            
-                          </span>
-                        </div>
-                        <div
-                          className="box2_gap_horizontal_tiny"
-                        />
-                        <div
-                          style={
-                            Object {
-                              "backgroundColor": "rgba(0, 0, 0, 0.10)",
-                              "height": 1,
-                              "width": 24,
-                            }
-                          }
-                        />
-                      </div>
-                      <div
-                        className="box2_gap_vertical_xtiny"
-                      />
-                      <div
-                        className="box2_vertical box2_fullWidth"
-                      >
-                        <span
-                          className="text_BodySmall"
-                          style={
-                            Object {
-                              "textAlign": "center",
+                              "alignItems": "center",
                             }
                           }
                         >
-                          Your account name is encrypted and only visible to you.
-                        </span>
+                          <div
+                            style={
+                              Object {
+                                "backgroundColor": "rgba(0, 0, 0, 0.10)",
+                                "height": 1,
+                                "width": 24,
+                              }
+                            }
+                          />
+                          <div
+                            className="box2_gap_horizontal_tiny"
+                          />
+                          <div>
+                            <span
+                              className="icon color_black_10"
+                              onClick={null}
+                              style={Object {}}
+                            >
+                              
+                            </span>
+                          </div>
+                          <div
+                            className="box2_gap_horizontal_tiny"
+                          />
+                          <div
+                            style={
+                              Object {
+                                "backgroundColor": "rgba(0, 0, 0, 0.10)",
+                                "height": 1,
+                                "width": 24,
+                              }
+                            }
+                          />
+                        </div>
+                        <div
+                          className="box2_gap_vertical_xtiny"
+                        />
+                        <div
+                          className="box2_vertical box2_fullWidth"
+                        >
+                          <span
+                            className="text_BodySmall"
+                            style={
+                              Object {
+                                "textAlign": "center",
+                              }
+                            }
+                          >
+                            Your account name is encrypted and only visible to you.
+                          </span>
+                        </div>
                       </div>
                     </div>
                     <div
@@ -380165,31 +380615,42 @@ Array [
                     }
                   >
                     <div
-                      className="box2_vertical box2_fullWidth box2_centeredChildren"
+                      className="box2_vertical box2_fullWidth"
+                      style={
+                        Object {
+                          "flex": 1,
+                        }
+                      }
                     >
-                      <img
-                        draggable="false"
-                        onClick={null}
-                        srcSet="icons/icon-wallet-add-48.png 1x, icons/icon-wallet-add-48@2x.png 2x"
-                        style={
-                          Object {
-                            "height": 48,
-                            "userSelect": "none",
-                            "width": 48,
-                          }
-                        }
+                      <div
+                        className="box2_gap_vertical_medium"
                       />
-                      <span
-                        className="text_Header"
-                        style={
-                          Object {
-                            "marginBottom": 24,
-                            "marginTop": 24,
-                          }
-                        }
+                      <div
+                        className="box2_vertical box2_centered box2_centeredChildren"
                       >
-                        Link an existing account
-                      </span>
+                        <img
+                          draggable="false"
+                          onClick={null}
+                          srcSet="icons/icon-wallet-add-48.png 1x, icons/icon-wallet-add-48@2x.png 2x"
+                          style={
+                            Object {
+                              "userSelect": "none",
+                            }
+                          }
+                        />
+                        <div
+                          className="box2_gap_vertical_medium"
+                        />
+                        <span
+                          className="text_Header"
+                          style={Object {}}
+                        >
+                          Link an existing account
+                        </span>
+                      </div>
+                      <div
+                        className="box2_gap_vertical_medium"
+                      />
                       <div
                         className="box2_vertical box2_fullWidth"
                         style={
@@ -380213,23 +380674,27 @@ Array [
                           className="box2_gap_vertical_xtiny"
                         />
                         <div
+                          className="box2_horizontal box2_centered"
                           style={
                             Object {
                               "alignItems": "center",
-                              "display": "flex",
-                              "flexDirection": "column",
+                              "borderColor": "rgba(0, 0, 0, 0.10)",
+                              "borderRadius": 4,
+                              "borderStyle": "solid",
+                              "borderWidth": 1,
                               "margin": 0,
-                              "marginBottom": 16,
-                              "marginTop": 16,
+                              "padding": 4,
                               "width": "100%",
                             }
                           }
                         >
                           <style>
-                            ::-webkit-input-placeholder { color: rgba(0,0,0,.4); }
+                            ::-webkit-input-placeholder { color: rgba(0, 0, 0, 0.40); }
+                 ::-webkit-outer-spin-button, ::-webkit-inner-spin-button {-webkit-appearance: none; margin: 0;}
                           </style>
                           <textarea
                             autoFocus={true}
+                            maxLength={56}
                             onBlur={[Function]}
                             onChange={[Function]}
                             onCompositionEnd={[Function]}
@@ -380241,32 +380706,22 @@ Array [
                             style={
                               Object {
                                 "WebkitFontSmoothing": "antialiased",
-                                "backgroundColor": "rgba(0, 0, 0, 0)",
-                                "border": "none",
-                                "borderBottom": "1px solid rgba(0, 0, 0, 0)",
-                                "borderColor": "rgba(0, 0, 0, 0.10)",
-                                "borderRadius": 4,
-                                "borderStyle": "solid",
-                                "borderWidth": 1,
+                                "borderWidth": 0,
                                 "color": "rgba(0, 0, 0, 0.75)",
-                                "flex": 1,
                                 "fontFamily": "OpenSans",
-                                "fontSize": 16,
+                                "fontSize": 13,
                                 "fontWeight": 600,
                                 "height": "initial",
-                                "lineHeight": "20px",
-                                "maxHeight": 41,
-                                "minHeight": 41,
-                                "minWidth": 0,
-                                "outlineWidth": 0,
-                                "padding": 4,
+                                "lineHeight": "17px",
+                                "margin": 0,
+                                "maxHeight": 34,
+                                "minHeight": 26,
+                                "outline": "none",
                                 "paddingBottom": 0,
                                 "paddingTop": 0,
                                 "resize": "none",
-                                "textAlign": "left",
                                 "textRendering": "optimizeLegibility",
                                 "width": "100%",
-                                "wrap": "off",
                               }
                             }
                             value="not a key"
@@ -380290,11 +380745,13 @@ Array [
                         </span>
                       </div>
                       <div
+                        className="box2_gap_vertical_medium"
+                      />
+                      <div
                         className="box2_vertical box2_centered"
                         style={
                           Object {
                             "alignItems": "center",
-                            "marginTop": 24,
                           }
                         }
                       >
@@ -380360,20 +380817,21 @@ Array [
                             }
                           >
                             Example:
-                            <span
-                              className="text_BodySmall"
-                              style={
-                                Object {
-                                  "WebkitBoxOrient": "vertical",
-                                  "WebkitLineClamp": 1,
-                                  "display": "-webkit-box",
-                                  "overflow": "hidden",
-                                  "textOverflow": "ellipsis",
-                                }
+                          </span>
+                          <span
+                            className="text_BodySmall"
+                            style={
+                              Object {
+                                "WebkitBoxOrient": "vertical",
+                                "WebkitLineClamp": 1,
+                                "display": "-webkit-box",
+                                "overflow": "hidden",
+                                "textAlign": "center",
+                                "textOverflow": "ellipsis",
                               }
-                            >
-                              SDNBUWJ34218239OAOPAMBCLDLSNBSC7632
-                            </span>
+                            }
+                          >
+                            SDNBUWJ34218239OAOPAMBCLDLSNBSC7632
                           </span>
                           <span
                             className="text_BodySmall"
@@ -450491,7 +450949,6 @@ Array [
                 style={
                   Object {
                     "alignSelf": "flex-start",
-                    "marginBottom": 8,
                   }
                 }
               >
@@ -450502,6 +450959,9 @@ Array [
                   Display currency
                 </span>
               </div>
+              <div
+                className="box2_gap_vertical_tiny"
+              />
               <div
                 className="box2_horizontal box2_fullWidth"
                 style={
@@ -450606,24 +451066,36 @@ Array [
                   }
                 />
               </div>
-              <span
-                className="text_BodySmall"
-                style={Object {}}
+              <div
+                className="box2_gap_vertical_tiny"
+              />
+              <div
+                className="box2_vertical box2_centered"
+                style={
+                  Object {
+                    "alignSelf": "flex-start",
+                  }
+                }
               >
-                The display currency appears:
-              </span>
-              <span
-                className="text_BodySmall"
-                style={Object {}}
-              >
-                - near your Lumens balance
-              </span>
-              <span
-                className="text_BodySmall"
-                style={Object {}}
-              >
-                - when sending or receiving Lumens
-              </span>
+                <span
+                  className="text_BodySmall"
+                  style={Object {}}
+                >
+                  The display currency appears:
+                </span>
+                <span
+                  className="text_BodySmall"
+                  style={Object {}}
+                >
+                  - near your Lumens balance
+                </span>
+                <span
+                  className="text_BodySmall"
+                  style={Object {}}
+                >
+                  - when sending or receiving Lumens
+                </span>
+              </div>
             </div>
             <div
               className="box2_vertical box2_fullWidth"
@@ -451177,7 +451649,6 @@ Array [
                 style={
                   Object {
                     "alignSelf": "flex-start",
-                    "marginBottom": 8,
                   }
                 }
               >
@@ -451188,6 +451659,9 @@ Array [
                   Display currency
                 </span>
               </div>
+              <div
+                className="box2_gap_vertical_tiny"
+              />
               <div
                 className="box2_horizontal box2_fullWidth"
                 style={
@@ -451292,24 +451766,36 @@ Array [
                   }
                 />
               </div>
-              <span
-                className="text_BodySmall"
-                style={Object {}}
+              <div
+                className="box2_gap_vertical_tiny"
+              />
+              <div
+                className="box2_vertical box2_centered"
+                style={
+                  Object {
+                    "alignSelf": "flex-start",
+                  }
+                }
               >
-                The display currency appears:
-              </span>
-              <span
-                className="text_BodySmall"
-                style={Object {}}
-              >
-                - near your Lumens balance
-              </span>
-              <span
-                className="text_BodySmall"
-                style={Object {}}
-              >
-                - when sending or receiving Lumens
-              </span>
+                <span
+                  className="text_BodySmall"
+                  style={Object {}}
+                >
+                  The display currency appears:
+                </span>
+                <span
+                  className="text_BodySmall"
+                  style={Object {}}
+                >
+                  - near your Lumens balance
+                </span>
+                <span
+                  className="text_BodySmall"
+                  style={Object {}}
+                >
+                  - when sending or receiving Lumens
+                </span>
+              </div>
             </div>
             <div
               className="box2_vertical box2_fullWidth"
@@ -451518,23 +452004,58 @@ Array [
                     }
                   }
                 >
-                  <img
-                    draggable="false"
-                    onClick={null}
-                    srcSet="icons/icon-wallet-secret-key-48.png 1x, icons/icon-wallet-secret-key-48@2x.png 2x"
+                  <div
+                    className="box2_vertical box2_fullWidth box2_centeredChildren"
                     style={
                       Object {
-                        "marginBottom": 40,
-                        "marginTop": 24,
-                        "userSelect": "none",
+                        "flex": 1,
                       }
                     }
-                  />
-                  <div
-                    className="box2_vertical box2_centered"
                   >
+                    <img
+                      draggable="false"
+                      onClick={null}
+                      srcSet="icons/icon-wallet-secret-key-48.png 1x, icons/icon-wallet-secret-key-48@2x.png 2x"
+                      style={
+                        Object {
+                          "marginBottom": 40,
+                          "marginTop": 24,
+                          "userSelect": "none",
+                        }
+                      }
+                    />
+                    <div
+                      className="box2_vertical box2_centered"
+                    >
+                      <span
+                        className="text_Header"
+                        style={
+                          Object {
+                            "color": "rgba(71, 31, 17, 0.6)",
+                            "textAlign": "center",
+                          }
+                        }
+                      >
+                        One last thing! Make sure you keep a copy of your secret key before removing
+                         
+                      </span>
+                      <span
+                        className="text_HeaderItalic"
+                        style={
+                          Object {
+                            "color": "rgba(71, 31, 17, 0.6)",
+                            "paddingBottom": 16,
+                            "textAlign": "center",
+                            "wordBreak": "break-all",
+                          }
+                        }
+                      >
+                        awesome account
+                        .
+                      </span>
+                    </div>
                     <span
-                      className="text_Header"
+                      className="text_BodySmall"
                       style={
                         Object {
                           "color": "rgba(71, 31, 17, 0.6)",
@@ -451542,35 +452063,9 @@ Array [
                         }
                       }
                     >
-                      One last thing! Make sure you keep a copy of your secret key before removing
-                       
-                    </span>
-                    <span
-                      className="text_HeaderItalic"
-                      style={
-                        Object {
-                          "color": "rgba(71, 31, 17, 0.6)",
-                          "paddingBottom": 16,
-                          "textAlign": "center",
-                          "wordBreak": "break-all",
-                        }
-                      }
-                    >
-                      awesome account
-                      .
+                      Paste it in a 100% safe place.
                     </span>
                   </div>
-                  <span
-                    className="text_BodySmall"
-                    style={
-                      Object {
-                        "color": "rgba(71, 31, 17, 0.6)",
-                        "textAlign": "center",
-                      }
-                    }
-                  >
-                    Paste it in a 100% safe place.
-                  </span>
                   <div
                     className="box2_vertical box2_fullWidth"
                     style={
@@ -451877,23 +452372,58 @@ Array [
                     }
                   }
                 >
-                  <img
-                    draggable="false"
-                    onClick={null}
-                    srcSet="icons/icon-wallet-secret-key-48.png 1x, icons/icon-wallet-secret-key-48@2x.png 2x"
+                  <div
+                    className="box2_vertical box2_fullWidth box2_centeredChildren"
                     style={
                       Object {
-                        "marginBottom": 40,
-                        "marginTop": 24,
-                        "userSelect": "none",
+                        "flex": 1,
                       }
                     }
-                  />
-                  <div
-                    className="box2_vertical box2_centered"
                   >
+                    <img
+                      draggable="false"
+                      onClick={null}
+                      srcSet="icons/icon-wallet-secret-key-48.png 1x, icons/icon-wallet-secret-key-48@2x.png 2x"
+                      style={
+                        Object {
+                          "marginBottom": 40,
+                          "marginTop": 24,
+                          "userSelect": "none",
+                        }
+                      }
+                    />
+                    <div
+                      className="box2_vertical box2_centered"
+                    >
+                      <span
+                        className="text_Header"
+                        style={
+                          Object {
+                            "color": "rgba(71, 31, 17, 0.6)",
+                            "textAlign": "center",
+                          }
+                        }
+                      >
+                        One last thing! Make sure you keep a copy of your secret key before removing
+                         
+                      </span>
+                      <span
+                        className="text_HeaderItalic"
+                        style={
+                          Object {
+                            "color": "rgba(71, 31, 17, 0.6)",
+                            "paddingBottom": 16,
+                            "textAlign": "center",
+                            "wordBreak": "break-all",
+                          }
+                        }
+                      >
+                        GA55UT7Z63R7WU2U26WMC6NZKH3AOWJWNTQQQHWDZRCWUQPXHBTDCD72
+                        .
+                      </span>
+                    </div>
                     <span
-                      className="text_Header"
+                      className="text_BodySmall"
                       style={
                         Object {
                           "color": "rgba(71, 31, 17, 0.6)",
@@ -451901,35 +452431,9 @@ Array [
                         }
                       }
                     >
-                      One last thing! Make sure you keep a copy of your secret key before removing
-                       
-                    </span>
-                    <span
-                      className="text_HeaderItalic"
-                      style={
-                        Object {
-                          "color": "rgba(71, 31, 17, 0.6)",
-                          "paddingBottom": 16,
-                          "textAlign": "center",
-                          "wordBreak": "break-all",
-                        }
-                      }
-                    >
-                      GA55UT7Z63R7WU2U26WMC6NZKH3AOWJWNTQQQHWDZRCWUQPXHBTDCD72
-                      .
+                      Paste it in a 100% safe place.
                     </span>
                   </div>
-                  <span
-                    className="text_BodySmall"
-                    style={
-                      Object {
-                        "color": "rgba(71, 31, 17, 0.6)",
-                        "textAlign": "center",
-                      }
-                    }
-                  >
-                    Paste it in a 100% safe place.
-                  </span>
                   <div
                     className="box2_vertical box2_fullWidth"
                     style={
@@ -452209,23 +452713,58 @@ Array [
                     }
                   }
                 >
-                  <img
-                    draggable="false"
-                    onClick={null}
-                    srcSet="icons/icon-wallet-secret-key-48.png 1x, icons/icon-wallet-secret-key-48@2x.png 2x"
+                  <div
+                    className="box2_vertical box2_fullWidth box2_centeredChildren"
                     style={
                       Object {
-                        "marginBottom": 40,
-                        "marginTop": 24,
-                        "userSelect": "none",
+                        "flex": 1,
                       }
                     }
-                  />
-                  <div
-                    className="box2_vertical box2_centered"
                   >
+                    <img
+                      draggable="false"
+                      onClick={null}
+                      srcSet="icons/icon-wallet-secret-key-48.png 1x, icons/icon-wallet-secret-key-48@2x.png 2x"
+                      style={
+                        Object {
+                          "marginBottom": 40,
+                          "marginTop": 24,
+                          "userSelect": "none",
+                        }
+                      }
+                    />
+                    <div
+                      className="box2_vertical box2_centered"
+                    >
+                      <span
+                        className="text_Header"
+                        style={
+                          Object {
+                            "color": "rgba(71, 31, 17, 0.6)",
+                            "textAlign": "center",
+                          }
+                        }
+                      >
+                        One last thing! Make sure you keep a copy of your secret key before removing
+                         
+                      </span>
+                      <span
+                        className="text_HeaderItalic"
+                        style={
+                          Object {
+                            "color": "rgba(71, 31, 17, 0.6)",
+                            "paddingBottom": 16,
+                            "textAlign": "center",
+                            "wordBreak": "break-all",
+                          }
+                        }
+                      >
+                        awesome account
+                        .
+                      </span>
+                    </div>
                     <span
-                      className="text_Header"
+                      className="text_BodySmall"
                       style={
                         Object {
                           "color": "rgba(71, 31, 17, 0.6)",
@@ -452233,35 +452772,9 @@ Array [
                         }
                       }
                     >
-                      One last thing! Make sure you keep a copy of your secret key before removing
-                       
-                    </span>
-                    <span
-                      className="text_HeaderItalic"
-                      style={
-                        Object {
-                          "color": "rgba(71, 31, 17, 0.6)",
-                          "paddingBottom": 16,
-                          "textAlign": "center",
-                          "wordBreak": "break-all",
-                        }
-                      }
-                    >
-                      awesome account
-                      .
+                      Paste it in a 100% safe place.
                     </span>
                   </div>
-                  <span
-                    className="text_BodySmall"
-                    style={
-                      Object {
-                        "color": "rgba(71, 31, 17, 0.6)",
-                        "textAlign": "center",
-                      }
-                    }
-                  >
-                    Paste it in a 100% safe place.
-                  </span>
                   <div
                     className="box2_vertical box2_fullWidth"
                     style={
@@ -452540,66 +453053,75 @@ Array [
                     }
                   }
                 >
-                  <img
-                    draggable="false"
-                    onClick={null}
-                    srcSet="icons/icon-wallet-remove-48.png 1x, icons/icon-wallet-remove-48@2x.png 2x"
+                  <div
+                    className="box2_vertical box2_fullWidth box2_centeredChildren"
                     style={
                       Object {
-                        "marginBottom": 40,
-                        "marginTop": 24,
-                        "userSelect": "none",
-                      }
-                    }
-                  />
-                  <span
-                    className="text_Header"
-                    style={
-                      Object {
-                        "textAlign": "center",
-                        "wordBreak": "break-all",
+                        "flex": 1,
                       }
                     }
                   >
-                    Are you sure you want to remove
-                     
-                  </span>
-                  <span
-                    className="text_HeaderItalic"
-                    style={
-                      Object {
-                        "textAlign": "center",
-                        "wordBreak": "break-all",
+                    <img
+                      draggable="false"
+                      onClick={null}
+                      srcSet="icons/icon-wallet-remove-48.png 1x, icons/icon-wallet-remove-48@2x.png 2x"
+                      style={
+                        Object {
+                          "marginBottom": 40,
+                          "marginTop": 24,
+                          "userSelect": "none",
+                        }
                       }
-                    }
-                  >
-                    GA55UT7Z63R7WU2U26WMC6NZKH3AOWJWNTQQQHWDZRCWUQPXHBTDCD72
-                  </span>
-                  <span
-                    className="text_Header"
-                    style={
-                      Object {
-                        "marginBottom": 8,
-                        "textAlign": "center",
-                        "wordBreak": "break-all",
+                    />
+                    <span
+                      className="text_Header"
+                      style={
+                        Object {
+                          "textAlign": "center",
+                          "wordBreak": "break-all",
+                        }
                       }
-                    }
-                  >
-                     
-                    from Keybase?
-                  </span>
-                  <span
-                    className="text_BodySmall"
-                    style={Object {}}
-                  >
-                    Balance:
-                  </span>
-                  <span
-                    className="text_BodySmallExtrabold"
-                    style={Object {}}
-                  >
-                    0.00 XLM
-                  </span>
+                    >
+                      Are you sure you want to remove
+                       
+                    </span>
+                    <span
+                      className="text_HeaderItalic"
+                      style={
+                        Object {
+                          "textAlign": "center",
+                          "wordBreak": "break-all",
+                        }
+                      }
+                    >
+                      GA55UT7Z63R7WU2U26WMC6NZKH3AOWJWNTQQQHWDZRCWUQPXHBTDCD72
+                    </span>
+                    <span
+                      className="text_Header"
+                      style={
+                        Object {
+                          "marginBottom": 8,
+                          "textAlign": "center",
+                          "wordBreak": "break-all",
+                        }
+                      }
+                    >
+                       
+                      from Keybase?
+                    </span>
+                    <span
+                      className="text_BodySmall"
+                      style={Object {}}
+                    >
+                      Balance:
+                    </span>
+                    <span
+                      className="text_BodySmallExtrabold"
+                      style={Object {}}
+                    >
+                      0.00 XLM
+                    </span>
+                  </div>
                   <div
                     className="box2_vertical box2_fullWidth"
                     style={
@@ -452878,66 +453400,75 @@ Array [
                     }
                   }
                 >
-                  <img
-                    draggable="false"
-                    onClick={null}
-                    srcSet="icons/icon-wallet-remove-48.png 1x, icons/icon-wallet-remove-48@2x.png 2x"
+                  <div
+                    className="box2_vertical box2_fullWidth box2_centeredChildren"
                     style={
                       Object {
-                        "marginBottom": 40,
-                        "marginTop": 24,
-                        "userSelect": "none",
-                      }
-                    }
-                  />
-                  <span
-                    className="text_Header"
-                    style={
-                      Object {
-                        "textAlign": "center",
-                        "wordBreak": "break-all",
+                        "flex": 1,
                       }
                     }
                   >
-                    Are you sure you want to remove
-                     
-                  </span>
-                  <span
-                    className="text_HeaderItalic"
-                    style={
-                      Object {
-                        "textAlign": "center",
-                        "wordBreak": "break-all",
+                    <img
+                      draggable="false"
+                      onClick={null}
+                      srcSet="icons/icon-wallet-remove-48.png 1x, icons/icon-wallet-remove-48@2x.png 2x"
+                      style={
+                        Object {
+                          "marginBottom": 40,
+                          "marginTop": 24,
+                          "userSelect": "none",
+                        }
                       }
-                    }
-                  >
-                    awesome account
-                  </span>
-                  <span
-                    className="text_Header"
-                    style={
-                      Object {
-                        "marginBottom": 8,
-                        "textAlign": "center",
-                        "wordBreak": "break-all",
+                    />
+                    <span
+                      className="text_Header"
+                      style={
+                        Object {
+                          "textAlign": "center",
+                          "wordBreak": "break-all",
+                        }
                       }
-                    }
-                  >
-                     
-                    from Keybase?
-                  </span>
-                  <span
-                    className="text_BodySmall"
-                    style={Object {}}
-                  >
-                    Balance:
-                  </span>
-                  <span
-                    className="text_BodySmallExtrabold"
-                    style={Object {}}
-                  >
-                    0.00 XLM
-                  </span>
+                    >
+                      Are you sure you want to remove
+                       
+                    </span>
+                    <span
+                      className="text_HeaderItalic"
+                      style={
+                        Object {
+                          "textAlign": "center",
+                          "wordBreak": "break-all",
+                        }
+                      }
+                    >
+                      awesome account
+                    </span>
+                    <span
+                      className="text_Header"
+                      style={
+                        Object {
+                          "marginBottom": 8,
+                          "textAlign": "center",
+                          "wordBreak": "break-all",
+                        }
+                      }
+                    >
+                       
+                      from Keybase?
+                    </span>
+                    <span
+                      className="text_BodySmall"
+                      style={Object {}}
+                    >
+                      Balance:
+                    </span>
+                    <span
+                      className="text_BodySmallExtrabold"
+                      style={Object {}}
+                    >
+                      0.00 XLM
+                    </span>
+                  </div>
                   <div
                     className="box2_vertical box2_fullWidth"
                     style={
@@ -453217,85 +453748,94 @@ Array [
                   }
                 >
                   <div
+                    className="box2_vertical box2_fullWidth box2_centeredChildren"
                     style={
                       Object {
-                        "marginBottom": 40,
-                        "position": "relative",
+                        "flex": 1,
                       }
                     }
                   >
-                    <img
-                      draggable="false"
-                      onClick={null}
-                      srcSet="icons/icon-wallet-48.png 1x, icons/icon-wallet-48@2x.png 2x"
-                      style={
-                        Object {
-                          "userSelect": "none",
-                        }
-                      }
-                    />
                     <div
-                      className="avatar avatar-user-size-32"
                       style={
                         Object {
-                          "left": -12,
-                          "position": "absolute",
-                          "top": 26,
+                          "marginBottom": 40,
+                          "position": "relative",
                         }
                       }
                     >
-                      <div
-                        className="avatar-background avatar-user-size-32"
-                      />
-                      <div
-                        className="avatar-user-image avatar-user-size-32"
+                      <img
+                        draggable="false"
+                        onClick={null}
+                        srcSet="icons/icon-wallet-48.png 1x, icons/icon-wallet-48@2x.png 2x"
                         style={
                           Object {
-                            "backgroundImage": "-webkit-image-set(url('icons/icon-placeholder-avatar-256.png') 1x, url('icons/icon-placeholder-avatar-256.png') 2x, url('icons/icon-placeholder-avatar-192.png') 3x)",
-                            "opacity": undefined,
+                            "userSelect": "none",
                           }
                         }
                       />
+                      <div
+                        className="avatar avatar-user-size-32"
+                        style={
+                          Object {
+                            "left": -12,
+                            "position": "absolute",
+                            "top": 26,
+                          }
+                        }
+                      >
+                        <div
+                          className="avatar-background avatar-user-size-32"
+                        />
+                        <div
+                          className="avatar-user-image avatar-user-size-32"
+                          style={
+                            Object {
+                              "backgroundImage": "-webkit-image-set(url('icons/icon-placeholder-avatar-256.png') 1x, url('icons/icon-placeholder-avatar-256.png') 2x, url('icons/icon-placeholder-avatar-192.png') 3x)",
+                              "opacity": undefined,
+                            }
+                          }
+                        />
+                      </div>
                     </div>
+                    <span
+                      className="text_Header"
+                      style={
+                        Object {
+                          "marginBottom": 24,
+                          "marginLeft": 16,
+                          "marginRight": 16,
+                          "textAlign": "center",
+                        }
+                      }
+                    >
+                      Set 
+                      <span
+                        className="text_HeaderItalic"
+                        style={Object {}}
+                      >
+                        Second account
+                      </span>
+                       as your default Keybase account?
+                    </span>
+                    <span
+                      className="text_Body"
+                      style={
+                        Object {
+                          "textAlign": "center",
+                        }
+                      }
+                    >
+                      All transactions and overall activity with 
+                      <span
+                        className="text_BodyItalic"
+                        style={Object {}}
+                      >
+                        Second account
+                      </span>
+                       
+                      will now be tied to your Keybase identity. Your account's name remains encrypted and only visible to you.
+                    </span>
                   </div>
-                  <span
-                    className="text_Header"
-                    style={
-                      Object {
-                        "marginBottom": 24,
-                        "marginLeft": 16,
-                        "marginRight": 16,
-                        "textAlign": "center",
-                      }
-                    }
-                  >
-                    Set 
-                    <span
-                      className="text_HeaderItalic"
-                      style={Object {}}
-                    >
-                      Second account
-                    </span>
-                     as your default Keybase account?
-                  </span>
-                  <span
-                    className="text_Body"
-                    style={
-                      Object {
-                        "textAlign": "center",
-                      }
-                    }
-                  >
-                    All transactions and overall activity with 
-                    <span
-                      className="text_BodyItalic"
-                      style={Object {}}
-                    >
-                      Second account
-                    </span>
-                     
-                    will now be tied to your Keybase identity. Your account's name remains encrypted and only visible to you.
-                  </span>
                   <div
                     className="box2_vertical box2_fullWidth"
                     style={

@@ -331727,7 +331727,7 @@ Array [
                 }
               }
             >
-              
+              
             </span>
           </div>
         </div>
@@ -331780,6 +331780,7 @@ Array [
                  ::-webkit-outer-spin-button, ::-webkit-inner-spin-button {-webkit-appearance: none; margin: 0;}
       </style>
       <input
+        autoFocus={true}
         maxLength={50}
         onBlur={[Function]}
         onChange={[Function]}
@@ -331788,7 +331789,7 @@ Array [
         onFocus={[Function]}
         onKeyDown={[Function]}
         onKeyUp={[Function]}
-        placeholder="Find people by name, email, or phone"
+        placeholder="Enter any username"
         style={
           Object {
             "WebkitFontSmoothing": "antialiased",
@@ -331964,7 +331965,7 @@ Array [
                         "lineHeight": 0,
                         "minWidth": undefined,
                         "position": "relative",
-                        "textAlign": "left",
+                        "textAlign": "center",
                         "transform": "none",
                         "transition": "none",
                       }
@@ -331976,10 +331977,8 @@ Array [
                         onClick={null}
                         style={
                           Object {
-                            "fontSize": 18,
-                            "left": 5,
-                            "position": "relative",
-                            "top": 6,
+                            "fontSize": 20,
+                            "lineHeight": "32px",
                           }
                         }
                       >
@@ -332053,7 +332052,7 @@ Array [
                         "lineHeight": 0,
                         "minWidth": undefined,
                         "position": "relative",
-                        "textAlign": "left",
+                        "textAlign": "center",
                         "transform": "none",
                         "transition": "none",
                       }
@@ -332065,10 +332064,8 @@ Array [
                         onClick={null}
                         style={
                           Object {
-                            "fontSize": 18,
-                            "left": 5,
-                            "position": "relative",
-                            "top": 6,
+                            "fontSize": 20,
+                            "lineHeight": "32px",
                           }
                         }
                       >
@@ -332158,7 +332155,7 @@ Array [
                         "lineHeight": 0,
                         "minWidth": undefined,
                         "position": "relative",
-                        "textAlign": "left",
+                        "textAlign": "center",
                         "transform": "none",
                         "transition": "none",
                       }
@@ -332170,10 +332167,8 @@ Array [
                         onClick={null}
                         style={
                           Object {
-                            "fontSize": 18,
-                            "left": 5,
-                            "position": "relative",
-                            "top": 6,
+                            "fontSize": 20,
+                            "lineHeight": "32px",
                           }
                         }
                       >
@@ -332198,6 +332193,7 @@ Array [
                  ::-webkit-outer-spin-button, ::-webkit-inner-spin-button {-webkit-appearance: none; margin: 0;}
               </style>
               <input
+                autoFocus={true}
                 maxLength={50}
                 onBlur={[Function]}
                 onChange={[Function]}
@@ -332206,7 +332202,7 @@ Array [
                 onFocus={[Function]}
                 onKeyDown={[Function]}
                 onKeyUp={[Function]}
-                placeholder="Find people by name, email, or phone"
+                placeholder="Enter any username"
                 style={
                   Object {
                     "WebkitFontSmoothing": "antialiased",
@@ -332290,7 +332286,7 @@ Array [
                       }
                     }
                   >
-                    
+                    
                   </span>
                 </div>
               </div>
@@ -332330,16 +332326,19 @@ Array [
                 }
               }
             >
-              <img
-                draggable="false"
-                onClick={null}
-                srcSet="icons/icon-search-keybase-active-32.png 1x, icons/icon-search-keybase-active-32@2x.png 2x"
-                style={
-                  Object {
-                    "userSelect": "none",
+              <div>
+                <span
+                  className="icon color_black_40"
+                  onClick={null}
+                  style={
+                    Object {
+                      "color": "#4C8EFF",
+                    }
                   }
-                }
-              />
+                >
+                  
+                </span>
+              </div>
             </div>
           </div>
           <div
@@ -332372,16 +332371,19 @@ Array [
                 }
               }
             >
-              <img
-                draggable="false"
-                onClick={null}
-                srcSet="icons/icon-search-twitter-inactive-32.png 1x, icons/icon-search-twitter-inactive-32@2x.png 2x"
-                style={
-                  Object {
-                    "userSelect": "none",
+              <div>
+                <span
+                  className="icon color_black_40"
+                  onClick={null}
+                  style={
+                    Object {
+                      "color": "rgba(0, 0, 0, 0.20)",
+                    }
                   }
-                }
-              />
+                >
+                  
+                </span>
+              </div>
             </div>
           </div>
           <div
@@ -332414,16 +332416,19 @@ Array [
                 }
               }
             >
-              <img
-                draggable="false"
-                onClick={null}
-                srcSet="icons/icon-search-facebook-inactive-32.png 1x, icons/icon-search-facebook-inactive-32@2x.png 2x"
-                style={
-                  Object {
-                    "userSelect": "none",
+              <div>
+                <span
+                  className="icon color_black_40"
+                  onClick={null}
+                  style={
+                    Object {
+                      "color": "rgba(0, 0, 0, 0.20)",
+                    }
                   }
-                }
-              />
+                >
+                  
+                </span>
+              </div>
             </div>
           </div>
           <div
@@ -332456,16 +332461,19 @@ Array [
                 }
               }
             >
-              <img
-                draggable="false"
-                onClick={null}
-                srcSet="icons/icon-search-github-inactive-32.png 1x, icons/icon-search-github-inactive-32@2x.png 2x"
-                style={
-                  Object {
-                    "userSelect": "none",
+              <div>
+                <span
+                  className="icon color_black_40"
+                  onClick={null}
+                  style={
+                    Object {
+                      "color": "rgba(0, 0, 0, 0.20)",
+                    }
                   }
-                }
-              />
+                >
+                  
+                </span>
+              </div>
             </div>
           </div>
           <div
@@ -332498,16 +332506,19 @@ Array [
                 }
               }
             >
-              <img
-                draggable="false"
-                onClick={null}
-                srcSet="icons/icon-search-reddit-inactive-32.png 1x, icons/icon-search-reddit-inactive-32@2x.png 2x"
-                style={
-                  Object {
-                    "userSelect": "none",
+              <div>
+                <span
+                  className="icon color_black_40"
+                  onClick={null}
+                  style={
+                    Object {
+                      "color": "rgba(0, 0, 0, 0.20)",
+                    }
                   }
-                }
-              />
+                >
+                  
+                </span>
+              </div>
             </div>
           </div>
           <div
@@ -332540,16 +332551,19 @@ Array [
                 }
               }
             >
-              <img
-                draggable="false"
-                onClick={null}
-                srcSet="icons/icon-search-hacker-news-inactive-32.png 1x, icons/icon-search-hacker-news-inactive-32@2x.png 2x"
-                style={
-                  Object {
-                    "userSelect": "none",
+              <div>
+                <span
+                  className="icon color_black_40"
+                  onClick={null}
+                  style={
+                    Object {
+                      "color": "rgba(0, 0, 0, 0.20)",
+                    }
                   }
-                }
-              />
+                >
+                  
+                </span>
+              </div>
             </div>
           </div>
         </div>
@@ -332585,253 +332599,247 @@ Array [
                 className="ReactListMock"
               >
                 <div
-                  className="box2_horizontal box2_centered box2_centeredChildren hoverRowinTeam"
+                  onClick={[Function]}
+                  onMouseDown={[Function]}
+                  onMouseUp={[Function]}
                   style={
                     Object {
-                      "height": 50,
-                      "paddingBottom": 8,
-                      "paddingLeft": 8,
-                      "paddingRight": 8,
-                      "paddingTop": 8,
-                      "width": 420,
+                      "alignItems": "stretch",
+                      "borderRadius": 0,
+                      "cursor": "pointer",
+                      "display": "flex",
+                      "flexDirection": "column",
+                      "height": undefined,
+                      "lineHeight": 0,
+                      "minWidth": undefined,
+                      "position": "relative",
+                      "textAlign": "left",
+                      "transform": "none",
+                      "transition": "none",
                     }
                   }
                 >
-                  <style>
-                    
+                  <div
+                    className="box2_horizontal box2_centered box2_centeredChildren hoverRowinTeam"
+                    style={
+                      Object {
+                        "height": 50,
+                        "paddingBottom": 8,
+                        "paddingLeft": 8,
+                        "paddingRight": 8,
+                        "paddingTop": 8,
+                        "width": 420,
+                      }
+                    }
+                  >
+                    <style>
+                      
     .hoverRowinTeam:hover { background-color: #EBF2FC;}
     .hoverRowinTeam:hover .actionButton * { color: #ffffff !important;}
     .hoverRowinTeam:hover .actionButton { background-color: #4C8EFF !important;}
     .hoverRowinTeam:hover .actionButton:hover { background-color: #ff4d61 !important;}
   
-                  </style>
-                  <div
-                    className="avatar avatar-user-size-32"
-                    style={Object {}}
-                  >
+                    </style>
                     <div
-                      className="avatar-background avatar-user-size-32"
-                    />
-                    <div
-                      className="avatar-user-image avatar-user-size-32"
-                      style={
-                        Object {
-                          "backgroundImage": "-webkit-image-set(url('icons/icon-placeholder-avatar-256.png') 1x, url('icons/icon-placeholder-avatar-256.png') 2x, url('icons/icon-placeholder-avatar-192.png') 3x)",
-                          "opacity": undefined,
-                        }
-                      }
-                    />
-                  </div>
-                  <div
-                    className="box2_vertical box2_centered"
-                    style={
-                      Object {
-                        "flex": 1,
-                        "marginLeft": 8,
-                      }
-                    }
-                  >
-                    <span
-                      className="text_BodySmallSemibold"
-                      style={
-                        Object {
-                          "color": "#37BD99",
-                        }
-                      }
-                    >
-                      chris
-                    </span>
-                    <span
-                      className="text_BodySmall"
+                      className="avatar avatar-user-size-32"
                       style={Object {}}
                     >
-                      Chris Coyne
-                    </span>
-                  </div>
-                  <div
-                    className="box2_horizontal box2_centered"
-                    style={
-                      Object {
-                        "justifyContent": "flex-end",
-                      }
-                    }
-                  >
-                    <div
-                      onMouseEnter={[Function]}
-                      onMouseLeave={[Function]}
-                    >
-                      <img
-                        draggable="false"
-                        onClick={null}
-                        srcSet="icons/icon-facebook-logo-32.png 1x, icons/icon-facebook-logo-32@2x.png 2x"
+                      <div
+                        className="avatar-background avatar-user-size-32"
+                      />
+                      <div
+                        className="avatar-user-image avatar-user-size-32"
                         style={
                           Object {
-                            "height": 18,
-                            "marginLeft": 8,
-                            "userSelect": "none",
-                            "width": 18,
+                            "backgroundImage": "-webkit-image-set(url('icons/icon-placeholder-avatar-256.png') 1x, url('icons/icon-placeholder-avatar-256.png') 2x, url('icons/icon-placeholder-avatar-192.png') 3x)",
+                            "opacity": undefined,
                           }
                         }
                       />
                     </div>
                     <div
-                      onMouseEnter={[Function]}
-                      onMouseLeave={[Function]}
-                    >
-                      <img
-                        draggable="false"
-                        onClick={null}
-                        srcSet="icons/icon-github-logo-32.png 1x, icons/icon-github-logo-32@2x.png 2x"
-                        style={
-                          Object {
-                            "height": 18,
-                            "marginLeft": 8,
-                            "userSelect": "none",
-                            "width": 18,
-                          }
-                        }
-                      />
-                    </div>
-                    <div
-                      onMouseEnter={[Function]}
-                      onMouseLeave={[Function]}
-                    >
-                      <img
-                        draggable="false"
-                        onClick={null}
-                        srcSet="icons/icon-hacker-news-logo-32.png 1x, icons/icon-hacker-news-logo-32@2x.png 2x"
-                        style={
-                          Object {
-                            "height": 18,
-                            "marginLeft": 8,
-                            "userSelect": "none",
-                            "width": 18,
-                          }
-                        }
-                      />
-                    </div>
-                    <div
-                      onMouseEnter={[Function]}
-                      onMouseLeave={[Function]}
-                    >
-                      <img
-                        draggable="false"
-                        onClick={null}
-                        srcSet="icons/icon-reddit-logo-32.png 1x, icons/icon-reddit-logo-32@2x.png 2x"
-                        style={
-                          Object {
-                            "height": 18,
-                            "marginLeft": 8,
-                            "userSelect": "none",
-                            "width": 18,
-                          }
-                        }
-                      />
-                    </div>
-                    <div
-                      onMouseEnter={[Function]}
-                      onMouseLeave={[Function]}
-                    >
-                      <img
-                        draggable="false"
-                        onClick={null}
-                        srcSet="icons/icon-twitter-logo-32.png 1x, icons/icon-twitter-logo-32@2x.png 2x"
-                        style={
-                          Object {
-                            "height": 18,
-                            "marginLeft": 8,
-                            "userSelect": "none",
-                            "width": 18,
-                          }
-                        }
-                      />
-                    </div>
-                  </div>
-                  <div
-                    onClick={[Function]}
-                    onMouseDown={[Function]}
-                    onMouseUp={[Function]}
-                    style={
-                      Object {
-                        "alignItems": "stretch",
-                        "borderRadius": 0,
-                        "cursor": "pointer",
-                        "display": "flex",
-                        "flexDirection": "column",
-                        "height": undefined,
-                        "lineHeight": 0,
-                        "minWidth": undefined,
-                        "position": "relative",
-                        "textAlign": "left",
-                        "transform": "none",
-                        "transition": "none",
-                      }
-                    }
-                  >
-                    <div
-                      className="box2_vertical box2_centered box2_centeredChildren actionButton"
+                      className="box2_vertical box2_centered"
                       style={
                         Object {
-                          "backgroundColor": "#e6e6e6",
-                          "borderRadius": 3,
-                          "height": 32,
+                          "flex": 1,
                           "marginLeft": 8,
-                          "width": 32,
+                        }
+                      }
+                    >
+                      <span
+                        className="text_BodySmallSemibold"
+                        style={
+                          Object {
+                            "color": "#37BD99",
+                          }
+                        }
+                      >
+                        chris
+                      </span>
+                      <span
+                        className="text_BodySmall"
+                        style={Object {}}
+                      >
+                        Chris Coyne
+                      </span>
+                    </div>
+                    <div
+                      className="box2_horizontal box2_centered"
+                      style={
+                        Object {
+                          "justifyContent": "flex-end",
                         }
                       }
                     >
                       <div
-                        className="box2_vertical box2_centered hoverContainer"
+                        onMouseEnter={[Function]}
+                        onMouseLeave={[Function]}
+                      >
+                        <img
+                          draggable="false"
+                          onClick={null}
+                          srcSet="icons/icon-facebook-logo-32.png 1x, icons/icon-facebook-logo-32@2x.png 2x"
+                          style={
+                            Object {
+                              "height": 18,
+                              "marginLeft": 8,
+                              "userSelect": "none",
+                              "width": 18,
+                            }
+                          }
+                        />
+                      </div>
+                      <div
+                        onMouseEnter={[Function]}
+                        onMouseLeave={[Function]}
+                      >
+                        <img
+                          draggable="false"
+                          onClick={null}
+                          srcSet="icons/icon-github-logo-32.png 1x, icons/icon-github-logo-32@2x.png 2x"
+                          style={
+                            Object {
+                              "height": 18,
+                              "marginLeft": 8,
+                              "userSelect": "none",
+                              "width": 18,
+                            }
+                          }
+                        />
+                      </div>
+                      <div
+                        onMouseEnter={[Function]}
+                        onMouseLeave={[Function]}
+                      >
+                        <img
+                          draggable="false"
+                          onClick={null}
+                          srcSet="icons/icon-hacker-news-logo-32.png 1x, icons/icon-hacker-news-logo-32@2x.png 2x"
+                          style={
+                            Object {
+                              "height": 18,
+                              "marginLeft": 8,
+                              "userSelect": "none",
+                              "width": 18,
+                            }
+                          }
+                        />
+                      </div>
+                      <div
+                        onMouseEnter={[Function]}
+                        onMouseLeave={[Function]}
+                      >
+                        <img
+                          draggable="false"
+                          onClick={null}
+                          srcSet="icons/icon-reddit-logo-32.png 1x, icons/icon-reddit-logo-32@2x.png 2x"
+                          style={
+                            Object {
+                              "height": 18,
+                              "marginLeft": 8,
+                              "userSelect": "none",
+                              "width": 18,
+                            }
+                          }
+                        />
+                      </div>
+                      <div
+                        onMouseEnter={[Function]}
+                        onMouseLeave={[Function]}
+                      >
+                        <img
+                          draggable="false"
+                          onClick={null}
+                          srcSet="icons/icon-twitter-logo-32.png 1x, icons/icon-twitter-logo-32@2x.png 2x"
+                          style={
+                            Object {
+                              "height": 18,
+                              "marginLeft": 8,
+                              "userSelect": "none",
+                              "width": 18,
+                            }
+                          }
+                        />
+                      </div>
+                    </div>
+                    <div
+                      onClick={[Function]}
+                      onMouseDown={[Function]}
+                      onMouseUp={[Function]}
+                      style={
+                        Object {
+                          "alignItems": "stretch",
+                          "borderRadius": 0,
+                          "cursor": "pointer",
+                          "display": "flex",
+                          "flexDirection": "column",
+                          "height": undefined,
+                          "lineHeight": 0,
+                          "minWidth": undefined,
+                          "position": "relative",
+                          "textAlign": "left",
+                          "transform": "none",
+                          "transition": "none",
+                        }
+                      }
+                    >
+                      <div
+                        className="box2_vertical box2_centered box2_centeredChildren actionButton"
                         style={
                           Object {
+                            "backgroundColor": "#e6e6e6",
                             "borderRadius": 3,
                             "height": 32,
-                            "justifyContent": "center",
+                            "marginLeft": 8,
                             "width": 32,
                           }
                         }
                       >
-                        <style>
-                          
+                        <div
+                          className="box2_vertical box2_centered hoverContainer"
+                          style={
+                            Object {
+                              "borderRadius": 3,
+                              "height": 32,
+                              "justifyContent": "center",
+                              "width": 32,
+                            }
+                          }
+                        >
+                          <style>
+                            
     .hoverContainer { position: relative; }
     .hoverContainer .hoverComponent { visibility: hidden; position: absolute; top: 0; }
     .hoverContainer:hover .defaultComponent { visibility: hidden; }
     .hoverContainer:hover .hoverComponent { visibility: visible; }
   
-                        </style>
-                        <div
-                          className="box2_horizontal box2_centered defaultComponent"
-                        >
-                          <div>
-                            <span
-                              className="icon color_black_75"
-                              onClick={null}
-                              style={
-                                Object {
-                                  "fontSize": 19,
-                                }
-                              }
-                            >
-                              
-                            </span>
-                          </div>
-                        </div>
-                        <div
-                          className="box2_horizontal box2_centered hoverComponent"
-                        >
+                          </style>
                           <div
-                            className="box2_vertical box2_centered box2_centeredChildren"
-                            style={
-                              Object {
-                                "borderRadius": 3,
-                                "height": 32,
-                                "width": 32,
-                              }
-                            }
+                            className="box2_horizontal box2_centered defaultComponent"
                           >
                             <div>
                               <span
-                                className="icon color_white_90_on_white"
+                                className="icon color_black_75"
                                 onClick={null}
                                 style={
                                   Object {
@@ -332839,8 +332847,36 @@ Array [
                                   }
                                 }
                               >
-                                
+                                
                               </span>
+                            </div>
+                          </div>
+                          <div
+                            className="box2_horizontal box2_centered hoverComponent"
+                          >
+                            <div
+                              className="box2_vertical box2_centered box2_centeredChildren"
+                              style={
+                                Object {
+                                  "borderRadius": 3,
+                                  "height": 32,
+                                  "width": 32,
+                                }
+                              }
+                            >
+                              <div>
+                                <span
+                                  className="icon color_white_90_on_white"
+                                  onClick={null}
+                                  style={
+                                    Object {
+                                      "fontSize": 19,
+                                    }
+                                  }
+                                >
+                                  
+                                </span>
+                              </div>
                             </div>
                           </div>
                         </div>
@@ -332849,414 +332885,218 @@ Array [
                   </div>
                 </div>
                 <div
-                  className="box2_horizontal box2_centered box2_centeredChildren hoverRow"
+                  onClick={[Function]}
+                  onMouseDown={[Function]}
+                  onMouseUp={[Function]}
                   style={
                     Object {
-                      "backgroundColor": "#EBF2FC",
-                      "height": 50,
-                      "paddingBottom": 8,
-                      "paddingLeft": 8,
-                      "paddingRight": 8,
-                      "paddingTop": 8,
-                      "width": 420,
+                      "alignItems": "stretch",
+                      "borderRadius": 0,
+                      "cursor": "pointer",
+                      "display": "flex",
+                      "flexDirection": "column",
+                      "height": undefined,
+                      "lineHeight": 0,
+                      "minWidth": undefined,
+                      "position": "relative",
+                      "textAlign": "left",
+                      "transform": "none",
+                      "transition": "none",
                     }
                   }
                 >
-                  <style>
-                    
+                  <div
+                    className="box2_horizontal box2_centered box2_centeredChildren hoverRow"
+                    style={
+                      Object {
+                        "backgroundColor": "#EBF2FC",
+                        "height": 50,
+                        "paddingBottom": 8,
+                        "paddingLeft": 8,
+                        "paddingRight": 8,
+                        "paddingTop": 8,
+                        "width": 420,
+                      }
+                    }
+                  >
+                    <style>
+                      
     .hoverRow:hover { background-color: #EBF2FC;}
     .hoverRow:hover .actionButton * { color: #ffffff !important;}
     .hoverRow:hover .actionButton { background-color: #4C8EFF !important;}
     
   
-                  </style>
-                  <div
-                    className="avatar avatar-user-size-32"
-                    style={Object {}}
-                  >
+                    </style>
                     <div
-                      className="avatar-background avatar-user-size-32"
-                    />
-                    <div
-                      className="avatar-user-image avatar-user-size-32"
-                      style={
-                        Object {
-                          "backgroundImage": "-webkit-image-set(url('icons/icon-placeholder-avatar-256.png') 1x, url('icons/icon-placeholder-avatar-256.png') 2x, url('icons/icon-placeholder-avatar-192.png') 3x)",
-                          "opacity": undefined,
-                        }
-                      }
-                    />
-                  </div>
-                  <div
-                    className="box2_vertical box2_centered"
-                    style={
-                      Object {
-                        "flex": 1,
-                        "marginLeft": 8,
-                      }
-                    }
-                  >
-                    <span
-                      className="text_BodySmallSemibold"
-                      style={
-                        Object {
-                          "color": "#4C8EFF",
-                        }
-                      }
-                    >
-                      chrismikacle
-                    </span>
-                    <span
-                      className="text_BodySmall"
+                      className="avatar avatar-user-size-32"
                       style={Object {}}
                     >
-                      Chris Mikacle
-                    </span>
-                  </div>
-                  <div
-                    className="box2_horizontal box2_centered"
-                    style={
-                      Object {
-                        "justifyContent": "flex-end",
-                      }
-                    }
-                  >
-                    <div
-                      onMouseEnter={[Function]}
-                      onMouseLeave={[Function]}
-                    >
-                      <img
-                        draggable="false"
-                        onClick={null}
-                        srcSet="icons/icon-github-logo-32.png 1x, icons/icon-github-logo-32@2x.png 2x"
+                      <div
+                        className="avatar-background avatar-user-size-32"
+                      />
+                      <div
+                        className="avatar-user-image avatar-user-size-32"
                         style={
                           Object {
-                            "height": 18,
-                            "marginLeft": 8,
-                            "userSelect": "none",
-                            "width": 18,
+                            "backgroundImage": "-webkit-image-set(url('icons/icon-placeholder-avatar-256.png') 1x, url('icons/icon-placeholder-avatar-256.png') 2x, url('icons/icon-placeholder-avatar-192.png') 3x)",
+                            "opacity": undefined,
                           }
                         }
                       />
                     </div>
                     <div
-                      onMouseEnter={[Function]}
-                      onMouseLeave={[Function]}
-                    >
-                      <img
-                        draggable="false"
-                        onClick={null}
-                        srcSet="icons/icon-hacker-news-logo-32.png 1x, icons/icon-hacker-news-logo-32@2x.png 2x"
-                        style={
-                          Object {
-                            "height": 18,
-                            "marginLeft": 8,
-                            "userSelect": "none",
-                            "width": 18,
-                          }
-                        }
-                      />
-                    </div>
-                    <div
-                      onMouseEnter={[Function]}
-                      onMouseLeave={[Function]}
-                    >
-                      <img
-                        draggable="false"
-                        onClick={null}
-                        srcSet="icons/icon-reddit-logo-32.png 1x, icons/icon-reddit-logo-32@2x.png 2x"
-                        style={
-                          Object {
-                            "height": 18,
-                            "marginLeft": 8,
-                            "userSelect": "none",
-                            "width": 18,
-                          }
-                        }
-                      />
-                    </div>
-                    <div
-                      onMouseEnter={[Function]}
-                      onMouseLeave={[Function]}
-                    >
-                      <img
-                        draggable="false"
-                        onClick={null}
-                        srcSet="icons/icon-twitter-logo-32.png 1x, icons/icon-twitter-logo-32@2x.png 2x"
-                        style={
-                          Object {
-                            "height": 18,
-                            "marginLeft": 8,
-                            "userSelect": "none",
-                            "width": 18,
-                          }
-                        }
-                      />
-                    </div>
-                  </div>
-                  <div
-                    onClick={[Function]}
-                    onMouseDown={[Function]}
-                    onMouseUp={[Function]}
-                    style={
-                      Object {
-                        "alignItems": "stretch",
-                        "borderRadius": 0,
-                        "cursor": "pointer",
-                        "display": "flex",
-                        "flexDirection": "column",
-                        "height": undefined,
-                        "lineHeight": 0,
-                        "minWidth": undefined,
-                        "position": "relative",
-                        "textAlign": "left",
-                        "transform": "none",
-                        "transition": "none",
-                      }
-                    }
-                  >
-                    <div
-                      className="box2_vertical box2_centered box2_centeredChildren actionButton"
+                      className="box2_vertical box2_centered"
                       style={
                         Object {
-                          "backgroundColor": "#4C8EFF",
-                          "borderRadius": 3,
-                          "height": 32,
+                          "flex": 1,
                           "marginLeft": 8,
-                          "width": 32,
+                        }
+                      }
+                    >
+                      <span
+                        className="text_BodySmallSemibold"
+                        style={
+                          Object {
+                            "color": "#4C8EFF",
+                          }
+                        }
+                      >
+                        chrismikacle
+                      </span>
+                      <span
+                        className="text_BodySmall"
+                        style={Object {}}
+                      >
+                        Chris Mikacle
+                      </span>
+                    </div>
+                    <div
+                      className="box2_horizontal box2_centered"
+                      style={
+                        Object {
+                          "justifyContent": "flex-end",
                         }
                       }
                     >
                       <div
-                        className="box2_vertical box2_centered box2_centeredChildren"
-                        style={
-                          Object {
-                            "borderRadius": 3,
-                            "height": 32,
-                            "width": 32,
-                          }
-                        }
+                        onMouseEnter={[Function]}
+                        onMouseLeave={[Function]}
                       >
-                        <div>
-                          <span
-                            className="icon color_white_90_on_white"
-                            onClick={null}
-                            style={
-                              Object {
-                                "fontSize": 19,
-                              }
+                        <img
+                          draggable="false"
+                          onClick={null}
+                          srcSet="icons/icon-github-logo-32.png 1x, icons/icon-github-logo-32@2x.png 2x"
+                          style={
+                            Object {
+                              "height": 18,
+                              "marginLeft": 8,
+                              "userSelect": "none",
+                              "width": 18,
                             }
-                          >
-                            
-                          </span>
-                        </div>
+                          }
+                        />
+                      </div>
+                      <div
+                        onMouseEnter={[Function]}
+                        onMouseLeave={[Function]}
+                      >
+                        <img
+                          draggable="false"
+                          onClick={null}
+                          srcSet="icons/icon-hacker-news-logo-32.png 1x, icons/icon-hacker-news-logo-32@2x.png 2x"
+                          style={
+                            Object {
+                              "height": 18,
+                              "marginLeft": 8,
+                              "userSelect": "none",
+                              "width": 18,
+                            }
+                          }
+                        />
+                      </div>
+                      <div
+                        onMouseEnter={[Function]}
+                        onMouseLeave={[Function]}
+                      >
+                        <img
+                          draggable="false"
+                          onClick={null}
+                          srcSet="icons/icon-reddit-logo-32.png 1x, icons/icon-reddit-logo-32@2x.png 2x"
+                          style={
+                            Object {
+                              "height": 18,
+                              "marginLeft": 8,
+                              "userSelect": "none",
+                              "width": 18,
+                            }
+                          }
+                        />
+                      </div>
+                      <div
+                        onMouseEnter={[Function]}
+                        onMouseLeave={[Function]}
+                      >
+                        <img
+                          draggable="false"
+                          onClick={null}
+                          srcSet="icons/icon-twitter-logo-32.png 1x, icons/icon-twitter-logo-32@2x.png 2x"
+                          style={
+                            Object {
+                              "height": 18,
+                              "marginLeft": 8,
+                              "userSelect": "none",
+                              "width": 18,
+                            }
+                          }
+                        />
                       </div>
                     </div>
-                  </div>
-                </div>
-                <div
-                  className="box2_horizontal box2_centered box2_centeredChildren hoverRow"
-                  style={
-                    Object {
-                      "height": 50,
-                      "paddingBottom": 8,
-                      "paddingLeft": 8,
-                      "paddingRight": 8,
-                      "paddingTop": 8,
-                      "width": 420,
-                    }
-                  }
-                >
-                  <style>
-                    
-    .hoverRow:hover { background-color: #EBF2FC;}
-    .hoverRow:hover .actionButton * { color: #ffffff !important;}
-    .hoverRow:hover .actionButton { background-color: #4C8EFF !important;}
-    
-  
-                  </style>
-                  <div
-                    className="avatar avatar-user-size-32"
-                    style={Object {}}
-                  >
                     <div
-                      className="avatar-background avatar-user-size-32"
-                    />
-                    <div
-                      className="avatar-user-image avatar-user-size-32"
+                      onClick={[Function]}
+                      onMouseDown={[Function]}
+                      onMouseUp={[Function]}
                       style={
                         Object {
-                          "backgroundImage": "-webkit-image-set(url('icons/icon-placeholder-avatar-256.png') 1x, url('icons/icon-placeholder-avatar-256.png') 2x, url('icons/icon-placeholder-avatar-192.png') 3x)",
-                          "opacity": undefined,
-                        }
-                      }
-                    />
-                  </div>
-                  <div
-                    className="box2_vertical box2_centered"
-                    style={
-                      Object {
-                        "flex": 1,
-                        "marginLeft": 8,
-                      }
-                    }
-                  >
-                    <span
-                      className="text_BodySmallSemibold"
-                      style={
-                        Object {
-                          "color": "#37BD99",
-                        }
-                      }
-                    >
-                      chrisnojima
-                    </span>
-                    <span
-                      className="text_BodySmall"
-                      style={Object {}}
-                    >
-                      Chris Nojima
-                    </span>
-                  </div>
-                  <div
-                    className="box2_horizontal box2_centered"
-                    style={
-                      Object {
-                        "justifyContent": "flex-end",
-                      }
-                    }
-                  >
-                    <div
-                      onMouseEnter={[Function]}
-                      onMouseLeave={[Function]}
-                    >
-                      <img
-                        draggable="false"
-                        onClick={null}
-                        srcSet="icons/icon-github-logo-32.png 1x, icons/icon-github-logo-32@2x.png 2x"
-                        style={
-                          Object {
-                            "height": 18,
-                            "marginLeft": 8,
-                            "userSelect": "none",
-                            "width": 18,
-                          }
-                        }
-                      />
-                    </div>
-                    <div
-                      onMouseEnter={[Function]}
-                      onMouseLeave={[Function]}
-                    >
-                      <img
-                        draggable="false"
-                        onClick={null}
-                        srcSet="icons/icon-hacker-news-logo-32.png 1x, icons/icon-hacker-news-logo-32@2x.png 2x"
-                        style={
-                          Object {
-                            "height": 18,
-                            "marginLeft": 8,
-                            "userSelect": "none",
-                            "width": 18,
-                          }
-                        }
-                      />
-                    </div>
-                    <div
-                      onMouseEnter={[Function]}
-                      onMouseLeave={[Function]}
-                    >
-                      <img
-                        draggable="false"
-                        onClick={null}
-                        srcSet="icons/icon-reddit-logo-32.png 1x, icons/icon-reddit-logo-32@2x.png 2x"
-                        style={
-                          Object {
-                            "height": 18,
-                            "marginLeft": 8,
-                            "userSelect": "none",
-                            "width": 18,
-                          }
-                        }
-                      />
-                    </div>
-                    <div
-                      onMouseEnter={[Function]}
-                      onMouseLeave={[Function]}
-                    >
-                      <img
-                        draggable="false"
-                        onClick={null}
-                        srcSet="icons/icon-twitter-logo-32.png 1x, icons/icon-twitter-logo-32@2x.png 2x"
-                        style={
-                          Object {
-                            "height": 18,
-                            "marginLeft": 8,
-                            "userSelect": "none",
-                            "width": 18,
-                          }
-                        }
-                      />
-                    </div>
-                  </div>
-                  <div
-                    onClick={[Function]}
-                    onMouseDown={[Function]}
-                    onMouseUp={[Function]}
-                    style={
-                      Object {
-                        "alignItems": "stretch",
-                        "borderRadius": 0,
-                        "cursor": "pointer",
-                        "display": "flex",
-                        "flexDirection": "column",
-                        "height": undefined,
-                        "lineHeight": 0,
-                        "minWidth": undefined,
-                        "position": "relative",
-                        "textAlign": "left",
-                        "transform": "none",
-                        "transition": "none",
-                      }
-                    }
-                  >
-                    <div
-                      className="box2_vertical box2_centered box2_centeredChildren actionButton"
-                      style={
-                        Object {
-                          "backgroundColor": "#e6e6e6",
-                          "borderRadius": 3,
-                          "height": 32,
-                          "marginLeft": 8,
-                          "width": 32,
+                          "alignItems": "stretch",
+                          "borderRadius": 0,
+                          "cursor": "pointer",
+                          "display": "flex",
+                          "flexDirection": "column",
+                          "height": undefined,
+                          "lineHeight": 0,
+                          "minWidth": undefined,
+                          "position": "relative",
+                          "textAlign": "left",
+                          "transform": "none",
+                          "transition": "none",
                         }
                       }
                     >
                       <div
-                        className="box2_vertical box2_centered hoverContainer"
+                        className="box2_vertical box2_centered box2_centeredChildren actionButton"
                         style={
                           Object {
+                            "backgroundColor": "#4C8EFF",
                             "borderRadius": 3,
                             "height": 32,
-                            "justifyContent": "center",
+                            "marginLeft": 8,
                             "width": 32,
                           }
                         }
                       >
-                        <style>
-                          
-    .hoverContainer { position: relative; }
-    .hoverContainer .hoverComponent { visibility: hidden; position: absolute; top: 0; }
-    .hoverContainer:hover .defaultComponent { visibility: hidden; }
-    .hoverContainer:hover .hoverComponent { visibility: visible; }
-  
-                        </style>
                         <div
-                          className="box2_horizontal box2_centered defaultComponent"
+                          className="box2_vertical box2_centered box2_centeredChildren"
+                          style={
+                            Object {
+                              "borderRadius": 3,
+                              "height": 32,
+                              "width": 32,
+                            }
+                          }
                         >
                           <div>
                             <span
-                              className="icon color_black_75"
+                              className="icon color_white_90_on_white"
                               onClick={null}
                               style={
                                 Object {
@@ -333264,35 +333104,275 @@ Array [
                                 }
                               }
                             >
-                              
+                              
                             </span>
                           </div>
                         </div>
-                        <div
-                          className="box2_horizontal box2_centered hoverComponent"
-                        >
-                          <div
-                            className="box2_vertical box2_centered box2_centeredChildren"
-                            style={
-                              Object {
-                                "borderRadius": 3,
-                                "height": 32,
-                                "width": 32,
-                              }
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div
+                  onClick={[Function]}
+                  onMouseDown={[Function]}
+                  onMouseUp={[Function]}
+                  style={
+                    Object {
+                      "alignItems": "stretch",
+                      "borderRadius": 0,
+                      "cursor": "pointer",
+                      "display": "flex",
+                      "flexDirection": "column",
+                      "height": undefined,
+                      "lineHeight": 0,
+                      "minWidth": undefined,
+                      "position": "relative",
+                      "textAlign": "left",
+                      "transform": "none",
+                      "transition": "none",
+                    }
+                  }
+                >
+                  <div
+                    className="box2_horizontal box2_centered box2_centeredChildren hoverRow"
+                    style={
+                      Object {
+                        "height": 50,
+                        "paddingBottom": 8,
+                        "paddingLeft": 8,
+                        "paddingRight": 8,
+                        "paddingTop": 8,
+                        "width": 420,
+                      }
+                    }
+                  >
+                    <style>
+                      
+    .hoverRow:hover { background-color: #EBF2FC;}
+    .hoverRow:hover .actionButton * { color: #ffffff !important;}
+    .hoverRow:hover .actionButton { background-color: #4C8EFF !important;}
+    
+  
+                    </style>
+                    <div
+                      className="avatar avatar-user-size-32"
+                      style={Object {}}
+                    >
+                      <div
+                        className="avatar-background avatar-user-size-32"
+                      />
+                      <div
+                        className="avatar-user-image avatar-user-size-32"
+                        style={
+                          Object {
+                            "backgroundImage": "-webkit-image-set(url('icons/icon-placeholder-avatar-256.png') 1x, url('icons/icon-placeholder-avatar-256.png') 2x, url('icons/icon-placeholder-avatar-192.png') 3x)",
+                            "opacity": undefined,
+                          }
+                        }
+                      />
+                    </div>
+                    <div
+                      className="box2_vertical box2_centered"
+                      style={
+                        Object {
+                          "flex": 1,
+                          "marginLeft": 8,
+                        }
+                      }
+                    >
+                      <span
+                        className="text_BodySmallSemibold"
+                        style={
+                          Object {
+                            "color": "#37BD99",
+                          }
+                        }
+                      >
+                        chrisnojima
+                      </span>
+                      <span
+                        className="text_BodySmall"
+                        style={Object {}}
+                      >
+                        Chris Nojima
+                      </span>
+                    </div>
+                    <div
+                      className="box2_horizontal box2_centered"
+                      style={
+                        Object {
+                          "justifyContent": "flex-end",
+                        }
+                      }
+                    >
+                      <div
+                        onMouseEnter={[Function]}
+                        onMouseLeave={[Function]}
+                      >
+                        <img
+                          draggable="false"
+                          onClick={null}
+                          srcSet="icons/icon-github-logo-32.png 1x, icons/icon-github-logo-32@2x.png 2x"
+                          style={
+                            Object {
+                              "height": 18,
+                              "marginLeft": 8,
+                              "userSelect": "none",
+                              "width": 18,
                             }
+                          }
+                        />
+                      </div>
+                      <div
+                        onMouseEnter={[Function]}
+                        onMouseLeave={[Function]}
+                      >
+                        <img
+                          draggable="false"
+                          onClick={null}
+                          srcSet="icons/icon-hacker-news-logo-32.png 1x, icons/icon-hacker-news-logo-32@2x.png 2x"
+                          style={
+                            Object {
+                              "height": 18,
+                              "marginLeft": 8,
+                              "userSelect": "none",
+                              "width": 18,
+                            }
+                          }
+                        />
+                      </div>
+                      <div
+                        onMouseEnter={[Function]}
+                        onMouseLeave={[Function]}
+                      >
+                        <img
+                          draggable="false"
+                          onClick={null}
+                          srcSet="icons/icon-reddit-logo-32.png 1x, icons/icon-reddit-logo-32@2x.png 2x"
+                          style={
+                            Object {
+                              "height": 18,
+                              "marginLeft": 8,
+                              "userSelect": "none",
+                              "width": 18,
+                            }
+                          }
+                        />
+                      </div>
+                      <div
+                        onMouseEnter={[Function]}
+                        onMouseLeave={[Function]}
+                      >
+                        <img
+                          draggable="false"
+                          onClick={null}
+                          srcSet="icons/icon-twitter-logo-32.png 1x, icons/icon-twitter-logo-32@2x.png 2x"
+                          style={
+                            Object {
+                              "height": 18,
+                              "marginLeft": 8,
+                              "userSelect": "none",
+                              "width": 18,
+                            }
+                          }
+                        />
+                      </div>
+                    </div>
+                    <div
+                      onClick={[Function]}
+                      onMouseDown={[Function]}
+                      onMouseUp={[Function]}
+                      style={
+                        Object {
+                          "alignItems": "stretch",
+                          "borderRadius": 0,
+                          "cursor": "pointer",
+                          "display": "flex",
+                          "flexDirection": "column",
+                          "height": undefined,
+                          "lineHeight": 0,
+                          "minWidth": undefined,
+                          "position": "relative",
+                          "textAlign": "left",
+                          "transform": "none",
+                          "transition": "none",
+                        }
+                      }
+                    >
+                      <div
+                        className="box2_vertical box2_centered box2_centeredChildren actionButton"
+                        style={
+                          Object {
+                            "backgroundColor": "#e6e6e6",
+                            "borderRadius": 3,
+                            "height": 32,
+                            "marginLeft": 8,
+                            "width": 32,
+                          }
+                        }
+                      >
+                        <div
+                          className="box2_vertical box2_centered hoverContainer"
+                          style={
+                            Object {
+                              "borderRadius": 3,
+                              "height": 32,
+                              "justifyContent": "center",
+                              "width": 32,
+                            }
+                          }
+                        >
+                          <style>
+                            
+    .hoverContainer { position: relative; }
+    .hoverContainer .hoverComponent { visibility: hidden; position: absolute; top: 0; }
+    .hoverContainer:hover .defaultComponent { visibility: hidden; }
+    .hoverContainer:hover .hoverComponent { visibility: visible; }
+  
+                          </style>
+                          <div
+                            className="box2_horizontal box2_centered defaultComponent"
                           >
                             <div>
                               <span
-                                className="icon color_white_90_on_white"
+                                className="icon color_black_75"
                                 onClick={null}
                                 style={
                                   Object {
-                                    "fontSize": 19,
+                                    "fontSize": 18,
                                   }
                                 }
                               >
-                                
+                                
                               </span>
+                            </div>
+                          </div>
+                          <div
+                            className="box2_horizontal box2_centered hoverComponent"
+                          >
+                            <div
+                              className="box2_vertical box2_centered box2_centeredChildren"
+                              style={
+                                Object {
+                                  "borderRadius": 3,
+                                  "height": 32,
+                                  "width": 32,
+                                }
+                              }
+                            >
+                              <div>
+                                <span
+                                  className="icon color_white_90_on_white"
+                                  onClick={null}
+                                  style={
+                                    Object {
+                                      "fontSize": 19,
+                                    }
+                                  }
+                                >
+                                  
+                                </span>
+                              </div>
                             </div>
                           </div>
                         </div>
@@ -333431,7 +333511,7 @@ Array [
                   "lineHeight": 0,
                   "minWidth": undefined,
                   "position": "relative",
-                  "textAlign": "left",
+                  "textAlign": "center",
                   "transform": "none",
                   "transition": "none",
                 }
@@ -333443,10 +333523,8 @@ Array [
                   onClick={null}
                   style={
                     Object {
-                      "fontSize": 18,
-                      "left": 5,
-                      "position": "relative",
-                      "top": 6,
+                      "fontSize": 20,
+                      "lineHeight": "32px",
                     }
                   }
                 >
@@ -333520,7 +333598,7 @@ Array [
                   "lineHeight": 0,
                   "minWidth": undefined,
                   "position": "relative",
-                  "textAlign": "left",
+                  "textAlign": "center",
                   "transform": "none",
                   "transition": "none",
                 }
@@ -333532,10 +333610,8 @@ Array [
                   onClick={null}
                   style={
                     Object {
-                      "fontSize": 18,
-                      "left": 5,
-                      "position": "relative",
-                      "top": 6,
+                      "fontSize": 20,
+                      "lineHeight": "32px",
                     }
                   }
                 >
@@ -333560,6 +333636,7 @@ Array [
                  ::-webkit-outer-spin-button, ::-webkit-inner-spin-button {-webkit-appearance: none; margin: 0;}
         </style>
         <input
+          autoFocus={true}
           maxLength={50}
           onBlur={[Function]}
           onChange={[Function]}
@@ -333568,7 +333645,7 @@ Array [
           onFocus={[Function]}
           onKeyDown={[Function]}
           onKeyUp={[Function]}
-          placeholder="Find people by name, email, or phone"
+          placeholder="Enter any username"
           style={
             Object {
               "WebkitFontSmoothing": "antialiased",
@@ -333654,16 +333731,19 @@ Array [
             }
           }
         >
-          <img
-            draggable="false"
-            onClick={null}
-            srcSet="icons/icon-search-keybase-active-32.png 1x, icons/icon-search-keybase-active-32@2x.png 2x"
-            style={
-              Object {
-                "userSelect": "none",
+          <div>
+            <span
+              className="icon color_black_40"
+              onClick={null}
+              style={
+                Object {
+                  "color": "#4C8EFF",
+                }
               }
-            }
-          />
+            >
+              
+            </span>
+          </div>
           <img
             draggable="false"
             onClick={null}
@@ -333709,16 +333789,19 @@ Array [
             }
           }
         >
-          <img
-            draggable="false"
-            onClick={null}
-            srcSet="icons/icon-search-twitter-inactive-32.png 1x, icons/icon-search-twitter-inactive-32@2x.png 2x"
-            style={
-              Object {
-                "userSelect": "none",
+          <div>
+            <span
+              className="icon color_black_40"
+              onClick={null}
+              style={
+                Object {
+                  "color": "rgba(0, 0, 0, 0.20)",
+                }
               }
-            }
-          />
+            >
+              
+            </span>
+          </div>
           <img
             draggable="false"
             onClick={null}
@@ -333764,16 +333847,19 @@ Array [
             }
           }
         >
-          <img
-            draggable="false"
-            onClick={null}
-            srcSet="icons/icon-search-facebook-inactive-32.png 1x, icons/icon-search-facebook-inactive-32@2x.png 2x"
-            style={
-              Object {
-                "userSelect": "none",
+          <div>
+            <span
+              className="icon color_black_40"
+              onClick={null}
+              style={
+                Object {
+                  "color": "rgba(0, 0, 0, 0.20)",
+                }
               }
-            }
-          />
+            >
+              
+            </span>
+          </div>
           <img
             draggable="false"
             onClick={null}
@@ -333819,16 +333905,19 @@ Array [
             }
           }
         >
-          <img
-            draggable="false"
-            onClick={null}
-            srcSet="icons/icon-search-github-inactive-32.png 1x, icons/icon-search-github-inactive-32@2x.png 2x"
-            style={
-              Object {
-                "userSelect": "none",
+          <div>
+            <span
+              className="icon color_black_40"
+              onClick={null}
+              style={
+                Object {
+                  "color": "rgba(0, 0, 0, 0.20)",
+                }
               }
-            }
-          />
+            >
+              
+            </span>
+          </div>
           <img
             draggable="false"
             onClick={null}
@@ -333874,16 +333963,19 @@ Array [
             }
           }
         >
-          <img
-            draggable="false"
-            onClick={null}
-            srcSet="icons/icon-search-reddit-inactive-32.png 1x, icons/icon-search-reddit-inactive-32@2x.png 2x"
-            style={
-              Object {
-                "userSelect": "none",
+          <div>
+            <span
+              className="icon color_black_40"
+              onClick={null}
+              style={
+                Object {
+                  "color": "rgba(0, 0, 0, 0.20)",
+                }
               }
-            }
-          />
+            >
+              
+            </span>
+          </div>
           <img
             draggable="false"
             onClick={null}
@@ -333929,16 +334021,19 @@ Array [
             }
           }
         >
-          <img
-            draggable="false"
-            onClick={null}
-            srcSet="icons/icon-search-hacker-news-inactive-32.png 1x, icons/icon-search-hacker-news-inactive-32@2x.png 2x"
-            style={
-              Object {
-                "userSelect": "none",
+          <div>
+            <span
+              className="icon color_black_40"
+              onClick={null}
+              style={
+                Object {
+                  "color": "rgba(0, 0, 0, 0.20)",
+                }
               }
-            }
-          />
+            >
+              
+            </span>
+          </div>
           <img
             draggable="false"
             onClick={null}
@@ -333949,287 +334044,6 @@ Array [
                 "height": 10,
                 "userSelect": "none",
                 "width": 10,
-              }
-            }
-          />
-        </div>
-      </div>
-    </div>
-    <div
-      id="modal-root"
-    />
-  </div>,
-  <div
-    pointerEvents="box-none"
-    style={
-      Object {
-        "position": "absolute",
-      }
-    }
-  />,
-]
-`;
-
-exports[`Storyshots Team-Building/Service Tab Bar Plain 1`] = `
-Array [
-  <div
-    style={
-      Object {
-        "height": "100%",
-        "width": "100%",
-      }
-    }
-  >
-    <div
-      className="box2_horizontal box2_centered"
-    >
-      <div
-        onClick={[Function]}
-        onMouseDown={[Function]}
-        onMouseUp={[Function]}
-        style={
-          Object {
-            "alignItems": "stretch",
-            "borderRadius": 0,
-            "cursor": "pointer",
-            "display": "flex",
-            "flexDirection": "column",
-            "height": undefined,
-            "lineHeight": 0,
-            "minWidth": undefined,
-            "position": "relative",
-            "textAlign": "left",
-            "transform": "none",
-            "transition": "none",
-          }
-        }
-      >
-        <div
-          className="box2_horizontal box2_centered box2_centeredChildren"
-          style={
-            Object {
-              "marginLeft": 4,
-              "marginRight": 4,
-            }
-          }
-        >
-          <img
-            draggable="false"
-            onClick={null}
-            srcSet="icons/icon-search-keybase-active-32.png 1x, icons/icon-search-keybase-active-32@2x.png 2x"
-            style={
-              Object {
-                "userSelect": "none",
-              }
-            }
-          />
-        </div>
-      </div>
-      <div
-        onClick={[Function]}
-        onMouseDown={[Function]}
-        onMouseUp={[Function]}
-        style={
-          Object {
-            "alignItems": "stretch",
-            "borderRadius": 0,
-            "cursor": "pointer",
-            "display": "flex",
-            "flexDirection": "column",
-            "height": undefined,
-            "lineHeight": 0,
-            "minWidth": undefined,
-            "position": "relative",
-            "textAlign": "left",
-            "transform": "none",
-            "transition": "none",
-          }
-        }
-      >
-        <div
-          className="box2_horizontal box2_centered box2_centeredChildren"
-          style={
-            Object {
-              "marginLeft": 4,
-              "marginRight": 4,
-            }
-          }
-        >
-          <img
-            draggable="false"
-            onClick={null}
-            srcSet="icons/icon-search-twitter-inactive-32.png 1x, icons/icon-search-twitter-inactive-32@2x.png 2x"
-            style={
-              Object {
-                "userSelect": "none",
-              }
-            }
-          />
-        </div>
-      </div>
-      <div
-        onClick={[Function]}
-        onMouseDown={[Function]}
-        onMouseUp={[Function]}
-        style={
-          Object {
-            "alignItems": "stretch",
-            "borderRadius": 0,
-            "cursor": "pointer",
-            "display": "flex",
-            "flexDirection": "column",
-            "height": undefined,
-            "lineHeight": 0,
-            "minWidth": undefined,
-            "position": "relative",
-            "textAlign": "left",
-            "transform": "none",
-            "transition": "none",
-          }
-        }
-      >
-        <div
-          className="box2_horizontal box2_centered box2_centeredChildren"
-          style={
-            Object {
-              "marginLeft": 4,
-              "marginRight": 4,
-            }
-          }
-        >
-          <img
-            draggable="false"
-            onClick={null}
-            srcSet="icons/icon-search-facebook-inactive-32.png 1x, icons/icon-search-facebook-inactive-32@2x.png 2x"
-            style={
-              Object {
-                "userSelect": "none",
-              }
-            }
-          />
-        </div>
-      </div>
-      <div
-        onClick={[Function]}
-        onMouseDown={[Function]}
-        onMouseUp={[Function]}
-        style={
-          Object {
-            "alignItems": "stretch",
-            "borderRadius": 0,
-            "cursor": "pointer",
-            "display": "flex",
-            "flexDirection": "column",
-            "height": undefined,
-            "lineHeight": 0,
-            "minWidth": undefined,
-            "position": "relative",
-            "textAlign": "left",
-            "transform": "none",
-            "transition": "none",
-          }
-        }
-      >
-        <div
-          className="box2_horizontal box2_centered box2_centeredChildren"
-          style={
-            Object {
-              "marginLeft": 4,
-              "marginRight": 4,
-            }
-          }
-        >
-          <img
-            draggable="false"
-            onClick={null}
-            srcSet="icons/icon-search-github-inactive-32.png 1x, icons/icon-search-github-inactive-32@2x.png 2x"
-            style={
-              Object {
-                "userSelect": "none",
-              }
-            }
-          />
-        </div>
-      </div>
-      <div
-        onClick={[Function]}
-        onMouseDown={[Function]}
-        onMouseUp={[Function]}
-        style={
-          Object {
-            "alignItems": "stretch",
-            "borderRadius": 0,
-            "cursor": "pointer",
-            "display": "flex",
-            "flexDirection": "column",
-            "height": undefined,
-            "lineHeight": 0,
-            "minWidth": undefined,
-            "position": "relative",
-            "textAlign": "left",
-            "transform": "none",
-            "transition": "none",
-          }
-        }
-      >
-        <div
-          className="box2_horizontal box2_centered box2_centeredChildren"
-          style={
-            Object {
-              "marginLeft": 4,
-              "marginRight": 4,
-            }
-          }
-        >
-          <img
-            draggable="false"
-            onClick={null}
-            srcSet="icons/icon-search-reddit-inactive-32.png 1x, icons/icon-search-reddit-inactive-32@2x.png 2x"
-            style={
-              Object {
-                "userSelect": "none",
-              }
-            }
-          />
-        </div>
-      </div>
-      <div
-        onClick={[Function]}
-        onMouseDown={[Function]}
-        onMouseUp={[Function]}
-        style={
-          Object {
-            "alignItems": "stretch",
-            "borderRadius": 0,
-            "cursor": "pointer",
-            "display": "flex",
-            "flexDirection": "column",
-            "height": undefined,
-            "lineHeight": 0,
-            "minWidth": undefined,
-            "position": "relative",
-            "textAlign": "left",
-            "transform": "none",
-            "transition": "none",
-          }
-        }
-      >
-        <div
-          className="box2_horizontal box2_centered box2_centeredChildren"
-          style={
-            Object {
-              "marginLeft": 4,
-              "marginRight": 4,
-            }
-          }
-        >
-          <img
-            draggable="false"
-            onClick={null}
-            srcSet="icons/icon-search-hacker-news-inactive-32.png 1x, icons/icon-search-hacker-news-inactive-32@2x.png 2x"
-            style={
-              Object {
-                "userSelect": "none",
               }
             }
           />
@@ -334294,71 +334108,19 @@ Array [
             }
           }
         >
-          <img
-            draggable="false"
-            onClick={null}
-            srcSet="icons/icon-search-keybase-active-32.png 1x, icons/icon-search-keybase-active-32@2x.png 2x"
-            style={
-              Object {
-                "userSelect": "none",
+          <div>
+            <span
+              className="icon color_black_40"
+              onClick={null}
+              style={
+                Object {
+                  "color": "#4C8EFF",
+                }
               }
-            }
-          />
-          <img
-            draggable="false"
-            onClick={null}
-            srcSet="icons/icon-progress-grey-static.png 1x, icons/icon-progress-grey-static@2x.png 2x"
-            style={
-              Object {
-                "color": "#cccccc",
-                "height": 10,
-                "userSelect": "none",
-                "width": 10,
-              }
-            }
-          />
-        </div>
-      </div>
-      <div
-        onClick={[Function]}
-        onMouseDown={[Function]}
-        onMouseUp={[Function]}
-        style={
-          Object {
-            "alignItems": "stretch",
-            "borderRadius": 0,
-            "cursor": "pointer",
-            "display": "flex",
-            "flexDirection": "column",
-            "height": undefined,
-            "lineHeight": 0,
-            "minWidth": undefined,
-            "position": "relative",
-            "textAlign": "left",
-            "transform": "none",
-            "transition": "none",
-          }
-        }
-      >
-        <div
-          className="box2_horizontal box2_centered box2_centeredChildren"
-          style={
-            Object {
-              "marginLeft": 4,
-              "marginRight": 4,
-            }
-          }
-        >
-          <img
-            draggable="false"
-            onClick={null}
-            srcSet="icons/icon-search-twitter-inactive-32.png 1x, icons/icon-search-twitter-inactive-32@2x.png 2x"
-            style={
-              Object {
-                "userSelect": "none",
-              }
-            }
-          />
+            >
+              
+            </span>
+          </div>
           <img
             draggable="false"
             onClick={null}
@@ -334404,71 +334166,19 @@ Array [
             }
           }
         >
-          <img
-            draggable="false"
-            onClick={null}
-            srcSet="icons/icon-search-facebook-inactive-32.png 1x, icons/icon-search-facebook-inactive-32@2x.png 2x"
-            style={
-              Object {
-                "userSelect": "none",
+          <div>
+            <span
+              className="icon color_black_40"
+              onClick={null}
+              style={
+                Object {
+                  "color": "rgba(0, 0, 0, 0.20)",
+                }
               }
-            }
-          />
-          <img
-            draggable="false"
-            onClick={null}
-            srcSet="icons/icon-progress-grey-static.png 1x, icons/icon-progress-grey-static@2x.png 2x"
-            style={
-              Object {
-                "color": "#cccccc",
-                "height": 10,
-                "userSelect": "none",
-                "width": 10,
-              }
-            }
-          />
-        </div>
-      </div>
-      <div
-        onClick={[Function]}
-        onMouseDown={[Function]}
-        onMouseUp={[Function]}
-        style={
-          Object {
-            "alignItems": "stretch",
-            "borderRadius": 0,
-            "cursor": "pointer",
-            "display": "flex",
-            "flexDirection": "column",
-            "height": undefined,
-            "lineHeight": 0,
-            "minWidth": undefined,
-            "position": "relative",
-            "textAlign": "left",
-            "transform": "none",
-            "transition": "none",
-          }
-        }
-      >
-        <div
-          className="box2_horizontal box2_centered box2_centeredChildren"
-          style={
-            Object {
-              "marginLeft": 4,
-              "marginRight": 4,
-            }
-          }
-        >
-          <img
-            draggable="false"
-            onClick={null}
-            srcSet="icons/icon-search-github-inactive-32.png 1x, icons/icon-search-github-inactive-32@2x.png 2x"
-            style={
-              Object {
-                "userSelect": "none",
-              }
-            }
-          />
+            >
+              
+            </span>
+          </div>
           <img
             draggable="false"
             onClick={null}
@@ -334514,16 +334224,135 @@ Array [
             }
           }
         >
+          <div>
+            <span
+              className="icon color_black_40"
+              onClick={null}
+              style={
+                Object {
+                  "color": "rgba(0, 0, 0, 0.20)",
+                }
+              }
+            >
+              
+            </span>
+          </div>
           <img
             draggable="false"
             onClick={null}
-            srcSet="icons/icon-search-reddit-inactive-32.png 1x, icons/icon-search-reddit-inactive-32@2x.png 2x"
+            srcSet="icons/icon-progress-grey-static.png 1x, icons/icon-progress-grey-static@2x.png 2x"
             style={
               Object {
+                "color": "#cccccc",
+                "height": 10,
                 "userSelect": "none",
+                "width": 10,
               }
             }
           />
+        </div>
+      </div>
+      <div
+        onClick={[Function]}
+        onMouseDown={[Function]}
+        onMouseUp={[Function]}
+        style={
+          Object {
+            "alignItems": "stretch",
+            "borderRadius": 0,
+            "cursor": "pointer",
+            "display": "flex",
+            "flexDirection": "column",
+            "height": undefined,
+            "lineHeight": 0,
+            "minWidth": undefined,
+            "position": "relative",
+            "textAlign": "left",
+            "transform": "none",
+            "transition": "none",
+          }
+        }
+      >
+        <div
+          className="box2_horizontal box2_centered box2_centeredChildren"
+          style={
+            Object {
+              "marginLeft": 4,
+              "marginRight": 4,
+            }
+          }
+        >
+          <div>
+            <span
+              className="icon color_black_40"
+              onClick={null}
+              style={
+                Object {
+                  "color": "rgba(0, 0, 0, 0.20)",
+                }
+              }
+            >
+              
+            </span>
+          </div>
+          <img
+            draggable="false"
+            onClick={null}
+            srcSet="icons/icon-progress-grey-static.png 1x, icons/icon-progress-grey-static@2x.png 2x"
+            style={
+              Object {
+                "color": "#cccccc",
+                "height": 10,
+                "userSelect": "none",
+                "width": 10,
+              }
+            }
+          />
+        </div>
+      </div>
+      <div
+        onClick={[Function]}
+        onMouseDown={[Function]}
+        onMouseUp={[Function]}
+        style={
+          Object {
+            "alignItems": "stretch",
+            "borderRadius": 0,
+            "cursor": "pointer",
+            "display": "flex",
+            "flexDirection": "column",
+            "height": undefined,
+            "lineHeight": 0,
+            "minWidth": undefined,
+            "position": "relative",
+            "textAlign": "left",
+            "transform": "none",
+            "transition": "none",
+          }
+        }
+      >
+        <div
+          className="box2_horizontal box2_centered box2_centeredChildren"
+          style={
+            Object {
+              "marginLeft": 4,
+              "marginRight": 4,
+            }
+          }
+        >
+          <div>
+            <span
+              className="icon color_black_40"
+              onClick={null}
+              style={
+                Object {
+                  "color": "rgba(0, 0, 0, 0.20)",
+                }
+              }
+            >
+              
+            </span>
+          </div>
           <span
             className="text_BodyTinySemibold"
             style={Object {}}
@@ -334562,22 +334391,1819 @@ Array [
             }
           }
         >
-          <img
-            draggable="false"
-            onClick={null}
-            srcSet="icons/icon-search-hacker-news-inactive-32.png 1x, icons/icon-search-hacker-news-inactive-32@2x.png 2x"
-            style={
-              Object {
-                "userSelect": "none",
+          <div>
+            <span
+              className="icon color_black_40"
+              onClick={null}
+              style={
+                Object {
+                  "color": "rgba(0, 0, 0, 0.20)",
+                }
               }
-            }
-          />
+            >
+              
+            </span>
+          </div>
           <span
             className="text_BodyTinySemibold"
             style={Object {}}
           >
             10
           </span>
+        </div>
+      </div>
+    </div>
+    <div
+      id="modal-root"
+    />
+  </div>,
+  <div
+    pointerEvents="box-none"
+    style={
+      Object {
+        "position": "absolute",
+      }
+    }
+  />,
+]
+`;
+
+exports[`Storyshots Team-Building/Service Tab Bar facebook selected 1`] = `
+Array [
+  <div
+    style={
+      Object {
+        "height": "100%",
+        "width": "100%",
+      }
+    }
+  >
+    <div
+      className="box2_horizontal box2_centered"
+    >
+      <div
+        onClick={[Function]}
+        onMouseDown={[Function]}
+        onMouseUp={[Function]}
+        style={
+          Object {
+            "alignItems": "stretch",
+            "borderRadius": 0,
+            "cursor": "pointer",
+            "display": "flex",
+            "flexDirection": "column",
+            "height": undefined,
+            "lineHeight": 0,
+            "minWidth": undefined,
+            "position": "relative",
+            "textAlign": "left",
+            "transform": "none",
+            "transition": "none",
+          }
+        }
+      >
+        <div
+          className="box2_horizontal box2_centered box2_centeredChildren"
+          style={
+            Object {
+              "marginLeft": 4,
+              "marginRight": 4,
+            }
+          }
+        >
+          <div>
+            <span
+              className="icon color_black_40"
+              onClick={null}
+              style={
+                Object {
+                  "color": "rgba(0, 0, 0, 0.20)",
+                }
+              }
+            >
+              
+            </span>
+          </div>
+        </div>
+      </div>
+      <div
+        onClick={[Function]}
+        onMouseDown={[Function]}
+        onMouseUp={[Function]}
+        style={
+          Object {
+            "alignItems": "stretch",
+            "borderRadius": 0,
+            "cursor": "pointer",
+            "display": "flex",
+            "flexDirection": "column",
+            "height": undefined,
+            "lineHeight": 0,
+            "minWidth": undefined,
+            "position": "relative",
+            "textAlign": "left",
+            "transform": "none",
+            "transition": "none",
+          }
+        }
+      >
+        <div
+          className="box2_horizontal box2_centered box2_centeredChildren"
+          style={
+            Object {
+              "marginLeft": 4,
+              "marginRight": 4,
+            }
+          }
+        >
+          <div>
+            <span
+              className="icon color_black_40"
+              onClick={null}
+              style={
+                Object {
+                  "color": "rgba(0, 0, 0, 0.20)",
+                }
+              }
+            >
+              
+            </span>
+          </div>
+        </div>
+      </div>
+      <div
+        onClick={[Function]}
+        onMouseDown={[Function]}
+        onMouseUp={[Function]}
+        style={
+          Object {
+            "alignItems": "stretch",
+            "borderRadius": 0,
+            "cursor": "pointer",
+            "display": "flex",
+            "flexDirection": "column",
+            "height": undefined,
+            "lineHeight": 0,
+            "minWidth": undefined,
+            "position": "relative",
+            "textAlign": "left",
+            "transform": "none",
+            "transition": "none",
+          }
+        }
+      >
+        <div
+          className="box2_horizontal box2_centered box2_centeredChildren"
+          style={
+            Object {
+              "marginLeft": 4,
+              "marginRight": 4,
+            }
+          }
+        >
+          <div>
+            <span
+              className="icon color_black_40"
+              onClick={null}
+              style={
+                Object {
+                  "color": "#3B5998",
+                }
+              }
+            >
+              
+            </span>
+          </div>
+        </div>
+      </div>
+      <div
+        onClick={[Function]}
+        onMouseDown={[Function]}
+        onMouseUp={[Function]}
+        style={
+          Object {
+            "alignItems": "stretch",
+            "borderRadius": 0,
+            "cursor": "pointer",
+            "display": "flex",
+            "flexDirection": "column",
+            "height": undefined,
+            "lineHeight": 0,
+            "minWidth": undefined,
+            "position": "relative",
+            "textAlign": "left",
+            "transform": "none",
+            "transition": "none",
+          }
+        }
+      >
+        <div
+          className="box2_horizontal box2_centered box2_centeredChildren"
+          style={
+            Object {
+              "marginLeft": 4,
+              "marginRight": 4,
+            }
+          }
+        >
+          <div>
+            <span
+              className="icon color_black_40"
+              onClick={null}
+              style={
+                Object {
+                  "color": "rgba(0, 0, 0, 0.20)",
+                }
+              }
+            >
+              
+            </span>
+          </div>
+        </div>
+      </div>
+      <div
+        onClick={[Function]}
+        onMouseDown={[Function]}
+        onMouseUp={[Function]}
+        style={
+          Object {
+            "alignItems": "stretch",
+            "borderRadius": 0,
+            "cursor": "pointer",
+            "display": "flex",
+            "flexDirection": "column",
+            "height": undefined,
+            "lineHeight": 0,
+            "minWidth": undefined,
+            "position": "relative",
+            "textAlign": "left",
+            "transform": "none",
+            "transition": "none",
+          }
+        }
+      >
+        <div
+          className="box2_horizontal box2_centered box2_centeredChildren"
+          style={
+            Object {
+              "marginLeft": 4,
+              "marginRight": 4,
+            }
+          }
+        >
+          <div>
+            <span
+              className="icon color_black_40"
+              onClick={null}
+              style={
+                Object {
+                  "color": "rgba(0, 0, 0, 0.20)",
+                }
+              }
+            >
+              
+            </span>
+          </div>
+        </div>
+      </div>
+      <div
+        onClick={[Function]}
+        onMouseDown={[Function]}
+        onMouseUp={[Function]}
+        style={
+          Object {
+            "alignItems": "stretch",
+            "borderRadius": 0,
+            "cursor": "pointer",
+            "display": "flex",
+            "flexDirection": "column",
+            "height": undefined,
+            "lineHeight": 0,
+            "minWidth": undefined,
+            "position": "relative",
+            "textAlign": "left",
+            "transform": "none",
+            "transition": "none",
+          }
+        }
+      >
+        <div
+          className="box2_horizontal box2_centered box2_centeredChildren"
+          style={
+            Object {
+              "marginLeft": 4,
+              "marginRight": 4,
+            }
+          }
+        >
+          <div>
+            <span
+              className="icon color_black_40"
+              onClick={null}
+              style={
+                Object {
+                  "color": "rgba(0, 0, 0, 0.20)",
+                }
+              }
+            >
+              
+            </span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div
+      id="modal-root"
+    />
+  </div>,
+  <div
+    pointerEvents="box-none"
+    style={
+      Object {
+        "position": "absolute",
+      }
+    }
+  />,
+]
+`;
+
+exports[`Storyshots Team-Building/Service Tab Bar github selected 1`] = `
+Array [
+  <div
+    style={
+      Object {
+        "height": "100%",
+        "width": "100%",
+      }
+    }
+  >
+    <div
+      className="box2_horizontal box2_centered"
+    >
+      <div
+        onClick={[Function]}
+        onMouseDown={[Function]}
+        onMouseUp={[Function]}
+        style={
+          Object {
+            "alignItems": "stretch",
+            "borderRadius": 0,
+            "cursor": "pointer",
+            "display": "flex",
+            "flexDirection": "column",
+            "height": undefined,
+            "lineHeight": 0,
+            "minWidth": undefined,
+            "position": "relative",
+            "textAlign": "left",
+            "transform": "none",
+            "transition": "none",
+          }
+        }
+      >
+        <div
+          className="box2_horizontal box2_centered box2_centeredChildren"
+          style={
+            Object {
+              "marginLeft": 4,
+              "marginRight": 4,
+            }
+          }
+        >
+          <div>
+            <span
+              className="icon color_black_40"
+              onClick={null}
+              style={
+                Object {
+                  "color": "rgba(0, 0, 0, 0.20)",
+                }
+              }
+            >
+              
+            </span>
+          </div>
+        </div>
+      </div>
+      <div
+        onClick={[Function]}
+        onMouseDown={[Function]}
+        onMouseUp={[Function]}
+        style={
+          Object {
+            "alignItems": "stretch",
+            "borderRadius": 0,
+            "cursor": "pointer",
+            "display": "flex",
+            "flexDirection": "column",
+            "height": undefined,
+            "lineHeight": 0,
+            "minWidth": undefined,
+            "position": "relative",
+            "textAlign": "left",
+            "transform": "none",
+            "transition": "none",
+          }
+        }
+      >
+        <div
+          className="box2_horizontal box2_centered box2_centeredChildren"
+          style={
+            Object {
+              "marginLeft": 4,
+              "marginRight": 4,
+            }
+          }
+        >
+          <div>
+            <span
+              className="icon color_black_40"
+              onClick={null}
+              style={
+                Object {
+                  "color": "rgba(0, 0, 0, 0.20)",
+                }
+              }
+            >
+              
+            </span>
+          </div>
+        </div>
+      </div>
+      <div
+        onClick={[Function]}
+        onMouseDown={[Function]}
+        onMouseUp={[Function]}
+        style={
+          Object {
+            "alignItems": "stretch",
+            "borderRadius": 0,
+            "cursor": "pointer",
+            "display": "flex",
+            "flexDirection": "column",
+            "height": undefined,
+            "lineHeight": 0,
+            "minWidth": undefined,
+            "position": "relative",
+            "textAlign": "left",
+            "transform": "none",
+            "transition": "none",
+          }
+        }
+      >
+        <div
+          className="box2_horizontal box2_centered box2_centeredChildren"
+          style={
+            Object {
+              "marginLeft": 4,
+              "marginRight": 4,
+            }
+          }
+        >
+          <div>
+            <span
+              className="icon color_black_40"
+              onClick={null}
+              style={
+                Object {
+                  "color": "rgba(0, 0, 0, 0.20)",
+                }
+              }
+            >
+              
+            </span>
+          </div>
+        </div>
+      </div>
+      <div
+        onClick={[Function]}
+        onMouseDown={[Function]}
+        onMouseUp={[Function]}
+        style={
+          Object {
+            "alignItems": "stretch",
+            "borderRadius": 0,
+            "cursor": "pointer",
+            "display": "flex",
+            "flexDirection": "column",
+            "height": undefined,
+            "lineHeight": 0,
+            "minWidth": undefined,
+            "position": "relative",
+            "textAlign": "left",
+            "transform": "none",
+            "transition": "none",
+          }
+        }
+      >
+        <div
+          className="box2_horizontal box2_centered box2_centeredChildren"
+          style={
+            Object {
+              "marginLeft": 4,
+              "marginRight": 4,
+            }
+          }
+        >
+          <div>
+            <span
+              className="icon color_black_40"
+              onClick={null}
+              style={
+                Object {
+                  "color": "#333",
+                }
+              }
+            >
+              
+            </span>
+          </div>
+        </div>
+      </div>
+      <div
+        onClick={[Function]}
+        onMouseDown={[Function]}
+        onMouseUp={[Function]}
+        style={
+          Object {
+            "alignItems": "stretch",
+            "borderRadius": 0,
+            "cursor": "pointer",
+            "display": "flex",
+            "flexDirection": "column",
+            "height": undefined,
+            "lineHeight": 0,
+            "minWidth": undefined,
+            "position": "relative",
+            "textAlign": "left",
+            "transform": "none",
+            "transition": "none",
+          }
+        }
+      >
+        <div
+          className="box2_horizontal box2_centered box2_centeredChildren"
+          style={
+            Object {
+              "marginLeft": 4,
+              "marginRight": 4,
+            }
+          }
+        >
+          <div>
+            <span
+              className="icon color_black_40"
+              onClick={null}
+              style={
+                Object {
+                  "color": "rgba(0, 0, 0, 0.20)",
+                }
+              }
+            >
+              
+            </span>
+          </div>
+        </div>
+      </div>
+      <div
+        onClick={[Function]}
+        onMouseDown={[Function]}
+        onMouseUp={[Function]}
+        style={
+          Object {
+            "alignItems": "stretch",
+            "borderRadius": 0,
+            "cursor": "pointer",
+            "display": "flex",
+            "flexDirection": "column",
+            "height": undefined,
+            "lineHeight": 0,
+            "minWidth": undefined,
+            "position": "relative",
+            "textAlign": "left",
+            "transform": "none",
+            "transition": "none",
+          }
+        }
+      >
+        <div
+          className="box2_horizontal box2_centered box2_centeredChildren"
+          style={
+            Object {
+              "marginLeft": 4,
+              "marginRight": 4,
+            }
+          }
+        >
+          <div>
+            <span
+              className="icon color_black_40"
+              onClick={null}
+              style={
+                Object {
+                  "color": "rgba(0, 0, 0, 0.20)",
+                }
+              }
+            >
+              
+            </span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div
+      id="modal-root"
+    />
+  </div>,
+  <div
+    pointerEvents="box-none"
+    style={
+      Object {
+        "position": "absolute",
+      }
+    }
+  />,
+]
+`;
+
+exports[`Storyshots Team-Building/Service Tab Bar hackernews selected 1`] = `
+Array [
+  <div
+    style={
+      Object {
+        "height": "100%",
+        "width": "100%",
+      }
+    }
+  >
+    <div
+      className="box2_horizontal box2_centered"
+    >
+      <div
+        onClick={[Function]}
+        onMouseDown={[Function]}
+        onMouseUp={[Function]}
+        style={
+          Object {
+            "alignItems": "stretch",
+            "borderRadius": 0,
+            "cursor": "pointer",
+            "display": "flex",
+            "flexDirection": "column",
+            "height": undefined,
+            "lineHeight": 0,
+            "minWidth": undefined,
+            "position": "relative",
+            "textAlign": "left",
+            "transform": "none",
+            "transition": "none",
+          }
+        }
+      >
+        <div
+          className="box2_horizontal box2_centered box2_centeredChildren"
+          style={
+            Object {
+              "marginLeft": 4,
+              "marginRight": 4,
+            }
+          }
+        >
+          <div>
+            <span
+              className="icon color_black_40"
+              onClick={null}
+              style={
+                Object {
+                  "color": "rgba(0, 0, 0, 0.20)",
+                }
+              }
+            >
+              
+            </span>
+          </div>
+        </div>
+      </div>
+      <div
+        onClick={[Function]}
+        onMouseDown={[Function]}
+        onMouseUp={[Function]}
+        style={
+          Object {
+            "alignItems": "stretch",
+            "borderRadius": 0,
+            "cursor": "pointer",
+            "display": "flex",
+            "flexDirection": "column",
+            "height": undefined,
+            "lineHeight": 0,
+            "minWidth": undefined,
+            "position": "relative",
+            "textAlign": "left",
+            "transform": "none",
+            "transition": "none",
+          }
+        }
+      >
+        <div
+          className="box2_horizontal box2_centered box2_centeredChildren"
+          style={
+            Object {
+              "marginLeft": 4,
+              "marginRight": 4,
+            }
+          }
+        >
+          <div>
+            <span
+              className="icon color_black_40"
+              onClick={null}
+              style={
+                Object {
+                  "color": "rgba(0, 0, 0, 0.20)",
+                }
+              }
+            >
+              
+            </span>
+          </div>
+        </div>
+      </div>
+      <div
+        onClick={[Function]}
+        onMouseDown={[Function]}
+        onMouseUp={[Function]}
+        style={
+          Object {
+            "alignItems": "stretch",
+            "borderRadius": 0,
+            "cursor": "pointer",
+            "display": "flex",
+            "flexDirection": "column",
+            "height": undefined,
+            "lineHeight": 0,
+            "minWidth": undefined,
+            "position": "relative",
+            "textAlign": "left",
+            "transform": "none",
+            "transition": "none",
+          }
+        }
+      >
+        <div
+          className="box2_horizontal box2_centered box2_centeredChildren"
+          style={
+            Object {
+              "marginLeft": 4,
+              "marginRight": 4,
+            }
+          }
+        >
+          <div>
+            <span
+              className="icon color_black_40"
+              onClick={null}
+              style={
+                Object {
+                  "color": "rgba(0, 0, 0, 0.20)",
+                }
+              }
+            >
+              
+            </span>
+          </div>
+        </div>
+      </div>
+      <div
+        onClick={[Function]}
+        onMouseDown={[Function]}
+        onMouseUp={[Function]}
+        style={
+          Object {
+            "alignItems": "stretch",
+            "borderRadius": 0,
+            "cursor": "pointer",
+            "display": "flex",
+            "flexDirection": "column",
+            "height": undefined,
+            "lineHeight": 0,
+            "minWidth": undefined,
+            "position": "relative",
+            "textAlign": "left",
+            "transform": "none",
+            "transition": "none",
+          }
+        }
+      >
+        <div
+          className="box2_horizontal box2_centered box2_centeredChildren"
+          style={
+            Object {
+              "marginLeft": 4,
+              "marginRight": 4,
+            }
+          }
+        >
+          <div>
+            <span
+              className="icon color_black_40"
+              onClick={null}
+              style={
+                Object {
+                  "color": "rgba(0, 0, 0, 0.20)",
+                }
+              }
+            >
+              
+            </span>
+          </div>
+        </div>
+      </div>
+      <div
+        onClick={[Function]}
+        onMouseDown={[Function]}
+        onMouseUp={[Function]}
+        style={
+          Object {
+            "alignItems": "stretch",
+            "borderRadius": 0,
+            "cursor": "pointer",
+            "display": "flex",
+            "flexDirection": "column",
+            "height": undefined,
+            "lineHeight": 0,
+            "minWidth": undefined,
+            "position": "relative",
+            "textAlign": "left",
+            "transform": "none",
+            "transition": "none",
+          }
+        }
+      >
+        <div
+          className="box2_horizontal box2_centered box2_centeredChildren"
+          style={
+            Object {
+              "marginLeft": 4,
+              "marginRight": 4,
+            }
+          }
+        >
+          <div>
+            <span
+              className="icon color_black_40"
+              onClick={null}
+              style={
+                Object {
+                  "color": "rgba(0, 0, 0, 0.20)",
+                }
+              }
+            >
+              
+            </span>
+          </div>
+        </div>
+      </div>
+      <div
+        onClick={[Function]}
+        onMouseDown={[Function]}
+        onMouseUp={[Function]}
+        style={
+          Object {
+            "alignItems": "stretch",
+            "borderRadius": 0,
+            "cursor": "pointer",
+            "display": "flex",
+            "flexDirection": "column",
+            "height": undefined,
+            "lineHeight": 0,
+            "minWidth": undefined,
+            "position": "relative",
+            "textAlign": "left",
+            "transform": "none",
+            "transition": "none",
+          }
+        }
+      >
+        <div
+          className="box2_horizontal box2_centered box2_centeredChildren"
+          style={
+            Object {
+              "marginLeft": 4,
+              "marginRight": 4,
+            }
+          }
+        >
+          <div>
+            <span
+              className="icon color_black_40"
+              onClick={null}
+              style={
+                Object {
+                  "color": "#FF6600",
+                }
+              }
+            >
+              
+            </span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div
+      id="modal-root"
+    />
+  </div>,
+  <div
+    pointerEvents="box-none"
+    style={
+      Object {
+        "position": "absolute",
+      }
+    }
+  />,
+]
+`;
+
+exports[`Storyshots Team-Building/Service Tab Bar keybase selected 1`] = `
+Array [
+  <div
+    style={
+      Object {
+        "height": "100%",
+        "width": "100%",
+      }
+    }
+  >
+    <div
+      className="box2_horizontal box2_centered"
+    >
+      <div
+        onClick={[Function]}
+        onMouseDown={[Function]}
+        onMouseUp={[Function]}
+        style={
+          Object {
+            "alignItems": "stretch",
+            "borderRadius": 0,
+            "cursor": "pointer",
+            "display": "flex",
+            "flexDirection": "column",
+            "height": undefined,
+            "lineHeight": 0,
+            "minWidth": undefined,
+            "position": "relative",
+            "textAlign": "left",
+            "transform": "none",
+            "transition": "none",
+          }
+        }
+      >
+        <div
+          className="box2_horizontal box2_centered box2_centeredChildren"
+          style={
+            Object {
+              "marginLeft": 4,
+              "marginRight": 4,
+            }
+          }
+        >
+          <div>
+            <span
+              className="icon color_black_40"
+              onClick={null}
+              style={
+                Object {
+                  "color": "#4C8EFF",
+                }
+              }
+            >
+              
+            </span>
+          </div>
+        </div>
+      </div>
+      <div
+        onClick={[Function]}
+        onMouseDown={[Function]}
+        onMouseUp={[Function]}
+        style={
+          Object {
+            "alignItems": "stretch",
+            "borderRadius": 0,
+            "cursor": "pointer",
+            "display": "flex",
+            "flexDirection": "column",
+            "height": undefined,
+            "lineHeight": 0,
+            "minWidth": undefined,
+            "position": "relative",
+            "textAlign": "left",
+            "transform": "none",
+            "transition": "none",
+          }
+        }
+      >
+        <div
+          className="box2_horizontal box2_centered box2_centeredChildren"
+          style={
+            Object {
+              "marginLeft": 4,
+              "marginRight": 4,
+            }
+          }
+        >
+          <div>
+            <span
+              className="icon color_black_40"
+              onClick={null}
+              style={
+                Object {
+                  "color": "rgba(0, 0, 0, 0.20)",
+                }
+              }
+            >
+              
+            </span>
+          </div>
+        </div>
+      </div>
+      <div
+        onClick={[Function]}
+        onMouseDown={[Function]}
+        onMouseUp={[Function]}
+        style={
+          Object {
+            "alignItems": "stretch",
+            "borderRadius": 0,
+            "cursor": "pointer",
+            "display": "flex",
+            "flexDirection": "column",
+            "height": undefined,
+            "lineHeight": 0,
+            "minWidth": undefined,
+            "position": "relative",
+            "textAlign": "left",
+            "transform": "none",
+            "transition": "none",
+          }
+        }
+      >
+        <div
+          className="box2_horizontal box2_centered box2_centeredChildren"
+          style={
+            Object {
+              "marginLeft": 4,
+              "marginRight": 4,
+            }
+          }
+        >
+          <div>
+            <span
+              className="icon color_black_40"
+              onClick={null}
+              style={
+                Object {
+                  "color": "rgba(0, 0, 0, 0.20)",
+                }
+              }
+            >
+              
+            </span>
+          </div>
+        </div>
+      </div>
+      <div
+        onClick={[Function]}
+        onMouseDown={[Function]}
+        onMouseUp={[Function]}
+        style={
+          Object {
+            "alignItems": "stretch",
+            "borderRadius": 0,
+            "cursor": "pointer",
+            "display": "flex",
+            "flexDirection": "column",
+            "height": undefined,
+            "lineHeight": 0,
+            "minWidth": undefined,
+            "position": "relative",
+            "textAlign": "left",
+            "transform": "none",
+            "transition": "none",
+          }
+        }
+      >
+        <div
+          className="box2_horizontal box2_centered box2_centeredChildren"
+          style={
+            Object {
+              "marginLeft": 4,
+              "marginRight": 4,
+            }
+          }
+        >
+          <div>
+            <span
+              className="icon color_black_40"
+              onClick={null}
+              style={
+                Object {
+                  "color": "rgba(0, 0, 0, 0.20)",
+                }
+              }
+            >
+              
+            </span>
+          </div>
+        </div>
+      </div>
+      <div
+        onClick={[Function]}
+        onMouseDown={[Function]}
+        onMouseUp={[Function]}
+        style={
+          Object {
+            "alignItems": "stretch",
+            "borderRadius": 0,
+            "cursor": "pointer",
+            "display": "flex",
+            "flexDirection": "column",
+            "height": undefined,
+            "lineHeight": 0,
+            "minWidth": undefined,
+            "position": "relative",
+            "textAlign": "left",
+            "transform": "none",
+            "transition": "none",
+          }
+        }
+      >
+        <div
+          className="box2_horizontal box2_centered box2_centeredChildren"
+          style={
+            Object {
+              "marginLeft": 4,
+              "marginRight": 4,
+            }
+          }
+        >
+          <div>
+            <span
+              className="icon color_black_40"
+              onClick={null}
+              style={
+                Object {
+                  "color": "rgba(0, 0, 0, 0.20)",
+                }
+              }
+            >
+              
+            </span>
+          </div>
+        </div>
+      </div>
+      <div
+        onClick={[Function]}
+        onMouseDown={[Function]}
+        onMouseUp={[Function]}
+        style={
+          Object {
+            "alignItems": "stretch",
+            "borderRadius": 0,
+            "cursor": "pointer",
+            "display": "flex",
+            "flexDirection": "column",
+            "height": undefined,
+            "lineHeight": 0,
+            "minWidth": undefined,
+            "position": "relative",
+            "textAlign": "left",
+            "transform": "none",
+            "transition": "none",
+          }
+        }
+      >
+        <div
+          className="box2_horizontal box2_centered box2_centeredChildren"
+          style={
+            Object {
+              "marginLeft": 4,
+              "marginRight": 4,
+            }
+          }
+        >
+          <div>
+            <span
+              className="icon color_black_40"
+              onClick={null}
+              style={
+                Object {
+                  "color": "rgba(0, 0, 0, 0.20)",
+                }
+              }
+            >
+              
+            </span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div
+      id="modal-root"
+    />
+  </div>,
+  <div
+    pointerEvents="box-none"
+    style={
+      Object {
+        "position": "absolute",
+      }
+    }
+  />,
+]
+`;
+
+exports[`Storyshots Team-Building/Service Tab Bar reddit selected 1`] = `
+Array [
+  <div
+    style={
+      Object {
+        "height": "100%",
+        "width": "100%",
+      }
+    }
+  >
+    <div
+      className="box2_horizontal box2_centered"
+    >
+      <div
+        onClick={[Function]}
+        onMouseDown={[Function]}
+        onMouseUp={[Function]}
+        style={
+          Object {
+            "alignItems": "stretch",
+            "borderRadius": 0,
+            "cursor": "pointer",
+            "display": "flex",
+            "flexDirection": "column",
+            "height": undefined,
+            "lineHeight": 0,
+            "minWidth": undefined,
+            "position": "relative",
+            "textAlign": "left",
+            "transform": "none",
+            "transition": "none",
+          }
+        }
+      >
+        <div
+          className="box2_horizontal box2_centered box2_centeredChildren"
+          style={
+            Object {
+              "marginLeft": 4,
+              "marginRight": 4,
+            }
+          }
+        >
+          <div>
+            <span
+              className="icon color_black_40"
+              onClick={null}
+              style={
+                Object {
+                  "color": "rgba(0, 0, 0, 0.20)",
+                }
+              }
+            >
+              
+            </span>
+          </div>
+        </div>
+      </div>
+      <div
+        onClick={[Function]}
+        onMouseDown={[Function]}
+        onMouseUp={[Function]}
+        style={
+          Object {
+            "alignItems": "stretch",
+            "borderRadius": 0,
+            "cursor": "pointer",
+            "display": "flex",
+            "flexDirection": "column",
+            "height": undefined,
+            "lineHeight": 0,
+            "minWidth": undefined,
+            "position": "relative",
+            "textAlign": "left",
+            "transform": "none",
+            "transition": "none",
+          }
+        }
+      >
+        <div
+          className="box2_horizontal box2_centered box2_centeredChildren"
+          style={
+            Object {
+              "marginLeft": 4,
+              "marginRight": 4,
+            }
+          }
+        >
+          <div>
+            <span
+              className="icon color_black_40"
+              onClick={null}
+              style={
+                Object {
+                  "color": "rgba(0, 0, 0, 0.20)",
+                }
+              }
+            >
+              
+            </span>
+          </div>
+        </div>
+      </div>
+      <div
+        onClick={[Function]}
+        onMouseDown={[Function]}
+        onMouseUp={[Function]}
+        style={
+          Object {
+            "alignItems": "stretch",
+            "borderRadius": 0,
+            "cursor": "pointer",
+            "display": "flex",
+            "flexDirection": "column",
+            "height": undefined,
+            "lineHeight": 0,
+            "minWidth": undefined,
+            "position": "relative",
+            "textAlign": "left",
+            "transform": "none",
+            "transition": "none",
+          }
+        }
+      >
+        <div
+          className="box2_horizontal box2_centered box2_centeredChildren"
+          style={
+            Object {
+              "marginLeft": 4,
+              "marginRight": 4,
+            }
+          }
+        >
+          <div>
+            <span
+              className="icon color_black_40"
+              onClick={null}
+              style={
+                Object {
+                  "color": "rgba(0, 0, 0, 0.20)",
+                }
+              }
+            >
+              
+            </span>
+          </div>
+        </div>
+      </div>
+      <div
+        onClick={[Function]}
+        onMouseDown={[Function]}
+        onMouseUp={[Function]}
+        style={
+          Object {
+            "alignItems": "stretch",
+            "borderRadius": 0,
+            "cursor": "pointer",
+            "display": "flex",
+            "flexDirection": "column",
+            "height": undefined,
+            "lineHeight": 0,
+            "minWidth": undefined,
+            "position": "relative",
+            "textAlign": "left",
+            "transform": "none",
+            "transition": "none",
+          }
+        }
+      >
+        <div
+          className="box2_horizontal box2_centered box2_centeredChildren"
+          style={
+            Object {
+              "marginLeft": 4,
+              "marginRight": 4,
+            }
+          }
+        >
+          <div>
+            <span
+              className="icon color_black_40"
+              onClick={null}
+              style={
+                Object {
+                  "color": "rgba(0, 0, 0, 0.20)",
+                }
+              }
+            >
+              
+            </span>
+          </div>
+        </div>
+      </div>
+      <div
+        onClick={[Function]}
+        onMouseDown={[Function]}
+        onMouseUp={[Function]}
+        style={
+          Object {
+            "alignItems": "stretch",
+            "borderRadius": 0,
+            "cursor": "pointer",
+            "display": "flex",
+            "flexDirection": "column",
+            "height": undefined,
+            "lineHeight": 0,
+            "minWidth": undefined,
+            "position": "relative",
+            "textAlign": "left",
+            "transform": "none",
+            "transition": "none",
+          }
+        }
+      >
+        <div
+          className="box2_horizontal box2_centered box2_centeredChildren"
+          style={
+            Object {
+              "marginLeft": 4,
+              "marginRight": 4,
+            }
+          }
+        >
+          <div>
+            <span
+              className="icon color_black_40"
+              onClick={null}
+              style={
+                Object {
+                  "color": "#ff4500",
+                }
+              }
+            >
+              
+            </span>
+          </div>
+        </div>
+      </div>
+      <div
+        onClick={[Function]}
+        onMouseDown={[Function]}
+        onMouseUp={[Function]}
+        style={
+          Object {
+            "alignItems": "stretch",
+            "borderRadius": 0,
+            "cursor": "pointer",
+            "display": "flex",
+            "flexDirection": "column",
+            "height": undefined,
+            "lineHeight": 0,
+            "minWidth": undefined,
+            "position": "relative",
+            "textAlign": "left",
+            "transform": "none",
+            "transition": "none",
+          }
+        }
+      >
+        <div
+          className="box2_horizontal box2_centered box2_centeredChildren"
+          style={
+            Object {
+              "marginLeft": 4,
+              "marginRight": 4,
+            }
+          }
+        >
+          <div>
+            <span
+              className="icon color_black_40"
+              onClick={null}
+              style={
+                Object {
+                  "color": "rgba(0, 0, 0, 0.20)",
+                }
+              }
+            >
+              
+            </span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div
+      id="modal-root"
+    />
+  </div>,
+  <div
+    pointerEvents="box-none"
+    style={
+      Object {
+        "position": "absolute",
+      }
+    }
+  />,
+]
+`;
+
+exports[`Storyshots Team-Building/Service Tab Bar twitter selected 1`] = `
+Array [
+  <div
+    style={
+      Object {
+        "height": "100%",
+        "width": "100%",
+      }
+    }
+  >
+    <div
+      className="box2_horizontal box2_centered"
+    >
+      <div
+        onClick={[Function]}
+        onMouseDown={[Function]}
+        onMouseUp={[Function]}
+        style={
+          Object {
+            "alignItems": "stretch",
+            "borderRadius": 0,
+            "cursor": "pointer",
+            "display": "flex",
+            "flexDirection": "column",
+            "height": undefined,
+            "lineHeight": 0,
+            "minWidth": undefined,
+            "position": "relative",
+            "textAlign": "left",
+            "transform": "none",
+            "transition": "none",
+          }
+        }
+      >
+        <div
+          className="box2_horizontal box2_centered box2_centeredChildren"
+          style={
+            Object {
+              "marginLeft": 4,
+              "marginRight": 4,
+            }
+          }
+        >
+          <div>
+            <span
+              className="icon color_black_40"
+              onClick={null}
+              style={
+                Object {
+                  "color": "rgba(0, 0, 0, 0.20)",
+                }
+              }
+            >
+              
+            </span>
+          </div>
+        </div>
+      </div>
+      <div
+        onClick={[Function]}
+        onMouseDown={[Function]}
+        onMouseUp={[Function]}
+        style={
+          Object {
+            "alignItems": "stretch",
+            "borderRadius": 0,
+            "cursor": "pointer",
+            "display": "flex",
+            "flexDirection": "column",
+            "height": undefined,
+            "lineHeight": 0,
+            "minWidth": undefined,
+            "position": "relative",
+            "textAlign": "left",
+            "transform": "none",
+            "transition": "none",
+          }
+        }
+      >
+        <div
+          className="box2_horizontal box2_centered box2_centeredChildren"
+          style={
+            Object {
+              "marginLeft": 4,
+              "marginRight": 4,
+            }
+          }
+        >
+          <div>
+            <span
+              className="icon color_black_40"
+              onClick={null}
+              style={
+                Object {
+                  "color": "#1DA1F2",
+                }
+              }
+            >
+              
+            </span>
+          </div>
+        </div>
+      </div>
+      <div
+        onClick={[Function]}
+        onMouseDown={[Function]}
+        onMouseUp={[Function]}
+        style={
+          Object {
+            "alignItems": "stretch",
+            "borderRadius": 0,
+            "cursor": "pointer",
+            "display": "flex",
+            "flexDirection": "column",
+            "height": undefined,
+            "lineHeight": 0,
+            "minWidth": undefined,
+            "position": "relative",
+            "textAlign": "left",
+            "transform": "none",
+            "transition": "none",
+          }
+        }
+      >
+        <div
+          className="box2_horizontal box2_centered box2_centeredChildren"
+          style={
+            Object {
+              "marginLeft": 4,
+              "marginRight": 4,
+            }
+          }
+        >
+          <div>
+            <span
+              className="icon color_black_40"
+              onClick={null}
+              style={
+                Object {
+                  "color": "rgba(0, 0, 0, 0.20)",
+                }
+              }
+            >
+              
+            </span>
+          </div>
+        </div>
+      </div>
+      <div
+        onClick={[Function]}
+        onMouseDown={[Function]}
+        onMouseUp={[Function]}
+        style={
+          Object {
+            "alignItems": "stretch",
+            "borderRadius": 0,
+            "cursor": "pointer",
+            "display": "flex",
+            "flexDirection": "column",
+            "height": undefined,
+            "lineHeight": 0,
+            "minWidth": undefined,
+            "position": "relative",
+            "textAlign": "left",
+            "transform": "none",
+            "transition": "none",
+          }
+        }
+      >
+        <div
+          className="box2_horizontal box2_centered box2_centeredChildren"
+          style={
+            Object {
+              "marginLeft": 4,
+              "marginRight": 4,
+            }
+          }
+        >
+          <div>
+            <span
+              className="icon color_black_40"
+              onClick={null}
+              style={
+                Object {
+                  "color": "rgba(0, 0, 0, 0.20)",
+                }
+              }
+            >
+              
+            </span>
+          </div>
+        </div>
+      </div>
+      <div
+        onClick={[Function]}
+        onMouseDown={[Function]}
+        onMouseUp={[Function]}
+        style={
+          Object {
+            "alignItems": "stretch",
+            "borderRadius": 0,
+            "cursor": "pointer",
+            "display": "flex",
+            "flexDirection": "column",
+            "height": undefined,
+            "lineHeight": 0,
+            "minWidth": undefined,
+            "position": "relative",
+            "textAlign": "left",
+            "transform": "none",
+            "transition": "none",
+          }
+        }
+      >
+        <div
+          className="box2_horizontal box2_centered box2_centeredChildren"
+          style={
+            Object {
+              "marginLeft": 4,
+              "marginRight": 4,
+            }
+          }
+        >
+          <div>
+            <span
+              className="icon color_black_40"
+              onClick={null}
+              style={
+                Object {
+                  "color": "rgba(0, 0, 0, 0.20)",
+                }
+              }
+            >
+              
+            </span>
+          </div>
+        </div>
+      </div>
+      <div
+        onClick={[Function]}
+        onMouseDown={[Function]}
+        onMouseUp={[Function]}
+        style={
+          Object {
+            "alignItems": "stretch",
+            "borderRadius": 0,
+            "cursor": "pointer",
+            "display": "flex",
+            "flexDirection": "column",
+            "height": undefined,
+            "lineHeight": 0,
+            "minWidth": undefined,
+            "position": "relative",
+            "textAlign": "left",
+            "transform": "none",
+            "transition": "none",
+          }
+        }
+      >
+        <div
+          className="box2_horizontal box2_centered box2_centeredChildren"
+          style={
+            Object {
+              "marginLeft": 4,
+              "marginRight": 4,
+            }
+          }
+        >
+          <div>
+            <span
+              className="icon color_black_40"
+              onClick={null}
+              style={
+                Object {
+                  "color": "rgba(0, 0, 0, 0.20)",
+                }
+              }
+            >
+              
+            </span>
+          </div>
         </div>
       </div>
     </div>
@@ -334669,7 +336295,7 @@ Array [
                 "lineHeight": 0,
                 "minWidth": undefined,
                 "position": "relative",
-                "textAlign": "left",
+                "textAlign": "center",
                 "transform": "none",
                 "transition": "none",
               }
@@ -334681,10 +336307,8 @@ Array [
                 onClick={null}
                 style={
                   Object {
-                    "fontSize": 18,
-                    "left": 5,
-                    "position": "relative",
-                    "top": 6,
+                    "fontSize": 20,
+                    "lineHeight": "32px",
                   }
                 }
               >
@@ -334807,7 +336431,7 @@ Array [
                 "lineHeight": 0,
                 "minWidth": undefined,
                 "position": "relative",
-                "textAlign": "left",
+                "textAlign": "center",
                 "transform": "none",
                 "transition": "none",
               }
@@ -334819,10 +336443,8 @@ Array [
                 onClick={null}
                 style={
                   Object {
-                    "fontSize": 18,
-                    "left": 5,
-                    "position": "relative",
-                    "top": 6,
+                    "fontSize": 20,
+                    "lineHeight": "32px",
                   }
                 }
               >
@@ -334867,253 +336489,247 @@ Array [
     }
   >
     <div
-      className="box2_horizontal box2_centered box2_centeredChildren hoverRowinTeam"
+      onClick={[Function]}
+      onMouseDown={[Function]}
+      onMouseUp={[Function]}
       style={
         Object {
-          "height": 50,
-          "paddingBottom": 8,
-          "paddingLeft": 8,
-          "paddingRight": 8,
-          "paddingTop": 8,
-          "width": 420,
+          "alignItems": "stretch",
+          "borderRadius": 0,
+          "cursor": "pointer",
+          "display": "flex",
+          "flexDirection": "column",
+          "height": undefined,
+          "lineHeight": 0,
+          "minWidth": undefined,
+          "position": "relative",
+          "textAlign": "left",
+          "transform": "none",
+          "transition": "none",
         }
       }
     >
-      <style>
-        
+      <div
+        className="box2_horizontal box2_centered box2_centeredChildren hoverRowinTeam"
+        style={
+          Object {
+            "height": 50,
+            "paddingBottom": 8,
+            "paddingLeft": 8,
+            "paddingRight": 8,
+            "paddingTop": 8,
+            "width": 420,
+          }
+        }
+      >
+        <style>
+          
     .hoverRowinTeam:hover { background-color: #EBF2FC;}
     .hoverRowinTeam:hover .actionButton * { color: #ffffff !important;}
     .hoverRowinTeam:hover .actionButton { background-color: #4C8EFF !important;}
     .hoverRowinTeam:hover .actionButton:hover { background-color: #ff4d61 !important;}
   
-      </style>
-      <div
-        className="avatar avatar-user-size-32"
-        style={Object {}}
-      >
+        </style>
         <div
-          className="avatar-background avatar-user-size-32"
-        />
-        <div
-          className="avatar-user-image avatar-user-size-32"
-          style={
-            Object {
-              "backgroundImage": "-webkit-image-set(url('icons/icon-placeholder-avatar-256.png') 1x, url('icons/icon-placeholder-avatar-256.png') 2x, url('icons/icon-placeholder-avatar-192.png') 3x)",
-              "opacity": undefined,
-            }
-          }
-        />
-      </div>
-      <div
-        className="box2_vertical box2_centered"
-        style={
-          Object {
-            "flex": 1,
-            "marginLeft": 8,
-          }
-        }
-      >
-        <span
-          className="text_BodySmallSemibold"
-          style={
-            Object {
-              "color": "#37BD99",
-            }
-          }
-        >
-          chris
-        </span>
-        <span
-          className="text_BodySmall"
+          className="avatar avatar-user-size-32"
           style={Object {}}
         >
-          Chris Coyne
-        </span>
-      </div>
-      <div
-        className="box2_horizontal box2_centered"
-        style={
-          Object {
-            "justifyContent": "flex-end",
-          }
-        }
-      >
-        <div
-          onMouseEnter={[Function]}
-          onMouseLeave={[Function]}
-        >
-          <img
-            draggable="false"
-            onClick={null}
-            srcSet="icons/icon-facebook-logo-32.png 1x, icons/icon-facebook-logo-32@2x.png 2x"
+          <div
+            className="avatar-background avatar-user-size-32"
+          />
+          <div
+            className="avatar-user-image avatar-user-size-32"
             style={
               Object {
-                "height": 18,
-                "marginLeft": 8,
-                "userSelect": "none",
-                "width": 18,
+                "backgroundImage": "-webkit-image-set(url('icons/icon-placeholder-avatar-256.png') 1x, url('icons/icon-placeholder-avatar-256.png') 2x, url('icons/icon-placeholder-avatar-192.png') 3x)",
+                "opacity": undefined,
               }
             }
           />
         </div>
         <div
-          onMouseEnter={[Function]}
-          onMouseLeave={[Function]}
-        >
-          <img
-            draggable="false"
-            onClick={null}
-            srcSet="icons/icon-github-logo-32.png 1x, icons/icon-github-logo-32@2x.png 2x"
-            style={
-              Object {
-                "height": 18,
-                "marginLeft": 8,
-                "userSelect": "none",
-                "width": 18,
-              }
-            }
-          />
-        </div>
-        <div
-          onMouseEnter={[Function]}
-          onMouseLeave={[Function]}
-        >
-          <img
-            draggable="false"
-            onClick={null}
-            srcSet="icons/icon-hacker-news-logo-32.png 1x, icons/icon-hacker-news-logo-32@2x.png 2x"
-            style={
-              Object {
-                "height": 18,
-                "marginLeft": 8,
-                "userSelect": "none",
-                "width": 18,
-              }
-            }
-          />
-        </div>
-        <div
-          onMouseEnter={[Function]}
-          onMouseLeave={[Function]}
-        >
-          <img
-            draggable="false"
-            onClick={null}
-            srcSet="icons/icon-reddit-logo-32.png 1x, icons/icon-reddit-logo-32@2x.png 2x"
-            style={
-              Object {
-                "height": 18,
-                "marginLeft": 8,
-                "userSelect": "none",
-                "width": 18,
-              }
-            }
-          />
-        </div>
-        <div
-          onMouseEnter={[Function]}
-          onMouseLeave={[Function]}
-        >
-          <img
-            draggable="false"
-            onClick={null}
-            srcSet="icons/icon-twitter-logo-32.png 1x, icons/icon-twitter-logo-32@2x.png 2x"
-            style={
-              Object {
-                "height": 18,
-                "marginLeft": 8,
-                "userSelect": "none",
-                "width": 18,
-              }
-            }
-          />
-        </div>
-      </div>
-      <div
-        onClick={[Function]}
-        onMouseDown={[Function]}
-        onMouseUp={[Function]}
-        style={
-          Object {
-            "alignItems": "stretch",
-            "borderRadius": 0,
-            "cursor": "pointer",
-            "display": "flex",
-            "flexDirection": "column",
-            "height": undefined,
-            "lineHeight": 0,
-            "minWidth": undefined,
-            "position": "relative",
-            "textAlign": "left",
-            "transform": "none",
-            "transition": "none",
-          }
-        }
-      >
-        <div
-          className="box2_vertical box2_centered box2_centeredChildren actionButton"
+          className="box2_vertical box2_centered"
           style={
             Object {
-              "backgroundColor": "#e6e6e6",
-              "borderRadius": 3,
-              "height": 32,
+              "flex": 1,
               "marginLeft": 8,
-              "width": 32,
+            }
+          }
+        >
+          <span
+            className="text_BodySmallSemibold"
+            style={
+              Object {
+                "color": "#37BD99",
+              }
+            }
+          >
+            chris
+          </span>
+          <span
+            className="text_BodySmall"
+            style={Object {}}
+          >
+            Chris Coyne
+          </span>
+        </div>
+        <div
+          className="box2_horizontal box2_centered"
+          style={
+            Object {
+              "justifyContent": "flex-end",
             }
           }
         >
           <div
-            className="box2_vertical box2_centered hoverContainer"
+            onMouseEnter={[Function]}
+            onMouseLeave={[Function]}
+          >
+            <img
+              draggable="false"
+              onClick={null}
+              srcSet="icons/icon-facebook-logo-32.png 1x, icons/icon-facebook-logo-32@2x.png 2x"
+              style={
+                Object {
+                  "height": 18,
+                  "marginLeft": 8,
+                  "userSelect": "none",
+                  "width": 18,
+                }
+              }
+            />
+          </div>
+          <div
+            onMouseEnter={[Function]}
+            onMouseLeave={[Function]}
+          >
+            <img
+              draggable="false"
+              onClick={null}
+              srcSet="icons/icon-github-logo-32.png 1x, icons/icon-github-logo-32@2x.png 2x"
+              style={
+                Object {
+                  "height": 18,
+                  "marginLeft": 8,
+                  "userSelect": "none",
+                  "width": 18,
+                }
+              }
+            />
+          </div>
+          <div
+            onMouseEnter={[Function]}
+            onMouseLeave={[Function]}
+          >
+            <img
+              draggable="false"
+              onClick={null}
+              srcSet="icons/icon-hacker-news-logo-32.png 1x, icons/icon-hacker-news-logo-32@2x.png 2x"
+              style={
+                Object {
+                  "height": 18,
+                  "marginLeft": 8,
+                  "userSelect": "none",
+                  "width": 18,
+                }
+              }
+            />
+          </div>
+          <div
+            onMouseEnter={[Function]}
+            onMouseLeave={[Function]}
+          >
+            <img
+              draggable="false"
+              onClick={null}
+              srcSet="icons/icon-reddit-logo-32.png 1x, icons/icon-reddit-logo-32@2x.png 2x"
+              style={
+                Object {
+                  "height": 18,
+                  "marginLeft": 8,
+                  "userSelect": "none",
+                  "width": 18,
+                }
+              }
+            />
+          </div>
+          <div
+            onMouseEnter={[Function]}
+            onMouseLeave={[Function]}
+          >
+            <img
+              draggable="false"
+              onClick={null}
+              srcSet="icons/icon-twitter-logo-32.png 1x, icons/icon-twitter-logo-32@2x.png 2x"
+              style={
+                Object {
+                  "height": 18,
+                  "marginLeft": 8,
+                  "userSelect": "none",
+                  "width": 18,
+                }
+              }
+            />
+          </div>
+        </div>
+        <div
+          onClick={[Function]}
+          onMouseDown={[Function]}
+          onMouseUp={[Function]}
+          style={
+            Object {
+              "alignItems": "stretch",
+              "borderRadius": 0,
+              "cursor": "pointer",
+              "display": "flex",
+              "flexDirection": "column",
+              "height": undefined,
+              "lineHeight": 0,
+              "minWidth": undefined,
+              "position": "relative",
+              "textAlign": "left",
+              "transform": "none",
+              "transition": "none",
+            }
+          }
+        >
+          <div
+            className="box2_vertical box2_centered box2_centeredChildren actionButton"
             style={
               Object {
+                "backgroundColor": "#e6e6e6",
                 "borderRadius": 3,
                 "height": 32,
-                "justifyContent": "center",
+                "marginLeft": 8,
                 "width": 32,
               }
             }
           >
-            <style>
-              
+            <div
+              className="box2_vertical box2_centered hoverContainer"
+              style={
+                Object {
+                  "borderRadius": 3,
+                  "height": 32,
+                  "justifyContent": "center",
+                  "width": 32,
+                }
+              }
+            >
+              <style>
+                
     .hoverContainer { position: relative; }
     .hoverContainer .hoverComponent { visibility: hidden; position: absolute; top: 0; }
     .hoverContainer:hover .defaultComponent { visibility: hidden; }
     .hoverContainer:hover .hoverComponent { visibility: visible; }
   
-            </style>
-            <div
-              className="box2_horizontal box2_centered defaultComponent"
-            >
-              <div>
-                <span
-                  className="icon color_black_75"
-                  onClick={null}
-                  style={
-                    Object {
-                      "fontSize": 19,
-                    }
-                  }
-                >
-                  
-                </span>
-              </div>
-            </div>
-            <div
-              className="box2_horizontal box2_centered hoverComponent"
-            >
+              </style>
               <div
-                className="box2_vertical box2_centered box2_centeredChildren"
-                style={
-                  Object {
-                    "borderRadius": 3,
-                    "height": 32,
-                    "width": 32,
-                  }
-                }
+                className="box2_horizontal box2_centered defaultComponent"
               >
                 <div>
                   <span
-                    className="icon color_white_90_on_white"
+                    className="icon color_black_75"
                     onClick={null}
                     style={
                       Object {
@@ -335121,8 +336737,36 @@ Array [
                       }
                     }
                   >
-                    
+                    
                   </span>
+                </div>
+              </div>
+              <div
+                className="box2_horizontal box2_centered hoverComponent"
+              >
+                <div
+                  className="box2_vertical box2_centered box2_centeredChildren"
+                  style={
+                    Object {
+                      "borderRadius": 3,
+                      "height": 32,
+                      "width": 32,
+                    }
+                  }
+                >
+                  <div>
+                    <span
+                      className="icon color_white_90_on_white"
+                      onClick={null}
+                      style={
+                        Object {
+                          "fontSize": 19,
+                        }
+                      }
+                    >
+                      
+                    </span>
+                  </div>
                 </div>
               </div>
             </div>
@@ -335164,262 +336808,284 @@ Array [
     }
   >
     <div
-      className="box2_horizontal box2_centered box2_centeredChildren hoverRow"
+      onClick={[Function]}
+      onMouseDown={[Function]}
+      onMouseUp={[Function]}
       style={
         Object {
-          "height": 50,
-          "paddingBottom": 8,
-          "paddingLeft": 8,
-          "paddingRight": 8,
-          "paddingTop": 8,
-          "width": 420,
+          "alignItems": "stretch",
+          "borderRadius": 0,
+          "cursor": "pointer",
+          "display": "flex",
+          "flexDirection": "column",
+          "height": undefined,
+          "lineHeight": 0,
+          "minWidth": undefined,
+          "position": "relative",
+          "textAlign": "left",
+          "transform": "none",
+          "transition": "none",
         }
       }
     >
-      <style>
-        
+      <div
+        className="box2_horizontal box2_centered box2_centeredChildren hoverRow"
+        style={
+          Object {
+            "height": 50,
+            "paddingBottom": 8,
+            "paddingLeft": 8,
+            "paddingRight": 8,
+            "paddingTop": 8,
+            "width": 420,
+          }
+        }
+      >
+        <style>
+          
     .hoverRow:hover { background-color: #EBF2FC;}
     .hoverRow:hover .actionButton * { color: #ffffff !important;}
     .hoverRow:hover .actionButton { background-color: #4C8EFF !important;}
     
   
-      </style>
-      <div
-        className="avatar avatar-user-size-32"
-        style={Object {}}
-      >
+        </style>
         <div
-          className="avatar-background avatar-user-size-32"
-        />
-        <div
-          className="avatar-user-image avatar-user-size-32"
-          style={
-            Object {
-              "backgroundImage": "-webkit-image-set(url('icons/icon-placeholder-avatar-256.png') 1x, url('icons/icon-placeholder-avatar-256.png') 2x, url('icons/icon-placeholder-avatar-192.png') 3x)",
-              "opacity": undefined,
-            }
-          }
-        />
-      </div>
-      <div
-        className="box2_vertical box2_centered"
-        style={
-          Object {
-            "flex": 1,
-            "marginLeft": 8,
-          }
-        }
-      >
-        <span
-          className="text_BodySmallSemibold"
-          style={
-            Object {
-              "color": "#37BD99",
-            }
-          }
-        >
-          chris
-        </span>
-        <span
-          className="text_BodySmall"
+          className="avatar avatar-user-size-32"
           style={Object {}}
         >
-          Chris Coyne
-        </span>
-      </div>
-      <div
-        className="box2_horizontal box2_centered"
-        style={
-          Object {
-            "justifyContent": "flex-end",
-          }
-        }
-      >
-        <div
-          onMouseEnter={[Function]}
-          onMouseLeave={[Function]}
-        >
-          <img
-            draggable="false"
-            onClick={null}
-            srcSet="icons/icon-facebook-logo-32.png 1x, icons/icon-facebook-logo-32@2x.png 2x"
+          <div
+            className="avatar-background avatar-user-size-32"
+          />
+          <div
+            className="avatar-user-image avatar-user-size-32"
             style={
               Object {
-                "height": 18,
-                "marginLeft": 8,
-                "userSelect": "none",
-                "width": 18,
+                "backgroundImage": "-webkit-image-set(url('icons/icon-placeholder-avatar-256.png') 1x, url('icons/icon-placeholder-avatar-256.png') 2x, url('icons/icon-placeholder-avatar-192.png') 3x)",
+                "opacity": undefined,
               }
             }
           />
         </div>
         <div
-          onMouseEnter={[Function]}
-          onMouseLeave={[Function]}
-        >
-          <img
-            draggable="false"
-            onClick={null}
-            srcSet="icons/icon-github-logo-32.png 1x, icons/icon-github-logo-32@2x.png 2x"
-            style={
-              Object {
-                "height": 18,
-                "marginLeft": 8,
-                "userSelect": "none",
-                "width": 18,
-              }
-            }
-          />
-        </div>
-        <div
-          onMouseEnter={[Function]}
-          onMouseLeave={[Function]}
-        >
-          <img
-            draggable="false"
-            onClick={null}
-            srcSet="icons/icon-hacker-news-logo-32.png 1x, icons/icon-hacker-news-logo-32@2x.png 2x"
-            style={
-              Object {
-                "height": 18,
-                "marginLeft": 8,
-                "userSelect": "none",
-                "width": 18,
-              }
-            }
-          />
-        </div>
-        <div
-          onMouseEnter={[Function]}
-          onMouseLeave={[Function]}
-        >
-          <img
-            draggable="false"
-            onClick={null}
-            srcSet="icons/icon-reddit-logo-32.png 1x, icons/icon-reddit-logo-32@2x.png 2x"
-            style={
-              Object {
-                "height": 18,
-                "marginLeft": 8,
-                "userSelect": "none",
-                "width": 18,
-              }
-            }
-          />
-        </div>
-        <div
-          onMouseEnter={[Function]}
-          onMouseLeave={[Function]}
-        >
-          <img
-            draggable="false"
-            onClick={null}
-            srcSet="icons/icon-twitter-logo-32.png 1x, icons/icon-twitter-logo-32@2x.png 2x"
-            style={
-              Object {
-                "height": 18,
-                "marginLeft": 8,
-                "userSelect": "none",
-                "width": 18,
-              }
-            }
-          />
-        </div>
-      </div>
-      <div
-        onClick={[Function]}
-        onMouseDown={[Function]}
-        onMouseUp={[Function]}
-        style={
-          Object {
-            "alignItems": "stretch",
-            "borderRadius": 0,
-            "cursor": "pointer",
-            "display": "flex",
-            "flexDirection": "column",
-            "height": undefined,
-            "lineHeight": 0,
-            "minWidth": undefined,
-            "position": "relative",
-            "textAlign": "left",
-            "transform": "none",
-            "transition": "none",
-          }
-        }
-      >
-        <div
-          className="box2_vertical box2_centered box2_centeredChildren actionButton"
+          className="box2_vertical box2_centered"
           style={
             Object {
-              "backgroundColor": "#e6e6e6",
-              "borderRadius": 3,
-              "height": 32,
+              "flex": 1,
               "marginLeft": 8,
-              "width": 32,
+            }
+          }
+        >
+          <span
+            className="text_BodySmallSemibold"
+            style={
+              Object {
+                "color": "#37BD99",
+              }
+            }
+          >
+            chris
+          </span>
+          <span
+            className="text_BodySmall"
+            style={Object {}}
+          >
+            Chris Coyne
+          </span>
+        </div>
+        <div
+          className="box2_horizontal box2_centered"
+          style={
+            Object {
+              "justifyContent": "flex-end",
             }
           }
         >
           <div
-            className="box2_vertical box2_centered hoverContainer"
+            onMouseEnter={[Function]}
+            onMouseLeave={[Function]}
+          >
+            <img
+              draggable="false"
+              onClick={null}
+              srcSet="icons/icon-facebook-logo-32.png 1x, icons/icon-facebook-logo-32@2x.png 2x"
+              style={
+                Object {
+                  "height": 18,
+                  "marginLeft": 8,
+                  "userSelect": "none",
+                  "width": 18,
+                }
+              }
+            />
+          </div>
+          <div
+            onMouseEnter={[Function]}
+            onMouseLeave={[Function]}
+          >
+            <img
+              draggable="false"
+              onClick={null}
+              srcSet="icons/icon-github-logo-32.png 1x, icons/icon-github-logo-32@2x.png 2x"
+              style={
+                Object {
+                  "height": 18,
+                  "marginLeft": 8,
+                  "userSelect": "none",
+                  "width": 18,
+                }
+              }
+            />
+          </div>
+          <div
+            onMouseEnter={[Function]}
+            onMouseLeave={[Function]}
+          >
+            <img
+              draggable="false"
+              onClick={null}
+              srcSet="icons/icon-hacker-news-logo-32.png 1x, icons/icon-hacker-news-logo-32@2x.png 2x"
+              style={
+                Object {
+                  "height": 18,
+                  "marginLeft": 8,
+                  "userSelect": "none",
+                  "width": 18,
+                }
+              }
+            />
+          </div>
+          <div
+            onMouseEnter={[Function]}
+            onMouseLeave={[Function]}
+          >
+            <img
+              draggable="false"
+              onClick={null}
+              srcSet="icons/icon-reddit-logo-32.png 1x, icons/icon-reddit-logo-32@2x.png 2x"
+              style={
+                Object {
+                  "height": 18,
+                  "marginLeft": 8,
+                  "userSelect": "none",
+                  "width": 18,
+                }
+              }
+            />
+          </div>
+          <div
+            onMouseEnter={[Function]}
+            onMouseLeave={[Function]}
+          >
+            <img
+              draggable="false"
+              onClick={null}
+              srcSet="icons/icon-twitter-logo-32.png 1x, icons/icon-twitter-logo-32@2x.png 2x"
+              style={
+                Object {
+                  "height": 18,
+                  "marginLeft": 8,
+                  "userSelect": "none",
+                  "width": 18,
+                }
+              }
+            />
+          </div>
+        </div>
+        <div
+          onClick={[Function]}
+          onMouseDown={[Function]}
+          onMouseUp={[Function]}
+          style={
+            Object {
+              "alignItems": "stretch",
+              "borderRadius": 0,
+              "cursor": "pointer",
+              "display": "flex",
+              "flexDirection": "column",
+              "height": undefined,
+              "lineHeight": 0,
+              "minWidth": undefined,
+              "position": "relative",
+              "textAlign": "left",
+              "transform": "none",
+              "transition": "none",
+            }
+          }
+        >
+          <div
+            className="box2_vertical box2_centered box2_centeredChildren actionButton"
             style={
               Object {
+                "backgroundColor": "#e6e6e6",
                 "borderRadius": 3,
                 "height": 32,
-                "justifyContent": "center",
+                "marginLeft": 8,
                 "width": 32,
               }
             }
           >
-            <style>
-              
+            <div
+              className="box2_vertical box2_centered hoverContainer"
+              style={
+                Object {
+                  "borderRadius": 3,
+                  "height": 32,
+                  "justifyContent": "center",
+                  "width": 32,
+                }
+              }
+            >
+              <style>
+                
     .hoverContainer { position: relative; }
     .hoverContainer .hoverComponent { visibility: hidden; position: absolute; top: 0; }
     .hoverContainer:hover .defaultComponent { visibility: hidden; }
     .hoverContainer:hover .hoverComponent { visibility: visible; }
   
-            </style>
-            <div
-              className="box2_horizontal box2_centered defaultComponent"
-            >
-              <div>
-                <span
-                  className="icon color_black_75"
-                  onClick={null}
-                  style={
-                    Object {
-                      "fontSize": 19,
-                    }
-                  }
-                >
-                  
-                </span>
-              </div>
-            </div>
-            <div
-              className="box2_horizontal box2_centered hoverComponent"
-            >
+              </style>
               <div
-                className="box2_vertical box2_centered box2_centeredChildren"
-                style={
-                  Object {
-                    "borderRadius": 3,
-                    "height": 32,
-                    "width": 32,
-                  }
-                }
+                className="box2_horizontal box2_centered defaultComponent"
               >
                 <div>
                   <span
-                    className="icon color_white_90_on_white"
+                    className="icon color_black_75"
                     onClick={null}
                     style={
                       Object {
-                        "fontSize": 19,
+                        "fontSize": 18,
                       }
                     }
                   >
-                    
+                    
                   </span>
+                </div>
+              </div>
+              <div
+                className="box2_horizontal box2_centered hoverComponent"
+              >
+                <div
+                  className="box2_vertical box2_centered box2_centeredChildren"
+                  style={
+                    Object {
+                      "borderRadius": 3,
+                      "height": 32,
+                      "width": 32,
+                    }
+                  }
+                >
+                  <div>
+                    <span
+                      className="icon color_white_90_on_white"
+                      onClick={null}
+                      style={
+                        Object {
+                          "fontSize": 19,
+                        }
+                      }
+                    >
+                      
+                    </span>
+                  </div>
                 </div>
               </div>
             </div>
@@ -335461,224 +337127,246 @@ Array [
     }
   >
     <div
-      className="box2_horizontal box2_centered box2_centeredChildren hoverRowinTeam"
+      onClick={[Function]}
+      onMouseDown={[Function]}
+      onMouseUp={[Function]}
       style={
         Object {
-          "backgroundColor": "#EBF2FC",
-          "height": 50,
-          "paddingBottom": 8,
-          "paddingLeft": 8,
-          "paddingRight": 8,
-          "paddingTop": 8,
-          "width": 420,
+          "alignItems": "stretch",
+          "borderRadius": 0,
+          "cursor": "pointer",
+          "display": "flex",
+          "flexDirection": "column",
+          "height": undefined,
+          "lineHeight": 0,
+          "minWidth": undefined,
+          "position": "relative",
+          "textAlign": "left",
+          "transform": "none",
+          "transition": "none",
         }
       }
     >
-      <style>
-        
+      <div
+        className="box2_horizontal box2_centered box2_centeredChildren hoverRowinTeam"
+        style={
+          Object {
+            "backgroundColor": "#EBF2FC",
+            "height": 50,
+            "paddingBottom": 8,
+            "paddingLeft": 8,
+            "paddingRight": 8,
+            "paddingTop": 8,
+            "width": 420,
+          }
+        }
+      >
+        <style>
+          
     .hoverRowinTeam:hover { background-color: #EBF2FC;}
     .hoverRowinTeam:hover .actionButton * { color: #ffffff !important;}
     .hoverRowinTeam:hover .actionButton { background-color: #4C8EFF !important;}
     .hoverRowinTeam:hover .actionButton:hover { background-color: #ff4d61 !important;}
   
-      </style>
-      <div
-        className="avatar avatar-user-size-32"
-        style={Object {}}
-      >
+        </style>
         <div
-          className="avatar-background avatar-user-size-32"
-        />
-        <div
-          className="avatar-user-image avatar-user-size-32"
-          style={
-            Object {
-              "backgroundImage": "-webkit-image-set(url('icons/icon-placeholder-avatar-256.png') 1x, url('icons/icon-placeholder-avatar-256.png') 2x, url('icons/icon-placeholder-avatar-192.png') 3x)",
-              "opacity": undefined,
-            }
-          }
-        />
-      </div>
-      <div
-        className="box2_vertical box2_centered"
-        style={
-          Object {
-            "flex": 1,
-            "marginLeft": 8,
-          }
-        }
-      >
-        <span
-          className="text_BodySmallSemibold"
-          style={
-            Object {
-              "color": "#37BD99",
-            }
-          }
-        >
-          chris
-        </span>
-        <span
-          className="text_BodySmall"
+          className="avatar avatar-user-size-32"
           style={Object {}}
         >
-          Chris Coyne
-        </span>
-      </div>
-      <div
-        className="box2_horizontal box2_centered"
-        style={
-          Object {
-            "justifyContent": "flex-end",
-          }
-        }
-      >
-        <div
-          onMouseEnter={[Function]}
-          onMouseLeave={[Function]}
-        >
-          <img
-            draggable="false"
-            onClick={null}
-            srcSet="icons/icon-facebook-logo-32.png 1x, icons/icon-facebook-logo-32@2x.png 2x"
+          <div
+            className="avatar-background avatar-user-size-32"
+          />
+          <div
+            className="avatar-user-image avatar-user-size-32"
             style={
               Object {
-                "height": 18,
-                "marginLeft": 8,
-                "userSelect": "none",
-                "width": 18,
+                "backgroundImage": "-webkit-image-set(url('icons/icon-placeholder-avatar-256.png') 1x, url('icons/icon-placeholder-avatar-256.png') 2x, url('icons/icon-placeholder-avatar-192.png') 3x)",
+                "opacity": undefined,
               }
             }
           />
         </div>
         <div
-          onMouseEnter={[Function]}
-          onMouseLeave={[Function]}
-        >
-          <img
-            draggable="false"
-            onClick={null}
-            srcSet="icons/icon-github-logo-32.png 1x, icons/icon-github-logo-32@2x.png 2x"
-            style={
-              Object {
-                "height": 18,
-                "marginLeft": 8,
-                "userSelect": "none",
-                "width": 18,
-              }
-            }
-          />
-        </div>
-        <div
-          onMouseEnter={[Function]}
-          onMouseLeave={[Function]}
-        >
-          <img
-            draggable="false"
-            onClick={null}
-            srcSet="icons/icon-hacker-news-logo-32.png 1x, icons/icon-hacker-news-logo-32@2x.png 2x"
-            style={
-              Object {
-                "height": 18,
-                "marginLeft": 8,
-                "userSelect": "none",
-                "width": 18,
-              }
-            }
-          />
-        </div>
-        <div
-          onMouseEnter={[Function]}
-          onMouseLeave={[Function]}
-        >
-          <img
-            draggable="false"
-            onClick={null}
-            srcSet="icons/icon-reddit-logo-32.png 1x, icons/icon-reddit-logo-32@2x.png 2x"
-            style={
-              Object {
-                "height": 18,
-                "marginLeft": 8,
-                "userSelect": "none",
-                "width": 18,
-              }
-            }
-          />
-        </div>
-        <div
-          onMouseEnter={[Function]}
-          onMouseLeave={[Function]}
-        >
-          <img
-            draggable="false"
-            onClick={null}
-            srcSet="icons/icon-twitter-logo-32.png 1x, icons/icon-twitter-logo-32@2x.png 2x"
-            style={
-              Object {
-                "height": 18,
-                "marginLeft": 8,
-                "userSelect": "none",
-                "width": 18,
-              }
-            }
-          />
-        </div>
-      </div>
-      <div
-        onClick={[Function]}
-        onMouseDown={[Function]}
-        onMouseUp={[Function]}
-        style={
-          Object {
-            "alignItems": "stretch",
-            "borderRadius": 0,
-            "cursor": "pointer",
-            "display": "flex",
-            "flexDirection": "column",
-            "height": undefined,
-            "lineHeight": 0,
-            "minWidth": undefined,
-            "position": "relative",
-            "textAlign": "left",
-            "transform": "none",
-            "transition": "none",
-          }
-        }
-      >
-        <div
-          className="box2_vertical box2_centered box2_centeredChildren actionButton"
+          className="box2_vertical box2_centered"
           style={
             Object {
-              "backgroundColor": "#ff4d61",
-              "borderRadius": 3,
-              "height": 32,
+              "flex": 1,
               "marginLeft": 8,
-              "width": 32,
+            }
+          }
+        >
+          <span
+            className="text_BodySmallSemibold"
+            style={
+              Object {
+                "color": "#37BD99",
+              }
+            }
+          >
+            chris
+          </span>
+          <span
+            className="text_BodySmall"
+            style={Object {}}
+          >
+            Chris Coyne
+          </span>
+        </div>
+        <div
+          className="box2_horizontal box2_centered"
+          style={
+            Object {
+              "justifyContent": "flex-end",
             }
           }
         >
           <div
-            className="box2_vertical box2_centered box2_centeredChildren"
+            onMouseEnter={[Function]}
+            onMouseLeave={[Function]}
+          >
+            <img
+              draggable="false"
+              onClick={null}
+              srcSet="icons/icon-facebook-logo-32.png 1x, icons/icon-facebook-logo-32@2x.png 2x"
+              style={
+                Object {
+                  "height": 18,
+                  "marginLeft": 8,
+                  "userSelect": "none",
+                  "width": 18,
+                }
+              }
+            />
+          </div>
+          <div
+            onMouseEnter={[Function]}
+            onMouseLeave={[Function]}
+          >
+            <img
+              draggable="false"
+              onClick={null}
+              srcSet="icons/icon-github-logo-32.png 1x, icons/icon-github-logo-32@2x.png 2x"
+              style={
+                Object {
+                  "height": 18,
+                  "marginLeft": 8,
+                  "userSelect": "none",
+                  "width": 18,
+                }
+              }
+            />
+          </div>
+          <div
+            onMouseEnter={[Function]}
+            onMouseLeave={[Function]}
+          >
+            <img
+              draggable="false"
+              onClick={null}
+              srcSet="icons/icon-hacker-news-logo-32.png 1x, icons/icon-hacker-news-logo-32@2x.png 2x"
+              style={
+                Object {
+                  "height": 18,
+                  "marginLeft": 8,
+                  "userSelect": "none",
+                  "width": 18,
+                }
+              }
+            />
+          </div>
+          <div
+            onMouseEnter={[Function]}
+            onMouseLeave={[Function]}
+          >
+            <img
+              draggable="false"
+              onClick={null}
+              srcSet="icons/icon-reddit-logo-32.png 1x, icons/icon-reddit-logo-32@2x.png 2x"
+              style={
+                Object {
+                  "height": 18,
+                  "marginLeft": 8,
+                  "userSelect": "none",
+                  "width": 18,
+                }
+              }
+            />
+          </div>
+          <div
+            onMouseEnter={[Function]}
+            onMouseLeave={[Function]}
+          >
+            <img
+              draggable="false"
+              onClick={null}
+              srcSet="icons/icon-twitter-logo-32.png 1x, icons/icon-twitter-logo-32@2x.png 2x"
+              style={
+                Object {
+                  "height": 18,
+                  "marginLeft": 8,
+                  "userSelect": "none",
+                  "width": 18,
+                }
+              }
+            />
+          </div>
+        </div>
+        <div
+          onClick={[Function]}
+          onMouseDown={[Function]}
+          onMouseUp={[Function]}
+          style={
+            Object {
+              "alignItems": "stretch",
+              "borderRadius": 0,
+              "cursor": "pointer",
+              "display": "flex",
+              "flexDirection": "column",
+              "height": undefined,
+              "lineHeight": 0,
+              "minWidth": undefined,
+              "position": "relative",
+              "textAlign": "left",
+              "transform": "none",
+              "transition": "none",
+            }
+          }
+        >
+          <div
+            className="box2_vertical box2_centered box2_centeredChildren actionButton"
             style={
               Object {
+                "backgroundColor": "#ff4d61",
                 "borderRadius": 3,
                 "height": 32,
+                "marginLeft": 8,
                 "width": 32,
               }
             }
           >
-            <div>
-              <span
-                className="icon color_white_90_on_white"
-                onClick={null}
-                style={
-                  Object {
-                    "fontSize": 19,
-                  }
+            <div
+              className="box2_vertical box2_centered box2_centeredChildren"
+              style={
+                Object {
+                  "borderRadius": 3,
+                  "height": 32,
+                  "width": 32,
                 }
-              >
-                
-              </span>
+              }
+            >
+              <div>
+                <span
+                  className="icon color_white_90_on_white"
+                  onClick={null}
+                  style={
+                    Object {
+                      "fontSize": 19,
+                    }
+                  }
+                >
+                  
+                </span>
+              </div>
             </div>
           </div>
         </div>

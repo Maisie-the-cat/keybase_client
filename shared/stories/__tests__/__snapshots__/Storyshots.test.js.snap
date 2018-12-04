@@ -10925,7 +10925,7 @@ Array [
               style={
                 Object {
                   "position": "absolute",
-                  "top": 3,
+                  "top": 4,
                   "transform": "translateX(-8px)",
                 }
               }
@@ -10940,7 +10940,7 @@ Array [
               style={
                 Object {
                   "position": "absolute",
-                  "top": 3,
+                  "top": 4,
                   "transform": "translateX(22px)",
                 }
               }
@@ -10955,7 +10955,7 @@ Array [
               style={
                 Object {
                   "position": "absolute",
-                  "top": 3,
+                  "top": 4,
                   "transform": "translateX(22px)",
                 }
               }
@@ -10970,7 +10970,7 @@ Array [
               style={
                 Object {
                   "position": "absolute",
-                  "top": 3,
+                  "top": 4,
                   "transform": "translateX(22px)",
                 }
               }
@@ -11155,7 +11155,7 @@ Array [
         style={
           Object {
             "height": 13,
-            "marginLeft": 40,
+            "marginLeft": 0,
             "userSelect": "none",
           }
         }
@@ -11191,7 +11191,7 @@ Array [
         style={
           Object {
             "height": 13,
-            "marginLeft": 40,
+            "marginLeft": 0,
             "userSelect": "none",
           }
         }
@@ -11227,7 +11227,7 @@ Array [
         style={
           Object {
             "height": 13,
-            "marginLeft": 40,
+            "marginLeft": 0,
             "userSelect": "none",
           }
         }
@@ -11263,7 +11263,7 @@ Array [
         style={
           Object {
             "height": 13,
-            "marginLeft": 40,
+            "marginLeft": 0,
             "userSelect": "none",
           }
         }
@@ -11299,7 +11299,7 @@ Array [
         style={
           Object {
             "height": 13,
-            "marginLeft": 40,
+            "marginLeft": 0,
             "userSelect": "none",
           }
         }
@@ -11335,7 +11335,7 @@ Array [
         style={
           Object {
             "height": 13,
-            "marginLeft": 40,
+            "marginLeft": 0,
             "userSelect": "none",
           }
         }
@@ -11371,7 +11371,7 @@ Array [
         style={
           Object {
             "height": 13,
-            "marginLeft": 40,
+            "marginLeft": 0,
             "userSelect": "none",
           }
         }
@@ -11407,7 +11407,7 @@ Array [
         style={
           Object {
             "height": 13,
-            "marginLeft": 40,
+            "marginLeft": 0,
             "userSelect": "none",
           }
         }
@@ -11443,7 +11443,7 @@ Array [
         style={
           Object {
             "height": 13,
-            "marginLeft": 40,
+            "marginLeft": 0,
             "userSelect": "none",
           }
         }
@@ -11479,7 +11479,7 @@ Array [
         style={
           Object {
             "height": 13,
-            "marginLeft": 40,
+            "marginLeft": 0,
             "userSelect": "none",
           }
         }
@@ -12333,1689 +12333,223 @@ Array [
       className="box2_vertical box2_fullHeight box2_fullWidth"
     >
       <div
-        onClick={[Function]}
-        onCopyCapture={[Function]}
         style={
           Object {
-            "contain": "strict",
-            "display": "flex",
-            "flex": 1,
-            "flexDirection": "column",
+            "height": "100%",
+            "overflow": "auto",
+            "padding": 24,
             "position": "relative",
+            "width": "100%",
           }
         }
       >
-        <style>
-          
-.message {
-  contain: content;
-}
-
-        </style>
-        <div
-          onScroll={[Function]}
-          style={
-            Object {
-              "bottom": 0,
-              "left": 0,
-              "outline": "none",
-              "overflowX": "hidden",
-              "overflowY": "auto",
-              "paddingBottom": 8,
-              "position": "absolute",
-              "right": 0,
-              "top": 0,
-              "willChange": "transform",
+        <div>
+          <div
+            style={
+              Object {
+                "alignItems": "center",
+                "display": "flex",
+                "flex": 1,
+                "flexDirection": "column",
+                "justifyContent": "center",
+              }
             }
-          }
-        >
-          <div>
-            <div>
-              <div>
-                <div
-                  style={
-                    Object {
-                      "height": 16,
-                    }
+          >
+            <span
+              className="text_Header"
+              style={Object {}}
+            >
+              Something went wrong...
+            </span>
+            <span
+              className="text_Body"
+              style={
+                Object {
+                  "marginBottom": 10,
+                  "marginTop": 10,
+                }
+              }
+            >
+              Please submit a bug report by
+               running this command in your terminal:
+            </span>
+            <div
+              style={
+                Object {
+                  "backgroundColor": "#182D6E",
+                  "borderRadius": 4,
+                  "display": "flex",
+                  "flexDirection": "column",
+                  "minWidth": 100,
+                  "padding": 10,
+                }
+              }
+            >
+              <span
+                className="text_Terminal"
+                style={
+                  Object {
+                    "color": "#A8CCFF",
+                    "cursor": "text",
+                    "userSelect": "text",
                   }
-                />
-                <div
-                  style={
-                    Object {
-                      "alignItems": "center",
-                      "display": "flex",
-                      "flexDirection": "column",
-                    }
-                  }
-                >
-                  <span
-                    className="text_BodySmallSemibold"
-                    style={Object {}}
-                  >
-                    ヽ(ಠ益ಠ)ノ
-                  </span>
-                  <span
-                    className="text_BodySmallSemibold"
-                    style={Object {}}
-                  >
-                    Digging ancient messages...
-                  </span>
-                </div>
-              </div>
-              <div
-                data-key=":0"
+                }
               >
-                <div
+                keybase log send
+              </span>
+            </div>
+            <span
+              className="text_BodySmall"
+              style={
+                Object {
+                  "marginBottom": 10,
+                  "marginTop": 20,
+                }
+              }
+            >
+              Error details
+            </span>
+            <span
+              className="text_BodySmall"
+              style={
+                Object {
+                  "cursor": "text",
+                  "margin": 10,
+                  "userSelect": "text",
+                }
+              }
+            >
+              Error: Missing mock react state for 'WrapperMessage':
+          Known keys: [Usernames, Avatar, WaitingButton, CopyText, NameWithIcon, Mention, Channel, ReactButton, ReactButtonWithTooltip, ReactionsRow, ReactionTooltip, ExplodingMeta, BottomMessage, TopMessage, MessageFactory, MessagePopupText, WrapperMessage]
+          Your propProvider is probably missing a key for this connected component. See shared/stories/README.md for more details.
+
+          TypeError: Cannot read property 'conversationIDKey' of undefined
+            </span>
+            <span
+              className="text_BodySmall"
+              style={
+                Object {
+                  "marginTop": 20,
+                }
+              }
+            >
+              Stack trace
+            </span>
+            <div
+              style={
+                Object {
+                  "maxHeight": 100,
+                  "minWidth": "75%",
+                  "overflow": "auto",
+                  "padding": 10,
+                }
+              }
+            >
+              <div>
+                <span
+                  className="text_BodySmall"
                   style={
                     Object {
-                      "display": "flex",
-                      "flexDirection": "column",
-                      "position": "relative",
-                      "width": "100%",
+                      "cursor": "text",
+                      "userSelect": "text",
+                      "whiteSpace": "pre",
                     }
                   }
                 >
-                  <div
-                    className="box2_vertical box2_fullWidth WrapperMessage-hoverBox WrapperMessage-decorated"
-                    onMouseOver={[Function]}
-                  >
-                    <div>
-                      <div
-                        className="box2_horizontal box2_fullWidth"
-                      >
-                        <div
-                          style={
-                            Object {
-                              "display": "flex",
-                              "flex": 1,
-                              "flexDirection": "row",
-                            }
-                          }
-                        >
-                          <div
-                            style={
-                              Object {
-                                "flexShrink": 0,
-                                "marginLeft": 16,
-                                "marginRight": 8,
-                                "position": "relative",
-                                "width": 32,
-                              }
-                            }
-                          />
-                          <div
-                            style={
-                              Object {
-                                "display": "flex",
-                                "flex": 1,
-                                "flexDirection": "row",
-                                "paddingBottom": 2,
-                                "paddingRight": 8,
-                              }
-                            }
-                          >
-                            <div
-                              className="message-wrapper"
-                              style={
-                                Object {
-                                  "display": "flex",
-                                  "flex": 1,
-                                  "flexDirection": "column",
-                                  "paddingRight": 8,
-                                  "position": "relative",
-                                }
-                              }
-                            >
-                              <div
-                                className="message"
-                                style={
-                                  Object {
-                                    "borderRadius": 4,
-                                    "display": "flex",
-                                    "flex": 1,
-                                    "flexDirection": "row",
-                                  }
-                                }
-                              >
-                                <div
-                                  style={
-                                    Object {
-                                      "display": "flex",
-                                      "flex": 1,
-                                      "flexDirection": "column",
-                                    }
-                                  }
-                                >
-                                  <span
-                                    className="text_Body"
-                                    style={
-                                      Object {
-                                        "cursor": "text",
-                                        "userSelect": "text",
-                                        "whiteSpace": "pre-wrap",
-                                        "width": "100%",
-                                        "wordBreak": "break-word",
-                                      }
-                                    }
-                                  >
-                                    <span
-                                      className="text_Body"
-                                      style={
-                                        Object {
-                                          "color": "inherit",
-                                          "display": "block",
-                                          "fontWeight": "inherit",
-                                          "whiteSpace": "pre-wrap",
-                                          "wordBreak": "break-word",
-                                        }
-                                      }
-                                    >
-                                      1 odio odit officia officiis omnis optio pariatur perferendis perspiciatis placeat porro possimus praesentium quae quaerat quam quas quasi qui quia quibusdam quidem quis quisquam quo quod quos ratione reiciendis rem repellat repellendus reprehenderit repudiandae rerum saepe sapiente sed sequi similique sint sint sit sit soluta sunt sunt suscipit tempora tempore tenetur totam ullam unde ut vel velit velit veniam veritatis vero vitae voluptas voluptate voluptatem voluptatem voluptatem voluptates voluptatibus voluptatum At Et Itaque Nam Nemo Quis Sed Temporibus
+                  Error: Missing mock react state for 'WrapperMessage':
+          Known keys: [Usernames, Avatar, WaitingButton, CopyText, NameWithIcon, Mention, Channel, ReactButton, ReactButtonWithTooltip, ReactionsRow, ReactionTooltip, ExplodingMeta, BottomMessage, TopMessage, MessageFactory, MessagePopupText, WrapperMessage]
+          Your propProvider is probably missing a key for this connected component. See shared/stories/README.md for more details.
 
-                                    </span>
-                                  </span>
-                                </div>
-                              </div>
-                              <div
-                                style={
-                                  Object {
-                                    "alignItems": "center",
-                                    "display": "flex",
-                                    "flexDirection": "row",
-                                    "height": 21,
-                                    "justifyContent": "center",
-                                    "pointerEvents": "none",
-                                    "position": "absolute",
-                                    "right": 0,
-                                    "top": -1,
-                                  }
-                                }
-                              />
-                            </div>
-                          </div>
-                        </div>
-                        <div
-                          className="box2_horizontal box2_centered"
-                          style={
-                            Object {
-                              "alignItems": "center",
-                              "alignSelf": "flex-start",
-                              "marginRight": 8,
-                              "marginTop": 2,
-                            }
-                          }
-                        >
-                          <div
-                            className="box2_horizontal box2_centered box2_centeredChildren"
-                          >
-                            <div
-                              style={
-                                Object {
-                                  "flexShrink": 0,
-                                  "minHeight": 17,
-                                  "minWidth": 53,
-                                }
-                              }
-                            />
-                          </div>
-                          <div
-                            className="box2_gap_horizontal_tiny"
-                          />
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-                <div
+          TypeError: Cannot read property 'conversationIDKey' of undefined
+    at /Users/chrisnojima/go/src/github.com/keybase/client/shared/__mocks__/react-redux.js:47:13
+    at Object.runComponentSelector [as run] (/Users/chrisnojima/go/src/github.com/keybase/client/shared/node_modules/react-redux/lib/components/connectAdvanced.js:38:25)
+    at Connect.initSelector (/Users/chrisnojima/go/src/github.com/keybase/client/shared/node_modules/react-redux/lib/components/connectAdvanced.js:195:23)
+    at new Connect (/Users/chrisnojima/go/src/github.com/keybase/client/shared/node_modules/react-redux/lib/components/connectAdvanced.js:133:15)
+    at constructClassInstance (/Users/chrisnojima/go/src/github.com/keybase/client/shared/node_modules/react-test-renderer/cjs/react-test-renderer.development.js:4810:18)
+    at updateClassComponent (/Users/chrisnojima/go/src/github.com/keybase/client/shared/node_modules/react-test-renderer/cjs/react-test-renderer.development.js:6579:5)
+    at beginWork (/Users/chrisnojima/go/src/github.com/keybase/client/shared/node_modules/react-test-renderer/cjs/react-test-renderer.development.js:7413:16)
+    at performUnitOfWork (/Users/chrisnojima/go/src/github.com/keybase/client/shared/node_modules/react-test-renderer/cjs/react-test-renderer.development.js:10138:12)
+    at workLoop (/Users/chrisnojima/go/src/github.com/keybase/client/shared/node_modules/react-test-renderer/cjs/react-test-renderer.development.js:10170:24)
+    at renderRoot (/Users/chrisnojima/go/src/github.com/keybase/client/shared/node_modules/react-test-renderer/cjs/react-test-renderer.development.js:10256:7)
+    at performWorkOnRoot (/Users/chrisnojima/go/src/github.com/keybase/client/shared/node_modules/react-test-renderer/cjs/react-test-renderer.development.js:11121:7)
+    at performWork (/Users/chrisnojima/go/src/github.com/keybase/client/shared/node_modules/react-test-renderer/cjs/react-test-renderer.development.js:11033:7)
+    at performSyncWork (/Users/chrisnojima/go/src/github.com/keybase/client/shared/node_modules/react-test-renderer/cjs/react-test-renderer.development.js:11007:3)
+    at requestWork (/Users/chrisnojima/go/src/github.com/keybase/client/shared/node_modules/react-test-renderer/cjs/react-test-renderer.development.js:10876:5)
+    at scheduleWork (/Users/chrisnojima/go/src/github.com/keybase/client/shared/node_modules/react-test-renderer/cjs/react-test-renderer.development.js:10686:5)
+    at scheduleRootUpdate (/Users/chrisnojima/go/src/github.com/keybase/client/shared/node_modules/react-test-renderer/cjs/react-test-renderer.development.js:11273:3)
+    at updateContainerAtExpirationTime (/Users/chrisnojima/go/src/github.com/keybase/client/shared/node_modules/react-test-renderer/cjs/react-test-renderer.development.js:11301:10)
+    at updateContainer (/Users/chrisnojima/go/src/github.com/keybase/client/shared/node_modules/react-test-renderer/cjs/react-test-renderer.development.js:11312:10)
+    at create (/Users/chrisnojima/go/src/github.com/keybase/client/shared/node_modules/react-test-renderer/cjs/react-test-renderer.development.js:11828:5)
+    at getRenderedTree (/Users/chrisnojima/go/src/github.com/keybase/client/shared/node_modules/@storybook/addon-storyshots/dist/frameworks/react/renderTree.js:24:14)
+    at /Users/chrisnojima/go/src/github.com/keybase/client/shared/node_modules/@storybook/addon-storyshots/dist/test-bodies.js:26:18
+    at Object.&lt;anonymous&gt; (/Users/chrisnojima/go/src/github.com/keybase/client/shared/node_modules/@storybook/addon-storyshots/dist/api/snapshotsTestsTemplate.js:46:14)
+    at Object.asyncJestTest (/Users/chrisnojima/go/src/github.com/keybase/client/shared/node_modules/jest-jasmine2/build/jasmine_async.js:108:37)
+    at resolve (/Users/chrisnojima/go/src/github.com/keybase/client/shared/node_modules/jest-jasmine2/build/queue_runner.js:56:12)
+    at new Promise (&lt;anonymous&gt;)
+    at mapper (/Users/chrisnojima/go/src/github.com/keybase/client/shared/node_modules/jest-jasmine2/build/queue_runner.js:43:19)
+    at promise.then (/Users/chrisnojima/go/src/github.com/keybase/client/shared/node_modules/jest-jasmine2/build/queue_runner.js:87:41)
+    at process.internalTickCallback (internal/process/next_tick.js:77:7)
+                </span>
+              </div>
+            </div>
+            <span
+              className="text_BodySmall"
+              style={
+                Object {
+                  "marginBottom": 10,
+                  "marginTop": 20,
+                }
+              }
+            >
+              Component stack trace
+            </span>
+            <div
+              style={
+                Object {
+                  "maxHeight": 100,
+                  "minWidth": "75%",
+                  "overflow": "auto",
+                  "padding": 10,
+                }
+              }
+            >
+              <div>
+                <span
+                  className="text_BodySmall"
                   style={
                     Object {
-                      "display": "flex",
-                      "flexDirection": "column",
-                      "position": "relative",
-                      "width": "100%",
+                      "cursor": "text",
+                      "userSelect": "text",
+                      "whiteSpace": "pre",
                     }
                   }
                 >
-                  <div
-                    className="box2_vertical box2_fullWidth WrapperMessage-hoverBox WrapperMessage-decorated"
-                    onMouseOver={[Function]}
-                  >
-                    <div>
-                      <div
-                        className="box2_horizontal box2_fullWidth"
-                      >
-                        <div
-                          style={
-                            Object {
-                              "display": "flex",
-                              "flex": 1,
-                              "flexDirection": "row",
-                            }
-                          }
-                        >
-                          <div
-                            style={
-                              Object {
-                                "flexShrink": 0,
-                                "marginLeft": 16,
-                                "marginRight": 8,
-                                "position": "relative",
-                                "width": 32,
-                              }
-                            }
-                          />
-                          <div
-                            style={
-                              Object {
-                                "display": "flex",
-                                "flex": 1,
-                                "flexDirection": "row",
-                                "paddingBottom": 2,
-                                "paddingRight": 8,
-                              }
-                            }
-                          >
-                            <div
-                              className="message-wrapper"
-                              style={
-                                Object {
-                                  "display": "flex",
-                                  "flex": 1,
-                                  "flexDirection": "column",
-                                  "paddingRight": 8,
-                                  "position": "relative",
-                                }
-                              }
-                            >
-                              <div
-                                className="message"
-                                style={
-                                  Object {
-                                    "borderRadius": 4,
-                                    "display": "flex",
-                                    "flex": 1,
-                                    "flexDirection": "row",
-                                  }
-                                }
-                              >
-                                <div
-                                  style={
-                                    Object {
-                                      "display": "flex",
-                                      "flex": 1,
-                                      "flexDirection": "column",
-                                    }
-                                  }
-                                >
-                                  <span
-                                    className="text_Body"
-                                    style={
-                                      Object {
-                                        "cursor": "text",
-                                        "userSelect": "text",
-                                        "whiteSpace": "pre-wrap",
-                                        "width": "100%",
-                                        "wordBreak": "break-word",
-                                      }
-                                    }
-                                  >
-                                    <span
-                                      className="text_Body"
-                                      style={
-                                        Object {
-                                          "color": "inherit",
-                                          "display": "block",
-                                          "fontWeight": "inherit",
-                                          "whiteSpace": "pre-wrap",
-                                          "wordBreak": "break-word",
-                                        }
-                                      }
-                                    >
-                                      2 aspernatur assumenda atque aut autem beatae blanditiis commodi consectetur consequatur consequatur consequatur consequuntur corporis corrupti culpa cum
-
-                                    </span>
-                                  </span>
-                                </div>
-                              </div>
-                              <div
-                                style={
-                                  Object {
-                                    "alignItems": "center",
-                                    "display": "flex",
-                                    "flexDirection": "row",
-                                    "height": 21,
-                                    "justifyContent": "center",
-                                    "pointerEvents": "none",
-                                    "position": "absolute",
-                                    "right": 0,
-                                    "top": -1,
-                                  }
-                                }
-                              />
-                            </div>
-                          </div>
-                        </div>
-                        <div
-                          className="box2_horizontal box2_centered"
-                          style={
-                            Object {
-                              "alignItems": "center",
-                              "alignSelf": "flex-start",
-                              "marginRight": 8,
-                              "marginTop": 2,
-                            }
-                          }
-                        >
-                          <div
-                            className="box2_horizontal box2_centered box2_centeredChildren"
-                          >
-                            <div
-                              style={
-                                Object {
-                                  "flexShrink": 0,
-                                  "minHeight": 17,
-                                  "minWidth": 53,
-                                }
-                              }
-                            />
-                          </div>
-                          <div
-                            className="box2_gap_horizontal_tiny"
-                          />
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-                <div
-                  style={
-                    Object {
-                      "display": "flex",
-                      "flexDirection": "column",
-                      "position": "relative",
-                      "width": "100%",
-                    }
-                  }
-                >
-                  <div
-                    className="box2_vertical box2_fullWidth WrapperMessage-hoverBox WrapperMessage-decorated"
-                    onMouseOver={[Function]}
-                  >
-                    <div>
-                      <div
-                        className="box2_horizontal box2_fullWidth"
-                      >
-                        <div
-                          style={
-                            Object {
-                              "display": "flex",
-                              "flex": 1,
-                              "flexDirection": "row",
-                            }
-                          }
-                        >
-                          <div
-                            style={
-                              Object {
-                                "flexShrink": 0,
-                                "marginLeft": 16,
-                                "marginRight": 8,
-                                "position": "relative",
-                                "width": 32,
-                              }
-                            }
-                          />
-                          <div
-                            style={
-                              Object {
-                                "display": "flex",
-                                "flex": 1,
-                                "flexDirection": "row",
-                                "paddingBottom": 2,
-                                "paddingRight": 8,
-                              }
-                            }
-                          >
-                            <div
-                              className="message-wrapper"
-                              style={
-                                Object {
-                                  "display": "flex",
-                                  "flex": 1,
-                                  "flexDirection": "column",
-                                  "paddingRight": 8,
-                                  "position": "relative",
-                                }
-                              }
-                            >
-                              <div
-                                className="message"
-                                style={
-                                  Object {
-                                    "borderRadius": 4,
-                                    "display": "flex",
-                                    "flex": 1,
-                                    "flexDirection": "row",
-                                  }
-                                }
-                              >
-                                <div
-                                  style={
-                                    Object {
-                                      "display": "flex",
-                                      "flex": 1,
-                                      "flexDirection": "column",
-                                    }
-                                  }
-                                >
-                                  <span
-                                    className="text_Body"
-                                    style={
-                                      Object {
-                                        "cursor": "text",
-                                        "userSelect": "text",
-                                        "whiteSpace": "pre-wrap",
-                                        "width": "100%",
-                                        "wordBreak": "break-word",
-                                      }
-                                    }
-                                  >
-                                    <span
-                                      className="text_Body"
-                                      style={
-                                        Object {
-                                          "color": "inherit",
-                                          "display": "block",
-                                          "fontWeight": "inherit",
-                                          "whiteSpace": "pre-wrap",
-                                          "wordBreak": "break-word",
-                                        }
-                                      }
-                                    >
-                                      3 distinctio dolor dolore dolorem doloremque dolores doloribus dolorum ducimus ea eaque earum eius eligendi enim eos eos error esse est est et eum eveniet ex excepturi exercitationem expedita explicabo facere facilis fuga fugiat fugit harum hic id id illo illum impedit
-
-                                    </span>
-                                  </span>
-                                </div>
-                              </div>
-                              <div
-                                style={
-                                  Object {
-                                    "alignItems": "center",
-                                    "display": "flex",
-                                    "flexDirection": "row",
-                                    "height": 21,
-                                    "justifyContent": "center",
-                                    "pointerEvents": "none",
-                                    "position": "absolute",
-                                    "right": 0,
-                                    "top": -1,
-                                  }
-                                }
-                              />
-                            </div>
-                          </div>
-                        </div>
-                        <div
-                          className="box2_horizontal box2_centered"
-                          style={
-                            Object {
-                              "alignItems": "center",
-                              "alignSelf": "flex-start",
-                              "marginRight": 8,
-                              "marginTop": 2,
-                            }
-                          }
-                        >
-                          <div
-                            className="box2_horizontal box2_centered box2_centeredChildren"
-                          >
-                            <div
-                              style={
-                                Object {
-                                  "flexShrink": 0,
-                                  "minHeight": 17,
-                                  "minWidth": 53,
-                                }
-                              }
-                            />
-                          </div>
-                          <div
-                            className="box2_gap_horizontal_tiny"
-                          />
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-                <div
-                  style={
-                    Object {
-                      "display": "flex",
-                      "flexDirection": "column",
-                      "position": "relative",
-                      "width": "100%",
-                    }
-                  }
-                >
-                  <div
-                    className="box2_vertical box2_fullWidth WrapperMessage-hoverBox WrapperMessage-decorated"
-                    onMouseOver={[Function]}
-                  >
-                    <div>
-                      <div
-                        className="box2_horizontal box2_fullWidth"
-                      >
-                        <div
-                          style={
-                            Object {
-                              "display": "flex",
-                              "flex": 1,
-                              "flexDirection": "row",
-                            }
-                          }
-                        >
-                          <div
-                            style={
-                              Object {
-                                "flexShrink": 0,
-                                "marginLeft": 16,
-                                "marginRight": 8,
-                                "position": "relative",
-                                "width": 32,
-                              }
-                            }
-                          />
-                          <div
-                            style={
-                              Object {
-                                "display": "flex",
-                                "flex": 1,
-                                "flexDirection": "row",
-                                "paddingBottom": 2,
-                                "paddingRight": 8,
-                              }
-                            }
-                          >
-                            <div
-                              className="message-wrapper"
-                              style={
-                                Object {
-                                  "display": "flex",
-                                  "flex": 1,
-                                  "flexDirection": "column",
-                                  "paddingRight": 8,
-                                  "position": "relative",
-                                }
-                              }
-                            >
-                              <div
-                                className="message"
-                                style={
-                                  Object {
-                                    "borderRadius": 4,
-                                    "display": "flex",
-                                    "flex": 1,
-                                    "flexDirection": "row",
-                                  }
-                                }
-                              >
-                                <div
-                                  style={
-                                    Object {
-                                      "display": "flex",
-                                      "flex": 1,
-                                      "flexDirection": "column",
-                                    }
-                                  }
-                                >
-                                  <span
-                                    className="text_Body"
-                                    style={
-                                      Object {
-                                        "cursor": "text",
-                                        "userSelect": "text",
-                                        "whiteSpace": "pre-wrap",
-                                        "width": "100%",
-                                        "wordBreak": "break-word",
-                                      }
-                                    }
-                                  >
-                                    <span
-                                      className="text_Body"
-                                      style={
-                                        Object {
-                                          "color": "inherit",
-                                          "display": "block",
-                                          "fontWeight": "inherit",
-                                          "whiteSpace": "pre-wrap",
-                                          "wordBreak": "break-word",
-                                        }
-                                      }
-                                    >
-                                      4 optio pariatur perferendis perspiciatis placeat porro possimus praesentium quae quaerat quam quas quasi qui quia quibusdam quidem quis quisquam quo quod quos ratione reiciendis rem repellat repellendus reprehenderit repudiandae rerum saepe sapiente sed sequi similique sint sint sit sit soluta sunt sunt suscipit tempora tempore tenetur totam ullam unde ut vel velit velit veniam veritatis vero vitae voluptas
-
-                                    </span>
-                                  </span>
-                                </div>
-                              </div>
-                              <div
-                                style={
-                                  Object {
-                                    "alignItems": "center",
-                                    "display": "flex",
-                                    "flexDirection": "row",
-                                    "height": 21,
-                                    "justifyContent": "center",
-                                    "pointerEvents": "none",
-                                    "position": "absolute",
-                                    "right": 0,
-                                    "top": -1,
-                                  }
-                                }
-                              />
-                            </div>
-                          </div>
-                        </div>
-                        <div
-                          className="box2_horizontal box2_centered"
-                          style={
-                            Object {
-                              "alignItems": "center",
-                              "alignSelf": "flex-start",
-                              "marginRight": 8,
-                              "marginTop": 2,
-                            }
-                          }
-                        >
-                          <div
-                            className="box2_horizontal box2_centered box2_centeredChildren"
-                          >
-                            <div
-                              style={
-                                Object {
-                                  "flexShrink": 0,
-                                  "minHeight": 17,
-                                  "minWidth": 53,
-                                }
-                              }
-                            />
-                          </div>
-                          <div
-                            className="box2_gap_horizontal_tiny"
-                          />
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-                <div
-                  style={
-                    Object {
-                      "display": "flex",
-                      "flexDirection": "column",
-                      "position": "relative",
-                      "width": "100%",
-                    }
-                  }
-                >
-                  <div
-                    className="box2_vertical box2_fullWidth WrapperMessage-hoverBox WrapperMessage-decorated"
-                    onMouseOver={[Function]}
-                  >
-                    <div>
-                      <div
-                        className="box2_horizontal box2_fullWidth"
-                      >
-                        <div
-                          style={
-                            Object {
-                              "display": "flex",
-                              "flex": 1,
-                              "flexDirection": "row",
-                            }
-                          }
-                        >
-                          <div
-                            style={
-                              Object {
-                                "flexShrink": 0,
-                                "marginLeft": 16,
-                                "marginRight": 8,
-                                "position": "relative",
-                                "width": 32,
-                              }
-                            }
-                          />
-                          <div
-                            style={
-                              Object {
-                                "display": "flex",
-                                "flex": 1,
-                                "flexDirection": "row",
-                                "paddingBottom": 2,
-                                "paddingRight": 8,
-                              }
-                            }
-                          >
-                            <div
-                              className="message-wrapper"
-                              style={
-                                Object {
-                                  "display": "flex",
-                                  "flex": 1,
-                                  "flexDirection": "column",
-                                  "paddingRight": 8,
-                                  "position": "relative",
-                                }
-                              }
-                            >
-                              <div
-                                className="message"
-                                style={
-                                  Object {
-                                    "borderRadius": 4,
-                                    "display": "flex",
-                                    "flex": 1,
-                                    "flexDirection": "row",
-                                  }
-                                }
-                              >
-                                <div
-                                  style={
-                                    Object {
-                                      "display": "flex",
-                                      "flex": 1,
-                                      "flexDirection": "column",
-                                    }
-                                  }
-                                >
-                                  <span
-                                    className="text_Body"
-                                    style={
-                                      Object {
-                                        "cursor": "text",
-                                        "userSelect": "text",
-                                        "whiteSpace": "pre-wrap",
-                                        "width": "100%",
-                                        "wordBreak": "break-word",
-                                      }
-                                    }
-                                  >
-                                    <span
-                                      className="text_Body"
-                                      style={
-                                        Object {
-                                          "color": "inherit",
-                                          "display": "block",
-                                          "fontWeight": "inherit",
-                                          "whiteSpace": "pre-wrap",
-                                          "wordBreak": "break-word",
-                                        }
-                                      }
-                                    >
-                                      5 mollitia natus necessitatibus neque nesciunt nihil nisi nobis non-numquam non-provident non-recusandae nostrum nulla obcaecati odio odit officia officiis omnis optio pariatur perferendis perspiciatis placeat porro possimus praesentium quae quaerat quam quas quasi qui quia quibusdam quidem quis quisquam quo quod quos ratione reiciendis rem repellat repellendus reprehenderit repudiandae rerum saepe sapiente sed sequi similique sint sint sit sit soluta sunt sunt suscipit tempora tempore tenetur totam ullam unde ut vel
-
-                                    </span>
-                                  </span>
-                                </div>
-                              </div>
-                              <div
-                                style={
-                                  Object {
-                                    "alignItems": "center",
-                                    "display": "flex",
-                                    "flexDirection": "row",
-                                    "height": 21,
-                                    "justifyContent": "center",
-                                    "pointerEvents": "none",
-                                    "position": "absolute",
-                                    "right": 0,
-                                    "top": -1,
-                                  }
-                                }
-                              />
-                            </div>
-                          </div>
-                        </div>
-                        <div
-                          className="box2_horizontal box2_centered"
-                          style={
-                            Object {
-                              "alignItems": "center",
-                              "alignSelf": "flex-start",
-                              "marginRight": 8,
-                              "marginTop": 2,
-                            }
-                          }
-                        >
-                          <div
-                            className="box2_horizontal box2_centered box2_centeredChildren"
-                          >
-                            <div
-                              style={
-                                Object {
-                                  "flexShrink": 0,
-                                  "minHeight": 17,
-                                  "minWidth": 53,
-                                }
-                              }
-                            />
-                          </div>
-                          <div
-                            className="box2_gap_horizontal_tiny"
-                          />
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-                <div
-                  style={
-                    Object {
-                      "display": "flex",
-                      "flexDirection": "column",
-                      "position": "relative",
-                      "width": "100%",
-                    }
-                  }
-                >
-                  <div
-                    className="box2_vertical box2_fullWidth WrapperMessage-hoverBox WrapperMessage-decorated"
-                    onMouseOver={[Function]}
-                  >
-                    <div>
-                      <div
-                        className="box2_horizontal box2_fullWidth"
-                      >
-                        <div
-                          style={
-                            Object {
-                              "display": "flex",
-                              "flex": 1,
-                              "flexDirection": "row",
-                            }
-                          }
-                        >
-                          <div
-                            style={
-                              Object {
-                                "flexShrink": 0,
-                                "marginLeft": 16,
-                                "marginRight": 8,
-                                "position": "relative",
-                                "width": 32,
-                              }
-                            }
-                          />
-                          <div
-                            style={
-                              Object {
-                                "display": "flex",
-                                "flex": 1,
-                                "flexDirection": "row",
-                                "paddingBottom": 2,
-                                "paddingRight": 8,
-                              }
-                            }
-                          >
-                            <div
-                              className="message-wrapper"
-                              style={
-                                Object {
-                                  "display": "flex",
-                                  "flex": 1,
-                                  "flexDirection": "column",
-                                  "paddingRight": 8,
-                                  "position": "relative",
-                                }
-                              }
-                            >
-                              <div
-                                className="message"
-                                style={
-                                  Object {
-                                    "borderRadius": 4,
-                                    "display": "flex",
-                                    "flex": 1,
-                                    "flexDirection": "row",
-                                  }
-                                }
-                              >
-                                <div
-                                  style={
-                                    Object {
-                                      "display": "flex",
-                                      "flex": 1,
-                                      "flexDirection": "column",
-                                    }
-                                  }
-                                >
-                                  <span
-                                    className="text_Body"
-                                    style={
-                                      Object {
-                                        "cursor": "text",
-                                        "userSelect": "text",
-                                        "whiteSpace": "pre-wrap",
-                                        "width": "100%",
-                                        "wordBreak": "break-word",
-                                      }
-                                    }
-                                  >
-                                    <span
-                                      className="text_Body"
-                                      style={
-                                        Object {
-                                          "color": "inherit",
-                                          "display": "block",
-                                          "fontWeight": "inherit",
-                                          "whiteSpace": "pre-wrap",
-                                          "wordBreak": "break-word",
-                                        }
-                                      }
-                                    >
-                                      6 animi aperiam architecto asperiores aspernatur assumenda atque aut autem beatae blanditiis commodi consectetur
-
-                                    </span>
-                                  </span>
-                                </div>
-                              </div>
-                              <div
-                                style={
-                                  Object {
-                                    "alignItems": "center",
-                                    "display": "flex",
-                                    "flexDirection": "row",
-                                    "height": 21,
-                                    "justifyContent": "center",
-                                    "pointerEvents": "none",
-                                    "position": "absolute",
-                                    "right": 0,
-                                    "top": -1,
-                                  }
-                                }
-                              />
-                            </div>
-                          </div>
-                        </div>
-                        <div
-                          className="box2_horizontal box2_centered"
-                          style={
-                            Object {
-                              "alignItems": "center",
-                              "alignSelf": "flex-start",
-                              "marginRight": 8,
-                              "marginTop": 2,
-                            }
-                          }
-                        >
-                          <div
-                            className="box2_horizontal box2_centered box2_centeredChildren"
-                          >
-                            <div
-                              style={
-                                Object {
-                                  "flexShrink": 0,
-                                  "minHeight": 17,
-                                  "minWidth": 53,
-                                }
-                              }
-                            />
-                          </div>
-                          <div
-                            className="box2_gap_horizontal_tiny"
-                          />
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-                <div
-                  style={
-                    Object {
-                      "display": "flex",
-                      "flexDirection": "column",
-                      "position": "relative",
-                      "width": "100%",
-                    }
-                  }
-                >
-                  <div
-                    className="box2_vertical box2_fullWidth WrapperMessage-hoverBox WrapperMessage-decorated"
-                    onMouseOver={[Function]}
-                  >
-                    <div>
-                      <div
-                        className="box2_horizontal box2_fullWidth"
-                      >
-                        <div
-                          style={
-                            Object {
-                              "display": "flex",
-                              "flex": 1,
-                              "flexDirection": "row",
-                            }
-                          }
-                        >
-                          <div
-                            style={
-                              Object {
-                                "flexShrink": 0,
-                                "marginLeft": 16,
-                                "marginRight": 8,
-                                "position": "relative",
-                                "width": 32,
-                              }
-                            }
-                          />
-                          <div
-                            style={
-                              Object {
-                                "display": "flex",
-                                "flex": 1,
-                                "flexDirection": "row",
-                                "paddingBottom": 2,
-                                "paddingRight": 8,
-                              }
-                            }
-                          >
-                            <div
-                              className="message-wrapper"
-                              style={
-                                Object {
-                                  "display": "flex",
-                                  "flex": 1,
-                                  "flexDirection": "column",
-                                  "paddingRight": 8,
-                                  "position": "relative",
-                                }
-                              }
-                            >
-                              <div
-                                className="message"
-                                style={
-                                  Object {
-                                    "borderRadius": 4,
-                                    "display": "flex",
-                                    "flex": 1,
-                                    "flexDirection": "row",
-                                  }
-                                }
-                              >
-                                <div
-                                  style={
-                                    Object {
-                                      "display": "flex",
-                                      "flex": 1,
-                                      "flexDirection": "column",
-                                    }
-                                  }
-                                >
-                                  <span
-                                    className="text_Body"
-                                    style={
-                                      Object {
-                                        "cursor": "text",
-                                        "userSelect": "text",
-                                        "whiteSpace": "pre-wrap",
-                                        "width": "100%",
-                                        "wordBreak": "break-word",
-                                      }
-                                    }
-                                  >
-                                    <span
-                                      className="text_Body"
-                                      style={
-                                        Object {
-                                          "color": "inherit",
-                                          "display": "block",
-                                          "fontWeight": "inherit",
-                                          "whiteSpace": "pre-wrap",
-                                          "wordBreak": "break-word",
-                                        }
-                                      }
-                                    >
-                                      7 suscipit tempora tempore tenetur totam ullam unde ut vel velit velit veniam veritatis vero vitae voluptas voluptate voluptatem voluptatem voluptatem voluptates voluptatibus voluptatum At Et Itaque Nam Nemo Quis Sed Temporibus Ut a ab accusamus accusantium ad alias aliquam aliquid amet animi aperiam architecto asperiores aspernatur assumenda atque aut autem beatae blanditiis commodi consectetur consequatur consequatur consequatur consequuntur corporis corrupti culpa cum cumque cupiditate debitis delectus deleniti deserunt dicta dignissimos distinctio dolor dolore dolorem doloremque dolores doloribus dolorum ducimus ea
- earum eius eligendi enim eos eos error esse est est et eum eveniet ex excepturi
-
-                                    </span>
-                                  </span>
-                                </div>
-                              </div>
-                              <div
-                                style={
-                                  Object {
-                                    "alignItems": "center",
-                                    "display": "flex",
-                                    "flexDirection": "row",
-                                    "height": 21,
-                                    "justifyContent": "center",
-                                    "pointerEvents": "none",
-                                    "position": "absolute",
-                                    "right": 0,
-                                    "top": -1,
-                                  }
-                                }
-                              />
-                            </div>
-                          </div>
-                        </div>
-                        <div
-                          className="box2_horizontal box2_centered"
-                          style={
-                            Object {
-                              "alignItems": "center",
-                              "alignSelf": "flex-start",
-                              "marginRight": 8,
-                              "marginTop": 2,
-                            }
-                          }
-                        >
-                          <div
-                            className="box2_horizontal box2_centered box2_centeredChildren"
-                          >
-                            <div
-                              style={
-                                Object {
-                                  "flexShrink": 0,
-                                  "minHeight": 17,
-                                  "minWidth": 53,
-                                }
-                              }
-                            />
-                          </div>
-                          <div
-                            className="box2_gap_horizontal_tiny"
-                          />
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-                <div
-                  style={
-                    Object {
-                      "display": "flex",
-                      "flexDirection": "column",
-                      "position": "relative",
-                      "width": "100%",
-                    }
-                  }
-                >
-                  <div
-                    className="box2_vertical box2_fullWidth WrapperMessage-hoverBox WrapperMessage-decorated"
-                    onMouseOver={[Function]}
-                  >
-                    <div>
-                      <div
-                        className="box2_horizontal box2_fullWidth"
-                      >
-                        <div
-                          style={
-                            Object {
-                              "display": "flex",
-                              "flex": 1,
-                              "flexDirection": "row",
-                            }
-                          }
-                        >
-                          <div
-                            style={
-                              Object {
-                                "flexShrink": 0,
-                                "marginLeft": 16,
-                                "marginRight": 8,
-                                "position": "relative",
-                                "width": 32,
-                              }
-                            }
-                          />
-                          <div
-                            style={
-                              Object {
-                                "display": "flex",
-                                "flex": 1,
-                                "flexDirection": "row",
-                                "paddingBottom": 2,
-                                "paddingRight": 8,
-                              }
-                            }
-                          >
-                            <div
-                              className="message-wrapper"
-                              style={
-                                Object {
-                                  "display": "flex",
-                                  "flex": 1,
-                                  "flexDirection": "column",
-                                  "paddingRight": 8,
-                                  "position": "relative",
-                                }
-                              }
-                            >
-                              <div
-                                className="message"
-                                style={
-                                  Object {
-                                    "borderRadius": 4,
-                                    "display": "flex",
-                                    "flex": 1,
-                                    "flexDirection": "row",
-                                  }
-                                }
-                              >
-                                <div
-                                  style={
-                                    Object {
-                                      "display": "flex",
-                                      "flex": 1,
-                                      "flexDirection": "column",
-                                    }
-                                  }
-                                >
-                                  <span
-                                    className="text_Body"
-                                    style={
-                                      Object {
-                                        "cursor": "text",
-                                        "userSelect": "text",
-                                        "whiteSpace": "pre-wrap",
-                                        "width": "100%",
-                                        "wordBreak": "break-word",
-                                      }
-                                    }
-                                  >
-                                    <span
-                                      className="text_Body"
-                                      style={
-                                        Object {
-                                          "color": "inherit",
-                                          "display": "block",
-                                          "fontWeight": "inherit",
-                                          "whiteSpace": "pre-wrap",
-                                          "wordBreak": "break-word",
-                                        }
-                                      }
-                                    >
-                                      8 eos eos error esse est est et eum eveniet ex excepturi exercitationem expedita explicabo facere
-
-                                    </span>
-                                  </span>
-                                </div>
-                              </div>
-                              <div
-                                style={
-                                  Object {
-                                    "alignItems": "center",
-                                    "display": "flex",
-                                    "flexDirection": "row",
-                                    "height": 21,
-                                    "justifyContent": "center",
-                                    "pointerEvents": "none",
-                                    "position": "absolute",
-                                    "right": 0,
-                                    "top": -1,
-                                  }
-                                }
-                              />
-                            </div>
-                          </div>
-                        </div>
-                        <div
-                          className="box2_horizontal box2_centered"
-                          style={
-                            Object {
-                              "alignItems": "center",
-                              "alignSelf": "flex-start",
-                              "marginRight": 8,
-                              "marginTop": 2,
-                            }
-                          }
-                        >
-                          <div
-                            className="box2_horizontal box2_centered box2_centeredChildren"
-                          >
-                            <div
-                              style={
-                                Object {
-                                  "flexShrink": 0,
-                                  "minHeight": 17,
-                                  "minWidth": 53,
-                                }
-                              }
-                            />
-                          </div>
-                          <div
-                            className="box2_gap_horizontal_tiny"
-                          />
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-                <div
-                  style={
-                    Object {
-                      "display": "flex",
-                      "flexDirection": "column",
-                      "position": "relative",
-                      "width": "100%",
-                    }
-                  }
-                >
-                  <div
-                    className="box2_vertical box2_fullWidth WrapperMessage-hoverBox WrapperMessage-decorated"
-                    onMouseOver={[Function]}
-                  >
-                    <div>
-                      <div
-                        className="box2_horizontal box2_fullWidth"
-                      >
-                        <div
-                          style={
-                            Object {
-                              "display": "flex",
-                              "flex": 1,
-                              "flexDirection": "row",
-                            }
-                          }
-                        >
-                          <div
-                            style={
-                              Object {
-                                "flexShrink": 0,
-                                "marginLeft": 16,
-                                "marginRight": 8,
-                                "position": "relative",
-                                "width": 32,
-                              }
-                            }
-                          />
-                          <div
-                            style={
-                              Object {
-                                "display": "flex",
-                                "flex": 1,
-                                "flexDirection": "row",
-                                "paddingBottom": 2,
-                                "paddingRight": 8,
-                              }
-                            }
-                          >
-                            <div
-                              className="message-wrapper"
-                              style={
-                                Object {
-                                  "display": "flex",
-                                  "flex": 1,
-                                  "flexDirection": "column",
-                                  "paddingRight": 8,
-                                  "position": "relative",
-                                }
-                              }
-                            >
-                              <div
-                                className="message"
-                                style={
-                                  Object {
-                                    "borderRadius": 4,
-                                    "display": "flex",
-                                    "flex": 1,
-                                    "flexDirection": "row",
-                                  }
-                                }
-                              >
-                                <div
-                                  style={
-                                    Object {
-                                      "display": "flex",
-                                      "flex": 1,
-                                      "flexDirection": "column",
-                                    }
-                                  }
-                                >
-                                  <span
-                                    className="text_Body"
-                                    style={
-                                      Object {
-                                        "cursor": "text",
-                                        "userSelect": "text",
-                                        "whiteSpace": "pre-wrap",
-                                        "width": "100%",
-                                        "wordBreak": "break-word",
-                                      }
-                                    }
-                                  >
-                                    <span
-                                      className="text_Body"
-                                      style={
-                                        Object {
-                                          "color": "inherit",
-                                          "display": "block",
-                                          "fontWeight": "inherit",
-                                          "whiteSpace": "pre-wrap",
-                                          "wordBreak": "break-word",
-                                        }
-                                      }
-                                    >
-                                      9 quae quaerat quam quas quasi qui quia quibusdam quidem quis quisquam quo quod quos ratione reiciendis rem repellat repellendus reprehenderit repudiandae rerum saepe sapiente sed sequi similique sint sint
-
-                                    </span>
-                                  </span>
-                                </div>
-                              </div>
-                              <div
-                                style={
-                                  Object {
-                                    "alignItems": "center",
-                                    "display": "flex",
-                                    "flexDirection": "row",
-                                    "height": 21,
-                                    "justifyContent": "center",
-                                    "pointerEvents": "none",
-                                    "position": "absolute",
-                                    "right": 0,
-                                    "top": -1,
-                                  }
-                                }
-                              />
-                            </div>
-                          </div>
-                        </div>
-                        <div
-                          className="box2_horizontal box2_centered"
-                          style={
-                            Object {
-                              "alignItems": "center",
-                              "alignSelf": "flex-start",
-                              "marginRight": 8,
-                              "marginTop": 2,
-                            }
-                          }
-                        >
-                          <div
-                            className="box2_horizontal box2_centered box2_centeredChildren"
-                          >
-                            <div
-                              style={
-                                Object {
-                                  "flexShrink": 0,
-                                  "minHeight": 17,
-                                  "minWidth": 53,
-                                }
-                              }
-                            />
-                          </div>
-                          <div
-                            className="box2_gap_horizontal_tiny"
-                          />
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-                <div
-                  style={
-                    Object {
-                      "display": "flex",
-                      "flexDirection": "column",
-                      "position": "relative",
-                      "width": "100%",
-                    }
-                  }
-                >
-                  <div
-                    className="box2_vertical box2_fullWidth WrapperMessage-hoverBox WrapperMessage-decorated"
-                    onMouseOver={[Function]}
-                  >
-                    <div>
-                      <div
-                        className="box2_horizontal box2_fullWidth"
-                      >
-                        <div
-                          style={
-                            Object {
-                              "display": "flex",
-                              "flex": 1,
-                              "flexDirection": "row",
-                            }
-                          }
-                        >
-                          <div
-                            style={
-                              Object {
-                                "flexShrink": 0,
-                                "marginLeft": 16,
-                                "marginRight": 8,
-                                "position": "relative",
-                                "width": 32,
-                              }
-                            }
-                          />
-                          <div
-                            style={
-                              Object {
-                                "display": "flex",
-                                "flex": 1,
-                                "flexDirection": "row",
-                                "paddingBottom": 2,
-                                "paddingRight": 8,
-                              }
-                            }
-                          >
-                            <div
-                              className="message-wrapper"
-                              style={
-                                Object {
-                                  "display": "flex",
-                                  "flex": 1,
-                                  "flexDirection": "column",
-                                  "paddingRight": 8,
-                                  "position": "relative",
-                                }
-                              }
-                            >
-                              <div
-                                className="message"
-                                style={
-                                  Object {
-                                    "borderRadius": 4,
-                                    "display": "flex",
-                                    "flex": 1,
-                                    "flexDirection": "row",
-                                  }
-                                }
-                              >
-                                <div
-                                  style={
-                                    Object {
-                                      "display": "flex",
-                                      "flex": 1,
-                                      "flexDirection": "column",
-                                    }
-                                  }
-                                >
-                                  <span
-                                    className="text_Body"
-                                    style={
-                                      Object {
-                                        "cursor": "text",
-                                        "userSelect": "text",
-                                        "whiteSpace": "pre-wrap",
-                                        "width": "100%",
-                                        "wordBreak": "break-word",
-                                      }
-                                    }
-                                  >
-                                    <span
-                                      className="text_Body"
-                                      style={
-                                        Object {
-                                          "color": "inherit",
-                                          "display": "block",
-                                          "fontWeight": "inherit",
-                                          "whiteSpace": "pre-wrap",
-                                          "wordBreak": "break-word",
-                                        }
-                                      }
-                                    >
-                                      10 eos error esse est est et eum eveniet ex excepturi exercitationem expedita explicabo facere facilis fuga fugiat fugit harum hic id id illo illum impedit in inventore ipsa ipsam ipsum
-
-                                    </span>
-                                  </span>
-                                </div>
-                              </div>
-                              <div
-                                style={
-                                  Object {
-                                    "alignItems": "center",
-                                    "display": "flex",
-                                    "flexDirection": "row",
-                                    "height": 21,
-                                    "justifyContent": "center",
-                                    "pointerEvents": "none",
-                                    "position": "absolute",
-                                    "right": 0,
-                                    "top": -1,
-                                  }
-                                }
-                              />
-                            </div>
-                          </div>
-                        </div>
-                        <div
-                          className="box2_horizontal box2_centered"
-                          style={
-                            Object {
-                              "alignItems": "center",
-                              "alignSelf": "flex-start",
-                              "marginRight": 8,
-                              "marginTop": 2,
-                            }
-                          }
-                        >
-                          <div
-                            className="box2_horizontal box2_centered box2_centeredChildren"
-                          >
-                            <div
-                              style={
-                                Object {
-                                  "flexShrink": 0,
-                                  "minHeight": 17,
-                                  "minWidth": 53,
-                                }
-                              }
-                            />
-                          </div>
-                          <div
-                            className="box2_gap_horizontal_tiny"
-                          />
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </div>
+                  
+    in ConnectAdvanced(WrapperMessage) (created by OrdinalWaypoint)
+    in div (created by Measure)
+    in Measure (created by Measure)
+    in Measure (created by OrdinalWaypoint)
+    in Waypoint (created by OrdinalWaypoint)
+    in OrdinalWaypoint (created by Thread)
+    in div (created by Measure)
+    in div (created by Measure)
+    in Measure (created by Measure)
+    in Measure (created by Thread)
+    in div (created by Thread)
+    in div (created by Thread)
+    in ErrorBoundary (created by Thread)
+    in Thread (created by ThreadWrapper)
+    in ThreadWrapper
+    in StorybookErrorBoundary
+    in GatewayProvider
+    in Provider
+    in div (created by Box2)
+    in Box2
+    in div
+    in StorybookErrorBoundary
+    in GatewayProvider
+    in Provider
+                </span>
               </div>
             </div>
           </div>
@@ -31388,11 +29922,6 @@ Array [
     >
       <div
         className="box2_vertical box2_fullWidth"
-        style={
-          Object {
-            "marginLeft": 56,
-          }
-        }
       >
         <div
           className="box2_horizontal box2_centered"
@@ -31892,8 +30421,6 @@ Array [
             "alignSelf": "flex-start",
             "flex": 1,
             "marginBottom": 4,
-            "marginLeft": 56,
-            "marginRight": 24,
             "marginTop": 4,
           }
         }
@@ -332414,12 +330941,12 @@ Array [
               className="text_BodySmall"
               style={Object {}}
             >
-              fastBlank: #ffffff
+              fastBlank: 
             </span>
             <div
               style={
                 Object {
-                  "backgroundColor": "#ffffff",
+                  "backgroundColor": undefined,
                   "height": 60,
                   "width": 60,
                 }

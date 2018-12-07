@@ -2441,18 +2441,8 @@ Array [
 
 exports[`Storyshots Chat/Conversation/InfoPanel Big team no preview 1`] = `
 Array [
-  .css-0,
-[data-css-0] {
-  opacity: 0;
-}
-
-.header-row:hover .css-0,
-.header-row:hover [data-css-0] {
-  opacity: 1;
-}
-
-.css-1,
-[data-css-1] {
+  .emotion-1 {
+  -webkit-transition: background 0.1s ease-out;
   transition: background 0.1s ease-out;
   border-radius: 100%;
   height: 14px;
@@ -2460,19 +2450,16 @@ Array [
   position: relative;
   width: 14px;
   background-color: inherit;
-  border: solid 1px rgba(0, 0, 0, 0.10);
+  border: solid 1px rgba(0,0,0,0.10);
   opacity: 1;
-  -webkit-transition: background 0.1s ease-out;
-  -moz-transition: background 0.1s ease-out;
 }
 
-.css-1:hover,
-[data-css-1]:hover {
+.emotion-1:hover {
   border: solid 1px #4C8EFF;
 }
 
-.css-3,
-[data-css-3] {
+.emotion-2 {
+  -webkit-transition: background 0.1s ease-out;
   transition: background 0.1s ease-out;
   border-radius: 100%;
   height: 14px;
@@ -2480,16 +2467,20 @@ Array [
   position: relative;
   width: 14px;
   background-color: #4C8EFF;
-  border: solid 1px rgba(0, 0, 0, 0.10);
+  border: solid 1px rgba(0,0,0,0.10);
   opacity: 1;
-  selected: ;
-  -webkit-transition: background 0.1s ease-out;
-  -moz-transition: background 0.1s ease-out;
 }
 
-.css-3:hover,
-[data-css-3]:hover {
+.emotion-2:hover {
   border: solid 1px #4C8EFF;
+}
+
+.emotion-0 {
+  opacity: 0;
+}
+
+.header-row:hover .emotion-0 {
+  opacity: 1;
 }
 
 <div
@@ -2570,7 +2561,7 @@ Array [
                     somechannel
                   </span>
                   <div
-                    className="css-0"
+                    className="emotion-0"
                     onClick={[Function]}
                     onMouseDown={[Function]}
                     onMouseUp={[Function]}
@@ -3077,7 +3068,8 @@ Array [
                     }
                   >
                     <div
-                      className="css-1"
+                      className="emotion-1"
+                      selected={false}
                     >
                       <div
                         style={
@@ -3128,7 +3120,8 @@ Array [
                     }
                   >
                     <div
-                      className="css-3"
+                      className="emotion-2"
+                      selected={true}
                     >
                       <div
                         style={
@@ -3179,7 +3172,8 @@ Array [
                     }
                   >
                     <div
-                      className="css-1"
+                      className="emotion-1"
+                      selected={false}
                     >
                       <div
                         style={
@@ -3259,7 +3253,8 @@ Array [
                     }
                   >
                     <div
-                      className="css-1"
+                      className="emotion-1"
+                      selected={false}
                     >
                       <div
                         style={
@@ -3310,7 +3305,8 @@ Array [
                     }
                   >
                     <div
-                      className="css-1"
+                      className="emotion-1"
+                      selected={false}
                     >
                       <div
                         style={
@@ -3361,7 +3357,8 @@ Array [
                     }
                   >
                     <div
-                      className="css-3"
+                      className="emotion-2"
+                      selected={true}
                     >
                       <div
                         style={
@@ -3561,13 +3558,11 @@ Array [
 
 exports[`Storyshots Chat/Conversation/InfoPanel Big team preview 1`] = `
 Array [
-  .css-0,
-[data-css-0] {
+  .emotion-0 {
   opacity: 0;
 }
 
-.header-row:hover .css-0,
-.header-row:hover [data-css-0] {
+.header-row:hover .emotion-0 {
   opacity: 1;
 }
 
@@ -3649,7 +3644,7 @@ Array [
                     somechannel
                   </span>
                   <div
-                    className="css-0"
+                    className="emotion-0"
                     onClick={[Function]}
                     onMouseDown={[Function]}
                     onMouseUp={[Function]}
@@ -4362,8 +4357,8 @@ Array [
 
 exports[`Storyshots Chat/Conversation/InfoPanel Conversation 1`] = `
 Array [
-  .css-0,
-[data-css-0] {
+  .emotion-0 {
+  -webkit-transition: background 0.1s ease-out;
   transition: background 0.1s ease-out;
   border-radius: 100%;
   height: 14px;
@@ -4371,19 +4366,16 @@ Array [
   position: relative;
   width: 14px;
   background-color: inherit;
-  border: solid 1px rgba(0, 0, 0, 0.10);
+  border: solid 1px rgba(0,0,0,0.10);
   opacity: 1;
-  -webkit-transition: background 0.1s ease-out;
-  -moz-transition: background 0.1s ease-out;
 }
 
-.css-0:hover,
-[data-css-0]:hover {
+.emotion-0:hover {
   border: solid 1px #4C8EFF;
 }
 
-.css-2,
-[data-css-2] {
+.emotion-1 {
+  -webkit-transition: background 0.1s ease-out;
   transition: background 0.1s ease-out;
   border-radius: 100%;
   height: 14px;
@@ -4391,15 +4383,11 @@ Array [
   position: relative;
   width: 14px;
   background-color: #4C8EFF;
-  border: solid 1px rgba(0, 0, 0, 0.10);
+  border: solid 1px rgba(0,0,0,0.10);
   opacity: 1;
-  selected: ;
-  -webkit-transition: background 0.1s ease-out;
-  -moz-transition: background 0.1s ease-out;
 }
 
-.css-2:hover,
-[data-css-2]:hover {
+.emotion-1:hover {
   border: solid 1px #4C8EFF;
 }
 
@@ -5130,7 +5118,8 @@ Array [
                     }
                   >
                     <div
-                      className="css-0"
+                      className="emotion-0"
+                      selected={false}
                     >
                       <div
                         style={
@@ -5181,7 +5170,8 @@ Array [
                     }
                   >
                     <div
-                      className="css-2"
+                      className="emotion-1"
+                      selected={true}
                     >
                       <div
                         style={
@@ -5232,7 +5222,8 @@ Array [
                     }
                   >
                     <div
-                      className="css-0"
+                      className="emotion-0"
+                      selected={false}
                     >
                       <div
                         style={
@@ -5312,7 +5303,8 @@ Array [
                     }
                   >
                     <div
-                      className="css-0"
+                      className="emotion-0"
+                      selected={false}
                     >
                       <div
                         style={
@@ -5363,7 +5355,8 @@ Array [
                     }
                   >
                     <div
-                      className="css-0"
+                      className="emotion-0"
+                      selected={false}
                     >
                       <div
                         style={
@@ -5414,7 +5407,8 @@ Array [
                     }
                   >
                     <div
-                      className="css-2"
+                      className="emotion-1"
+                      selected={true}
                     >
                       <div
                         style={
@@ -5614,8 +5608,8 @@ Array [
 
 exports[`Storyshots Chat/Conversation/InfoPanel Small team 1`] = `
 Array [
-  .css-0,
-[data-css-0] {
+  .emotion-0 {
+  -webkit-transition: background 0.1s ease-out;
   transition: background 0.1s ease-out;
   border-radius: 100%;
   height: 14px;
@@ -5623,19 +5617,16 @@ Array [
   position: relative;
   width: 14px;
   background-color: inherit;
-  border: solid 1px rgba(0, 0, 0, 0.10);
+  border: solid 1px rgba(0,0,0,0.10);
   opacity: 1;
-  -webkit-transition: background 0.1s ease-out;
-  -moz-transition: background 0.1s ease-out;
 }
 
-.css-0:hover,
-[data-css-0]:hover {
+.emotion-0:hover {
   border: solid 1px #4C8EFF;
 }
 
-.css-2,
-[data-css-2] {
+.emotion-1 {
+  -webkit-transition: background 0.1s ease-out;
   transition: background 0.1s ease-out;
   border-radius: 100%;
   height: 14px;
@@ -5643,15 +5634,11 @@ Array [
   position: relative;
   width: 14px;
   background-color: #4C8EFF;
-  border: solid 1px rgba(0, 0, 0, 0.10);
+  border: solid 1px rgba(0,0,0,0.10);
   opacity: 1;
-  selected: ;
-  -webkit-transition: background 0.1s ease-out;
-  -moz-transition: background 0.1s ease-out;
 }
 
-.css-2:hover,
-[data-css-2]:hover {
+.emotion-1:hover {
   border: solid 1px #4C8EFF;
 }
 
@@ -6075,7 +6062,8 @@ Array [
                     }
                   >
                     <div
-                      className="css-0"
+                      className="emotion-0"
+                      selected={false}
                     >
                       <div
                         style={
@@ -6126,7 +6114,8 @@ Array [
                     }
                   >
                     <div
-                      className="css-2"
+                      className="emotion-1"
+                      selected={true}
                     >
                       <div
                         style={
@@ -6177,7 +6166,8 @@ Array [
                     }
                   >
                     <div
-                      className="css-0"
+                      className="emotion-0"
+                      selected={false}
                     >
                       <div
                         style={
@@ -6257,7 +6247,8 @@ Array [
                     }
                   >
                     <div
-                      className="css-0"
+                      className="emotion-0"
+                      selected={false}
                     >
                       <div
                         style={
@@ -6308,7 +6299,8 @@ Array [
                     }
                   >
                     <div
-                      className="css-0"
+                      className="emotion-0"
+                      selected={false}
                     >
                       <div
                         style={
@@ -6359,7 +6351,8 @@ Array [
                     }
                   >
                     <div
-                      className="css-2"
+                      className="emotion-1"
+                      selected={true}
                     >
                       <div
                         style={
@@ -6800,29 +6793,8 @@ Array [
 
 exports[`Storyshots Chat/Conversation/InfoPanelNotifications Notifications (saving) 1`] = `
 Array [
-  .css-0,
-[data-css-0] {
-  transition: background 0.1s ease-out;
-  border-radius: 100%;
-  height: 14px;
-  margin-right: 8px;
-  position: relative;
-  width: 14px;
-  background-color: #4C8EFF;
-  border: solid 1px rgba(0, 0, 0, 0.10);
-  opacity: 1;
-  selected: ;
+  .emotion-1 {
   -webkit-transition: background 0.1s ease-out;
-  -moz-transition: background 0.1s ease-out;
-}
-
-.css-0:hover,
-[data-css-0]:hover {
-  border: solid 1px #4C8EFF;
-}
-
-.css-2,
-[data-css-2] {
   transition: background 0.1s ease-out;
   border-radius: 100%;
   height: 14px;
@@ -6830,14 +6802,28 @@ Array [
   position: relative;
   width: 14px;
   background-color: inherit;
-  border: solid 1px rgba(0, 0, 0, 0.10);
+  border: solid 1px rgba(0,0,0,0.10);
   opacity: 1;
-  -webkit-transition: background 0.1s ease-out;
-  -moz-transition: background 0.1s ease-out;
 }
 
-.css-2:hover,
-[data-css-2]:hover {
+.emotion-1:hover {
+  border: solid 1px #4C8EFF;
+}
+
+.emotion-0 {
+  -webkit-transition: background 0.1s ease-out;
+  transition: background 0.1s ease-out;
+  border-radius: 100%;
+  height: 14px;
+  margin-right: 8px;
+  position: relative;
+  width: 14px;
+  background-color: #4C8EFF;
+  border: solid 1px rgba(0,0,0,0.10);
+  opacity: 1;
+}
+
+.emotion-0:hover {
   border: solid 1px #4C8EFF;
 }
 
@@ -7073,7 +7059,8 @@ Array [
           }
         >
           <div
-            className="css-0"
+            className="emotion-0"
+            selected={true}
           >
             <div
               style={
@@ -7124,7 +7111,8 @@ Array [
           }
         >
           <div
-            className="css-2"
+            className="emotion-1"
+            selected={false}
           >
             <div
               style={
@@ -7175,7 +7163,8 @@ Array [
           }
         >
           <div
-            className="css-2"
+            className="emotion-1"
+            selected={false}
           >
             <div
               style={
@@ -7255,7 +7244,8 @@ Array [
           }
         >
           <div
-            className="css-2"
+            className="emotion-1"
+            selected={false}
           >
             <div
               style={
@@ -7306,7 +7296,8 @@ Array [
           }
         >
           <div
-            className="css-0"
+            className="emotion-0"
+            selected={true}
           >
             <div
               style={
@@ -7357,7 +7348,8 @@ Array [
           }
         >
           <div
-            className="css-2"
+            className="emotion-1"
+            selected={false}
           >
             <div
               style={
@@ -7415,8 +7407,8 @@ Array [
 
 exports[`Storyshots Chat/Conversation/InfoPanelNotifications Notifications 1`] = `
 Array [
-  .css-0,
-[data-css-0] {
+  .emotion-0 {
+  -webkit-transition: background 0.1s ease-out;
   transition: background 0.1s ease-out;
   border-radius: 100%;
   height: 14px;
@@ -7424,19 +7416,16 @@ Array [
   position: relative;
   width: 14px;
   background-color: inherit;
-  border: solid 1px rgba(0, 0, 0, 0.10);
+  border: solid 1px rgba(0,0,0,0.10);
   opacity: 1;
-  -webkit-transition: background 0.1s ease-out;
-  -moz-transition: background 0.1s ease-out;
 }
 
-.css-0:hover,
-[data-css-0]:hover {
+.emotion-0:hover {
   border: solid 1px #4C8EFF;
 }
 
-.css-2,
-[data-css-2] {
+.emotion-1 {
+  -webkit-transition: background 0.1s ease-out;
   transition: background 0.1s ease-out;
   border-radius: 100%;
   height: 14px;
@@ -7444,15 +7433,11 @@ Array [
   position: relative;
   width: 14px;
   background-color: #4C8EFF;
-  border: solid 1px rgba(0, 0, 0, 0.10);
+  border: solid 1px rgba(0,0,0,0.10);
   opacity: 1;
-  selected: ;
-  -webkit-transition: background 0.1s ease-out;
-  -moz-transition: background 0.1s ease-out;
 }
 
-.css-2:hover,
-[data-css-2]:hover {
+.emotion-1:hover {
   border: solid 1px #4C8EFF;
 }
 
@@ -7687,7 +7672,8 @@ Array [
           }
         >
           <div
-            className="css-0"
+            className="emotion-0"
+            selected={false}
           >
             <div
               style={
@@ -7738,7 +7724,8 @@ Array [
           }
         >
           <div
-            className="css-2"
+            className="emotion-1"
+            selected={true}
           >
             <div
               style={
@@ -7789,7 +7776,8 @@ Array [
           }
         >
           <div
-            className="css-0"
+            className="emotion-0"
+            selected={false}
           >
             <div
               style={
@@ -7869,7 +7857,8 @@ Array [
           }
         >
           <div
-            className="css-0"
+            className="emotion-0"
+            selected={false}
           >
             <div
               style={
@@ -7920,7 +7909,8 @@ Array [
           }
         >
           <div
-            className="css-0"
+            className="emotion-0"
+            selected={false}
           >
             <div
               style={
@@ -7971,7 +7961,8 @@ Array [
           }
         >
           <div
-            className="css-2"
+            className="emotion-1"
+            selected={true}
           >
             <div
               style={
@@ -8268,11 +8259,9 @@ Array [
 
 exports[`Storyshots Chat/Conversation/Input Exploding 1`] = `
 Array [
-  .css-0 .timer,
-[data-css-1]:hover .timer,
-.css-1.expanded .timer,
-[data-css-1].expanded .timer {
-  color: rgba(0, 0, 0, 0.75);
+  .emotion-0:hover .timer,
+.emotion-0.expanded .timer {
+  color: rgba(0,0,0,0.75);
 }
 
 <div
@@ -8320,7 +8309,7 @@ Array [
           }
         >
           <div
-            className="css-1"
+            className=" emotion-0"
             onClick={[Function]}
             style={
               Object {
@@ -8577,11 +8566,9 @@ Array [
 
 exports[`Storyshots Chat/Conversation/Input Normal 1`] = `
 Array [
-  .css-0 .timer,
-[data-css-1]:hover .timer,
-.css-1.expanded .timer,
-[data-css-1].expanded .timer {
-  color: rgba(0, 0, 0, 0.75);
+  .emotion-0:hover .timer,
+.emotion-0.expanded .timer {
+  color: rgba(0,0,0,0.75);
 }
 
 <div
@@ -8629,7 +8616,7 @@ Array [
           }
         >
           <div
-            className="css-1"
+            className=" emotion-0"
             onClick={[Function]}
             style={
               Object {
@@ -8869,11 +8856,9 @@ Array [
 
 exports[`Storyshots Chat/Conversation/Input Pending waiting 1`] = `
 Array [
-  .css-0 .timer,
-[data-css-1]:hover .timer,
-.css-1.expanded .timer,
-[data-css-1].expanded .timer {
-  color: rgba(0, 0, 0, 0.75);
+  .emotion-0:hover .timer,
+.emotion-0.expanded .timer {
+  color: rgba(0,0,0,0.75);
 }
 
 <div
@@ -8921,7 +8906,7 @@ Array [
           }
         >
           <div
-            className="css-1"
+            className=" emotion-0"
             onClick={[Function]}
             style={
               Object {
@@ -9161,11 +9146,9 @@ Array [
 
 exports[`Storyshots Chat/Conversation/Input Typing 1 1`] = `
 Array [
-  .css-0 .timer,
-[data-css-1]:hover .timer,
-.css-1.expanded .timer,
-[data-css-1].expanded .timer {
-  color: rgba(0, 0, 0, 0.75);
+  .emotion-0:hover .timer,
+.emotion-0.expanded .timer {
+  color: rgba(0,0,0,0.75);
 }
 
 <div
@@ -9213,7 +9196,7 @@ Array [
           }
         >
           <div
-            className="css-1"
+            className=" emotion-0"
             onClick={[Function]}
             style={
               Object {
@@ -9462,11 +9445,9 @@ Array [
 
 exports[`Storyshots Chat/Conversation/Input Typing 2 1`] = `
 Array [
-  .css-0 .timer,
-[data-css-1]:hover .timer,
-.css-1.expanded .timer,
-[data-css-1].expanded .timer {
-  color: rgba(0, 0, 0, 0.75);
+  .emotion-0:hover .timer,
+.emotion-0.expanded .timer {
+  color: rgba(0,0,0,0.75);
 }
 
 <div
@@ -9514,7 +9495,7 @@ Array [
           }
         >
           <div
-            className="css-1"
+            className=" emotion-0"
             onClick={[Function]}
             style={
               Object {
@@ -9729,11 +9710,9 @@ Array [
 
 exports[`Storyshots Chat/Conversation/Input Typing 3 1`] = `
 Array [
-  .css-0 .timer,
-[data-css-1]:hover .timer,
-.css-1.expanded .timer,
-[data-css-1].expanded .timer {
-  color: rgba(0, 0, 0, 0.75);
+  .emotion-0:hover .timer,
+.emotion-0.expanded .timer {
+  color: rgba(0,0,0,0.75);
 }
 
 <div
@@ -9781,7 +9760,7 @@ Array [
           }
         >
           <div
-            className="css-1"
+            className=" emotion-0"
             onClick={[Function]}
             style={
               Object {
@@ -10558,21 +10537,46 @@ Array [
 
 exports[`Storyshots Chat/Conversation/React Button :+1: 1`] = `
 Array [
-  .css-0,
-[data-css-0] {
-  border-color: rgba(0, 0, 0, 0.10);
+  @keyframes animation-0 {
+  from {
+    -webkit-transform: translateX(-30px);
+    -ms-transform: translateX(-30px);
+    transform: translateX(-30px);
+  }
+
+  to {
+    -webkit-transform: translateX(-8px);
+    -ms-transform: translateX(-8px);
+    transform: translateX(-8px);
+  }
 }
 
-.css-0 .centered,
-[data-css-0] .centered {
-  animation: animation_1cq2c6j 300ms cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards;
-  -webkit-animation: animation_1cq2c6j 300ms cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards;
+@keyframes animation-1 {
+  from {
+    -webkit-transform: translateX(-8px);
+    -ms-transform: translateX(-8px);
+    transform: translateX(-8px);
+  }
+
+  to {
+    -webkit-transform: translateX(22px);
+    -ms-transform: translateX(22px);
+    transform: translateX(22px);
+  }
 }
 
-.css-0 .offscreen,
-[data-css-0] .offscreen {
-  animation: animation_szgu42 300ms cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards;
-  -webkit-animation: animation_szgu42 300ms cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards;
+.emotion-0 {
+  border-color: rgba(0,0,0,0.10);
+}
+
+.emotion-0 .centered {
+  -webkit-animation: animation-0 300ms cubic-bezier(0.175,0.885,0.32,1.275) forwards;
+  animation: animation-0 300ms cubic-bezier(0.175,0.885,0.32,1.275) forwards;
+}
+
+.emotion-0 .offscreen {
+  -webkit-animation: animation-1 300ms cubic-bezier(0.175,0.885,0.32,1.275) forwards;
+  animation: animation-1 300ms cubic-bezier(0.175,0.885,0.32,1.275) forwards;
 }
 
 <div
@@ -10594,7 +10598,7 @@ Array [
       }
     >
       <div
-        className="css-0"
+        className="emotion-0"
         onClick={[Function]}
         onMouseDown={[Function]}
         onMouseEnter={[Function]}
@@ -10708,21 +10712,46 @@ Array [
 
 exports[`Storyshots Chat/Conversation/React Button :face_with_cowboy_hat: active 1`] = `
 Array [
-  .css-0,
-[data-css-0] {
-  border-color: rgba(0, 0, 0, 0.10);
+  @keyframes animation-0 {
+  from {
+    -webkit-transform: translateX(-30px);
+    -ms-transform: translateX(-30px);
+    transform: translateX(-30px);
+  }
+
+  to {
+    -webkit-transform: translateX(-8px);
+    -ms-transform: translateX(-8px);
+    transform: translateX(-8px);
+  }
 }
 
-.css-0 .centered,
-[data-css-0] .centered {
-  animation: animation_1cq2c6j 300ms cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards;
-  -webkit-animation: animation_1cq2c6j 300ms cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards;
+@keyframes animation-1 {
+  from {
+    -webkit-transform: translateX(-8px);
+    -ms-transform: translateX(-8px);
+    transform: translateX(-8px);
+  }
+
+  to {
+    -webkit-transform: translateX(22px);
+    -ms-transform: translateX(22px);
+    transform: translateX(22px);
+  }
 }
 
-.css-0 .offscreen,
-[data-css-0] .offscreen {
-  animation: animation_szgu42 300ms cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards;
-  -webkit-animation: animation_szgu42 300ms cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards;
+.emotion-0 {
+  border-color: rgba(0,0,0,0.10);
+}
+
+.emotion-0 .centered {
+  -webkit-animation: animation-0 300ms cubic-bezier(0.175,0.885,0.32,1.275) forwards;
+  animation: animation-0 300ms cubic-bezier(0.175,0.885,0.32,1.275) forwards;
+}
+
+.emotion-0 .offscreen {
+  -webkit-animation: animation-1 300ms cubic-bezier(0.175,0.885,0.32,1.275) forwards;
+  animation: animation-1 300ms cubic-bezier(0.175,0.885,0.32,1.275) forwards;
 }
 
 <div
@@ -10744,7 +10773,7 @@ Array [
       }
     >
       <div
-        className="css-0"
+        className="emotion-0"
         onClick={[Function]}
         onMouseDown={[Function]}
         onMouseEnter={[Function]}
@@ -10859,27 +10888,79 @@ Array [
 
 exports[`Storyshots Chat/Conversation/React Button New reaction 1`] = `
 Array [
-  .css-0,
-[data-css-0] {
-  border-color: rgba(0, 0, 0, 0.10);
+  @keyframes animation-0 {
+  from {
+    -webkit-transform: translateX(-30px);
+    -ms-transform: translateX(-30px);
+    transform: translateX(-30px);
+  }
+
+  to {
+    -webkit-transform: translateX(-8px);
+    -ms-transform: translateX(-8px);
+    transform: translateX(-8px);
+  }
 }
 
-.css-0:hover,
-[data-css-0]:hover {
+@keyframes animation-0 {
+  from {
+    -webkit-transform: translateX(-30px);
+    -ms-transform: translateX(-30px);
+    transform: translateX(-30px);
+  }
+
+  to {
+    -webkit-transform: translateX(-8px);
+    -ms-transform: translateX(-8px);
+    transform: translateX(-8px);
+  }
+}
+
+@keyframes animation-1 {
+  from {
+    -webkit-transform: translateX(-8px);
+    -ms-transform: translateX(-8px);
+    transform: translateX(-8px);
+  }
+
+  to {
+    -webkit-transform: translateX(22px);
+    -ms-transform: translateX(22px);
+    transform: translateX(22px);
+  }
+}
+
+@keyframes animation-1 {
+  from {
+    -webkit-transform: translateX(-8px);
+    -ms-transform: translateX(-8px);
+    transform: translateX(-8px);
+  }
+
+  to {
+    -webkit-transform: translateX(22px);
+    -ms-transform: translateX(22px);
+    transform: translateX(22px);
+  }
+}
+
+.emotion-0 {
+  border-color: rgba(0,0,0,0.10);
+}
+
+.emotion-0:hover {
   background-color: #EBF2FC;
   border-color: #4C8EFF;
 }
 
-.css-0 .centered,
-[data-css-0] .centered {
-  animation: animation_1cq2c6j 300ms cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards;
-  -webkit-animation: animation_1cq2c6j 300ms cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards;
+.emotion-0 .centered {
+  -webkit-animation: animation-0 300ms cubic-bezier(0.175,0.885,0.32,1.275) forwards;
+  animation: animation-0 300ms cubic-bezier(0.175,0.885,0.32,1.275) forwards;
 }
 
-.css-0 .offscreen,
-[data-css-0] .offscreen {
-  animation: animation_szgu42 300ms cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards;
-  -webkit-animation: animation_szgu42 300ms cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards;
+.emotion-0 .offscreen {
+  -webkit-animation: animation-1 300ms cubic-bezier(0.175,0.885,0.32,1.275) forwards;
+  animation: animation-1 300ms cubic-bezier(0.175,0.885,0.32,1.275) forwards;
 }
 
 <div
@@ -10902,7 +10983,7 @@ Array [
     >
       <div
         border={1}
-        className="css-0"
+        className="emotion-0"
         onClick={[Function]}
         onMouseDown={[Function]}
         onMouseEnter={[Function]}
@@ -26628,13 +26709,11 @@ Array [
 
 exports[`Storyshots Chat/Teams ManageChannels 1`] = `
 Array [
-  .css-0,
-[data-css-0] {
+  .emotion-0 {
   opacity: 0;
 }
 
-.channel-row:hover .css-0,
-.channel-row:hover [data-css-0] {
+.channel-row:hover .emotion-0 {
   opacity: 1;
 }
 
@@ -26966,7 +27045,7 @@ Array [
                           </span>
                         </div>
                         <div
-                          className="css-0"
+                          className="emotion-0"
                           onClick={[Function]}
                           style={
                             Object {
@@ -27136,7 +27215,7 @@ Array [
                           </span>
                         </div>
                         <div
-                          className="css-0"
+                          className="emotion-0"
                           onClick={[Function]}
                           style={
                             Object {
@@ -27307,7 +27386,7 @@ Array [
                           </span>
                         </div>
                         <div
-                          className="css-0"
+                          className="emotion-0"
                           onClick={[Function]}
                           style={
                             Object {
@@ -27478,7 +27557,7 @@ Array [
                           </span>
                         </div>
                         <div
-                          className="css-0"
+                          className="emotion-0"
                           onClick={[Function]}
                           style={
                             Object {
@@ -27649,7 +27728,7 @@ Array [
                           </span>
                         </div>
                         <div
-                          className="css-0"
+                          className="emotion-0"
                           onClick={[Function]}
                           style={
                             Object {
@@ -27819,7 +27898,7 @@ Array [
                           </span>
                         </div>
                         <div
-                          className="css-0"
+                          className="emotion-0"
                           onClick={[Function]}
                           style={
                             Object {
@@ -27989,7 +28068,7 @@ Array [
                           </span>
                         </div>
                         <div
-                          className="css-0"
+                          className="emotion-0"
                           onClick={[Function]}
                           style={
                             Object {
@@ -41141,58 +41220,53 @@ Array [
 
 exports[`Storyshots Common Dropdown 1`] = `
 Array [
-  .css-0,
-[data-css-0] {
+  .emotion-0 {
   display: -webkit-box;
-  display: -moz-box;
-  display: -ms-flexbox;
   display: -webkit-flex;
+  display: -ms-flexbox;
   display: flex;
+  -webkit-flex-direction: row;
+  -ms-flex-direction: row;
   flex-direction: row;
   cursor: pointer;
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
   align-items: center;
-  border-color: rgba(0, 0, 0, 0.10);
+  border-color: rgba(0,0,0,0.10);
   border-radius: 4px;
   border-style: solid;
   border-width: 1px;
-  color: rgba(0, 0, 0, 0.40);
+  color: rgba(0,0,0,0.40);
   padding-right: 16px;
   width: 100%;
-  -webkit-box-orient: horizontal;
-  -webkit-box-direction: normal;
-  -webkit-flex-direction: row;
-  -webkit-box-align: center;
-  -webkit-align-items: center;
 }
 
-.css-0:hover,
-[data-css-0]:hover {
+.emotion-0:hover {
   border: solid 1px #4C8EFF;
   color: #4C8EFF;
 }
 
-.css-2,
-[data-css-2] {
+.emotion-2 {
   display: -webkit-box;
-  display: -moz-box;
-  display: -ms-flexbox;
   display: -webkit-flex;
+  display: -ms-flexbox;
   display: flex;
+  -webkit-flex-direction: row;
+  -ms-flex-direction: row;
   flex-direction: row;
   opacity: 0.3;
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
   align-items: center;
-  border-color: rgba(0, 0, 0, 0.10);
+  border-color: rgba(0,0,0,0.10);
   border-radius: 4px;
   border-style: solid;
   border-width: 1px;
-  color: rgba(0, 0, 0, 0.40);
+  color: rgba(0,0,0,0.40);
   padding-right: 16px;
   width: 100%;
-  -webkit-box-orient: horizontal;
-  -webkit-box-direction: normal;
-  -webkit-flex-direction: row;
-  -webkit-box-align: center;
-  -webkit-align-items: center;
 }
 
 <div
@@ -41264,7 +41338,7 @@ Array [
               }
             >
               <div
-                className="css-0"
+                className="emotion-0"
                 disabled={false}
               >
                 <div
@@ -41327,7 +41401,7 @@ Array [
               }
             >
               <div
-                className="css-0"
+                className="emotion-0"
                 disabled={false}
               >
                 <div
@@ -41396,7 +41470,7 @@ Array [
               }
             >
               <div
-                className="css-2"
+                className="emotion-2"
                 disabled={true}
               >
                 <div
@@ -41466,7 +41540,7 @@ Array [
               }
             >
               <div
-                className="css-0"
+                className="emotion-0"
                 disabled={false}
               >
                 <div
@@ -41536,7 +41610,7 @@ Array [
               }
             >
               <div
-                className="css-0"
+                className="emotion-0"
                 disabled={false}
               >
                 <div
@@ -41606,7 +41680,7 @@ Array [
               }
             >
               <div
-                className="css-0"
+                className="emotion-0"
                 disabled={false}
               >
                 <div
@@ -41676,7 +41750,7 @@ Array [
               }
             >
               <div
-                className="css-0"
+                className="emotion-0"
                 disabled={false}
               >
                 <div
@@ -41746,7 +41820,7 @@ Array [
               }
             >
               <div
-                className="css-0"
+                className="emotion-0"
                 disabled={false}
               >
                 <div
@@ -41816,7 +41890,7 @@ Array [
               }
             >
               <div
-                className="css-0"
+                className="emotion-0"
                 disabled={false}
               >
                 <div
@@ -41886,7 +41960,7 @@ Array [
               }
             >
               <div
-                className="css-0"
+                className="emotion-0"
                 disabled={false}
               >
                 <div
@@ -41956,7 +42030,7 @@ Array [
               }
             >
               <div
-                className="css-0"
+                className="emotion-0"
                 disabled={false}
               >
                 <div
@@ -42026,7 +42100,7 @@ Array [
               }
             >
               <div
-                className="css-0"
+                className="emotion-0"
                 disabled={false}
               >
                 <div
@@ -55781,8 +55855,7 @@ Array [
 
 exports[`Storyshots Common ListItem2 1`] = `
 Array [
-  .css-0,
-[data-css-1]:hover {
+  .emotion-0:hover {
   background-color: #EBF2FC;
 }
 
@@ -55845,7 +55918,7 @@ Array [
             }
           >
             <div
-              className="box2_horizontal box2_fullWidth css-1"
+              className="box2_horizontal box2_fullWidth emotion-0"
               style={
                 Object {
                   "alignItems": "center",
@@ -55953,7 +56026,7 @@ Array [
             }
           >
             <div
-              className="box2_horizontal box2_fullWidth css-1"
+              className="box2_horizontal box2_fullWidth emotion-0"
               style={
                 Object {
                   "alignItems": "center",
@@ -56075,7 +56148,7 @@ Array [
             }
           >
             <div
-              className="box2_horizontal box2_fullWidth css-1"
+              className="box2_horizontal box2_fullWidth emotion-0"
               style={
                 Object {
                   "alignItems": "center",
@@ -56191,7 +56264,7 @@ Array [
             }
           >
             <div
-              className="box2_horizontal box2_fullWidth css-1"
+              className="box2_horizontal box2_fullWidth emotion-0"
               style={
                 Object {
                   "alignItems": "center",
@@ -56319,7 +56392,7 @@ Array [
             }
           >
             <div
-              className="box2_horizontal box2_fullWidth css-1"
+              className="box2_horizontal box2_fullWidth emotion-0"
               style={
                 Object {
                   "alignItems": "center",
@@ -56441,7 +56514,7 @@ Array [
             }
           >
             <div
-              className="box2_horizontal box2_fullWidth css-1"
+              className="box2_horizontal box2_fullWidth emotion-0"
               style={
                 Object {
                   "alignItems": "center",
@@ -56563,7 +56636,7 @@ Array [
             }
           >
             <div
-              className="box2_horizontal box2_fullWidth css-1"
+              className="box2_horizontal box2_fullWidth emotion-0"
               style={
                 Object {
                   "alignItems": "center",
@@ -56679,7 +56752,7 @@ Array [
             }
           >
             <div
-              className="box2_horizontal box2_fullWidth css-1"
+              className="box2_horizontal box2_fullWidth emotion-0"
               style={
                 Object {
                   "alignItems": "center",
@@ -56801,7 +56874,7 @@ Array [
             }
           >
             <div
-              className="box2_horizontal box2_fullWidth css-1"
+              className="box2_horizontal box2_fullWidth emotion-0"
               style={
                 Object {
                   "alignItems": "center",
@@ -56976,7 +57049,7 @@ Array [
             }
           >
             <div
-              className="box2_horizontal box2_fullWidth css-1"
+              className="box2_horizontal box2_fullWidth emotion-0"
               style={
                 Object {
                   "alignItems": "center",
@@ -57121,7 +57194,7 @@ Array [
             }
           >
             <div
-              className="box2_horizontal box2_fullWidth css-1"
+              className="box2_horizontal box2_fullWidth emotion-0"
               style={
                 Object {
                   "alignItems": "center",
@@ -57296,7 +57369,7 @@ Array [
             }
           >
             <div
-              className="box2_horizontal box2_fullWidth css-1"
+              className="box2_horizontal box2_fullWidth emotion-0"
               style={
                 Object {
                   "alignItems": "center",
@@ -57471,7 +57544,7 @@ Array [
             }
           >
             <div
-              className="box2_horizontal box2_fullWidth css-1"
+              className="box2_horizontal box2_fullWidth emotion-0"
               style={
                 Object {
                   "alignItems": "center",
@@ -57646,7 +57719,7 @@ Array [
             }
           >
             <div
-              className="box2_horizontal box2_fullWidth css-1"
+              className="box2_horizontal box2_fullWidth emotion-0"
               style={
                 Object {
                   "alignItems": "center",
@@ -57821,7 +57894,7 @@ Array [
             }
           >
             <div
-              className="box2_horizontal box2_fullWidth css-1"
+              className="box2_horizontal box2_fullWidth emotion-0"
               style={
                 Object {
                   "alignItems": "center",
@@ -57996,7 +58069,7 @@ Array [
             }
           >
             <div
-              className="box2_horizontal box2_fullWidth css-1"
+              className="box2_horizontal box2_fullWidth emotion-0"
               style={
                 Object {
                   "alignItems": "center",
@@ -58418,8 +58491,8 @@ Array [
 
 exports[`Storyshots Common RadioButton 1`] = `
 Array [
-  .css-0,
-[data-css-0] {
+  .emotion-0 {
+  -webkit-transition: background 0.1s ease-out;
   transition: background 0.1s ease-out;
   border-radius: 100%;
   height: 14px;
@@ -58427,19 +58500,16 @@ Array [
   position: relative;
   width: 14px;
   background-color: inherit;
-  border: solid 1px rgba(0, 0, 0, 0.10);
+  border: solid 1px rgba(0,0,0,0.10);
   opacity: 1;
-  -webkit-transition: background 0.1s ease-out;
-  -moz-transition: background 0.1s ease-out;
 }
 
-.css-0:hover,
-[data-css-0]:hover {
+.emotion-0:hover {
   border: solid 1px #4C8EFF;
 }
 
-.css-2,
-[data-css-2] {
+.emotion-1 {
+  -webkit-transition: background 0.1s ease-out;
   transition: background 0.1s ease-out;
   border-radius: 100%;
   height: 14px;
@@ -58447,20 +58517,16 @@ Array [
   position: relative;
   width: 14px;
   background-color: #4C8EFF;
-  border: solid 1px rgba(0, 0, 0, 0.10);
+  border: solid 1px rgba(0,0,0,0.10);
   opacity: 1;
-  selected: ;
-  -webkit-transition: background 0.1s ease-out;
-  -moz-transition: background 0.1s ease-out;
 }
 
-.css-2:hover,
-[data-css-2]:hover {
+.emotion-1:hover {
   border: solid 1px #4C8EFF;
 }
 
-.css-4,
-[data-css-4] {
+.emotion-2 {
+  -webkit-transition: background 0.1s ease-out;
   transition: background 0.1s ease-out;
   border-radius: 100%;
   height: 14px;
@@ -58468,15 +58534,12 @@ Array [
   position: relative;
   width: 14px;
   background-color: inherit;
-  border: solid 1px rgba(0, 0, 0, 0.10);
+  border: solid 1px rgba(0,0,0,0.10);
   opacity: 0.4;
-  disabled: ;
-  -webkit-transition: background 0.1s ease-out;
-  -moz-transition: background 0.1s ease-out;
 }
 
-.css-5,
-[data-css-5] {
+.emotion-3 {
+  -webkit-transition: background 0.1s ease-out;
   transition: background 0.1s ease-out;
   border-radius: 100%;
   height: 14px;
@@ -58484,16 +58547,11 @@ Array [
   position: relative;
   width: 14px;
   background-color: #4C8EFF;
-  border: solid 1px rgba(0, 0, 0, 0.10);
+  border: solid 1px rgba(0,0,0,0.10);
   opacity: 0.4;
-  disabled: ;
-  selected: ;
-  -webkit-transition: background 0.1s ease-out;
-  -moz-transition: background 0.1s ease-out;
 }
 
-.css-5:hover,
-[data-css-5]:hover {
+.emotion-3:hover {
   border: solid 1px #4C8EFF;
 }
 
@@ -58525,7 +58583,9 @@ Array [
         }
       >
         <div
-          className="css-0"
+          className="emotion-0"
+          disabled={false}
+          selected={false}
         >
           <div
             style={
@@ -58566,7 +58626,9 @@ Array [
         }
       >
         <div
-          className="css-2"
+          className="emotion-1"
+          disabled={false}
+          selected={true}
         >
           <div
             style={
@@ -58605,7 +58667,9 @@ Array [
         }
       >
         <div
-          className="css-4"
+          className="emotion-2"
+          disabled={true}
+          selected={false}
         >
           <div
             style={
@@ -58644,7 +58708,9 @@ Array [
         }
       >
         <div
-          className="css-5"
+          className="emotion-3"
+          disabled={true}
+          selected={true}
         >
           <div
             style={
@@ -180923,8 +180989,7 @@ Array [
 
 exports[`Storyshots Devices/List Current computer 1`] = `
 Array [
-  .css-0,
-[data-css-1]:hover {
+  .emotion-0:hover {
   background-color: #EBF2FC;
 }
 
@@ -181049,7 +181114,7 @@ Array [
                 }
               >
                 <div
-                  className="box2_horizontal box2_fullWidth css-1"
+                  className="box2_horizontal box2_fullWidth emotion-0"
                   style={
                     Object {
                       "alignItems": "center",
@@ -181165,7 +181230,7 @@ Array [
                 }
               >
                 <div
-                  className="box2_horizontal box2_fullWidth css-1"
+                  className="box2_horizontal box2_fullWidth emotion-0"
                   style={
                     Object {
                       "alignItems": "center",
@@ -181289,7 +181354,7 @@ Array [
                 }
               >
                 <div
-                  className="box2_horizontal box2_fullWidth css-1"
+                  className="box2_horizontal box2_fullWidth emotion-0"
                   style={
                     Object {
                       "alignItems": "center",
@@ -181483,8 +181548,7 @@ Array [
 
 exports[`Storyshots Devices/List Loading 1`] = `
 Array [
-  .css-0,
-[data-css-1]:hover {
+  .emotion-0:hover {
   background-color: #EBF2FC;
 }
 
@@ -181623,7 +181687,7 @@ Array [
                 }
               >
                 <div
-                  className="box2_horizontal box2_fullWidth css-1"
+                  className="box2_horizontal box2_fullWidth emotion-0"
                   style={
                     Object {
                       "alignItems": "center",
@@ -181739,7 +181803,7 @@ Array [
                 }
               >
                 <div
-                  className="box2_horizontal box2_fullWidth css-1"
+                  className="box2_horizontal box2_fullWidth emotion-0"
                   style={
                     Object {
                       "alignItems": "center",
@@ -181863,7 +181927,7 @@ Array [
                 }
               >
                 <div
-                  className="box2_horizontal box2_fullWidth css-1"
+                  className="box2_horizontal box2_fullWidth emotion-0"
                   style={
                     Object {
                       "alignItems": "center",
@@ -182057,8 +182121,7 @@ Array [
 
 exports[`Storyshots Devices/List Newly added device 1`] = `
 Array [
-  .css-0,
-[data-css-1]:hover {
+  .emotion-0:hover {
   background-color: #EBF2FC;
 }
 
@@ -182183,7 +182246,7 @@ Array [
                 }
               >
                 <div
-                  className="box2_horizontal box2_fullWidth css-1"
+                  className="box2_horizontal box2_fullWidth emotion-0"
                   style={
                     Object {
                       "alignItems": "center",
@@ -182299,7 +182362,7 @@ Array [
                 }
               >
                 <div
-                  className="box2_horizontal box2_fullWidth css-1"
+                  className="box2_horizontal box2_fullWidth emotion-0"
                   style={
                     Object {
                       "alignItems": "center",
@@ -182423,7 +182486,7 @@ Array [
                 }
               >
                 <div
-                  className="box2_horizontal box2_fullWidth css-1"
+                  className="box2_horizontal box2_fullWidth emotion-0"
                   style={
                     Object {
                       "alignItems": "center",
@@ -182547,7 +182610,7 @@ Array [
                 }
               >
                 <div
-                  className="box2_horizontal box2_fullWidth css-1"
+                  className="box2_horizontal box2_fullWidth emotion-0"
                   style={
                     Object {
                       "alignItems": "center",
@@ -182772,8 +182835,7 @@ Array [
 
 exports[`Storyshots Devices/List Newly revoked device 1`] = `
 Array [
-  .css-0,
-[data-css-1]:hover {
+  .emotion-0:hover {
   background-color: #EBF2FC;
 }
 
@@ -182898,7 +182960,7 @@ Array [
                 }
               >
                 <div
-                  className="box2_horizontal box2_fullWidth css-1"
+                  className="box2_horizontal box2_fullWidth emotion-0"
                   style={
                     Object {
                       "alignItems": "center",
@@ -183014,7 +183076,7 @@ Array [
                 }
               >
                 <div
-                  className="box2_horizontal box2_fullWidth css-1"
+                  className="box2_horizontal box2_fullWidth emotion-0"
                   style={
                     Object {
                       "alignItems": "center",
@@ -183138,7 +183200,7 @@ Array [
                 }
               >
                 <div
-                  className="box2_horizontal box2_fullWidth css-1"
+                  className="box2_horizontal box2_fullWidth emotion-0"
                   style={
                     Object {
                       "alignItems": "center",
@@ -183343,7 +183405,7 @@ Array [
                 }
               >
                 <div
-                  className="box2_horizontal box2_fullWidth css-1"
+                  className="box2_horizontal box2_fullWidth emotion-0"
                   style={
                     Object {
                       "alignItems": "center",
@@ -183475,7 +183537,7 @@ Array [
                 }
               >
                 <div
-                  className="box2_horizontal box2_fullWidth css-1"
+                  className="box2_horizontal box2_fullWidth emotion-0"
                   style={
                     Object {
                       "alignItems": "center",
@@ -183607,7 +183669,7 @@ Array [
                 }
               >
                 <div
-                  className="box2_horizontal box2_fullWidth css-1"
+                  className="box2_horizontal box2_fullWidth emotion-0"
                   style={
                     Object {
                       "alignItems": "center",
@@ -183775,8 +183837,7 @@ Array [
 
 exports[`Storyshots Devices/List Revoked expanded 1`] = `
 Array [
-  .css-0,
-[data-css-1]:hover {
+  .emotion-0:hover {
   background-color: #EBF2FC;
 }
 
@@ -183901,7 +183962,7 @@ Array [
                 }
               >
                 <div
-                  className="box2_horizontal box2_fullWidth css-1"
+                  className="box2_horizontal box2_fullWidth emotion-0"
                   style={
                     Object {
                       "alignItems": "center",
@@ -184017,7 +184078,7 @@ Array [
                 }
               >
                 <div
-                  className="box2_horizontal box2_fullWidth css-1"
+                  className="box2_horizontal box2_fullWidth emotion-0"
                   style={
                     Object {
                       "alignItems": "center",
@@ -184141,7 +184202,7 @@ Array [
                 }
               >
                 <div
-                  className="box2_horizontal box2_fullWidth css-1"
+                  className="box2_horizontal box2_fullWidth emotion-0"
                   style={
                     Object {
                       "alignItems": "center",
@@ -184346,7 +184407,7 @@ Array [
                 }
               >
                 <div
-                  className="box2_horizontal box2_fullWidth css-1"
+                  className="box2_horizontal box2_fullWidth emotion-0"
                   style={
                     Object {
                       "alignItems": "center",
@@ -184478,7 +184539,7 @@ Array [
                 }
               >
                 <div
-                  className="box2_horizontal box2_fullWidth css-1"
+                  className="box2_horizontal box2_fullWidth emotion-0"
                   style={
                     Object {
                       "alignItems": "center",
@@ -189253,19 +189314,16 @@ Array [
 
 exports[`Storyshots Files DestinationPicker 1`] = `
 Array [
-  .css-0 .fs-path-item-hover-icon,
-[data-css-0] .fs-path-item-hover-icon {
+  .emotion-0 .fs-path-item-hover-icon {
   color: #ffffff;
 }
 
-.css-0 .fs-path-item-hover-icon:hover,
-[data-css-0] .fs-path-item-hover-icon:hover {
-  color: rgba(0, 0, 0, 0.60);
+.emotion-0 .fs-path-item-hover-icon:hover {
+  color: rgba(0,0,0,0.60);
 }
 
-.css-0:hover .fs-path-item-hover-icon,
-[data-css-0]:hover .fs-path-item-hover-icon {
-  color: rgba(0, 0, 0, 0.40);
+.emotion-0:hover .fs-path-item-hover-icon {
+  color: rgba(0,0,0,0.40);
 }
 
 <div
@@ -189780,7 +189838,7 @@ Array [
                         }
                       >
                         <div
-                          className="css-0"
+                          className="emotion-0"
                           style={
                             Object {
                               "alignItems": "center",
@@ -189972,7 +190030,7 @@ Array [
                         }
                       >
                         <div
-                          className="css-0"
+                          className="emotion-0"
                           style={
                             Object {
                               "alignItems": "center",
@@ -190196,7 +190254,7 @@ Array [
                         }
                       >
                         <div
-                          className="css-0"
+                          className="emotion-0"
                           style={
                             Object {
                               "alignItems": "center",
@@ -190388,7 +190446,7 @@ Array [
                         }
                       >
                         <div
-                          className="css-0"
+                          className="emotion-0"
                           style={
                             Object {
                               "alignItems": "center",
@@ -190580,7 +190638,7 @@ Array [
                         }
                       >
                         <div
-                          className="css-0"
+                          className="emotion-0"
                           style={
                             Object {
                               "alignItems": "center",
@@ -190772,7 +190830,7 @@ Array [
                         }
                       >
                         <div
-                          className="css-0"
+                          className="emotion-0"
                           style={
                             Object {
                               "alignItems": "center",
@@ -190964,7 +191022,7 @@ Array [
                         }
                       >
                         <div
-                          className="css-0"
+                          className="emotion-0"
                           style={
                             Object {
                               "alignItems": "center",
@@ -191156,7 +191214,7 @@ Array [
                         }
                       >
                         <div
-                          className="css-0"
+                          className="emotion-0"
                           style={
                             Object {
                               "alignItems": "center",
@@ -196738,19 +196796,16 @@ If you want to let them into this folder and the matching chat, you should eithe
 
 exports[`Storyshots Files ResetRows 1`] = `
 Array [
-  .css-0 .fs-path-item-hover-icon,
-[data-css-0] .fs-path-item-hover-icon {
+  .emotion-0 .fs-path-item-hover-icon {
   color: #ffffff;
 }
 
-.css-0 .fs-path-item-hover-icon:hover,
-[data-css-0] .fs-path-item-hover-icon:hover {
-  color: rgba(0, 0, 0, 0.60);
+.emotion-0 .fs-path-item-hover-icon:hover {
+  color: rgba(0,0,0,0.60);
 }
 
-.css-0:hover .fs-path-item-hover-icon,
-[data-css-0]:hover .fs-path-item-hover-icon {
-  color: rgba(0, 0, 0, 0.40);
+.emotion-0:hover .fs-path-item-hover-icon {
+  color: rgba(0,0,0,0.40);
 }
 
 <div
@@ -197008,7 +197063,7 @@ Array [
                   }
                 >
                   <div
-                    className="css-0"
+                    className="emotion-0"
                     style={
                       Object {
                         "alignItems": "center",
@@ -197200,7 +197255,7 @@ Array [
                   }
                 >
                   <div
-                    className="css-0"
+                    className="emotion-0"
                     style={
                       Object {
                         "alignItems": "center",
@@ -197424,7 +197479,7 @@ Array [
                   }
                 >
                   <div
-                    className="css-0"
+                    className="emotion-0"
                     style={
                       Object {
                         "alignItems": "center",
@@ -197616,7 +197671,7 @@ Array [
                   }
                 >
                   <div
-                    className="css-0"
+                    className="emotion-0"
                     style={
                       Object {
                         "alignItems": "center",
@@ -197808,7 +197863,7 @@ Array [
                   }
                 >
                   <div
-                    className="css-0"
+                    className="emotion-0"
                     style={
                       Object {
                         "alignItems": "center",
@@ -198000,7 +198055,7 @@ Array [
                   }
                 >
                   <div
-                    className="css-0"
+                    className="emotion-0"
                     style={
                       Object {
                         "alignItems": "center",
@@ -198192,7 +198247,7 @@ Array [
                   }
                 >
                   <div
-                    className="css-0"
+                    className="emotion-0"
                     style={
                       Object {
                         "alignItems": "center",
@@ -198384,7 +198439,7 @@ Array [
                   }
                 >
                   <div
-                    className="css-0"
+                    className="emotion-0"
                     style={
                       Object {
                         "alignItems": "center",
@@ -199269,19 +199324,16 @@ Array [
 
 exports[`Storyshots Files Root 1`] = `
 Array [
-  .css-0 .fs-path-item-hover-icon,
-[data-css-0] .fs-path-item-hover-icon {
+  .emotion-0 .fs-path-item-hover-icon {
   color: #ffffff;
 }
 
-.css-0 .fs-path-item-hover-icon:hover,
-[data-css-0] .fs-path-item-hover-icon:hover {
-  color: rgba(0, 0, 0, 0.60);
+.emotion-0 .fs-path-item-hover-icon:hover {
+  color: rgba(0,0,0,0.60);
 }
 
-.css-0:hover .fs-path-item-hover-icon,
-[data-css-0]:hover .fs-path-item-hover-icon {
-  color: rgba(0, 0, 0, 0.40);
+.emotion-0:hover .fs-path-item-hover-icon {
+  color: rgba(0,0,0,0.40);
 }
 
 <div
@@ -199539,7 +199591,7 @@ Array [
                   }
                 >
                   <div
-                    className="css-0"
+                    className="emotion-0"
                     style={
                       Object {
                         "alignItems": "center",
@@ -199731,7 +199783,7 @@ Array [
                   }
                 >
                   <div
-                    className="css-0"
+                    className="emotion-0"
                     style={
                       Object {
                         "alignItems": "center",
@@ -199955,7 +200007,7 @@ Array [
                   }
                 >
                   <div
-                    className="css-0"
+                    className="emotion-0"
                     style={
                       Object {
                         "alignItems": "center",
@@ -200147,7 +200199,7 @@ Array [
                   }
                 >
                   <div
-                    className="css-0"
+                    className="emotion-0"
                     style={
                       Object {
                         "alignItems": "center",
@@ -200339,7 +200391,7 @@ Array [
                   }
                 >
                   <div
-                    className="css-0"
+                    className="emotion-0"
                     style={
                       Object {
                         "alignItems": "center",
@@ -200531,7 +200583,7 @@ Array [
                   }
                 >
                   <div
-                    className="css-0"
+                    className="emotion-0"
                     style={
                       Object {
                         "alignItems": "center",
@@ -200723,7 +200775,7 @@ Array [
                   }
                 >
                   <div
-                    className="css-0"
+                    className="emotion-0"
                     style={
                       Object {
                         "alignItems": "center",
@@ -200915,7 +200967,7 @@ Array [
                   }
                 >
                   <div
-                    className="css-0"
+                    className="emotion-0"
                     style={
                       Object {
                         "alignItems": "center",
@@ -201800,29 +201852,24 @@ Array [
 
 exports[`Storyshots Files Rows 1`] = `
 Array [
-  .css-0 .fs-path-item-hover-icon,
-[data-css-0] .fs-path-item-hover-icon {
+  .emotion-0 .fs-path-item-hover-icon {
   color: #ffffff;
 }
 
-.css-0 .fs-path-item-hover-icon:hover,
-[data-css-0] .fs-path-item-hover-icon:hover {
-  color: rgba(0, 0, 0, 0.60);
+.emotion-0 .fs-path-item-hover-icon:hover {
+  color: rgba(0,0,0,0.60);
 }
 
-.css-0:hover .fs-path-item-hover-icon,
-[data-css-0]:hover .fs-path-item-hover-icon {
-  color: rgba(0, 0, 0, 0.40);
+.emotion-0:hover .fs-path-item-hover-icon {
+  color: rgba(0,0,0,0.40);
 }
 
-.css-2 .fs-path-item-editing-trash-icon,
-[data-css-2] .fs-path-item-editing-trash-icon {
-  color: rgba(0, 0, 0, 0.40);
+.emotion-1 .fs-path-item-editing-trash-icon {
+  color: rgba(0,0,0,0.40);
 }
 
-.css-2 .fs-path-item-editing-trash-icon:hover,
-[data-css-2] .fs-path-item-editing-trash-icon:hover {
-  color: rgba(0, 0, 0, 0.60);
+.emotion-1 .fs-path-item-editing-trash-icon:hover {
+  color: rgba(0,0,0,0.60);
 }
 
 <div
@@ -201855,7 +201902,7 @@ Array [
             }
           >
             <div
-              className="css-0"
+              className="emotion-0"
               style={
                 Object {
                   "alignItems": "center",
@@ -202194,7 +202241,7 @@ Array [
                   </div>
                 </div>
                 <div
-                  className="css-2"
+                  className="emotion-1"
                   onClick={[Function]}
                   onMouseDown={[Function]}
                   onMouseUp={[Function]}
@@ -202402,7 +202449,7 @@ Array [
                   </div>
                 </div>
                 <div
-                  className="css-2"
+                  className="emotion-1"
                   onClick={[Function]}
                   onMouseDown={[Function]}
                   onMouseUp={[Function]}
@@ -202637,7 +202684,7 @@ Array [
                   </div>
                 </div>
                 <div
-                  className="css-2"
+                  className="emotion-1"
                   onClick={[Function]}
                   onMouseDown={[Function]}
                   onMouseUp={[Function]}
@@ -202851,7 +202898,7 @@ Array [
                   </div>
                 </div>
                 <div
-                  className="css-2"
+                  className="emotion-1"
                   onClick={[Function]}
                   onMouseDown={[Function]}
                   onMouseUp={[Function]}
@@ -203680,7 +203727,7 @@ Array [
             }
           >
             <div
-              className="css-0"
+              className="emotion-0"
               style={
                 Object {
                   "alignItems": "center",
@@ -203901,7 +203948,7 @@ Array [
             }
           >
             <div
-              className="css-0"
+              className="emotion-0"
               style={
                 Object {
                   "alignItems": "center",
@@ -204122,7 +204169,7 @@ Array [
             }
           >
             <div
-              className="css-0"
+              className="emotion-0"
               style={
                 Object {
                   "alignItems": "center",
@@ -204483,7 +204530,7 @@ Array [
             }
           >
             <div
-              className="css-0"
+              className="emotion-0"
               style={
                 Object {
                   "alignItems": "center",
@@ -204707,7 +204754,7 @@ Array [
             }
           >
             <div
-              className="css-0"
+              className="emotion-0"
               style={
                 Object {
                   "alignItems": "center",
@@ -204955,7 +205002,7 @@ Array [
             }
           >
             <div
-              className="css-0"
+              className="emotion-0"
               style={
                 Object {
                   "alignItems": "center",
@@ -205147,7 +205194,7 @@ Array [
             }
           >
             <div
-              className="css-0"
+              className="emotion-0"
               style={
                 Object {
                   "alignItems": "center",
@@ -205392,7 +205439,7 @@ Array [
             }
           >
             <div
-              className="css-0"
+              className="emotion-0"
               style={
                 Object {
                   "alignItems": "center",
@@ -205634,7 +205681,7 @@ Array [
             }
           >
             <div
-              className="css-0"
+              className="emotion-0"
               style={
                 Object {
                   "alignItems": "center",
@@ -205900,7 +205947,7 @@ Array [
             }
           >
             <div
-              className="css-0"
+              className="emotion-0"
               style={
                 Object {
                   "alignItems": "center",
@@ -206211,7 +206258,7 @@ Array [
             }
           >
             <div
-              className="css-0"
+              className="emotion-0"
               style={
                 Object {
                   "alignItems": "center",
@@ -210191,32 +210238,29 @@ Array [
 
 exports[`Storyshots Git/New TeamRepo 1`] = `
 Array [
-  .css-0,
-[data-css-0] {
+  .emotion-0 {
   display: -webkit-box;
-  display: -moz-box;
-  display: -ms-flexbox;
   display: -webkit-flex;
+  display: -ms-flexbox;
   display: flex;
+  -webkit-flex-direction: row;
+  -ms-flex-direction: row;
   flex-direction: row;
   cursor: pointer;
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
   align-items: center;
-  border-color: rgba(0, 0, 0, 0.10);
+  border-color: rgba(0,0,0,0.10);
   border-radius: 4px;
   border-style: solid;
   border-width: 1px;
-  color: rgba(0, 0, 0, 0.40);
+  color: rgba(0,0,0,0.40);
   padding-right: 16px;
   width: 100%;
-  -webkit-box-orient: horizontal;
-  -webkit-box-direction: normal;
-  -webkit-flex-direction: row;
-  -webkit-box-align: center;
-  -webkit-align-items: center;
 }
 
-.css-0:hover,
-[data-css-0]:hover {
+.emotion-0:hover {
   border: solid 1px #4C8EFF;
   color: #4C8EFF;
 }
@@ -210320,7 +210364,7 @@ Array [
                 }
               >
                 <div
-                  className="css-0"
+                  className="emotion-0"
                   disabled={false}
                 >
                   <div
@@ -211879,29 +211923,26 @@ Array [
 
 exports[`Storyshots Login/Login Error 1`] = `
 Array [
-  .css-0,
-[data-css-0] {
+  .emotion-0 {
   display: -webkit-box;
-  display: -moz-box;
-  display: -ms-flexbox;
   display: -webkit-flex;
+  display: -ms-flexbox;
   display: flex;
+  -webkit-flex-direction: row;
+  -ms-flex-direction: row;
   flex-direction: row;
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
   align-items: center;
   border: solid 1px #e6e6e6;
   border-radius: 4px;
   color: #e6e6e6;
   padding-right: 16px;
   width: 270px;
-  -webkit-box-orient: horizontal;
-  -webkit-box-direction: normal;
-  -webkit-flex-direction: row;
-  -webkit-box-align: center;
-  -webkit-align-items: center;
 }
 
-.css-0:hover,
-[data-css-0]:hover {
+.emotion-0:hover {
   border: solid 1px #73A6FF;
   color: #73A6FF;
 }
@@ -211970,7 +212011,7 @@ Array [
           }
         >
           <div
-            className="css-0"
+            className="emotion-0"
             onClick={[Function]}
           >
             <div
@@ -212277,29 +212318,26 @@ Array [
 
 exports[`Storyshots Login/Login Multiple previous users 1`] = `
 Array [
-  .css-0,
-[data-css-0] {
+  .emotion-0 {
   display: -webkit-box;
-  display: -moz-box;
-  display: -ms-flexbox;
   display: -webkit-flex;
+  display: -ms-flexbox;
   display: flex;
+  -webkit-flex-direction: row;
+  -ms-flex-direction: row;
   flex-direction: row;
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
   align-items: center;
   border: solid 1px #e6e6e6;
   border-radius: 4px;
   color: #e6e6e6;
   padding-right: 16px;
   width: 270px;
-  -webkit-box-orient: horizontal;
-  -webkit-box-direction: normal;
-  -webkit-flex-direction: row;
-  -webkit-box-align: center;
-  -webkit-align-items: center;
 }
 
-.css-0:hover,
-[data-css-0]:hover {
+.emotion-0:hover {
   border: solid 1px #73A6FF;
   color: #73A6FF;
 }
@@ -212368,7 +212406,7 @@ Array [
           }
         >
           <div
-            className="css-0"
+            className="emotion-0"
             onClick={[Function]}
           >
             <div
@@ -212664,29 +212702,26 @@ Array [
 
 exports[`Storyshots Login/Login Single previous user 1`] = `
 Array [
-  .css-0,
-[data-css-0] {
+  .emotion-0 {
   display: -webkit-box;
-  display: -moz-box;
-  display: -ms-flexbox;
   display: -webkit-flex;
+  display: -ms-flexbox;
   display: flex;
+  -webkit-flex-direction: row;
+  -ms-flex-direction: row;
   flex-direction: row;
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
   align-items: center;
   border: solid 1px #e6e6e6;
   border-radius: 4px;
   color: #e6e6e6;
   padding-right: 16px;
   width: 270px;
-  -webkit-box-orient: horizontal;
-  -webkit-box-direction: normal;
-  -webkit-flex-direction: row;
-  -webkit-box-align: center;
-  -webkit-align-items: center;
 }
 
-.css-0:hover,
-[data-css-0]:hover {
+.emotion-0:hover {
   border: solid 1px #73A6FF;
   color: #73A6FF;
 }
@@ -212755,7 +212790,7 @@ Array [
           }
         >
           <div
-            className="css-0"
+            className="emotion-0"
             onClick={[Function]}
           >
             <div
@@ -226856,13 +226891,14 @@ Array [
 
 exports[`Storyshots Profile/EditAvatar Has 1`] = `
 Array [
-  .css-0,
-[data-css-0] {
+  .emotion-0 {
   background-color: #e6e6e6;
   border-color: #cccccc;
   border-style: dotted;
   border-width: 4px;
   cursor: pointer;
+  -webkit-flex: 0;
+  -ms-flex: 0;
   flex: 0;
   height: 175px;
   margin-bottom: 16px;
@@ -226870,36 +226906,43 @@ Array [
   overflow: hidden;
   position: relative;
   width: 175px;
-  -webkit-flex: 0;
 }
 
-.css-0.filled,
-[data-css-0].filled {
+.emotion-0.filled {
   background-color: #ffffff;
   border-color: #e6e6e6;
   border-style: solid;
+  cursor: -webkit--webkit-grab;
+  cursor: -moz--webkit-grab;
   cursor: -webkit-grab;
 }
 
-.css-0.filled:active,
-[data-css-0].filled:active {
+.emotion-0.filled:active {
+  cursor: -webkit--webkit-grabbing;
+  cursor: -moz--webkit-grabbing;
   cursor: -webkit-grabbing;
 }
 
-.css-0.filled:hover,
-[data-css-0].filled:hover {
+.emotion-0.filled:hover {
   background-color: #ffffff;
   border-color: #e6e6e6;
 }
 
-.css-0:hover,
-[data-css-0]:hover {
-  border-color: rgba(0, 0, 0, 0.40);
+.emotion-0:hover {
+  border-color: rgba(0,0,0,0.40);
 }
 
-.css-0:hover .icon,
-[data-css-0]:hover .icon {
-  color: rgba(0, 0, 0, 0.40);
+.emotion-0:hover .icon {
+  color: rgba(0,0,0,0.40);
+}
+
+.dropping .emotion-0 {
+  background-color: rgba(51,160,255,0.6);
+  border-color: rgba(51,160,255,0.6);
+}
+
+.dropping .emotion-0 .icon {
+  color: rgba(51,160,255,0.6);
 }
 
 <div
@@ -227021,7 +227064,7 @@ Array [
               .
             </span>
             <div
-              className="css-0"
+              className=" emotion-0"
               onClick={[Function]}
               style={
                 Object {
@@ -227213,13 +227256,14 @@ Array [
 
 exports[`Storyshots Profile/EditAvatar Missing 1`] = `
 Array [
-  .css-0,
-[data-css-0] {
+  .emotion-0 {
   background-color: #e6e6e6;
   border-color: #cccccc;
   border-style: dotted;
   border-width: 4px;
   cursor: pointer;
+  -webkit-flex: 0;
+  -ms-flex: 0;
   flex: 0;
   height: 175px;
   margin-bottom: 16px;
@@ -227227,36 +227271,43 @@ Array [
   overflow: hidden;
   position: relative;
   width: 175px;
-  -webkit-flex: 0;
 }
 
-.css-0.filled,
-[data-css-0].filled {
+.emotion-0.filled {
   background-color: #ffffff;
   border-color: #e6e6e6;
   border-style: solid;
+  cursor: -webkit--webkit-grab;
+  cursor: -moz--webkit-grab;
   cursor: -webkit-grab;
 }
 
-.css-0.filled:active,
-[data-css-0].filled:active {
+.emotion-0.filled:active {
+  cursor: -webkit--webkit-grabbing;
+  cursor: -moz--webkit-grabbing;
   cursor: -webkit-grabbing;
 }
 
-.css-0.filled:hover,
-[data-css-0].filled:hover {
+.emotion-0.filled:hover {
   background-color: #ffffff;
   border-color: #e6e6e6;
 }
 
-.css-0:hover,
-[data-css-0]:hover {
-  border-color: rgba(0, 0, 0, 0.40);
+.emotion-0:hover {
+  border-color: rgba(0,0,0,0.40);
 }
 
-.css-0:hover .icon,
-[data-css-0]:hover .icon {
-  color: rgba(0, 0, 0, 0.40);
+.emotion-0:hover .icon {
+  color: rgba(0,0,0,0.40);
+}
+
+.dropping .emotion-0 {
+  background-color: rgba(51,160,255,0.6);
+  border-color: rgba(51,160,255,0.6);
+}
+
+.dropping .emotion-0 .icon {
+  color: rgba(51,160,255,0.6);
 }
 
 <div
@@ -227378,7 +227429,7 @@ Array [
               .
             </span>
             <div
-              className="css-0"
+              className=" emotion-0"
               onClick={[Function]}
               style={
                 Object {
@@ -304197,8 +304248,7 @@ Array [
 
 exports[`Storyshots Provision/SelectOtherDevice Normal 1`] = `
 Array [
-  .css-0,
-[data-css-1]:hover {
+  .emotion-0:hover {
   background-color: #EBF2FC;
 }
 
@@ -304335,7 +304385,7 @@ Array [
                   }
                 >
                   <div
-                    className="box2_horizontal box2_fullWidth css-1"
+                    className="box2_horizontal box2_fullWidth emotion-0"
                     style={
                       Object {
                         "alignItems": "center",
@@ -304440,7 +304490,7 @@ Array [
                   }
                 >
                   <div
-                    className="box2_horizontal box2_fullWidth css-1"
+                    className="box2_horizontal box2_fullWidth emotion-0"
                     style={
                       Object {
                         "alignItems": "center",
@@ -304559,7 +304609,7 @@ Array [
                   }
                 >
                   <div
-                    className="box2_horizontal box2_fullWidth css-1"
+                    className="box2_horizontal box2_fullWidth emotion-0"
                     style={
                       Object {
                         "alignItems": "center",
@@ -304678,7 +304728,7 @@ Array [
                   }
                 >
                   <div
-                    className="box2_horizontal box2_fullWidth css-1"
+                    className="box2_horizontal box2_fullWidth emotion-0"
                     style={
                       Object {
                         "alignItems": "center",
@@ -304856,8 +304906,7 @@ Array [
 
 exports[`Storyshots Provision/SelectOtherDevice Tons 1`] = `
 Array [
-  .css-0,
-[data-css-1]:hover {
+  .emotion-0:hover {
   background-color: #EBF2FC;
 }
 
@@ -304994,7 +305043,7 @@ Array [
                   }
                 >
                   <div
-                    className="box2_horizontal box2_fullWidth css-1"
+                    className="box2_horizontal box2_fullWidth emotion-0"
                     style={
                       Object {
                         "alignItems": "center",
@@ -305099,7 +305148,7 @@ Array [
                   }
                 >
                   <div
-                    className="box2_horizontal box2_fullWidth css-1"
+                    className="box2_horizontal box2_fullWidth emotion-0"
                     style={
                       Object {
                         "alignItems": "center",
@@ -305218,7 +305267,7 @@ Array [
                   }
                 >
                   <div
-                    className="box2_horizontal box2_fullWidth css-1"
+                    className="box2_horizontal box2_fullWidth emotion-0"
                     style={
                       Object {
                         "alignItems": "center",
@@ -305343,7 +305392,7 @@ Array [
                   }
                 >
                   <div
-                    className="box2_horizontal box2_fullWidth css-1"
+                    className="box2_horizontal box2_fullWidth emotion-0"
                     style={
                       Object {
                         "alignItems": "center",
@@ -305462,7 +305511,7 @@ Array [
                   }
                 >
                   <div
-                    className="box2_horizontal box2_fullWidth css-1"
+                    className="box2_horizontal box2_fullWidth emotion-0"
                     style={
                       Object {
                         "alignItems": "center",
@@ -305581,7 +305630,7 @@ Array [
                   }
                 >
                   <div
-                    className="box2_horizontal box2_fullWidth css-1"
+                    className="box2_horizontal box2_fullWidth emotion-0"
                     style={
                       Object {
                         "alignItems": "center",
@@ -305706,7 +305755,7 @@ Array [
                   }
                 >
                   <div
-                    className="box2_horizontal box2_fullWidth css-1"
+                    className="box2_horizontal box2_fullWidth emotion-0"
                     style={
                       Object {
                         "alignItems": "center",
@@ -305825,7 +305874,7 @@ Array [
                   }
                 >
                   <div
-                    className="box2_horizontal box2_fullWidth css-1"
+                    className="box2_horizontal box2_fullWidth emotion-0"
                     style={
                       Object {
                         "alignItems": "center",
@@ -305944,7 +305993,7 @@ Array [
                   }
                 >
                   <div
-                    className="box2_horizontal box2_fullWidth css-1"
+                    className="box2_horizontal box2_fullWidth emotion-0"
                     style={
                       Object {
                         "alignItems": "center",
@@ -306069,7 +306118,7 @@ Array [
                   }
                 >
                   <div
-                    className="box2_horizontal box2_fullWidth css-1"
+                    className="box2_horizontal box2_fullWidth emotion-0"
                     style={
                       Object {
                         "alignItems": "center",
@@ -319875,8 +319924,8 @@ Array [
 
 exports[`Storyshots Settings/Chat Default 1`] = `
 Array [
-  .css-0,
-[data-css-0] {
+  .emotion-0 {
+  -webkit-transition: background 0.1s ease-out;
   transition: background 0.1s ease-out;
   border-radius: 100%;
   height: 14px;
@@ -319884,19 +319933,16 @@ Array [
   position: relative;
   width: 14px;
   background-color: inherit;
-  border: solid 1px rgba(0, 0, 0, 0.10);
+  border: solid 1px rgba(0,0,0,0.10);
   opacity: 1;
-  -webkit-transition: background 0.1s ease-out;
-  -moz-transition: background 0.1s ease-out;
 }
 
-.css-0:hover,
-[data-css-0]:hover {
+.emotion-0:hover {
   border: solid 1px #4C8EFF;
 }
 
-.css-2,
-[data-css-2] {
+.emotion-1 {
+  -webkit-transition: background 0.1s ease-out;
   transition: background 0.1s ease-out;
   border-radius: 100%;
   height: 14px;
@@ -319904,15 +319950,11 @@ Array [
   position: relative;
   width: 14px;
   background-color: #4C8EFF;
-  border: solid 1px rgba(0, 0, 0, 0.10);
+  border: solid 1px rgba(0,0,0,0.10);
   opacity: 1;
-  selected: ;
-  -webkit-transition: background 0.1s ease-out;
-  -moz-transition: background 0.1s ease-out;
 }
 
-.css-2:hover,
-[data-css-2]:hover {
+.emotion-1:hover {
   border: solid 1px #4C8EFF;
 }
 
@@ -319998,7 +320040,9 @@ Array [
               }
             >
               <div
-                className="css-0"
+                className="emotion-0"
+                disabled={false}
+                selected={false}
               >
                 <div
                   style={
@@ -320041,7 +320085,9 @@ Array [
               }
             >
               <div
-                className="css-2"
+                className="emotion-1"
+                disabled={false}
+                selected={true}
               >
                 <div
                   style={
@@ -320433,7 +320479,9 @@ Array [
               }
             >
               <div
-                className="css-0"
+                className="emotion-0"
+                disabled={false}
+                selected={false}
               >
                 <div
                   style={
@@ -320556,8 +320604,8 @@ Array [
 
 exports[`Storyshots Settings/Chat Error 1`] = `
 Array [
-  .css-0,
-[data-css-0] {
+  .emotion-0 {
+  -webkit-transition: background 0.1s ease-out;
   transition: background 0.1s ease-out;
   border-radius: 100%;
   height: 14px;
@@ -320565,19 +320613,16 @@ Array [
   position: relative;
   width: 14px;
   background-color: inherit;
-  border: solid 1px rgba(0, 0, 0, 0.10);
+  border: solid 1px rgba(0,0,0,0.10);
   opacity: 1;
-  -webkit-transition: background 0.1s ease-out;
-  -moz-transition: background 0.1s ease-out;
 }
 
-.css-0:hover,
-[data-css-0]:hover {
+.emotion-0:hover {
   border: solid 1px #4C8EFF;
 }
 
-.css-2,
-[data-css-2] {
+.emotion-1 {
+  -webkit-transition: background 0.1s ease-out;
   transition: background 0.1s ease-out;
   border-radius: 100%;
   height: 14px;
@@ -320585,15 +320630,11 @@ Array [
   position: relative;
   width: 14px;
   background-color: #4C8EFF;
-  border: solid 1px rgba(0, 0, 0, 0.10);
+  border: solid 1px rgba(0,0,0,0.10);
   opacity: 1;
-  selected: ;
-  -webkit-transition: background 0.1s ease-out;
-  -moz-transition: background 0.1s ease-out;
 }
 
-.css-2:hover,
-[data-css-2]:hover {
+.emotion-1:hover {
   border: solid 1px #4C8EFF;
 }
 
@@ -320679,7 +320720,9 @@ Array [
               }
             >
               <div
-                className="css-0"
+                className="emotion-0"
+                disabled={false}
+                selected={false}
               >
                 <div
                   style={
@@ -320722,7 +320765,9 @@ Array [
               }
             >
               <div
-                className="css-2"
+                className="emotion-1"
+                disabled={false}
+                selected={true}
               >
                 <div
                   style={
@@ -321114,7 +321159,9 @@ Array [
               }
             >
               <div
-                className="css-0"
+                className="emotion-0"
+                disabled={false}
+                selected={false}
               >
                 <div
                   style={
@@ -321250,8 +321297,8 @@ Array [
 
 exports[`Storyshots Settings/Chat Load Error 1`] = `
 Array [
-  .css-0,
-[data-css-0] {
+  .emotion-0 {
+  -webkit-transition: background 0.1s ease-out;
   transition: background 0.1s ease-out;
   border-radius: 100%;
   height: 14px;
@@ -321259,15 +321306,12 @@ Array [
   position: relative;
   width: 14px;
   background-color: inherit;
-  border: solid 1px rgba(0, 0, 0, 0.10);
+  border: solid 1px rgba(0,0,0,0.10);
   opacity: 0.4;
-  disabled: ;
-  -webkit-transition: background 0.1s ease-out;
-  -moz-transition: background 0.1s ease-out;
 }
 
-.css-1,
-[data-css-1] {
+.emotion-1 {
+  -webkit-transition: background 0.1s ease-out;
   transition: background 0.1s ease-out;
   border-radius: 100%;
   height: 14px;
@@ -321275,16 +321319,11 @@ Array [
   position: relative;
   width: 14px;
   background-color: #4C8EFF;
-  border: solid 1px rgba(0, 0, 0, 0.10);
+  border: solid 1px rgba(0,0,0,0.10);
   opacity: 0.4;
-  disabled: ;
-  selected: ;
-  -webkit-transition: background 0.1s ease-out;
-  -moz-transition: background 0.1s ease-out;
 }
 
-.css-1:hover,
-[data-css-1]:hover {
+.emotion-1:hover {
   border: solid 1px #4C8EFF;
 }
 
@@ -321368,7 +321407,9 @@ Array [
               }
             >
               <div
-                className="css-0"
+                className="emotion-0"
+                disabled={true}
+                selected={false}
               >
                 <div
                   style={
@@ -321409,7 +321450,9 @@ Array [
               }
             >
               <div
-                className="css-1"
+                className="emotion-1"
+                disabled={true}
+                selected={true}
               >
                 <div
                   style={
@@ -321470,7 +321513,9 @@ Array [
               }
             >
               <div
-                className="css-0"
+                className="emotion-0"
+                disabled={true}
+                selected={false}
               >
                 <div
                   style={
@@ -383882,8 +383927,7 @@ Array [
 
 exports[`Storyshots Wallets Wallet List 1`] = `
 Array [
-  .css-0,
-[data-css-1]:hover {
+  .emotion-0:hover {
   background-color: #E0E8F6;
 }
 
@@ -383969,7 +384013,7 @@ Array [
                   }
                 >
                   <div
-                    className="box2_horizontal box2_fullWidth css-1"
+                    className="box2_horizontal box2_fullWidth emotion-0"
                     style={
                       Object {
                         "backgroundColor": "#9f7bec",
@@ -384092,7 +384136,7 @@ Array [
                   }
                 >
                   <div
-                    className="box2_horizontal box2_fullWidth css-1"
+                    className="box2_horizontal box2_fullWidth emotion-0"
                     style={
                       Object {
                         "height": 48,
@@ -384188,7 +384232,7 @@ Array [
                   }
                 >
                   <div
-                    className="box2_horizontal box2_fullWidth css-1"
+                    className="box2_horizontal box2_fullWidth emotion-0"
                     style={
                       Object {
                         "height": 48,
@@ -402303,32 +402347,29 @@ input.lighterPlaceholder::placeholder {
 
 exports[`Storyshots Wallets/SendForm/Participants To other account (multiple accounts) 1`] = `
 Array [
-  .css-0,
-[data-css-0] {
+  .emotion-0 {
   display: -webkit-box;
-  display: -moz-box;
-  display: -ms-flexbox;
   display: -webkit-flex;
+  display: -ms-flexbox;
   display: flex;
+  -webkit-flex-direction: row;
+  -ms-flex-direction: row;
   flex-direction: row;
   cursor: pointer;
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
   align-items: center;
-  border-color: rgba(0, 0, 0, 0.10);
+  border-color: rgba(0,0,0,0.10);
   border-radius: 4px;
   border-style: solid;
   border-width: 1px;
-  color: rgba(0, 0, 0, 0.40);
+  color: rgba(0,0,0,0.40);
   padding-right: 16px;
   width: 100%;
-  -webkit-box-orient: horizontal;
-  -webkit-box-direction: normal;
-  -webkit-flex-direction: row;
-  -webkit-box-align: center;
-  -webkit-align-items: center;
 }
 
-.css-0:hover,
-[data-css-0]:hover {
+.emotion-0:hover {
   border: solid 1px #4C8EFF;
   color: #4C8EFF;
 }
@@ -402428,7 +402469,7 @@ Array [
                   }
                 >
                   <div
-                    className="css-0"
+                    className="emotion-0"
                     disabled={false}
                   >
                     <div
@@ -402574,7 +402615,7 @@ Array [
                   }
                 >
                   <div
-                    className="css-0"
+                    className="emotion-0"
                     disabled={false}
                   >
                     <div
@@ -402719,7 +402760,7 @@ Array [
                   }
                 >
                   <div
-                    className="css-0"
+                    className="emotion-0"
                     disabled={false}
                   >
                     <div
@@ -402865,7 +402906,7 @@ Array [
                   }
                 >
                   <div
-                    className="css-0"
+                    className="emotion-0"
                     disabled={false}
                   >
                     <div
@@ -403023,7 +403064,7 @@ Array [
                   }
                 >
                   <div
-                    className="css-0"
+                    className="emotion-0"
                     disabled={false}
                   >
                     <div
@@ -403169,7 +403210,7 @@ Array [
                   }
                 >
                   <div
-                    className="css-0"
+                    className="emotion-0"
                     disabled={false}
                   >
                     <div
@@ -403266,32 +403307,29 @@ Array [
 
 exports[`Storyshots Wallets/SendForm/Participants To other account (one account) 1`] = `
 Array [
-  .css-0,
-[data-css-0] {
+  .emotion-0 {
   display: -webkit-box;
-  display: -moz-box;
-  display: -ms-flexbox;
   display: -webkit-flex;
+  display: -ms-flexbox;
   display: flex;
+  -webkit-flex-direction: row;
+  -ms-flex-direction: row;
   flex-direction: row;
   cursor: pointer;
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
   align-items: center;
-  border-color: rgba(0, 0, 0, 0.10);
+  border-color: rgba(0,0,0,0.10);
   border-radius: 4px;
   border-style: solid;
   border-width: 1px;
-  color: rgba(0, 0, 0, 0.40);
+  color: rgba(0,0,0,0.40);
   padding-right: 16px;
   width: 100%;
-  -webkit-box-orient: horizontal;
-  -webkit-box-direction: normal;
-  -webkit-flex-direction: row;
-  -webkit-box-align: center;
-  -webkit-align-items: center;
 }
 
-.css-0:hover,
-[data-css-0]:hover {
+.emotion-0:hover {
   border: solid 1px #4C8EFF;
   color: #4C8EFF;
 }
@@ -403379,7 +403417,7 @@ Array [
                 }
               >
                 <div
-                  className="css-0"
+                  className="emotion-0"
                   disabled={false}
                 >
                   <div
@@ -481300,8 +481338,7 @@ Array [
 
 exports[`Storyshots Wallets/Wallet Row Badged 1`] = `
 Array [
-  .css-0,
-[data-css-1]:hover {
+  .emotion-0:hover {
   background-color: #E0E8F6;
 }
 
@@ -481343,7 +481380,7 @@ Array [
         }
       >
         <div
-          className="box2_horizontal box2_fullWidth css-1"
+          className="box2_horizontal box2_fullWidth emotion-0"
           style={
             Object {
               "height": 48,
@@ -481460,8 +481497,7 @@ Array [
 
 exports[`Storyshots Wallets/Wallet Row Default 1`] = `
 Array [
-  .css-0,
-[data-css-1]:hover {
+  .emotion-0:hover {
   background-color: #E0E8F6;
 }
 
@@ -481503,7 +481539,7 @@ Array [
         }
       >
         <div
-          className="box2_horizontal box2_fullWidth css-1"
+          className="box2_horizontal box2_fullWidth emotion-0"
           style={
             Object {
               "backgroundColor": "#9f7bec",
@@ -481622,8 +481658,7 @@ Array [
 
 exports[`Storyshots Wallets/Wallet Row Long 1`] = `
 Array [
-  .css-0,
-[data-css-1]:hover {
+  .emotion-0:hover {
   background-color: #E0E8F6;
 }
 
@@ -481665,7 +481700,7 @@ Array [
         }
       >
         <div
-          className="box2_horizontal box2_fullWidth css-1"
+          className="box2_horizontal box2_fullWidth emotion-0"
           style={
             Object {
               "height": 48,
@@ -481757,8 +481792,7 @@ Array [
 
 exports[`Storyshots Wallets/Wallet Row Secondary 1`] = `
 Array [
-  .css-0,
-[data-css-1]:hover {
+  .emotion-0:hover {
   background-color: #E0E8F6;
 }
 
@@ -481800,7 +481834,7 @@ Array [
         }
       >
         <div
-          className="box2_horizontal box2_fullWidth css-1"
+          className="box2_horizontal box2_fullWidth emotion-0"
           style={
             Object {
               "height": 48,
@@ -482644,39 +482678,35 @@ Array [
 
 exports[`Storyshots Wallets/Wallet/Settings Default 1`] = `
 Array [
-  .css-0,
-[data-css-1]:hover {
-  background-color: #fffdcc;
-}
-
-.css-2,
-[data-css-2] {
+  .emotion-1 {
   display: -webkit-box;
-  display: -moz-box;
-  display: -ms-flexbox;
   display: -webkit-flex;
+  display: -ms-flexbox;
   display: flex;
+  -webkit-flex-direction: row;
+  -ms-flex-direction: row;
   flex-direction: row;
   cursor: pointer;
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
   align-items: center;
-  border-color: rgba(0, 0, 0, 0.10);
+  border-color: rgba(0,0,0,0.10);
   border-radius: 4px;
   border-style: solid;
   border-width: 1px;
-  color: rgba(0, 0, 0, 0.40);
+  color: rgba(0,0,0,0.40);
   padding-right: 16px;
   width: 100%;
-  -webkit-box-orient: horizontal;
-  -webkit-box-direction: normal;
-  -webkit-flex-direction: row;
-  -webkit-box-align: center;
-  -webkit-align-items: center;
 }
 
-.css-2:hover,
-[data-css-2]:hover {
+.emotion-1:hover {
   border: solid 1px #4C8EFF;
   color: #4C8EFF;
+}
+
+.emotion-0:hover {
+  background-color: #fffdcc;
 }
 
 <div
@@ -482850,7 +482880,7 @@ Array [
                   className="box2_horizontal box2_fullWidth"
                 >
                   <span
-                    className="text_BodySemibold css-1"
+                    className="text_BodySemibold emotion-0"
                     style={Object {}}
                   >
                     awesome account
@@ -483139,7 +483169,7 @@ Array [
                     }
                   >
                     <div
-                      className="css-2"
+                      className="emotion-1"
                       disabled={false}
                     >
                       <div
@@ -483331,39 +483361,35 @@ Array [
 
 exports[`Storyshots Wallets/Wallet/Settings Secondary 1`] = `
 Array [
-  .css-0,
-[data-css-1]:hover {
-  background-color: #fffdcc;
-}
-
-.css-2,
-[data-css-2] {
+  .emotion-1 {
   display: -webkit-box;
-  display: -moz-box;
-  display: -ms-flexbox;
   display: -webkit-flex;
+  display: -ms-flexbox;
   display: flex;
+  -webkit-flex-direction: row;
+  -ms-flex-direction: row;
   flex-direction: row;
   cursor: pointer;
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
   align-items: center;
-  border-color: rgba(0, 0, 0, 0.10);
+  border-color: rgba(0,0,0,0.10);
   border-radius: 4px;
   border-style: solid;
   border-width: 1px;
-  color: rgba(0, 0, 0, 0.40);
+  color: rgba(0,0,0,0.40);
   padding-right: 16px;
   width: 100%;
-  -webkit-box-orient: horizontal;
-  -webkit-box-direction: normal;
-  -webkit-flex-direction: row;
-  -webkit-box-align: center;
-  -webkit-align-items: center;
 }
 
-.css-2:hover,
-[data-css-2]:hover {
+.emotion-1:hover {
   border: solid 1px #4C8EFF;
   color: #4C8EFF;
+}
+
+.emotion-0:hover {
+  background-color: #fffdcc;
 }
 
 <div
@@ -483537,7 +483563,7 @@ Array [
                   className="box2_horizontal box2_fullWidth"
                 >
                   <span
-                    className="text_BodySemibold css-1"
+                    className="text_BodySemibold emotion-0"
                     style={Object {}}
                   >
                     some other account
@@ -483832,7 +483858,7 @@ Array [
                     }
                   >
                     <div
-                      className="css-2"
+                      className="emotion-1"
                       disabled={false}
                     >
                       <div

@@ -150016,7 +150016,7 @@ Array [
 ]
 `;
 
-exports[`Storyshots Files/OopsNoAccess private 1`] = `
+exports[`Storyshots Files/Oops no-access private 1`] = `
 Array [
   <div
     style={
@@ -150094,6 +150094,7 @@ Array [
             className="box2_vertical box2_centered"
             style={
               Object {
+                "borderRadius": 3,
                 "height": 380,
                 "width": 560,
               }
@@ -150104,6 +150105,8 @@ Array [
               style={
                 Object {
                   "backgroundColor": "#ff4d61",
+                  "borderTopLeftRadius": 4,
+                  "borderTopRightRadius": 4,
                   "height": 40,
                 }
               }
@@ -150255,7 +150258,7 @@ Array [
 ]
 `;
 
-exports[`Storyshots Files/OopsNoAccess team 1`] = `
+exports[`Storyshots Files/Oops no-access team 1`] = `
 Array [
   <div
     style={
@@ -150333,6 +150336,7 @@ Array [
             className="box2_vertical box2_centered"
             style={
               Object {
+                "borderRadius": 3,
                 "height": 380,
                 "width": 560,
               }
@@ -150343,6 +150347,8 @@ Array [
               style={
                 Object {
                   "backgroundColor": "#ff4d61",
+                  "borderTopLeftRadius": 4,
+                  "borderTopRightRadius": 4,
                   "height": 40,
                 }
               }
@@ -150424,6 +150430,238 @@ Array [
                   }
                 >
                   can access this.
+                </span>
+              </div>
+            </div>
+            <div
+              className="box2_horizontal box2_fullWidth box2_centeredChildren"
+              style={
+                Object {
+                  "paddingBottom": 40,
+                }
+              }
+            >
+              <div
+                onClick={[Function]}
+                onMouseDown={[Function]}
+                onMouseUp={[Function]}
+                style={
+                  Object {
+                    "alignItems": "center",
+                    "alignSelf": "center",
+                    "backgroundColor": "#4C8EFF",
+                    "borderRadius": 4,
+                    "cursor": "pointer",
+                    "display": "inline-block",
+                    "flexDirection": "column",
+                    "height": 32,
+                    "justifyContent": "center",
+                    "lineHeight": "inherit",
+                    "minWidth": undefined,
+                    "paddingLeft": 24,
+                    "paddingRight": 24,
+                    "position": "relative",
+                    "textAlign": "left",
+                    "transform": "none",
+                    "transition": "none",
+                  }
+                }
+              >
+                <div
+                  style={
+                    Object {
+                      "alignItems": "center",
+                      "display": "flex",
+                      "flexDirection": "row",
+                      "height": "100%",
+                      "justifyContent": "center",
+                      "position": "relative",
+                    }
+                  }
+                >
+                  <span
+                    className="text_BodyBig"
+                    style={
+                      Object {
+                        "color": "#ffffff",
+                        "textAlign": "center",
+                        "whiteSpace": "pre",
+                      }
+                    }
+                  >
+                    Got it
+                  </span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div
+      pointerEvents="box-none"
+      style={
+        Object {
+          "position": "absolute",
+        }
+      }
+    />
+    <div
+      id="modal-root"
+    />
+  </div>,
+  <div
+    pointerEvents="box-none"
+    style={
+      Object {
+        "position": "absolute",
+      }
+    }
+  />,
+]
+`;
+
+exports[`Storyshots Files/Oops non-existent 1`] = `
+Array [
+  <div
+    style={
+      Object {
+        "height": "100%",
+        "width": "100%",
+      }
+    }
+  >
+    <div
+      onClick={[Function]}
+      style={
+        Object {
+          "alignItems": "center",
+          "backgroundColor": "rgba(0, 0, 0, 0.50)",
+          "bottom": 0,
+          "display": "flex",
+          "flexDirection": "column",
+          "justifyContent": "center",
+          "left": 0,
+          "paddingBottom": 16,
+          "paddingLeft": 40,
+          "paddingRight": 40,
+          "paddingTop": 16,
+          "position": "absolute",
+          "right": 0,
+          "top": 0,
+          "zIndex": 30,
+        }
+      }
+    >
+      <div
+        style={
+          Object {
+            "display": "flex",
+            "flexDirection": "row",
+            "maxHeight": "100%",
+            "maxWidth": "100%",
+            "position": "relative",
+          }
+        }
+      >
+        <div>
+          <span
+            className="icon color_white_90_on_white hover_color_white_40"
+            onClick={[Function]}
+            style={
+              Object {
+                "cursor": "pointer",
+                "padding": 8,
+                "position": "absolute",
+                "right": -32,
+              }
+            }
+          >
+            
+          </span>
+        </div>
+        <div
+          onClick={[Function]}
+          style={
+            Object {
+              "backgroundColor": "#ffffff",
+              "borderRadius": 4,
+              "boxShadow": "0 2px 5px 0 rgba(0, 0, 0, 0.20)",
+              "display": "flex",
+              "flex": 1,
+              "flexDirection": "column",
+              "maxWidth": "100%",
+              "position": "relative",
+            }
+          }
+        >
+          <div
+            className="box2_vertical box2_centered"
+            style={
+              Object {
+                "borderRadius": 3,
+                "height": 380,
+                "width": 560,
+              }
+            }
+          >
+            <div
+              className="box2_horizontal box2_fullWidth box2_centeredChildren"
+              style={
+                Object {
+                  "backgroundColor": "#ff4d61",
+                  "borderTopLeftRadius": 4,
+                  "borderTopRightRadius": 4,
+                  "height": 40,
+                }
+              }
+            >
+              <span
+                className="text_BodySemibold"
+                style={
+                  Object {
+                    "color": "#ffffff",
+                  }
+                }
+              >
+                Oops.
+              </span>
+            </div>
+            <div
+              className="box2_vertical box2_fullWidth box2_centeredChildren"
+              style={
+                Object {
+                  "flexGrow": 1,
+                }
+              }
+            >
+              <span
+                className="text_Header"
+                style={
+                  Object {
+                    "marginTop": 24,
+                  }
+                }
+              >
+                This file or folder doesn't exist.
+              </span>
+              <div
+                className="box2_horizontal box2_centered"
+                style={
+                  Object {
+                    "marginTop": 16,
+                  }
+                }
+              >
+                <span
+                  className="text_Body"
+                  style={
+                    Object {
+                      "textAlign": "center",
+                    }
+                  }
+                >
+                  Either it was deleted, or the path is incorrect.
                 </span>
               </div>
             </div>

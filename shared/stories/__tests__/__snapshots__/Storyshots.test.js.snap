@@ -134424,114 +134424,89 @@ Array [
       className="box2_vertical box2_fullHeight box2_fullWidth"
     >
       <div
+        className="box2_vertical box2_centered box2_centeredChildren"
         style={
           Object {
-            "display": "flex",
-            "flex": 1,
-            "flexDirection": "column",
+            "flexGrow": 1,
+            "maxHeight": "100%",
+            "maxWidth": "100%",
+            "padding": 16,
           }
         }
       >
+        <span
+          className="text_Header text_center"
+          style={Object {}}
+        >
+          Oops... We're having a hard time loading this page. Try again?
+        </span>
         <div
-          style={
-            Object {
-              "alignItems": "center",
-              "backgroundColor": "#ffffff",
-              "display": "flex",
-              "flexDirection": "row",
-              "justifyContent": "flex-start",
-              "minHeight": 48,
-              "paddingLeft": 16,
-              "paddingRight": 16,
-              "position": "relative",
-            }
-          }
+          className="box2_gap_vertical_tiny"
         />
-        <div
-          className="box2_vertical box2_centered box2_centeredChildren"
+        <span
+          className="text_Body"
+          onClick={[Function]}
           style={
             Object {
-              "flexGrow": 1,
-              "maxHeight": "100%",
-              "maxWidth": "100%",
-              "padding": 16,
+              "cursor": "pointer",
             }
           }
         >
-          <span
-            className="text_Header text_center"
-            style={Object {}}
-          >
-            Oops... We're having a hard time loading this page. Try again?
-          </span>
-          <div
-            className="box2_gap_vertical_tiny"
-          />
-          <span
-            className="text_Body"
-            onClick={[Function]}
-            style={
-              Object {
-                "cursor": "pointer",
-              }
+          I'm curious...
+        </span>
+        <div
+          className="box2_gap_vertical_tiny"
+        />
+        <div
+          onClick={[Function]}
+          onMouseDown={[Function]}
+          onMouseUp={[Function]}
+          style={
+            Object {
+              "alignItems": "center",
+              "alignSelf": "center",
+              "backgroundColor": "#4C8EFF",
+              "borderRadius": 4,
+              "cursor": "pointer",
+              "display": "inline-block",
+              "flexDirection": "column",
+              "height": 32,
+              "justifyContent": "center",
+              "lineHeight": "inherit",
+              "minWidth": undefined,
+              "paddingLeft": 24,
+              "paddingRight": 24,
+              "position": "relative",
+              "textAlign": "left",
+              "transform": "none",
+              "transition": "none",
             }
-          >
-            I'm curious...
-          </span>
+          }
+        >
           <div
-            className="box2_gap_vertical_tiny"
-          />
-          <div
-            onClick={[Function]}
-            onMouseDown={[Function]}
-            onMouseUp={[Function]}
             style={
               Object {
                 "alignItems": "center",
-                "alignSelf": "center",
-                "backgroundColor": "#4C8EFF",
-                "borderRadius": 4,
-                "cursor": "pointer",
-                "display": "inline-block",
-                "flexDirection": "column",
-                "height": 32,
+                "display": "flex",
+                "flexDirection": "row",
+                "height": "100%",
                 "justifyContent": "center",
-                "lineHeight": "inherit",
-                "minWidth": undefined,
-                "paddingLeft": 24,
-                "paddingRight": 24,
                 "position": "relative",
-                "textAlign": "left",
-                "transform": "none",
-                "transition": "none",
               }
             }
           >
-            <div
+            <span
+              className="text_BodyBig"
               style={
                 Object {
-                  "alignItems": "center",
-                  "display": "flex",
-                  "flexDirection": "row",
-                  "height": "100%",
-                  "justifyContent": "center",
-                  "position": "relative",
+                  "color": "#ffffff",
+                  "textAlign": "center",
+                  "whiteSpace": "pre",
                 }
               }
             >
-              <span
-                className="text_BodyBig"
-                style={
-                  Object {
-                    "color": "#ffffff",
-                    "textAlign": "center",
-                    "whiteSpace": "pre",
-                  }
-                }
-              >
-                🙏 Retry
-              </span>
-            </div>
+              🙏 Retry
+            </span>
           </div>
         </div>
       </div>
@@ -134573,6 +134548,130 @@ Array [
       className="box2_vertical box2_fullHeight box2_fullWidth"
     >
       <div
+        className="box2_vertical box2_centered box2_centeredChildren"
+        style={
+          Object {
+            "flexGrow": 1,
+            "maxHeight": "100%",
+            "maxWidth": "100%",
+            "padding": 16,
+          }
+        }
+      >
+        <span
+          className="text_Header text_center"
+          style={Object {}}
+        >
+          Oops... We're having a hard time loading this page. Try again?
+        </span>
+        <div
+          className="box2_gap_vertical_tiny"
+        />
+        <span
+          className="text_Body"
+          onClick={[Function]}
+          style={
+            Object {
+              "cursor": "pointer",
+            }
+          }
+        >
+          I'm curious...
+        </span>
+        <div
+          className="box2_gap_vertical_tiny"
+        />
+        <div
+          onClick={[Function]}
+          onMouseDown={[Function]}
+          onMouseUp={[Function]}
+          style={
+            Object {
+              "alignItems": "center",
+              "alignSelf": "center",
+              "backgroundColor": "#4C8EFF",
+              "borderRadius": 4,
+              "cursor": "pointer",
+              "display": "inline-block",
+              "flexDirection": "column",
+              "height": 32,
+              "justifyContent": "center",
+              "lineHeight": "inherit",
+              "minWidth": undefined,
+              "paddingLeft": 24,
+              "paddingRight": 24,
+              "position": "relative",
+              "textAlign": "left",
+              "transform": "none",
+              "transition": "none",
+            }
+          }
+        >
+          <div
+            style={
+              Object {
+                "alignItems": "center",
+                "display": "flex",
+                "flexDirection": "row",
+                "height": "100%",
+                "justifyContent": "center",
+                "position": "relative",
+              }
+            }
+          >
+            <span
+              className="text_BodyBig"
+              style={
+                Object {
+                  "color": "#ffffff",
+                  "textAlign": "center",
+                  "whiteSpace": "pre",
+                }
+              }
+            >
+              🙏 Retry
+            </span>
+          </div>
+        </div>
+      </div>
+      <div
+        pointerEvents="box-none"
+        style={
+          Object {
+            "position": "absolute",
+          }
+        }
+      />
+    </div>
+    <div
+      id="modal-root"
+    />
+  </div>,
+  <div
+    pointerEvents="box-none"
+    style={
+      Object {
+        "position": "absolute",
+      }
+    }
+  />,
+]
+`;
+
+exports[`Storyshots Common/Reload Reload with back 1`] = `
+Array [
+  <div
+    style={
+      Object {
+        "height": "100%",
+        "width": "100%",
+      }
+    }
+  >
+    <div
+      className="box2_vertical box2_fullHeight box2_fullWidth"
+    >
+      <div
         style={
           Object {
             "display": "flex",
@@ -134595,7 +134694,70 @@ Array [
               "position": "relative",
             }
           }
-        />
+        >
+          <div
+            onClick={[Function]}
+            style={
+              Object {
+                "alignItems": "center",
+                "color": "rgba(0, 0, 0, 0.50)",
+                "cursor": "pointer",
+                "display": "flex",
+                "flexDirection": "row",
+                "position": "absolute",
+                "zIndex": 1,
+              }
+            }
+          >
+            <div>
+              <span
+                className="icon color_black_50"
+                onClick={null}
+                style={
+                  Object {
+                    "marginRight": 6,
+                  }
+                }
+              >
+                
+              </span>
+            </div>
+            <span
+              className="text_BodyPrimaryLink hover-underline"
+              onClick={[Function]}
+              style={
+                Object {
+                  "cursor": "pointer",
+                }
+              }
+            >
+              Back
+            </span>
+          </div>
+          <div
+            style={
+              Object {
+                "alignItems": "center",
+                "bottom": 0,
+                "display": "flex",
+                "flex": 1,
+                "flexDirection": "row",
+                "justifyContent": "center",
+                "left": 0,
+                "position": "absolute",
+                "right": 0,
+                "top": 0,
+              }
+            }
+          >
+            <span
+              className="text_Header"
+              style={Object {}}
+            >
+              Title
+            </span>
+          </div>
+        </div>
         <div
           className="box2_vertical box2_centered box2_centeredChildren"
           style={

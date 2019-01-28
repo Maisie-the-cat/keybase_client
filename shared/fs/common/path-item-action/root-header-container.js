@@ -3,7 +3,7 @@ import * as Types from '../../../constants/types/fs'
 import * as Constants from '../../../constants/fs'
 import * as FsGen from '../../../actions/fs-gen'
 import {namedConnect} from '../../../util/container'
-import Header from './header'
+import Header from './root-header'
 
 type OwnProps = {|
   path: Types.Path,
@@ -49,5 +49,5 @@ export default namedConnect<OwnProps, _, _, _, _>(
   mapStateToProps,
   mapDispatchToProps,
   mergeProps,
-  'PathItemActionHeader'
+  'PathItemActionRootHeader'
 )(Header)

@@ -366235,6 +366235,7 @@ Array [
         className="box2_vertical box2_fullHeight box2_fullWidth"
         style={
           Object {
+            "WebkitAppRegion": "drag",
             "backgroundColor": "#ffffff",
             "position": "relative",
           }
@@ -366244,9 +366245,9 @@ Array [
           className="box2_horizontal box2_fullWidth"
           style={
             Object {
-              "WebkitAppRegion": "drag",
               "justifyContent": "flex-end",
-              "padding": 8,
+              "paddingBottom": 8,
+              "paddingTop": 8,
               "position": "absolute",
               "zIndex": 9,
             }
@@ -366256,6 +366257,11 @@ Array [
             <span
               className="icon color_black_20"
               onClick={null}
+              style={
+                Object {
+                  "padding": 8,
+                }
+              }
             >
               
             </span>
@@ -366342,88 +366348,97 @@ Array [
                   }
                 />
                 <div
-                  onClick={[Function]}
-                  onMouseDown={[Function]}
-                  onMouseUp={[Function]}
+                  className="box2_vertical box2_centered"
                   style={
                     Object {
-                      "alignItems": "center",
-                      "borderRadius": 0,
-                      "cursor": "pointer",
-                      "display": "flex",
-                      "flexDirection": "column",
-                      "height": undefined,
-                      "lineHeight": 0,
-                      "minWidth": undefined,
-                      "position": "relative",
-                      "textAlign": "left",
-                      "transform": "none",
-                      "transition": "none",
+                      "alignSelf": "center",
                     }
                   }
                 >
                   <div
-                    className="avatar avatar-user-size-96"
-                    style={Object {}}
-                  >
-                    <div
-                      className="avatar-background avatar-user-size-96"
-                    />
-                    <div
-                      className="avatar-user-image avatar-user-size-96"
-                      style={
-                        Object {
-                          "backgroundImage": "-webkit-image-set(url('icons/icon-placeholder-avatar-192.png') 1x, url('icons/icon-placeholder-avatar-192.png') 2x, url('icons/icon-placeholder-avatar-960.png') 3x)",
-                          "opacity": undefined,
-                        }
-                      }
-                    />
-                  </div>
-                  <div
+                    onClick={[Function]}
+                    onMouseDown={[Function]}
+                    onMouseUp={[Function]}
                     style={
                       Object {
                         "alignItems": "center",
+                        "borderRadius": 0,
+                        "cursor": "pointer",
                         "display": "flex",
                         "flexDirection": "column",
-                        "justifyContent": "center",
-                        "marginTop": 8,
-                        "textAlign": "center",
-                        "width": "100%",
+                        "height": undefined,
+                        "lineHeight": 0,
+                        "minWidth": undefined,
+                        "position": "relative",
+                        "textAlign": "left",
+                        "transform": "none",
+                        "transition": "none",
                       }
                     }
                   >
-                    <span
-                      className="text_HeaderBig"
+                    <div
+                      className="avatar avatar-user-size-96"
+                      style={Object {}}
+                    >
+                      <div
+                        className="avatar-background avatar-user-size-96"
+                      />
+                      <div
+                        className="avatar-user-image avatar-user-size-96"
+                        style={
+                          Object {
+                            "backgroundImage": "-webkit-image-set(url('icons/icon-placeholder-avatar-192.png') 1x, url('icons/icon-placeholder-avatar-192.png') 2x, url('icons/icon-placeholder-avatar-960.png') 3x)",
+                            "opacity": undefined,
+                          }
+                        }
+                      />
+                    </div>
+                    <div
                       style={
                         Object {
-                          "display": "inline",
-                          "overflow": "hidden",
+                          "alignItems": "center",
+                          "display": "flex",
+                          "flexDirection": "column",
+                          "justifyContent": "center",
+                          "marginTop": 8,
                           "textAlign": "center",
-                          "textOverflow": "ellipsis",
-                          "whiteSpace": "nowrap",
+                          "width": "100%",
                         }
                       }
                     >
                       <span
                         className="text_HeaderBig"
-                        style={Object {}}
+                        style={
+                          Object {
+                            "display": "inline",
+                            "overflow": "hidden",
+                            "textAlign": "center",
+                            "textOverflow": "ellipsis",
+                            "whiteSpace": "nowrap",
+                          }
+                        }
                       >
                         <span
-                          className="text_HeaderBig hover-underline"
-                          style={
-                            Object {
-                              "color": "#ff6f21",
-                              "display": "inline",
-                              "whiteSpace": "nowrap",
-                              "width": "100%",
-                              "wordBreak": "break-all",
-                            }
-                          }
+                          className="text_HeaderBig"
+                          style={Object {}}
                         >
-                          green
+                          <span
+                            className="text_HeaderBig hover-underline"
+                            style={
+                              Object {
+                                "color": "#ff6f21",
+                                "display": "inline",
+                                "whiteSpace": "nowrap",
+                                "width": "100%",
+                                "wordBreak": "break-all",
+                              }
+                            }
+                          >
+                            green
+                          </span>
                         </span>
                       </span>
-                    </span>
+                    </div>
                   </div>
                 </div>
               </div>
@@ -366600,6 +366615,7 @@ Array [
                       style={
                         Object {
                           "flexGrow": 1,
+                          "flexShrink": 1,
                           "marginTop": -1,
                         }
                       }
@@ -366695,6 +366711,7 @@ Array [
                       style={
                         Object {
                           "flexGrow": 1,
+                          "flexShrink": 1,
                           "marginTop": -1,
                         }
                       }
@@ -366790,6 +366807,7 @@ Array [
                       style={
                         Object {
                           "flexGrow": 1,
+                          "flexShrink": 1,
                           "marginTop": -1,
                         }
                       }
@@ -366885,6 +366903,7 @@ Array [
                       style={
                         Object {
                           "flexGrow": 1,
+                          "flexShrink": 1,
                           "marginTop": -1,
                         }
                       }
@@ -366980,6 +366999,7 @@ Array [
                       style={
                         Object {
                           "flexGrow": 1,
+                          "flexShrink": 1,
                           "marginTop": -1,
                         }
                       }
@@ -367075,6 +367095,7 @@ Array [
                       style={
                         Object {
                           "flexGrow": 1,
+                          "flexShrink": 1,
                           "marginTop": -1,
                         }
                       }
@@ -367170,6 +367191,7 @@ Array [
                       style={
                         Object {
                           "flexGrow": 1,
+                          "flexShrink": 1,
                           "marginTop": -1,
                         }
                       }
@@ -367265,6 +367287,7 @@ Array [
                       style={
                         Object {
                           "flexGrow": 1,
+                          "flexShrink": 1,
                           "marginTop": -1,
                         }
                       }
@@ -367360,6 +367383,7 @@ Array [
                       style={
                         Object {
                           "flexGrow": 1,
+                          "flexShrink": 1,
                           "marginTop": -1,
                         }
                       }
@@ -367455,6 +367479,7 @@ Array [
                       style={
                         Object {
                           "flexGrow": 1,
+                          "flexShrink": 1,
                           "marginTop": -1,
                         }
                       }
@@ -367550,6 +367575,7 @@ Array [
                       style={
                         Object {
                           "flexGrow": 1,
+                          "flexShrink": 1,
                           "marginTop": -1,
                         }
                       }
@@ -367645,6 +367671,7 @@ Array [
                       style={
                         Object {
                           "flexGrow": 1,
+                          "flexShrink": 1,
                           "marginTop": -1,
                         }
                       }
@@ -367740,6 +367767,7 @@ Array [
                       style={
                         Object {
                           "flexGrow": 1,
+                          "flexShrink": 1,
                           "marginTop": -1,
                         }
                       }
@@ -367835,6 +367863,7 @@ Array [
                       style={
                         Object {
                           "flexGrow": 1,
+                          "flexShrink": 1,
                           "marginTop": -1,
                         }
                       }
@@ -368091,6 +368120,7 @@ Array [
         className="box2_vertical box2_fullHeight box2_fullWidth"
         style={
           Object {
+            "WebkitAppRegion": "drag",
             "backgroundColor": "#ffffff",
             "position": "relative",
           }
@@ -368100,9 +368130,9 @@ Array [
           className="box2_horizontal box2_fullWidth"
           style={
             Object {
-              "WebkitAppRegion": "drag",
               "justifyContent": "flex-end",
-              "padding": 8,
+              "paddingBottom": 8,
+              "paddingTop": 8,
               "position": "absolute",
               "zIndex": 9,
             }
@@ -368112,6 +368142,11 @@ Array [
             <span
               className="icon color_black_20"
               onClick={null}
+              style={
+                Object {
+                  "padding": 8,
+                }
+              }
             >
               
             </span>
@@ -368198,88 +368233,97 @@ Array [
                   }
                 />
                 <div
-                  onClick={[Function]}
-                  onMouseDown={[Function]}
-                  onMouseUp={[Function]}
+                  className="box2_vertical box2_centered"
                   style={
                     Object {
-                      "alignItems": "center",
-                      "borderRadius": 0,
-                      "cursor": "pointer",
-                      "display": "flex",
-                      "flexDirection": "column",
-                      "height": undefined,
-                      "lineHeight": 0,
-                      "minWidth": undefined,
-                      "position": "relative",
-                      "textAlign": "left",
-                      "transform": "none",
-                      "transition": "none",
+                      "alignSelf": "center",
                     }
                   }
                 >
                   <div
-                    className="avatar avatar-user-size-96"
-                    style={Object {}}
-                  >
-                    <div
-                      className="avatar-background avatar-user-size-96"
-                    />
-                    <div
-                      className="avatar-user-image avatar-user-size-96"
-                      style={
-                        Object {
-                          "backgroundImage": "-webkit-image-set(url('icons/icon-placeholder-avatar-192.png') 1x, url('icons/icon-placeholder-avatar-192.png') 2x, url('icons/icon-placeholder-avatar-960.png') 3x)",
-                          "opacity": undefined,
-                        }
-                      }
-                    />
-                  </div>
-                  <div
+                    onClick={[Function]}
+                    onMouseDown={[Function]}
+                    onMouseUp={[Function]}
                     style={
                       Object {
                         "alignItems": "center",
+                        "borderRadius": 0,
+                        "cursor": "pointer",
                         "display": "flex",
                         "flexDirection": "column",
-                        "justifyContent": "center",
-                        "marginTop": 8,
-                        "textAlign": "center",
-                        "width": "100%",
+                        "height": undefined,
+                        "lineHeight": 0,
+                        "minWidth": undefined,
+                        "position": "relative",
+                        "textAlign": "left",
+                        "transform": "none",
+                        "transition": "none",
                       }
                     }
                   >
-                    <span
-                      className="text_HeaderBig"
+                    <div
+                      className="avatar avatar-user-size-96"
+                      style={Object {}}
+                    >
+                      <div
+                        className="avatar-background avatar-user-size-96"
+                      />
+                      <div
+                        className="avatar-user-image avatar-user-size-96"
+                        style={
+                          Object {
+                            "backgroundImage": "-webkit-image-set(url('icons/icon-placeholder-avatar-192.png') 1x, url('icons/icon-placeholder-avatar-192.png') 2x, url('icons/icon-placeholder-avatar-960.png') 3x)",
+                            "opacity": undefined,
+                          }
+                        }
+                      />
+                    </div>
+                    <div
                       style={
                         Object {
-                          "display": "inline",
-                          "overflow": "hidden",
+                          "alignItems": "center",
+                          "display": "flex",
+                          "flexDirection": "column",
+                          "justifyContent": "center",
+                          "marginTop": 8,
                           "textAlign": "center",
-                          "textOverflow": "ellipsis",
-                          "whiteSpace": "nowrap",
+                          "width": "100%",
                         }
                       }
                     >
                       <span
                         className="text_HeaderBig"
-                        style={Object {}}
+                        style={
+                          Object {
+                            "display": "inline",
+                            "overflow": "hidden",
+                            "textAlign": "center",
+                            "textOverflow": "ellipsis",
+                            "whiteSpace": "nowrap",
+                          }
+                        }
                       >
                         <span
-                          className="text_HeaderBig hover-underline"
-                          style={
-                            Object {
-                              "color": "#ff6f21",
-                              "display": "inline",
-                              "whiteSpace": "nowrap",
-                              "width": "100%",
-                              "wordBreak": "break-all",
-                            }
-                          }
+                          className="text_HeaderBig"
+                          style={Object {}}
                         >
-                          longbio
+                          <span
+                            className="text_HeaderBig hover-underline"
+                            style={
+                              Object {
+                                "color": "#ff6f21",
+                                "display": "inline",
+                                "whiteSpace": "nowrap",
+                                "width": "100%",
+                                "wordBreak": "break-all",
+                              }
+                            }
+                          >
+                            longbio
+                          </span>
                         </span>
                       </span>
-                    </span>
+                    </div>
                   </div>
                 </div>
               </div>
@@ -368456,6 +368500,7 @@ Array [
                       style={
                         Object {
                           "flexGrow": 1,
+                          "flexShrink": 1,
                           "marginTop": -1,
                         }
                       }
@@ -368551,6 +368596,7 @@ Array [
                       style={
                         Object {
                           "flexGrow": 1,
+                          "flexShrink": 1,
                           "marginTop": -1,
                         }
                       }
@@ -368646,6 +368692,7 @@ Array [
                       style={
                         Object {
                           "flexGrow": 1,
+                          "flexShrink": 1,
                           "marginTop": -1,
                         }
                       }
@@ -368741,6 +368788,7 @@ Array [
                       style={
                         Object {
                           "flexGrow": 1,
+                          "flexShrink": 1,
                           "marginTop": -1,
                         }
                       }
@@ -368836,6 +368884,7 @@ Array [
                       style={
                         Object {
                           "flexGrow": 1,
+                          "flexShrink": 1,
                           "marginTop": -1,
                         }
                       }
@@ -368931,6 +368980,7 @@ Array [
                       style={
                         Object {
                           "flexGrow": 1,
+                          "flexShrink": 1,
                           "marginTop": -1,
                         }
                       }
@@ -369026,6 +369076,7 @@ Array [
                       style={
                         Object {
                           "flexGrow": 1,
+                          "flexShrink": 1,
                           "marginTop": -1,
                         }
                       }
@@ -369121,6 +369172,7 @@ Array [
                       style={
                         Object {
                           "flexGrow": 1,
+                          "flexShrink": 1,
                           "marginTop": -1,
                         }
                       }
@@ -369216,6 +369268,7 @@ Array [
                       style={
                         Object {
                           "flexGrow": 1,
+                          "flexShrink": 1,
                           "marginTop": -1,
                         }
                       }
@@ -369311,6 +369364,7 @@ Array [
                       style={
                         Object {
                           "flexGrow": 1,
+                          "flexShrink": 1,
                           "marginTop": -1,
                         }
                       }
@@ -369406,6 +369460,7 @@ Array [
                       style={
                         Object {
                           "flexGrow": 1,
+                          "flexShrink": 1,
                           "marginTop": -1,
                         }
                       }
@@ -369501,6 +369556,7 @@ Array [
                       style={
                         Object {
                           "flexGrow": 1,
+                          "flexShrink": 1,
                           "marginTop": -1,
                         }
                       }
@@ -369596,6 +369652,7 @@ Array [
                       style={
                         Object {
                           "flexGrow": 1,
+                          "flexShrink": 1,
                           "marginTop": -1,
                         }
                       }
@@ -369691,6 +369748,7 @@ Array [
                       style={
                         Object {
                           "flexGrow": 1,
+                          "flexShrink": 1,
                           "marginTop": -1,
                         }
                       }
@@ -369947,6 +370005,7 @@ Array [
         className="box2_vertical box2_fullHeight box2_fullWidth"
         style={
           Object {
+            "WebkitAppRegion": "drag",
             "backgroundColor": "#ffffff",
             "position": "relative",
           }
@@ -369956,9 +370015,9 @@ Array [
           className="box2_horizontal box2_fullWidth"
           style={
             Object {
-              "WebkitAppRegion": "drag",
               "justifyContent": "flex-end",
-              "padding": 8,
+              "paddingBottom": 8,
+              "paddingTop": 8,
               "position": "absolute",
               "zIndex": 9,
             }
@@ -369968,6 +370027,11 @@ Array [
             <span
               className="icon color_black_20"
               onClick={null}
+              style={
+                Object {
+                  "padding": 8,
+                }
+              }
             >
               
             </span>
@@ -370054,88 +370118,97 @@ Array [
                   }
                 />
                 <div
-                  onClick={[Function]}
-                  onMouseDown={[Function]}
-                  onMouseUp={[Function]}
+                  className="box2_vertical box2_centered"
                   style={
                     Object {
-                      "alignItems": "center",
-                      "borderRadius": 0,
-                      "cursor": "pointer",
-                      "display": "flex",
-                      "flexDirection": "column",
-                      "height": undefined,
-                      "lineHeight": 0,
-                      "minWidth": undefined,
-                      "position": "relative",
-                      "textAlign": "left",
-                      "transform": "none",
-                      "transition": "none",
+                      "alignSelf": "center",
                     }
                   }
                 >
                   <div
-                    className="avatar avatar-user-size-96"
-                    style={Object {}}
-                  >
-                    <div
-                      className="avatar-background avatar-user-size-96"
-                    />
-                    <div
-                      className="avatar-user-image avatar-user-size-96"
-                      style={
-                        Object {
-                          "backgroundImage": "-webkit-image-set(url('icons/icon-placeholder-avatar-192.png') 1x, url('icons/icon-placeholder-avatar-192.png') 2x, url('icons/icon-placeholder-avatar-960.png') 3x)",
-                          "opacity": undefined,
-                        }
-                      }
-                    />
-                  </div>
-                  <div
+                    onClick={[Function]}
+                    onMouseDown={[Function]}
+                    onMouseUp={[Function]}
                     style={
                       Object {
                         "alignItems": "center",
+                        "borderRadius": 0,
+                        "cursor": "pointer",
                         "display": "flex",
                         "flexDirection": "column",
-                        "justifyContent": "center",
-                        "marginTop": 8,
-                        "textAlign": "center",
-                        "width": "100%",
+                        "height": undefined,
+                        "lineHeight": 0,
+                        "minWidth": undefined,
+                        "position": "relative",
+                        "textAlign": "left",
+                        "transform": "none",
+                        "transition": "none",
                       }
                     }
                   >
-                    <span
-                      className="text_HeaderBig"
+                    <div
+                      className="avatar avatar-user-size-96"
+                      style={Object {}}
+                    >
+                      <div
+                        className="avatar-background avatar-user-size-96"
+                      />
+                      <div
+                        className="avatar-user-image avatar-user-size-96"
+                        style={
+                          Object {
+                            "backgroundImage": "-webkit-image-set(url('icons/icon-placeholder-avatar-192.png') 1x, url('icons/icon-placeholder-avatar-192.png') 2x, url('icons/icon-placeholder-avatar-960.png') 3x)",
+                            "opacity": undefined,
+                          }
+                        }
+                      />
+                    </div>
+                    <div
                       style={
                         Object {
-                          "display": "inline",
-                          "overflow": "hidden",
+                          "alignItems": "center",
+                          "display": "flex",
+                          "flexDirection": "column",
+                          "justifyContent": "center",
+                          "marginTop": 8,
                           "textAlign": "center",
-                          "textOverflow": "ellipsis",
-                          "whiteSpace": "nowrap",
+                          "width": "100%",
                         }
                       }
                     >
                       <span
                         className="text_HeaderBig"
-                        style={Object {}}
+                        style={
+                          Object {
+                            "display": "inline",
+                            "overflow": "hidden",
+                            "textAlign": "center",
+                            "textOverflow": "ellipsis",
+                            "whiteSpace": "nowrap",
+                          }
+                        }
                       >
                         <span
-                          className="text_HeaderBig hover-underline"
-                          style={
-                            Object {
-                              "color": "#ff6f21",
-                              "display": "inline",
-                              "whiteSpace": "nowrap",
-                              "width": "100%",
-                              "wordBreak": "break-all",
-                            }
-                          }
+                          className="text_HeaderBig"
+                          style={Object {}}
                         >
-                          longfullname
+                          <span
+                            className="text_HeaderBig hover-underline"
+                            style={
+                              Object {
+                                "color": "#ff6f21",
+                                "display": "inline",
+                                "whiteSpace": "nowrap",
+                                "width": "100%",
+                                "wordBreak": "break-all",
+                              }
+                            }
+                          >
+                            longfullname
+                          </span>
                         </span>
                       </span>
-                    </span>
+                    </div>
                   </div>
                 </div>
               </div>
@@ -370312,6 +370385,7 @@ Array [
                       style={
                         Object {
                           "flexGrow": 1,
+                          "flexShrink": 1,
                           "marginTop": -1,
                         }
                       }
@@ -370407,6 +370481,7 @@ Array [
                       style={
                         Object {
                           "flexGrow": 1,
+                          "flexShrink": 1,
                           "marginTop": -1,
                         }
                       }
@@ -370502,6 +370577,7 @@ Array [
                       style={
                         Object {
                           "flexGrow": 1,
+                          "flexShrink": 1,
                           "marginTop": -1,
                         }
                       }
@@ -370597,6 +370673,7 @@ Array [
                       style={
                         Object {
                           "flexGrow": 1,
+                          "flexShrink": 1,
                           "marginTop": -1,
                         }
                       }
@@ -370692,6 +370769,7 @@ Array [
                       style={
                         Object {
                           "flexGrow": 1,
+                          "flexShrink": 1,
                           "marginTop": -1,
                         }
                       }
@@ -370787,6 +370865,7 @@ Array [
                       style={
                         Object {
                           "flexGrow": 1,
+                          "flexShrink": 1,
                           "marginTop": -1,
                         }
                       }
@@ -370882,6 +370961,7 @@ Array [
                       style={
                         Object {
                           "flexGrow": 1,
+                          "flexShrink": 1,
                           "marginTop": -1,
                         }
                       }
@@ -370977,6 +371057,7 @@ Array [
                       style={
                         Object {
                           "flexGrow": 1,
+                          "flexShrink": 1,
                           "marginTop": -1,
                         }
                       }
@@ -371072,6 +371153,7 @@ Array [
                       style={
                         Object {
                           "flexGrow": 1,
+                          "flexShrink": 1,
                           "marginTop": -1,
                         }
                       }
@@ -371167,6 +371249,7 @@ Array [
                       style={
                         Object {
                           "flexGrow": 1,
+                          "flexShrink": 1,
                           "marginTop": -1,
                         }
                       }
@@ -371262,6 +371345,7 @@ Array [
                       style={
                         Object {
                           "flexGrow": 1,
+                          "flexShrink": 1,
                           "marginTop": -1,
                         }
                       }
@@ -371357,6 +371441,7 @@ Array [
                       style={
                         Object {
                           "flexGrow": 1,
+                          "flexShrink": 1,
                           "marginTop": -1,
                         }
                       }
@@ -371452,6 +371537,7 @@ Array [
                       style={
                         Object {
                           "flexGrow": 1,
+                          "flexShrink": 1,
                           "marginTop": -1,
                         }
                       }
@@ -371547,6 +371633,7 @@ Array [
                       style={
                         Object {
                           "flexGrow": 1,
+                          "flexShrink": 1,
                           "marginTop": -1,
                         }
                       }
@@ -371803,6 +371890,7 @@ Array [
         className="box2_vertical box2_fullHeight box2_fullWidth"
         style={
           Object {
+            "WebkitAppRegion": "drag",
             "backgroundColor": "#ffffff",
             "position": "relative",
           }
@@ -371812,9 +371900,9 @@ Array [
           className="box2_horizontal box2_fullWidth"
           style={
             Object {
-              "WebkitAppRegion": "drag",
               "justifyContent": "flex-end",
-              "padding": 8,
+              "paddingBottom": 8,
+              "paddingTop": 8,
               "position": "absolute",
               "zIndex": 9,
             }
@@ -371824,6 +371912,11 @@ Array [
             <span
               className="icon color_black_20"
               onClick={null}
+              style={
+                Object {
+                  "padding": 8,
+                }
+              }
             >
               
             </span>
@@ -371910,88 +372003,97 @@ Array [
                   }
                 />
                 <div
-                  onClick={[Function]}
-                  onMouseDown={[Function]}
-                  onMouseUp={[Function]}
+                  className="box2_vertical box2_centered"
                   style={
                     Object {
-                      "alignItems": "center",
-                      "borderRadius": 0,
-                      "cursor": "pointer",
-                      "display": "flex",
-                      "flexDirection": "column",
-                      "height": undefined,
-                      "lineHeight": 0,
-                      "minWidth": undefined,
-                      "position": "relative",
-                      "textAlign": "left",
-                      "transform": "none",
-                      "transition": "none",
+                      "alignSelf": "center",
                     }
                   }
                 >
                   <div
-                    className="avatar avatar-user-size-96"
-                    style={Object {}}
-                  >
-                    <div
-                      className="avatar-background avatar-user-size-96"
-                    />
-                    <div
-                      className="avatar-user-image avatar-user-size-96"
-                      style={
-                        Object {
-                          "backgroundImage": "-webkit-image-set(url('icons/icon-placeholder-avatar-192.png') 1x, url('icons/icon-placeholder-avatar-192.png') 2x, url('icons/icon-placeholder-avatar-960.png') 3x)",
-                          "opacity": undefined,
-                        }
-                      }
-                    />
-                  </div>
-                  <div
+                    onClick={[Function]}
+                    onMouseDown={[Function]}
+                    onMouseUp={[Function]}
                     style={
                       Object {
                         "alignItems": "center",
+                        "borderRadius": 0,
+                        "cursor": "pointer",
                         "display": "flex",
                         "flexDirection": "column",
-                        "justifyContent": "center",
-                        "marginTop": 8,
-                        "textAlign": "center",
-                        "width": "100%",
+                        "height": undefined,
+                        "lineHeight": 0,
+                        "minWidth": undefined,
+                        "position": "relative",
+                        "textAlign": "left",
+                        "transform": "none",
+                        "transition": "none",
                       }
                     }
                   >
-                    <span
-                      className="text_HeaderBig"
+                    <div
+                      className="avatar avatar-user-size-96"
+                      style={Object {}}
+                    >
+                      <div
+                        className="avatar-background avatar-user-size-96"
+                      />
+                      <div
+                        className="avatar-user-image avatar-user-size-96"
+                        style={
+                          Object {
+                            "backgroundImage": "-webkit-image-set(url('icons/icon-placeholder-avatar-192.png') 1x, url('icons/icon-placeholder-avatar-192.png') 2x, url('icons/icon-placeholder-avatar-960.png') 3x)",
+                            "opacity": undefined,
+                          }
+                        }
+                      />
+                    </div>
+                    <div
                       style={
                         Object {
-                          "display": "inline",
-                          "overflow": "hidden",
+                          "alignItems": "center",
+                          "display": "flex",
+                          "flexDirection": "column",
+                          "justifyContent": "center",
+                          "marginTop": 8,
                           "textAlign": "center",
-                          "textOverflow": "ellipsis",
-                          "whiteSpace": "nowrap",
+                          "width": "100%",
                         }
                       }
                     >
                       <span
                         className="text_HeaderBig"
-                        style={Object {}}
+                        style={
+                          Object {
+                            "display": "inline",
+                            "overflow": "hidden",
+                            "textAlign": "center",
+                            "textOverflow": "ellipsis",
+                            "whiteSpace": "nowrap",
+                          }
+                        }
                       >
                         <span
-                          className="text_HeaderBig hover-underline"
-                          style={
-                            Object {
-                              "color": "#ff6f21",
-                              "display": "inline",
-                              "whiteSpace": "nowrap",
-                              "width": "100%",
-                              "wordBreak": "break-all",
-                            }
-                          }
+                          className="text_HeaderBig"
+                          style={Object {}}
                         >
-                          longlocation
+                          <span
+                            className="text_HeaderBig hover-underline"
+                            style={
+                              Object {
+                                "color": "#ff6f21",
+                                "display": "inline",
+                                "whiteSpace": "nowrap",
+                                "width": "100%",
+                                "wordBreak": "break-all",
+                              }
+                            }
+                          >
+                            longlocation
+                          </span>
                         </span>
                       </span>
-                    </span>
+                    </div>
                   </div>
                 </div>
               </div>
@@ -372168,6 +372270,7 @@ Array [
                       style={
                         Object {
                           "flexGrow": 1,
+                          "flexShrink": 1,
                           "marginTop": -1,
                         }
                       }
@@ -372263,6 +372366,7 @@ Array [
                       style={
                         Object {
                           "flexGrow": 1,
+                          "flexShrink": 1,
                           "marginTop": -1,
                         }
                       }
@@ -372358,6 +372462,7 @@ Array [
                       style={
                         Object {
                           "flexGrow": 1,
+                          "flexShrink": 1,
                           "marginTop": -1,
                         }
                       }
@@ -372453,6 +372558,7 @@ Array [
                       style={
                         Object {
                           "flexGrow": 1,
+                          "flexShrink": 1,
                           "marginTop": -1,
                         }
                       }
@@ -372548,6 +372654,7 @@ Array [
                       style={
                         Object {
                           "flexGrow": 1,
+                          "flexShrink": 1,
                           "marginTop": -1,
                         }
                       }
@@ -372643,6 +372750,7 @@ Array [
                       style={
                         Object {
                           "flexGrow": 1,
+                          "flexShrink": 1,
                           "marginTop": -1,
                         }
                       }
@@ -372738,6 +372846,7 @@ Array [
                       style={
                         Object {
                           "flexGrow": 1,
+                          "flexShrink": 1,
                           "marginTop": -1,
                         }
                       }
@@ -372833,6 +372942,7 @@ Array [
                       style={
                         Object {
                           "flexGrow": 1,
+                          "flexShrink": 1,
                           "marginTop": -1,
                         }
                       }
@@ -372928,6 +373038,7 @@ Array [
                       style={
                         Object {
                           "flexGrow": 1,
+                          "flexShrink": 1,
                           "marginTop": -1,
                         }
                       }
@@ -373023,6 +373134,7 @@ Array [
                       style={
                         Object {
                           "flexGrow": 1,
+                          "flexShrink": 1,
                           "marginTop": -1,
                         }
                       }
@@ -373118,6 +373230,7 @@ Array [
                       style={
                         Object {
                           "flexGrow": 1,
+                          "flexShrink": 1,
                           "marginTop": -1,
                         }
                       }
@@ -373213,6 +373326,7 @@ Array [
                       style={
                         Object {
                           "flexGrow": 1,
+                          "flexShrink": 1,
                           "marginTop": -1,
                         }
                       }
@@ -373308,6 +373422,7 @@ Array [
                       style={
                         Object {
                           "flexGrow": 1,
+                          "flexShrink": 1,
                           "marginTop": -1,
                         }
                       }
@@ -373403,6 +373518,7 @@ Array [
                       style={
                         Object {
                           "flexGrow": 1,
+                          "flexShrink": 1,
                           "marginTop": -1,
                         }
                       }
@@ -373659,6 +373775,7 @@ Array [
         className="box2_vertical box2_fullHeight box2_fullWidth"
         style={
           Object {
+            "WebkitAppRegion": "drag",
             "backgroundColor": "#ffffff",
             "position": "relative",
           }
@@ -373668,9 +373785,9 @@ Array [
           className="box2_horizontal box2_fullWidth"
           style={
             Object {
-              "WebkitAppRegion": "drag",
               "justifyContent": "flex-end",
-              "padding": 8,
+              "paddingBottom": 8,
+              "paddingTop": 8,
               "position": "absolute",
               "zIndex": 9,
             }
@@ -373680,6 +373797,11 @@ Array [
             <span
               className="icon color_black_20"
               onClick={null}
+              style={
+                Object {
+                  "padding": 8,
+                }
+              }
             >
               
             </span>
@@ -373766,88 +373888,97 @@ Array [
                   }
                 />
                 <div
-                  onClick={[Function]}
-                  onMouseDown={[Function]}
-                  onMouseUp={[Function]}
+                  className="box2_vertical box2_centered"
                   style={
                     Object {
-                      "alignItems": "center",
-                      "borderRadius": 0,
-                      "cursor": "pointer",
-                      "display": "flex",
-                      "flexDirection": "column",
-                      "height": undefined,
-                      "lineHeight": 0,
-                      "minWidth": undefined,
-                      "position": "relative",
-                      "textAlign": "left",
-                      "transform": "none",
-                      "transition": "none",
+                      "alignSelf": "center",
                     }
                   }
                 >
                   <div
-                    className="avatar avatar-user-size-96"
-                    style={Object {}}
-                  >
-                    <div
-                      className="avatar-background avatar-user-size-96"
-                    />
-                    <div
-                      className="avatar-user-image avatar-user-size-96"
-                      style={
-                        Object {
-                          "backgroundImage": "-webkit-image-set(url('icons/icon-placeholder-avatar-192.png') 1x, url('icons/icon-placeholder-avatar-192.png') 2x, url('icons/icon-placeholder-avatar-960.png') 3x)",
-                          "opacity": undefined,
-                        }
-                      }
-                    />
-                  </div>
-                  <div
+                    onClick={[Function]}
+                    onMouseDown={[Function]}
+                    onMouseUp={[Function]}
                     style={
                       Object {
                         "alignItems": "center",
+                        "borderRadius": 0,
+                        "cursor": "pointer",
                         "display": "flex",
                         "flexDirection": "column",
-                        "justifyContent": "center",
-                        "marginTop": 8,
-                        "textAlign": "center",
-                        "width": "100%",
+                        "height": undefined,
+                        "lineHeight": 0,
+                        "minWidth": undefined,
+                        "position": "relative",
+                        "textAlign": "left",
+                        "transform": "none",
+                        "transition": "none",
                       }
                     }
                   >
-                    <span
-                      className="text_HeaderBig"
+                    <div
+                      className="avatar avatar-user-size-96"
+                      style={Object {}}
+                    >
+                      <div
+                        className="avatar-background avatar-user-size-96"
+                      />
+                      <div
+                        className="avatar-user-image avatar-user-size-96"
+                        style={
+                          Object {
+                            "backgroundImage": "-webkit-image-set(url('icons/icon-placeholder-avatar-192.png') 1x, url('icons/icon-placeholder-avatar-192.png') 2x, url('icons/icon-placeholder-avatar-960.png') 3x)",
+                            "opacity": undefined,
+                          }
+                        }
+                      />
+                    </div>
+                    <div
                       style={
                         Object {
-                          "display": "inline",
-                          "overflow": "hidden",
+                          "alignItems": "center",
+                          "display": "flex",
+                          "flexDirection": "column",
+                          "justifyContent": "center",
+                          "marginTop": 8,
                           "textAlign": "center",
-                          "textOverflow": "ellipsis",
-                          "whiteSpace": "nowrap",
+                          "width": "100%",
                         }
                       }
                     >
                       <span
                         className="text_HeaderBig"
-                        style={Object {}}
+                        style={
+                          Object {
+                            "display": "inline",
+                            "overflow": "hidden",
+                            "textAlign": "center",
+                            "textOverflow": "ellipsis",
+                            "whiteSpace": "nowrap",
+                          }
+                        }
                       >
                         <span
-                          className="text_HeaderBig hover-underline"
-                          style={
-                            Object {
-                              "color": "#ff6f21",
-                              "display": "inline",
-                              "whiteSpace": "nowrap",
-                              "width": "100%",
-                              "wordBreak": "break-all",
-                            }
-                          }
+                          className="text_HeaderBig"
+                          style={Object {}}
                         >
-                          longreason
+                          <span
+                            className="text_HeaderBig hover-underline"
+                            style={
+                              Object {
+                                "color": "#ff6f21",
+                                "display": "inline",
+                                "whiteSpace": "nowrap",
+                                "width": "100%",
+                                "wordBreak": "break-all",
+                              }
+                            }
+                          >
+                            longreason
+                          </span>
                         </span>
                       </span>
-                    </span>
+                    </div>
                   </div>
                 </div>
               </div>
@@ -374024,6 +374155,7 @@ Array [
                       style={
                         Object {
                           "flexGrow": 1,
+                          "flexShrink": 1,
                           "marginTop": -1,
                         }
                       }
@@ -374119,6 +374251,7 @@ Array [
                       style={
                         Object {
                           "flexGrow": 1,
+                          "flexShrink": 1,
                           "marginTop": -1,
                         }
                       }
@@ -374214,6 +374347,7 @@ Array [
                       style={
                         Object {
                           "flexGrow": 1,
+                          "flexShrink": 1,
                           "marginTop": -1,
                         }
                       }
@@ -374309,6 +374443,7 @@ Array [
                       style={
                         Object {
                           "flexGrow": 1,
+                          "flexShrink": 1,
                           "marginTop": -1,
                         }
                       }
@@ -374404,6 +374539,7 @@ Array [
                       style={
                         Object {
                           "flexGrow": 1,
+                          "flexShrink": 1,
                           "marginTop": -1,
                         }
                       }
@@ -374499,6 +374635,7 @@ Array [
                       style={
                         Object {
                           "flexGrow": 1,
+                          "flexShrink": 1,
                           "marginTop": -1,
                         }
                       }
@@ -374594,6 +374731,7 @@ Array [
                       style={
                         Object {
                           "flexGrow": 1,
+                          "flexShrink": 1,
                           "marginTop": -1,
                         }
                       }
@@ -374689,6 +374827,7 @@ Array [
                       style={
                         Object {
                           "flexGrow": 1,
+                          "flexShrink": 1,
                           "marginTop": -1,
                         }
                       }
@@ -374784,6 +374923,7 @@ Array [
                       style={
                         Object {
                           "flexGrow": 1,
+                          "flexShrink": 1,
                           "marginTop": -1,
                         }
                       }
@@ -374879,6 +375019,7 @@ Array [
                       style={
                         Object {
                           "flexGrow": 1,
+                          "flexShrink": 1,
                           "marginTop": -1,
                         }
                       }
@@ -374974,6 +375115,7 @@ Array [
                       style={
                         Object {
                           "flexGrow": 1,
+                          "flexShrink": 1,
                           "marginTop": -1,
                         }
                       }
@@ -375069,6 +375211,7 @@ Array [
                       style={
                         Object {
                           "flexGrow": 1,
+                          "flexShrink": 1,
                           "marginTop": -1,
                         }
                       }
@@ -375164,6 +375307,7 @@ Array [
                       style={
                         Object {
                           "flexGrow": 1,
+                          "flexShrink": 1,
                           "marginTop": -1,
                         }
                       }
@@ -375259,6 +375403,7 @@ Array [
                       style={
                         Object {
                           "flexGrow": 1,
+                          "flexShrink": 1,
                           "marginTop": -1,
                         }
                       }
@@ -375515,6 +375660,7 @@ Array [
         className="box2_vertical box2_fullHeight box2_fullWidth"
         style={
           Object {
+            "WebkitAppRegion": "drag",
             "backgroundColor": "#ffffff",
             "position": "relative",
           }
@@ -375524,9 +375670,9 @@ Array [
           className="box2_horizontal box2_fullWidth"
           style={
             Object {
-              "WebkitAppRegion": "drag",
               "justifyContent": "flex-end",
-              "padding": 8,
+              "paddingBottom": 8,
+              "paddingTop": 8,
               "position": "absolute",
               "zIndex": 9,
             }
@@ -375536,6 +375682,11 @@ Array [
             <span
               className="icon color_black_20"
               onClick={null}
+              style={
+                Object {
+                  "padding": 8,
+                }
+              }
             >
               
             </span>
@@ -375622,88 +375773,97 @@ Array [
                   }
                 />
                 <div
-                  onClick={[Function]}
-                  onMouseDown={[Function]}
-                  onMouseUp={[Function]}
+                  className="box2_vertical box2_centered"
                   style={
                     Object {
-                      "alignItems": "center",
-                      "borderRadius": 0,
-                      "cursor": "pointer",
-                      "display": "flex",
-                      "flexDirection": "column",
-                      "height": undefined,
-                      "lineHeight": 0,
-                      "minWidth": undefined,
-                      "position": "relative",
-                      "textAlign": "left",
-                      "transform": "none",
-                      "transition": "none",
+                      "alignSelf": "center",
                     }
                   }
                 >
                   <div
-                    className="avatar avatar-user-size-96"
-                    style={Object {}}
-                  >
-                    <div
-                      className="avatar-background avatar-user-size-96"
-                    />
-                    <div
-                      className="avatar-user-image avatar-user-size-96"
-                      style={
-                        Object {
-                          "backgroundImage": "-webkit-image-set(url('icons/icon-placeholder-avatar-192.png') 1x, url('icons/icon-placeholder-avatar-192.png') 2x, url('icons/icon-placeholder-avatar-960.png') 3x)",
-                          "opacity": undefined,
-                        }
-                      }
-                    />
-                  </div>
-                  <div
+                    onClick={[Function]}
+                    onMouseDown={[Function]}
+                    onMouseUp={[Function]}
                     style={
                       Object {
                         "alignItems": "center",
+                        "borderRadius": 0,
+                        "cursor": "pointer",
                         "display": "flex",
                         "flexDirection": "column",
-                        "justifyContent": "center",
-                        "marginTop": 8,
-                        "textAlign": "center",
-                        "width": "100%",
+                        "height": undefined,
+                        "lineHeight": 0,
+                        "minWidth": undefined,
+                        "position": "relative",
+                        "textAlign": "left",
+                        "transform": "none",
+                        "transition": "none",
                       }
                     }
                   >
-                    <span
-                      className="text_HeaderBig"
+                    <div
+                      className="avatar avatar-user-size-96"
+                      style={Object {}}
+                    >
+                      <div
+                        className="avatar-background avatar-user-size-96"
+                      />
+                      <div
+                        className="avatar-user-image avatar-user-size-96"
+                        style={
+                          Object {
+                            "backgroundImage": "-webkit-image-set(url('icons/icon-placeholder-avatar-192.png') 1x, url('icons/icon-placeholder-avatar-192.png') 2x, url('icons/icon-placeholder-avatar-960.png') 3x)",
+                            "opacity": undefined,
+                          }
+                        }
+                      />
+                    </div>
+                    <div
                       style={
                         Object {
-                          "display": "inline",
-                          "overflow": "hidden",
+                          "alignItems": "center",
+                          "display": "flex",
+                          "flexDirection": "column",
+                          "justifyContent": "center",
+                          "marginTop": 8,
                           "textAlign": "center",
-                          "textOverflow": "ellipsis",
-                          "whiteSpace": "nowrap",
+                          "width": "100%",
                         }
                       }
                     >
                       <span
                         className="text_HeaderBig"
-                        style={Object {}}
+                        style={
+                          Object {
+                            "display": "inline",
+                            "overflow": "hidden",
+                            "textAlign": "center",
+                            "textOverflow": "ellipsis",
+                            "whiteSpace": "nowrap",
+                          }
+                        }
                       >
                         <span
-                          className="text_HeaderBig hover-underline"
-                          style={
-                            Object {
-                              "color": "#ff6f21",
-                              "display": "inline",
-                              "whiteSpace": "nowrap",
-                              "width": "100%",
-                              "wordBreak": "break-all",
-                            }
-                          }
+                          className="text_HeaderBig"
+                          style={Object {}}
                         >
-                          a23456789012345
+                          <span
+                            className="text_HeaderBig hover-underline"
+                            style={
+                              Object {
+                                "color": "#ff6f21",
+                                "display": "inline",
+                                "whiteSpace": "nowrap",
+                                "width": "100%",
+                                "wordBreak": "break-all",
+                              }
+                            }
+                          >
+                            a23456789012345
+                          </span>
                         </span>
                       </span>
-                    </span>
+                    </div>
                   </div>
                 </div>
               </div>
@@ -375880,6 +376040,7 @@ Array [
                       style={
                         Object {
                           "flexGrow": 1,
+                          "flexShrink": 1,
                           "marginTop": -1,
                         }
                       }
@@ -375975,6 +376136,7 @@ Array [
                       style={
                         Object {
                           "flexGrow": 1,
+                          "flexShrink": 1,
                           "marginTop": -1,
                         }
                       }
@@ -376070,6 +376232,7 @@ Array [
                       style={
                         Object {
                           "flexGrow": 1,
+                          "flexShrink": 1,
                           "marginTop": -1,
                         }
                       }
@@ -376165,6 +376328,7 @@ Array [
                       style={
                         Object {
                           "flexGrow": 1,
+                          "flexShrink": 1,
                           "marginTop": -1,
                         }
                       }
@@ -376260,6 +376424,7 @@ Array [
                       style={
                         Object {
                           "flexGrow": 1,
+                          "flexShrink": 1,
                           "marginTop": -1,
                         }
                       }
@@ -376355,6 +376520,7 @@ Array [
                       style={
                         Object {
                           "flexGrow": 1,
+                          "flexShrink": 1,
                           "marginTop": -1,
                         }
                       }
@@ -376450,6 +376616,7 @@ Array [
                       style={
                         Object {
                           "flexGrow": 1,
+                          "flexShrink": 1,
                           "marginTop": -1,
                         }
                       }
@@ -376545,6 +376712,7 @@ Array [
                       style={
                         Object {
                           "flexGrow": 1,
+                          "flexShrink": 1,
                           "marginTop": -1,
                         }
                       }
@@ -376640,6 +376808,7 @@ Array [
                       style={
                         Object {
                           "flexGrow": 1,
+                          "flexShrink": 1,
                           "marginTop": -1,
                         }
                       }
@@ -376735,6 +376904,7 @@ Array [
                       style={
                         Object {
                           "flexGrow": 1,
+                          "flexShrink": 1,
                           "marginTop": -1,
                         }
                       }
@@ -376830,6 +377000,7 @@ Array [
                       style={
                         Object {
                           "flexGrow": 1,
+                          "flexShrink": 1,
                           "marginTop": -1,
                         }
                       }
@@ -376925,6 +377096,7 @@ Array [
                       style={
                         Object {
                           "flexGrow": 1,
+                          "flexShrink": 1,
                           "marginTop": -1,
                         }
                       }
@@ -377020,6 +377192,7 @@ Array [
                       style={
                         Object {
                           "flexGrow": 1,
+                          "flexShrink": 1,
                           "marginTop": -1,
                         }
                       }
@@ -377115,6 +377288,7 @@ Array [
                       style={
                         Object {
                           "flexGrow": 1,
+                          "flexShrink": 1,
                           "marginTop": -1,
                         }
                       }
@@ -377371,6 +377545,7 @@ Array [
         className="box2_vertical box2_fullHeight box2_fullWidth"
         style={
           Object {
+            "WebkitAppRegion": "drag",
             "backgroundColor": "#ffffff",
             "position": "relative",
           }
@@ -377380,9 +377555,9 @@ Array [
           className="box2_horizontal box2_fullWidth"
           style={
             Object {
-              "WebkitAppRegion": "drag",
               "justifyContent": "flex-end",
-              "padding": 8,
+              "paddingBottom": 8,
+              "paddingTop": 8,
               "position": "absolute",
               "zIndex": 9,
             }
@@ -377392,6 +377567,11 @@ Array [
             <span
               className="icon color_black_20"
               onClick={null}
+              style={
+                Object {
+                  "padding": 8,
+                }
+              }
             >
               
             </span>
@@ -377478,88 +377658,97 @@ Array [
                   }
                 />
                 <div
-                  onClick={[Function]}
-                  onMouseDown={[Function]}
-                  onMouseUp={[Function]}
+                  className="box2_vertical box2_centered"
                   style={
                     Object {
-                      "alignItems": "center",
-                      "borderRadius": 0,
-                      "cursor": "pointer",
-                      "display": "flex",
-                      "flexDirection": "column",
-                      "height": undefined,
-                      "lineHeight": 0,
-                      "minWidth": undefined,
-                      "position": "relative",
-                      "textAlign": "left",
-                      "transform": "none",
-                      "transition": "none",
+                      "alignSelf": "center",
                     }
                   }
                 >
                   <div
-                    className="avatar avatar-user-size-96"
-                    style={Object {}}
-                  >
-                    <div
-                      className="avatar-background avatar-user-size-96"
-                    />
-                    <div
-                      className="avatar-user-image avatar-user-size-96"
-                      style={
-                        Object {
-                          "backgroundImage": "-webkit-image-set(url('icons/icon-placeholder-avatar-192.png') 1x, url('icons/icon-placeholder-avatar-192.png') 2x, url('icons/icon-placeholder-avatar-960.png') 3x)",
-                          "opacity": undefined,
-                        }
-                      }
-                    />
-                  </div>
-                  <div
+                    onClick={[Function]}
+                    onMouseDown={[Function]}
+                    onMouseUp={[Function]}
                     style={
                       Object {
                         "alignItems": "center",
+                        "borderRadius": 0,
+                        "cursor": "pointer",
                         "display": "flex",
                         "flexDirection": "column",
-                        "justifyContent": "center",
-                        "marginTop": 8,
-                        "textAlign": "center",
-                        "width": "100%",
+                        "height": undefined,
+                        "lineHeight": 0,
+                        "minWidth": undefined,
+                        "position": "relative",
+                        "textAlign": "left",
+                        "transform": "none",
+                        "transition": "none",
                       }
                     }
                   >
-                    <span
-                      className="text_HeaderBig"
+                    <div
+                      className="avatar avatar-user-size-96"
+                      style={Object {}}
+                    >
+                      <div
+                        className="avatar-background avatar-user-size-96"
+                      />
+                      <div
+                        className="avatar-user-image avatar-user-size-96"
+                        style={
+                          Object {
+                            "backgroundImage": "-webkit-image-set(url('icons/icon-placeholder-avatar-192.png') 1x, url('icons/icon-placeholder-avatar-192.png') 2x, url('icons/icon-placeholder-avatar-960.png') 3x)",
+                            "opacity": undefined,
+                          }
+                        }
+                      />
+                    </div>
+                    <div
                       style={
                         Object {
-                          "display": "inline",
-                          "overflow": "hidden",
+                          "alignItems": "center",
+                          "display": "flex",
+                          "flexDirection": "column",
+                          "justifyContent": "center",
+                          "marginTop": 8,
                           "textAlign": "center",
-                          "textOverflow": "ellipsis",
-                          "whiteSpace": "nowrap",
+                          "width": "100%",
                         }
                       }
                     >
                       <span
                         className="text_HeaderBig"
-                        style={Object {}}
+                        style={
+                          Object {
+                            "display": "inline",
+                            "overflow": "hidden",
+                            "textAlign": "center",
+                            "textOverflow": "ellipsis",
+                            "whiteSpace": "nowrap",
+                          }
+                        }
                       >
                         <span
-                          className="text_HeaderBig hover-underline"
-                          style={
-                            Object {
-                              "color": "#ff6f21",
-                              "display": "inline",
-                              "whiteSpace": "nowrap",
-                              "width": "100%",
-                              "wordBreak": "break-all",
-                            }
-                          }
+                          className="text_HeaderBig"
+                          style={Object {}}
                         >
-                          nofollowcounts
+                          <span
+                            className="text_HeaderBig hover-underline"
+                            style={
+                              Object {
+                                "color": "#ff6f21",
+                                "display": "inline",
+                                "whiteSpace": "nowrap",
+                                "width": "100%",
+                                "wordBreak": "break-all",
+                              }
+                            }
+                          >
+                            nofollowcounts
+                          </span>
                         </span>
                       </span>
-                    </span>
+                    </div>
                   </div>
                 </div>
               </div>
@@ -377679,6 +377868,7 @@ Array [
                       style={
                         Object {
                           "flexGrow": 1,
+                          "flexShrink": 1,
                           "marginTop": -1,
                         }
                       }
@@ -377774,6 +377964,7 @@ Array [
                       style={
                         Object {
                           "flexGrow": 1,
+                          "flexShrink": 1,
                           "marginTop": -1,
                         }
                       }
@@ -377869,6 +378060,7 @@ Array [
                       style={
                         Object {
                           "flexGrow": 1,
+                          "flexShrink": 1,
                           "marginTop": -1,
                         }
                       }
@@ -377964,6 +378156,7 @@ Array [
                       style={
                         Object {
                           "flexGrow": 1,
+                          "flexShrink": 1,
                           "marginTop": -1,
                         }
                       }
@@ -378059,6 +378252,7 @@ Array [
                       style={
                         Object {
                           "flexGrow": 1,
+                          "flexShrink": 1,
                           "marginTop": -1,
                         }
                       }
@@ -378154,6 +378348,7 @@ Array [
                       style={
                         Object {
                           "flexGrow": 1,
+                          "flexShrink": 1,
                           "marginTop": -1,
                         }
                       }
@@ -378249,6 +378444,7 @@ Array [
                       style={
                         Object {
                           "flexGrow": 1,
+                          "flexShrink": 1,
                           "marginTop": -1,
                         }
                       }
@@ -378344,6 +378540,7 @@ Array [
                       style={
                         Object {
                           "flexGrow": 1,
+                          "flexShrink": 1,
                           "marginTop": -1,
                         }
                       }
@@ -378439,6 +378636,7 @@ Array [
                       style={
                         Object {
                           "flexGrow": 1,
+                          "flexShrink": 1,
                           "marginTop": -1,
                         }
                       }
@@ -378534,6 +378732,7 @@ Array [
                       style={
                         Object {
                           "flexGrow": 1,
+                          "flexShrink": 1,
                           "marginTop": -1,
                         }
                       }
@@ -378629,6 +378828,7 @@ Array [
                       style={
                         Object {
                           "flexGrow": 1,
+                          "flexShrink": 1,
                           "marginTop": -1,
                         }
                       }
@@ -378724,6 +378924,7 @@ Array [
                       style={
                         Object {
                           "flexGrow": 1,
+                          "flexShrink": 1,
                           "marginTop": -1,
                         }
                       }
@@ -378819,6 +379020,7 @@ Array [
                       style={
                         Object {
                           "flexGrow": 1,
+                          "flexShrink": 1,
                           "marginTop": -1,
                         }
                       }
@@ -378914,6 +379116,7 @@ Array [
                       style={
                         Object {
                           "flexGrow": 1,
+                          "flexShrink": 1,
                           "marginTop": -1,
                         }
                       }
@@ -379170,6 +379373,7 @@ Array [
         className="box2_vertical box2_fullHeight box2_fullWidth"
         style={
           Object {
+            "WebkitAppRegion": "drag",
             "backgroundColor": "#ffffff",
             "position": "relative",
           }
@@ -379179,9 +379383,9 @@ Array [
           className="box2_horizontal box2_fullWidth"
           style={
             Object {
-              "WebkitAppRegion": "drag",
               "justifyContent": "flex-end",
-              "padding": 8,
+              "paddingBottom": 8,
+              "paddingTop": 8,
               "position": "absolute",
               "zIndex": 9,
             }
@@ -379191,6 +379395,11 @@ Array [
             <span
               className="icon color_black_20"
               onClick={null}
+              style={
+                Object {
+                  "padding": 8,
+                }
+              }
             >
               
             </span>
@@ -379277,88 +379486,97 @@ Array [
                   }
                 />
                 <div
-                  onClick={[Function]}
-                  onMouseDown={[Function]}
-                  onMouseUp={[Function]}
+                  className="box2_vertical box2_centered"
                   style={
                     Object {
-                      "alignItems": "center",
-                      "borderRadius": 0,
-                      "cursor": "pointer",
-                      "display": "flex",
-                      "flexDirection": "column",
-                      "height": undefined,
-                      "lineHeight": 0,
-                      "minWidth": undefined,
-                      "position": "relative",
-                      "textAlign": "left",
-                      "transform": "none",
-                      "transition": "none",
+                      "alignSelf": "center",
                     }
                   }
                 >
                   <div
-                    className="avatar avatar-user-size-96"
-                    style={Object {}}
-                  >
-                    <div
-                      className="avatar-background avatar-user-size-96"
-                    />
-                    <div
-                      className="avatar-user-image avatar-user-size-96"
-                      style={
-                        Object {
-                          "backgroundImage": "-webkit-image-set(url('icons/icon-placeholder-avatar-192.png') 1x, url('icons/icon-placeholder-avatar-192.png') 2x, url('icons/icon-placeholder-avatar-960.png') 3x)",
-                          "opacity": undefined,
-                        }
-                      }
-                    />
-                  </div>
-                  <div
+                    onClick={[Function]}
+                    onMouseDown={[Function]}
+                    onMouseUp={[Function]}
                     style={
                       Object {
                         "alignItems": "center",
+                        "borderRadius": 0,
+                        "cursor": "pointer",
                         "display": "flex",
                         "flexDirection": "column",
-                        "justifyContent": "center",
-                        "marginTop": 8,
-                        "textAlign": "center",
-                        "width": "100%",
+                        "height": undefined,
+                        "lineHeight": 0,
+                        "minWidth": undefined,
+                        "position": "relative",
+                        "textAlign": "left",
+                        "transform": "none",
+                        "transition": "none",
                       }
                     }
                   >
-                    <span
-                      className="text_HeaderBig"
+                    <div
+                      className="avatar avatar-user-size-96"
+                      style={Object {}}
+                    >
+                      <div
+                        className="avatar-background avatar-user-size-96"
+                      />
+                      <div
+                        className="avatar-user-image avatar-user-size-96"
+                        style={
+                          Object {
+                            "backgroundImage": "-webkit-image-set(url('icons/icon-placeholder-avatar-192.png') 1x, url('icons/icon-placeholder-avatar-192.png') 2x, url('icons/icon-placeholder-avatar-960.png') 3x)",
+                            "opacity": undefined,
+                          }
+                        }
+                      />
+                    </div>
+                    <div
                       style={
                         Object {
-                          "display": "inline",
-                          "overflow": "hidden",
+                          "alignItems": "center",
+                          "display": "flex",
+                          "flexDirection": "column",
+                          "justifyContent": "center",
+                          "marginTop": 8,
                           "textAlign": "center",
-                          "textOverflow": "ellipsis",
-                          "whiteSpace": "nowrap",
+                          "width": "100%",
                         }
                       }
                     >
                       <span
                         className="text_HeaderBig"
-                        style={Object {}}
+                        style={
+                          Object {
+                            "display": "inline",
+                            "overflow": "hidden",
+                            "textAlign": "center",
+                            "textOverflow": "ellipsis",
+                            "whiteSpace": "nowrap",
+                          }
+                        }
                       >
                         <span
-                          className="text_HeaderBig hover-underline"
-                          style={
-                            Object {
-                              "color": "#ff6f21",
-                              "display": "inline",
-                              "whiteSpace": "nowrap",
-                              "width": "100%",
-                              "wordBreak": "break-all",
-                            }
-                          }
+                          className="text_HeaderBig"
+                          style={Object {}}
                         >
-                          nofullname
+                          <span
+                            className="text_HeaderBig hover-underline"
+                            style={
+                              Object {
+                                "color": "#ff6f21",
+                                "display": "inline",
+                                "whiteSpace": "nowrap",
+                                "width": "100%",
+                                "wordBreak": "break-all",
+                              }
+                            }
+                          >
+                            nofullname
+                          </span>
                         </span>
                       </span>
-                    </span>
+                    </div>
                   </div>
                 </div>
               </div>
@@ -379533,6 +379751,7 @@ Array [
                       style={
                         Object {
                           "flexGrow": 1,
+                          "flexShrink": 1,
                           "marginTop": -1,
                         }
                       }
@@ -379628,6 +379847,7 @@ Array [
                       style={
                         Object {
                           "flexGrow": 1,
+                          "flexShrink": 1,
                           "marginTop": -1,
                         }
                       }
@@ -379723,6 +379943,7 @@ Array [
                       style={
                         Object {
                           "flexGrow": 1,
+                          "flexShrink": 1,
                           "marginTop": -1,
                         }
                       }
@@ -379818,6 +380039,7 @@ Array [
                       style={
                         Object {
                           "flexGrow": 1,
+                          "flexShrink": 1,
                           "marginTop": -1,
                         }
                       }
@@ -379913,6 +380135,7 @@ Array [
                       style={
                         Object {
                           "flexGrow": 1,
+                          "flexShrink": 1,
                           "marginTop": -1,
                         }
                       }
@@ -380008,6 +380231,7 @@ Array [
                       style={
                         Object {
                           "flexGrow": 1,
+                          "flexShrink": 1,
                           "marginTop": -1,
                         }
                       }
@@ -380103,6 +380327,7 @@ Array [
                       style={
                         Object {
                           "flexGrow": 1,
+                          "flexShrink": 1,
                           "marginTop": -1,
                         }
                       }
@@ -380198,6 +380423,7 @@ Array [
                       style={
                         Object {
                           "flexGrow": 1,
+                          "flexShrink": 1,
                           "marginTop": -1,
                         }
                       }
@@ -380293,6 +380519,7 @@ Array [
                       style={
                         Object {
                           "flexGrow": 1,
+                          "flexShrink": 1,
                           "marginTop": -1,
                         }
                       }
@@ -380388,6 +380615,7 @@ Array [
                       style={
                         Object {
                           "flexGrow": 1,
+                          "flexShrink": 1,
                           "marginTop": -1,
                         }
                       }
@@ -380483,6 +380711,7 @@ Array [
                       style={
                         Object {
                           "flexGrow": 1,
+                          "flexShrink": 1,
                           "marginTop": -1,
                         }
                       }
@@ -380578,6 +380807,7 @@ Array [
                       style={
                         Object {
                           "flexGrow": 1,
+                          "flexShrink": 1,
                           "marginTop": -1,
                         }
                       }
@@ -380673,6 +380903,7 @@ Array [
                       style={
                         Object {
                           "flexGrow": 1,
+                          "flexShrink": 1,
                           "marginTop": -1,
                         }
                       }
@@ -380768,6 +380999,7 @@ Array [
                       style={
                         Object {
                           "flexGrow": 1,
+                          "flexShrink": 1,
                           "marginTop": -1,
                         }
                       }
@@ -381024,6 +381256,7 @@ Array [
         className="box2_vertical box2_fullHeight box2_fullWidth"
         style={
           Object {
+            "WebkitAppRegion": "drag",
             "backgroundColor": "#ffffff",
             "position": "relative",
           }
@@ -381033,9 +381266,9 @@ Array [
           className="box2_horizontal box2_fullWidth"
           style={
             Object {
-              "WebkitAppRegion": "drag",
               "justifyContent": "flex-end",
-              "padding": 8,
+              "paddingBottom": 8,
+              "paddingTop": 8,
               "position": "absolute",
               "zIndex": 9,
             }
@@ -381045,6 +381278,11 @@ Array [
             <span
               className="icon color_black_20"
               onClick={null}
+              style={
+                Object {
+                  "padding": 8,
+                }
+              }
             >
               
             </span>
@@ -381131,88 +381369,97 @@ Array [
                   }
                 />
                 <div
-                  onClick={[Function]}
-                  onMouseDown={[Function]}
-                  onMouseUp={[Function]}
+                  className="box2_vertical box2_centered"
                   style={
                     Object {
-                      "alignItems": "center",
-                      "borderRadius": 0,
-                      "cursor": "pointer",
-                      "display": "flex",
-                      "flexDirection": "column",
-                      "height": undefined,
-                      "lineHeight": 0,
-                      "minWidth": undefined,
-                      "position": "relative",
-                      "textAlign": "left",
-                      "transform": "none",
-                      "transition": "none",
+                      "alignSelf": "center",
                     }
                   }
                 >
                   <div
-                    className="avatar avatar-user-size-96"
-                    style={Object {}}
-                  >
-                    <div
-                      className="avatar-background avatar-user-size-96"
-                    />
-                    <div
-                      className="avatar-user-image avatar-user-size-96"
-                      style={
-                        Object {
-                          "backgroundImage": "-webkit-image-set(url('icons/icon-placeholder-avatar-192.png') 1x, url('icons/icon-placeholder-avatar-192.png') 2x, url('icons/icon-placeholder-avatar-960.png') 3x)",
-                          "opacity": undefined,
-                        }
-                      }
-                    />
-                  </div>
-                  <div
+                    onClick={[Function]}
+                    onMouseDown={[Function]}
+                    onMouseUp={[Function]}
                     style={
                       Object {
                         "alignItems": "center",
+                        "borderRadius": 0,
+                        "cursor": "pointer",
                         "display": "flex",
                         "flexDirection": "column",
-                        "justifyContent": "center",
-                        "marginTop": 8,
-                        "textAlign": "center",
-                        "width": "100%",
+                        "height": undefined,
+                        "lineHeight": 0,
+                        "minWidth": undefined,
+                        "position": "relative",
+                        "textAlign": "left",
+                        "transform": "none",
+                        "transition": "none",
                       }
                     }
                   >
-                    <span
-                      className="text_HeaderBig"
+                    <div
+                      className="avatar avatar-user-size-96"
+                      style={Object {}}
+                    >
+                      <div
+                        className="avatar-background avatar-user-size-96"
+                      />
+                      <div
+                        className="avatar-user-image avatar-user-size-96"
+                        style={
+                          Object {
+                            "backgroundImage": "-webkit-image-set(url('icons/icon-placeholder-avatar-192.png') 1x, url('icons/icon-placeholder-avatar-192.png') 2x, url('icons/icon-placeholder-avatar-960.png') 3x)",
+                            "opacity": undefined,
+                          }
+                        }
+                      />
+                    </div>
+                    <div
                       style={
                         Object {
-                          "display": "inline",
-                          "overflow": "hidden",
+                          "alignItems": "center",
+                          "display": "flex",
+                          "flexDirection": "column",
+                          "justifyContent": "center",
+                          "marginTop": 8,
                           "textAlign": "center",
-                          "textOverflow": "ellipsis",
-                          "whiteSpace": "nowrap",
+                          "width": "100%",
                         }
                       }
                     >
                       <span
                         className="text_HeaderBig"
-                        style={Object {}}
+                        style={
+                          Object {
+                            "display": "inline",
+                            "overflow": "hidden",
+                            "textAlign": "center",
+                            "textOverflow": "ellipsis",
+                            "whiteSpace": "nowrap",
+                          }
+                        }
                       >
                         <span
-                          className="text_HeaderBig hover-underline"
-                          style={
-                            Object {
-                              "color": "#ff6f21",
-                              "display": "inline",
-                              "whiteSpace": "nowrap",
-                              "width": "100%",
-                              "wordBreak": "break-all",
-                            }
-                          }
+                          className="text_HeaderBig"
+                          style={Object {}}
                         >
-                          noProofs
+                          <span
+                            className="text_HeaderBig hover-underline"
+                            style={
+                              Object {
+                                "color": "#ff6f21",
+                                "display": "inline",
+                                "whiteSpace": "nowrap",
+                                "width": "100%",
+                                "wordBreak": "break-all",
+                              }
+                            }
+                          >
+                            noProofs
+                          </span>
                         </span>
                       </span>
-                    </span>
+                    </div>
                   </div>
                 </div>
               </div>
@@ -381549,6 +381796,7 @@ Array [
         className="box2_vertical box2_fullHeight box2_fullWidth"
         style={
           Object {
+            "WebkitAppRegion": "drag",
             "backgroundColor": "#ffffff",
             "position": "relative",
           }
@@ -381558,9 +381806,9 @@ Array [
           className="box2_horizontal box2_fullWidth"
           style={
             Object {
-              "WebkitAppRegion": "drag",
               "justifyContent": "flex-end",
-              "padding": 8,
+              "paddingBottom": 8,
+              "paddingTop": 8,
               "position": "absolute",
               "zIndex": 9,
             }
@@ -381570,6 +381818,11 @@ Array [
             <span
               className="icon color_black_20"
               onClick={null}
+              style={
+                Object {
+                  "padding": 8,
+                }
+              }
             >
               
             </span>
@@ -381656,88 +381909,97 @@ Array [
                   }
                 />
                 <div
-                  onClick={[Function]}
-                  onMouseDown={[Function]}
-                  onMouseUp={[Function]}
+                  className="box2_vertical box2_centered"
                   style={
                     Object {
-                      "alignItems": "center",
-                      "borderRadius": 0,
-                      "cursor": "pointer",
-                      "display": "flex",
-                      "flexDirection": "column",
-                      "height": undefined,
-                      "lineHeight": 0,
-                      "minWidth": undefined,
-                      "position": "relative",
-                      "textAlign": "left",
-                      "transform": "none",
-                      "transition": "none",
+                      "alignSelf": "center",
                     }
                   }
                 >
                   <div
-                    className="avatar avatar-user-size-96"
-                    style={Object {}}
-                  >
-                    <div
-                      className="avatar-background avatar-user-size-96"
-                    />
-                    <div
-                      className="avatar-user-image avatar-user-size-96"
-                      style={
-                        Object {
-                          "backgroundImage": "-webkit-image-set(url('icons/icon-placeholder-avatar-192.png') 1x, url('icons/icon-placeholder-avatar-192.png') 2x, url('icons/icon-placeholder-avatar-960.png') 3x)",
-                          "opacity": undefined,
-                        }
-                      }
-                    />
-                  </div>
-                  <div
+                    onClick={[Function]}
+                    onMouseDown={[Function]}
+                    onMouseUp={[Function]}
                     style={
                       Object {
                         "alignItems": "center",
+                        "borderRadius": 0,
+                        "cursor": "pointer",
                         "display": "flex",
                         "flexDirection": "column",
-                        "justifyContent": "center",
-                        "marginTop": 8,
-                        "textAlign": "center",
-                        "width": "100%",
+                        "height": undefined,
+                        "lineHeight": 0,
+                        "minWidth": undefined,
+                        "position": "relative",
+                        "textAlign": "left",
+                        "transform": "none",
+                        "transition": "none",
                       }
                     }
                   >
-                    <span
-                      className="text_HeaderBig"
+                    <div
+                      className="avatar avatar-user-size-96"
+                      style={Object {}}
+                    >
+                      <div
+                        className="avatar-background avatar-user-size-96"
+                      />
+                      <div
+                        className="avatar-user-image avatar-user-size-96"
+                        style={
+                          Object {
+                            "backgroundImage": "-webkit-image-set(url('icons/icon-placeholder-avatar-192.png') 1x, url('icons/icon-placeholder-avatar-192.png') 2x, url('icons/icon-placeholder-avatar-960.png') 3x)",
+                            "opacity": undefined,
+                          }
+                        }
+                      />
+                    </div>
+                    <div
                       style={
                         Object {
-                          "display": "inline",
-                          "overflow": "hidden",
+                          "alignItems": "center",
+                          "display": "flex",
+                          "flexDirection": "column",
+                          "justifyContent": "center",
+                          "marginTop": 8,
                           "textAlign": "center",
-                          "textOverflow": "ellipsis",
-                          "whiteSpace": "nowrap",
+                          "width": "100%",
                         }
                       }
                     >
                       <span
                         className="text_HeaderBig"
-                        style={Object {}}
+                        style={
+                          Object {
+                            "display": "inline",
+                            "overflow": "hidden",
+                            "textAlign": "center",
+                            "textOverflow": "ellipsis",
+                            "whiteSpace": "nowrap",
+                          }
+                        }
                       >
                         <span
-                          className="text_HeaderBig hover-underline"
-                          style={
-                            Object {
-                              "color": "#ff6f21",
-                              "display": "inline",
-                              "whiteSpace": "nowrap",
-                              "width": "100%",
-                              "wordBreak": "break-all",
-                            }
-                          }
+                          className="text_HeaderBig"
+                          style={Object {}}
                         >
-                          darksim905
+                          <span
+                            className="text_HeaderBig hover-underline"
+                            style={
+                              Object {
+                                "color": "#ff6f21",
+                                "display": "inline",
+                                "whiteSpace": "nowrap",
+                                "width": "100%",
+                                "wordBreak": "break-all",
+                              }
+                            }
+                          >
+                            darksim905
+                          </span>
                         </span>
                       </span>
-                    </span>
+                    </div>
                   </div>
                 </div>
               </div>
@@ -381914,6 +382176,7 @@ Array [
                       style={
                         Object {
                           "flexGrow": 1,
+                          "flexShrink": 1,
                           "marginTop": -1,
                         }
                       }
@@ -382009,6 +382272,7 @@ Array [
                       style={
                         Object {
                           "flexGrow": 1,
+                          "flexShrink": 1,
                           "marginTop": -1,
                         }
                       }
@@ -382104,6 +382368,7 @@ Array [
                       style={
                         Object {
                           "flexGrow": 1,
+                          "flexShrink": 1,
                           "marginTop": -1,
                         }
                       }
@@ -382199,6 +382464,7 @@ Array [
                       style={
                         Object {
                           "flexGrow": 1,
+                          "flexShrink": 1,
                           "marginTop": -1,
                         }
                       }
@@ -382294,6 +382560,7 @@ Array [
                       style={
                         Object {
                           "flexGrow": 1,
+                          "flexShrink": 1,
                           "marginTop": -1,
                         }
                       }
@@ -382389,6 +382656,7 @@ Array [
                       style={
                         Object {
                           "flexGrow": 1,
+                          "flexShrink": 1,
                           "marginTop": -1,
                         }
                       }
@@ -382484,6 +382752,7 @@ Array [
                       style={
                         Object {
                           "flexGrow": 1,
+                          "flexShrink": 1,
                           "marginTop": -1,
                         }
                       }
@@ -382579,6 +382848,7 @@ Array [
                       style={
                         Object {
                           "flexGrow": 1,
+                          "flexShrink": 1,
                           "marginTop": -1,
                         }
                       }
@@ -382674,6 +382944,7 @@ Array [
                       style={
                         Object {
                           "flexGrow": 1,
+                          "flexShrink": 1,
                           "marginTop": -1,
                         }
                       }
@@ -382769,6 +383040,7 @@ Array [
                       style={
                         Object {
                           "flexGrow": 1,
+                          "flexShrink": 1,
                           "marginTop": -1,
                         }
                       }
@@ -382864,6 +383136,7 @@ Array [
                       style={
                         Object {
                           "flexGrow": 1,
+                          "flexShrink": 1,
                           "marginTop": -1,
                         }
                       }
@@ -382959,6 +383232,7 @@ Array [
                       style={
                         Object {
                           "flexGrow": 1,
+                          "flexShrink": 1,
                           "marginTop": -1,
                         }
                       }
@@ -383054,6 +383328,7 @@ Array [
                       style={
                         Object {
                           "flexGrow": 1,
+                          "flexShrink": 1,
                           "marginTop": -1,
                         }
                       }
@@ -383149,6 +383424,7 @@ Array [
                       style={
                         Object {
                           "flexGrow": 1,
+                          "flexShrink": 1,
                           "marginTop": -1,
                         }
                       }
@@ -383405,6 +383681,7 @@ Array [
         className="box2_vertical box2_fullHeight box2_fullWidth"
         style={
           Object {
+            "WebkitAppRegion": "drag",
             "backgroundColor": "#ffffff",
             "position": "relative",
           }
@@ -383414,9 +383691,9 @@ Array [
           className="box2_horizontal box2_fullWidth"
           style={
             Object {
-              "WebkitAppRegion": "drag",
               "justifyContent": "flex-end",
-              "padding": 8,
+              "paddingBottom": 8,
+              "paddingTop": 8,
               "position": "absolute",
               "zIndex": 9,
             }
@@ -383426,6 +383703,11 @@ Array [
             <span
               className="icon color_black_20"
               onClick={null}
+              style={
+                Object {
+                  "padding": 8,
+                }
+              }
             >
               
             </span>
@@ -383512,88 +383794,97 @@ Array [
                   }
                 />
                 <div
-                  onClick={[Function]}
-                  onMouseDown={[Function]}
-                  onMouseUp={[Function]}
+                  className="box2_vertical box2_centered"
                   style={
                     Object {
-                      "alignItems": "center",
-                      "borderRadius": 0,
-                      "cursor": "pointer",
-                      "display": "flex",
-                      "flexDirection": "column",
-                      "height": undefined,
-                      "lineHeight": 0,
-                      "minWidth": undefined,
-                      "position": "relative",
-                      "textAlign": "left",
-                      "transform": "none",
-                      "transition": "none",
+                      "alignSelf": "center",
                     }
                   }
                 >
                   <div
-                    className="avatar avatar-user-size-96"
-                    style={Object {}}
-                  >
-                    <div
-                      className="avatar-background avatar-user-size-96"
-                    />
-                    <div
-                      className="avatar-user-image avatar-user-size-96"
-                      style={
-                        Object {
-                          "backgroundImage": "-webkit-image-set(url('icons/icon-placeholder-avatar-192.png') 1x, url('icons/icon-placeholder-avatar-192.png') 2x, url('icons/icon-placeholder-avatar-960.png') 3x)",
-                          "opacity": undefined,
-                        }
-                      }
-                    />
-                  </div>
-                  <div
+                    onClick={[Function]}
+                    onMouseDown={[Function]}
+                    onMouseUp={[Function]}
                     style={
                       Object {
                         "alignItems": "center",
+                        "borderRadius": 0,
+                        "cursor": "pointer",
                         "display": "flex",
                         "flexDirection": "column",
-                        "justifyContent": "center",
-                        "marginTop": 8,
-                        "textAlign": "center",
-                        "width": "100%",
+                        "height": undefined,
+                        "lineHeight": 0,
+                        "minWidth": undefined,
+                        "position": "relative",
+                        "textAlign": "left",
+                        "transform": "none",
+                        "transition": "none",
                       }
                     }
                   >
-                    <span
-                      className="text_HeaderBig"
+                    <div
+                      className="avatar avatar-user-size-96"
+                      style={Object {}}
+                    >
+                      <div
+                        className="avatar-background avatar-user-size-96"
+                      />
+                      <div
+                        className="avatar-user-image avatar-user-size-96"
+                        style={
+                          Object {
+                            "backgroundImage": "-webkit-image-set(url('icons/icon-placeholder-avatar-192.png') 1x, url('icons/icon-placeholder-avatar-192.png') 2x, url('icons/icon-placeholder-avatar-960.png') 3x)",
+                            "opacity": undefined,
+                          }
+                        }
+                      />
+                    </div>
+                    <div
                       style={
                         Object {
-                          "display": "inline",
-                          "overflow": "hidden",
+                          "alignItems": "center",
+                          "display": "flex",
+                          "flexDirection": "column",
+                          "justifyContent": "center",
+                          "marginTop": 8,
                           "textAlign": "center",
-                          "textOverflow": "ellipsis",
-                          "whiteSpace": "nowrap",
+                          "width": "100%",
                         }
                       }
                     >
                       <span
                         className="text_HeaderBig"
-                        style={Object {}}
+                        style={
+                          Object {
+                            "display": "inline",
+                            "overflow": "hidden",
+                            "textAlign": "center",
+                            "textOverflow": "ellipsis",
+                            "whiteSpace": "nowrap",
+                          }
+                        }
                       >
                         <span
-                          className="text_HeaderBig hover-underline"
-                          style={
-                            Object {
-                              "color": "#ff6f21",
-                              "display": "inline",
-                              "whiteSpace": "nowrap",
-                              "width": "100%",
-                              "wordBreak": "break-all",
-                            }
-                          }
+                          className="text_HeaderBig"
+                          style={Object {}}
                         >
-                          oneProof
+                          <span
+                            className="text_HeaderBig hover-underline"
+                            style={
+                              Object {
+                                "color": "#ff6f21",
+                                "display": "inline",
+                                "whiteSpace": "nowrap",
+                                "width": "100%",
+                                "wordBreak": "break-all",
+                              }
+                            }
+                          >
+                            oneProof
+                          </span>
                         </span>
                       </span>
-                    </span>
+                    </div>
                   </div>
                 </div>
               </div>
@@ -383770,6 +384061,7 @@ Array [
                       style={
                         Object {
                           "flexGrow": 1,
+                          "flexShrink": 1,
                           "marginTop": -1,
                         }
                       }
@@ -384026,6 +384318,7 @@ Array [
         className="box2_vertical box2_fullHeight box2_fullWidth"
         style={
           Object {
+            "WebkitAppRegion": "drag",
             "backgroundColor": "#ffffff",
             "position": "relative",
           }
@@ -384035,9 +384328,9 @@ Array [
           className="box2_horizontal box2_fullWidth"
           style={
             Object {
-              "WebkitAppRegion": "drag",
               "justifyContent": "flex-end",
-              "padding": 8,
+              "paddingBottom": 8,
+              "paddingTop": 8,
               "position": "absolute",
               "zIndex": 9,
             }
@@ -384047,6 +384340,11 @@ Array [
             <span
               className="icon color_black_20"
               onClick={null}
+              style={
+                Object {
+                  "padding": 8,
+                }
+              }
             >
               
             </span>
@@ -384133,88 +384431,97 @@ Array [
                   }
                 />
                 <div
-                  onClick={[Function]}
-                  onMouseDown={[Function]}
-                  onMouseUp={[Function]}
+                  className="box2_vertical box2_centered"
                   style={
                     Object {
-                      "alignItems": "center",
-                      "borderRadius": 0,
-                      "cursor": "pointer",
-                      "display": "flex",
-                      "flexDirection": "column",
-                      "height": undefined,
-                      "lineHeight": 0,
-                      "minWidth": undefined,
-                      "position": "relative",
-                      "textAlign": "left",
-                      "transform": "none",
-                      "transition": "none",
+                      "alignSelf": "center",
                     }
                   }
                 >
                   <div
-                    className="avatar avatar-user-size-96"
-                    style={Object {}}
-                  >
-                    <div
-                      className="avatar-background avatar-user-size-96"
-                    />
-                    <div
-                      className="avatar-user-image avatar-user-size-96"
-                      style={
-                        Object {
-                          "backgroundImage": "-webkit-image-set(url('icons/icon-placeholder-avatar-192.png') 1x, url('icons/icon-placeholder-avatar-192.png') 2x, url('icons/icon-placeholder-avatar-960.png') 3x)",
-                          "opacity": undefined,
-                        }
-                      }
-                    />
-                  </div>
-                  <div
+                    onClick={[Function]}
+                    onMouseDown={[Function]}
+                    onMouseUp={[Function]}
                     style={
                       Object {
                         "alignItems": "center",
+                        "borderRadius": 0,
+                        "cursor": "pointer",
                         "display": "flex",
                         "flexDirection": "column",
-                        "justifyContent": "center",
-                        "marginTop": 8,
-                        "textAlign": "center",
-                        "width": "100%",
+                        "height": undefined,
+                        "lineHeight": 0,
+                        "minWidth": undefined,
+                        "position": "relative",
+                        "textAlign": "left",
+                        "transform": "none",
+                        "transition": "none",
                       }
                     }
                   >
-                    <span
-                      className="text_HeaderBig"
+                    <div
+                      className="avatar avatar-user-size-96"
+                      style={Object {}}
+                    >
+                      <div
+                        className="avatar-background avatar-user-size-96"
+                      />
+                      <div
+                        className="avatar-user-image avatar-user-size-96"
+                        style={
+                          Object {
+                            "backgroundImage": "-webkit-image-set(url('icons/icon-placeholder-avatar-192.png') 1x, url('icons/icon-placeholder-avatar-192.png') 2x, url('icons/icon-placeholder-avatar-960.png') 3x)",
+                            "opacity": undefined,
+                          }
+                        }
+                      />
+                    </div>
+                    <div
                       style={
                         Object {
-                          "display": "inline",
-                          "overflow": "hidden",
+                          "alignItems": "center",
+                          "display": "flex",
+                          "flexDirection": "column",
+                          "justifyContent": "center",
+                          "marginTop": 8,
                           "textAlign": "center",
-                          "textOverflow": "ellipsis",
-                          "whiteSpace": "nowrap",
+                          "width": "100%",
                         }
                       }
                     >
                       <span
                         className="text_HeaderBig"
-                        style={Object {}}
+                        style={
+                          Object {
+                            "display": "inline",
+                            "overflow": "hidden",
+                            "textAlign": "center",
+                            "textOverflow": "ellipsis",
+                            "whiteSpace": "nowrap",
+                          }
+                        }
                       >
                         <span
-                          className="text_HeaderBig hover-underline"
-                          style={
-                            Object {
-                              "color": "#ff6f21",
-                              "display": "inline",
-                              "whiteSpace": "nowrap",
-                              "width": "100%",
-                              "wordBreak": "break-all",
-                            }
-                          }
+                          className="text_HeaderBig"
+                          style={Object {}}
                         >
-                          red
+                          <span
+                            className="text_HeaderBig hover-underline"
+                            style={
+                              Object {
+                                "color": "#ff6f21",
+                                "display": "inline",
+                                "whiteSpace": "nowrap",
+                                "width": "100%",
+                                "wordBreak": "break-all",
+                              }
+                            }
+                          >
+                            red
+                          </span>
                         </span>
                       </span>
-                    </span>
+                    </div>
                   </div>
                 </div>
               </div>
@@ -384391,6 +384698,7 @@ Array [
                       style={
                         Object {
                           "flexGrow": 1,
+                          "flexShrink": 1,
                           "marginTop": -1,
                         }
                       }
@@ -384486,6 +384794,7 @@ Array [
                       style={
                         Object {
                           "flexGrow": 1,
+                          "flexShrink": 1,
                           "marginTop": -1,
                         }
                       }
@@ -384581,6 +384890,7 @@ Array [
                       style={
                         Object {
                           "flexGrow": 1,
+                          "flexShrink": 1,
                           "marginTop": -1,
                         }
                       }
@@ -384676,6 +384986,7 @@ Array [
                       style={
                         Object {
                           "flexGrow": 1,
+                          "flexShrink": 1,
                           "marginTop": -1,
                         }
                       }
@@ -384771,6 +385082,7 @@ Array [
                       style={
                         Object {
                           "flexGrow": 1,
+                          "flexShrink": 1,
                           "marginTop": -1,
                         }
                       }
@@ -384866,6 +385178,7 @@ Array [
                       style={
                         Object {
                           "flexGrow": 1,
+                          "flexShrink": 1,
                           "marginTop": -1,
                         }
                       }
@@ -384961,6 +385274,7 @@ Array [
                       style={
                         Object {
                           "flexGrow": 1,
+                          "flexShrink": 1,
                           "marginTop": -1,
                         }
                       }
@@ -385056,6 +385370,7 @@ Array [
                       style={
                         Object {
                           "flexGrow": 1,
+                          "flexShrink": 1,
                           "marginTop": -1,
                         }
                       }
@@ -385151,6 +385466,7 @@ Array [
                       style={
                         Object {
                           "flexGrow": 1,
+                          "flexShrink": 1,
                           "marginTop": -1,
                         }
                       }
@@ -385246,6 +385562,7 @@ Array [
                       style={
                         Object {
                           "flexGrow": 1,
+                          "flexShrink": 1,
                           "marginTop": -1,
                         }
                       }
@@ -385341,6 +385658,7 @@ Array [
                       style={
                         Object {
                           "flexGrow": 1,
+                          "flexShrink": 1,
                           "marginTop": -1,
                         }
                       }
@@ -385436,6 +385754,7 @@ Array [
                       style={
                         Object {
                           "flexGrow": 1,
+                          "flexShrink": 1,
                           "marginTop": -1,
                         }
                       }
@@ -385531,6 +385850,7 @@ Array [
                       style={
                         Object {
                           "flexGrow": 1,
+                          "flexShrink": 1,
                           "marginTop": -1,
                         }
                       }
@@ -385626,6 +385946,7 @@ Array [
                       style={
                         Object {
                           "flexGrow": 1,
+                          "flexShrink": 1,
                           "marginTop": -1,
                         }
                       }
@@ -385814,6 +386135,7 @@ Array [
         className="box2_vertical box2_fullHeight box2_fullWidth"
         style={
           Object {
+            "WebkitAppRegion": "drag",
             "backgroundColor": "#ffffff",
             "position": "relative",
           }
@@ -385823,9 +386145,9 @@ Array [
           className="box2_horizontal box2_fullWidth"
           style={
             Object {
-              "WebkitAppRegion": "drag",
               "justifyContent": "flex-end",
-              "padding": 8,
+              "paddingBottom": 8,
+              "paddingTop": 8,
               "position": "absolute",
               "zIndex": 9,
             }
@@ -385835,6 +386157,11 @@ Array [
             <span
               className="icon color_black_20"
               onClick={null}
+              style={
+                Object {
+                  "padding": 8,
+                }
+              }
             >
               
             </span>
@@ -385921,88 +386248,97 @@ Array [
                   }
                 />
                 <div
-                  onClick={[Function]}
-                  onMouseDown={[Function]}
-                  onMouseUp={[Function]}
+                  className="box2_vertical box2_centered"
                   style={
                     Object {
-                      "alignItems": "center",
-                      "borderRadius": 0,
-                      "cursor": "pointer",
-                      "display": "flex",
-                      "flexDirection": "column",
-                      "height": undefined,
-                      "lineHeight": 0,
-                      "minWidth": undefined,
-                      "position": "relative",
-                      "textAlign": "left",
-                      "transform": "none",
-                      "transition": "none",
+                      "alignSelf": "center",
                     }
                   }
                 >
                   <div
-                    className="avatar avatar-user-size-96"
-                    style={Object {}}
-                  >
-                    <div
-                      className="avatar-background avatar-user-size-96"
-                    />
-                    <div
-                      className="avatar-user-image avatar-user-size-96"
-                      style={
-                        Object {
-                          "backgroundImage": "-webkit-image-set(url('icons/icon-placeholder-avatar-192.png') 1x, url('icons/icon-placeholder-avatar-192.png') 2x, url('icons/icon-placeholder-avatar-960.png') 3x)",
-                          "opacity": undefined,
-                        }
-                      }
-                    />
-                  </div>
-                  <div
+                    onClick={[Function]}
+                    onMouseDown={[Function]}
+                    onMouseUp={[Function]}
                     style={
                       Object {
                         "alignItems": "center",
+                        "borderRadius": 0,
+                        "cursor": "pointer",
                         "display": "flex",
                         "flexDirection": "column",
-                        "justifyContent": "center",
-                        "marginTop": 8,
-                        "textAlign": "center",
-                        "width": "100%",
+                        "height": undefined,
+                        "lineHeight": 0,
+                        "minWidth": undefined,
+                        "position": "relative",
+                        "textAlign": "left",
+                        "transform": "none",
+                        "transition": "none",
                       }
                     }
                   >
-                    <span
-                      className="text_HeaderBig"
+                    <div
+                      className="avatar avatar-user-size-96"
+                      style={Object {}}
+                    >
+                      <div
+                        className="avatar-background avatar-user-size-96"
+                      />
+                      <div
+                        className="avatar-user-image avatar-user-size-96"
+                        style={
+                          Object {
+                            "backgroundImage": "-webkit-image-set(url('icons/icon-placeholder-avatar-192.png') 1x, url('icons/icon-placeholder-avatar-192.png') 2x, url('icons/icon-placeholder-avatar-960.png') 3x)",
+                            "opacity": undefined,
+                          }
+                        }
+                      />
+                    </div>
+                    <div
                       style={
                         Object {
-                          "display": "inline",
-                          "overflow": "hidden",
+                          "alignItems": "center",
+                          "display": "flex",
+                          "flexDirection": "column",
+                          "justifyContent": "center",
+                          "marginTop": 8,
                           "textAlign": "center",
-                          "textOverflow": "ellipsis",
-                          "whiteSpace": "nowrap",
+                          "width": "100%",
                         }
                       }
                     >
                       <span
                         className="text_HeaderBig"
-                        style={Object {}}
+                        style={
+                          Object {
+                            "display": "inline",
+                            "overflow": "hidden",
+                            "textAlign": "center",
+                            "textOverflow": "ellipsis",
+                            "whiteSpace": "nowrap",
+                          }
+                        }
                       >
                         <span
-                          className="text_HeaderBig hover-underline"
-                          style={
-                            Object {
-                              "color": "#ff6f21",
-                              "display": "inline",
-                              "whiteSpace": "nowrap",
-                              "width": "100%",
-                              "wordBreak": "break-all",
-                            }
-                          }
+                          className="text_HeaderBig"
+                          style={Object {}}
                         >
-                          teams
+                          <span
+                            className="text_HeaderBig hover-underline"
+                            style={
+                              Object {
+                                "color": "#ff6f21",
+                                "display": "inline",
+                                "whiteSpace": "nowrap",
+                                "width": "100%",
+                                "wordBreak": "break-all",
+                              }
+                            }
+                          >
+                            teams
+                          </span>
                         </span>
                       </span>
-                    </span>
+                    </div>
                   </div>
                 </div>
               </div>
@@ -386267,6 +386603,7 @@ Array [
                       style={
                         Object {
                           "flexGrow": 1,
+                          "flexShrink": 1,
                           "marginTop": -1,
                         }
                       }
@@ -386362,6 +386699,7 @@ Array [
                       style={
                         Object {
                           "flexGrow": 1,
+                          "flexShrink": 1,
                           "marginTop": -1,
                         }
                       }
@@ -386457,6 +386795,7 @@ Array [
                       style={
                         Object {
                           "flexGrow": 1,
+                          "flexShrink": 1,
                           "marginTop": -1,
                         }
                       }
@@ -386552,6 +386891,7 @@ Array [
                       style={
                         Object {
                           "flexGrow": 1,
+                          "flexShrink": 1,
                           "marginTop": -1,
                         }
                       }
@@ -386647,6 +386987,7 @@ Array [
                       style={
                         Object {
                           "flexGrow": 1,
+                          "flexShrink": 1,
                           "marginTop": -1,
                         }
                       }
@@ -386742,6 +387083,7 @@ Array [
                       style={
                         Object {
                           "flexGrow": 1,
+                          "flexShrink": 1,
                           "marginTop": -1,
                         }
                       }
@@ -386837,6 +387179,7 @@ Array [
                       style={
                         Object {
                           "flexGrow": 1,
+                          "flexShrink": 1,
                           "marginTop": -1,
                         }
                       }
@@ -386932,6 +387275,7 @@ Array [
                       style={
                         Object {
                           "flexGrow": 1,
+                          "flexShrink": 1,
                           "marginTop": -1,
                         }
                       }
@@ -387027,6 +387371,7 @@ Array [
                       style={
                         Object {
                           "flexGrow": 1,
+                          "flexShrink": 1,
                           "marginTop": -1,
                         }
                       }
@@ -387122,6 +387467,7 @@ Array [
                       style={
                         Object {
                           "flexGrow": 1,
+                          "flexShrink": 1,
                           "marginTop": -1,
                         }
                       }
@@ -387217,6 +387563,7 @@ Array [
                       style={
                         Object {
                           "flexGrow": 1,
+                          "flexShrink": 1,
                           "marginTop": -1,
                         }
                       }
@@ -387312,6 +387659,7 @@ Array [
                       style={
                         Object {
                           "flexGrow": 1,
+                          "flexShrink": 1,
                           "marginTop": -1,
                         }
                       }
@@ -387407,6 +387755,7 @@ Array [
                       style={
                         Object {
                           "flexGrow": 1,
+                          "flexShrink": 1,
                           "marginTop": -1,
                         }
                       }
@@ -387502,6 +387851,7 @@ Array [
                       style={
                         Object {
                           "flexGrow": 1,
+                          "flexShrink": 1,
                           "marginTop": -1,
                         }
                       }

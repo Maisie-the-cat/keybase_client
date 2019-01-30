@@ -494273,7 +494273,6 @@ Array [
             "display": "flex",
             "flexDirection": "row",
             "justifyContent": "flex-start",
-            "marginBottom": 12,
             "minHeight": 48,
             "paddingLeft": 16,
             "paddingRight": 16,
@@ -494351,6 +494350,7 @@ Array [
             "display": "flex",
             "flexGrow": 1,
             "overflow": "auto",
+            "paddingTop": 12,
             "width": "100%",
           }
         }
@@ -494369,7 +494369,6 @@ Array [
                 "alignSelf": "flex-start",
                 "backgroundColor": "#ffffff",
                 "flexShrink": 0,
-                "paddingBottom": 16,
                 "paddingTop": 0,
               }
             }
@@ -494385,6 +494384,7 @@ Array [
                   "cursor": "pointer",
                   "display": "flex",
                   "flexDirection": "column",
+                  "flexShrink": 0,
                   "height": undefined,
                   "lineHeight": 0,
                   "minWidth": undefined,
@@ -495072,10 +495072,9 @@ Array [
               className="box2_gap_vertical_tiny"
             />
             <div
-              className="box2_vertical box2_fullWidth"
+              className="box2_vertical box2_fullWidth box2_no_shrink"
               style={
                 Object {
-                  "flexShrink": 0,
                   "marginTop": "auto",
                 }
               }
@@ -495085,66 +495084,74 @@ Array [
                   Object {
                     "backgroundColor": "rgba(0, 0, 0, 0.10)",
                     "flex": 1,
-                    "marginBottom": 8,
-                    "marginTop": 8,
                     "maxHeight": 1,
                     "minHeight": 1,
                   }
                 }
               />
               <div
-                onClick={null}
-                onMouseDown={[Function]}
-                onMouseUp={[Function]}
-                style={
-                  Object {
-                    "alignItems": "center",
-                    "borderRadius": 0,
-                    "display": "flex",
-                    "flexDirection": "row",
-                    "height": undefined,
-                    "justifyContent": "center",
-                    "lineHeight": 0,
-                    "minWidth": undefined,
-                    "position": "relative",
-                    "textAlign": "left",
-                    "transform": "none",
-                    "transition": "none",
-                  }
-                }
+                className="box2_gap_vertical_small"
+              />
+              <div
+                className="box2_vertical box2_fullWidth box2_centeredChildren"
               >
-                <div>
+                <div
+                  onClick={null}
+                  onMouseDown={[Function]}
+                  onMouseUp={[Function]}
+                  style={
+                    Object {
+                      "alignItems": "center",
+                      "borderRadius": 0,
+                      "display": "flex",
+                      "flexDirection": "row",
+                      "height": undefined,
+                      "justifyContent": "center",
+                      "lineHeight": 0,
+                      "minWidth": undefined,
+                      "position": "relative",
+                      "textAlign": "left",
+                      "transform": "none",
+                      "transition": "none",
+                    }
+                  }
+                >
+                  <div>
+                    <span
+                      className="icon color_red"
+                      onClick={null}
+                      style={
+                        Object {
+                          "marginRight": 8,
+                          "opacity": 0.3,
+                        }
+                      }
+                    >
+                      
+                    </span>
+                  </div>
                   <span
-                    className="icon color_red"
-                    onClick={null}
+                    className="text_BodySemibold"
                     style={
                       Object {
-                        "marginRight": 8,
+                        "color": "#ff4d61",
                         "opacity": 0.3,
                       }
                     }
                   >
-                    
+                    Remove account
                   </span>
                 </div>
                 <span
-                  className="text_BodySemibold"
-                  style={
-                    Object {
-                      "color": "#ff4d61",
-                      "opacity": 0.3,
-                    }
-                  }
+                  className="text_BodySmall text_center"
+                  style={Object {}}
                 >
-                  Remove account
+                  You can’t remove your default account.
                 </span>
               </div>
-              <span
-                className="text_BodySmall text_center"
-                style={Object {}}
-              >
-                You can’t remove your default account.
-              </span>
+              <div
+                className="box2_gap_vertical_small"
+              />
             </div>
           </div>
         </div>
@@ -495234,7 +495241,6 @@ Array [
             "display": "flex",
             "flexDirection": "row",
             "justifyContent": "flex-start",
-            "marginBottom": 12,
             "minHeight": 48,
             "paddingLeft": 16,
             "paddingRight": 16,
@@ -495312,6 +495318,7 @@ Array [
             "display": "flex",
             "flexGrow": 1,
             "overflow": "auto",
+            "paddingTop": 12,
             "width": "100%",
           }
         }
@@ -495330,7 +495337,6 @@ Array [
                 "alignSelf": "flex-start",
                 "backgroundColor": "#ffffff",
                 "flexShrink": 0,
-                "paddingBottom": 16,
                 "paddingTop": 0,
               }
             }
@@ -495346,6 +495352,7 @@ Array [
                   "cursor": "pointer",
                   "display": "flex",
                   "flexDirection": "column",
+                  "flexShrink": 0,
                   "height": undefined,
                   "lineHeight": 0,
                   "minWidth": undefined,
@@ -496047,10 +496054,9 @@ Array [
               className="box2_gap_vertical_tiny"
             />
             <div
-              className="box2_vertical box2_fullWidth"
+              className="box2_vertical box2_fullWidth box2_no_shrink"
               style={
                 Object {
-                  "flexShrink": 0,
                   "marginTop": "auto",
                 }
               }
@@ -496060,66 +496066,74 @@ Array [
                   Object {
                     "backgroundColor": "rgba(0, 0, 0, 0.10)",
                     "flex": 1,
-                    "marginBottom": 8,
-                    "marginTop": 8,
                     "maxHeight": 1,
                     "minHeight": 1,
                   }
                 }
               />
               <div
-                onClick={null}
-                onMouseDown={[Function]}
-                onMouseUp={[Function]}
-                style={
-                  Object {
-                    "alignItems": "center",
-                    "borderRadius": 0,
-                    "display": "flex",
-                    "flexDirection": "row",
-                    "height": undefined,
-                    "justifyContent": "center",
-                    "lineHeight": 0,
-                    "minWidth": undefined,
-                    "position": "relative",
-                    "textAlign": "left",
-                    "transform": "none",
-                    "transition": "none",
-                  }
-                }
+                className="box2_gap_vertical_small"
+              />
+              <div
+                className="box2_vertical box2_fullWidth box2_centeredChildren"
               >
-                <div>
+                <div
+                  onClick={null}
+                  onMouseDown={[Function]}
+                  onMouseUp={[Function]}
+                  style={
+                    Object {
+                      "alignItems": "center",
+                      "borderRadius": 0,
+                      "display": "flex",
+                      "flexDirection": "row",
+                      "height": undefined,
+                      "justifyContent": "center",
+                      "lineHeight": 0,
+                      "minWidth": undefined,
+                      "position": "relative",
+                      "textAlign": "left",
+                      "transform": "none",
+                      "transition": "none",
+                    }
+                  }
+                >
+                  <div>
+                    <span
+                      className="icon color_red"
+                      onClick={null}
+                      style={
+                        Object {
+                          "marginRight": 8,
+                          "opacity": 0.3,
+                        }
+                      }
+                    >
+                      
+                    </span>
+                  </div>
                   <span
-                    className="icon color_red"
-                    onClick={null}
+                    className="text_BodySemibold"
                     style={
                       Object {
-                        "marginRight": 8,
+                        "color": "#ff4d61",
                         "opacity": 0.3,
                       }
                     }
                   >
-                    
+                    Remove account
                   </span>
                 </div>
                 <span
-                  className="text_BodySemibold"
-                  style={
-                    Object {
-                      "color": "#ff4d61",
-                      "opacity": 0.3,
-                    }
-                  }
+                  className="text_BodySmall text_center"
+                  style={Object {}}
                 >
-                  Remove account
+                  You can’t remove your default account.
                 </span>
               </div>
-              <span
-                className="text_BodySmall text_center"
-                style={Object {}}
-              >
-                You can’t remove your default account.
-              </span>
+              <div
+                className="box2_gap_vertical_small"
+              />
             </div>
           </div>
         </div>
@@ -496209,7 +496223,6 @@ Array [
             "display": "flex",
             "flexDirection": "row",
             "justifyContent": "flex-start",
-            "marginBottom": 12,
             "minHeight": 48,
             "paddingLeft": 16,
             "paddingRight": 16,
@@ -496287,6 +496300,7 @@ Array [
             "display": "flex",
             "flexGrow": 1,
             "overflow": "auto",
+            "paddingTop": 12,
             "width": "100%",
           }
         }
@@ -496305,7 +496319,6 @@ Array [
                 "alignSelf": "flex-start",
                 "backgroundColor": "#ffffff",
                 "flexShrink": 0,
-                "paddingBottom": 16,
                 "paddingTop": 0,
               }
             }
@@ -496321,6 +496334,7 @@ Array [
                   "cursor": "pointer",
                   "display": "flex",
                   "flexDirection": "column",
+                  "flexShrink": 0,
                   "height": undefined,
                   "lineHeight": 0,
                   "minWidth": undefined,
@@ -497014,10 +497028,9 @@ Array [
               className="box2_gap_vertical_tiny"
             />
             <div
-              className="box2_vertical box2_fullWidth"
+              className="box2_vertical box2_fullWidth box2_no_shrink"
               style={
                 Object {
-                  "flexShrink": 0,
                   "marginTop": "auto",
                 }
               }
@@ -497027,59 +497040,67 @@ Array [
                   Object {
                     "backgroundColor": "rgba(0, 0, 0, 0.10)",
                     "flex": 1,
-                    "marginBottom": 8,
-                    "marginTop": 8,
                     "maxHeight": 1,
                     "minHeight": 1,
                   }
                 }
               />
               <div
-                onClick={[Function]}
-                onMouseDown={[Function]}
-                onMouseUp={[Function]}
-                style={
-                  Object {
-                    "alignItems": "center",
-                    "borderRadius": 0,
-                    "cursor": "pointer",
-                    "display": "flex",
-                    "flexDirection": "row",
-                    "height": undefined,
-                    "justifyContent": "center",
-                    "lineHeight": 0,
-                    "minWidth": undefined,
-                    "position": "relative",
-                    "textAlign": "left",
-                    "transform": "none",
-                    "transition": "none",
-                  }
-                }
+                className="box2_gap_vertical_small"
+              />
+              <div
+                className="box2_vertical box2_fullWidth box2_centeredChildren"
               >
-                <div>
-                  <span
-                    className="icon color_red"
-                    onClick={null}
-                    style={
-                      Object {
-                        "marginRight": 8,
-                      }
-                    }
-                  >
-                    
-                  </span>
-                </div>
-                <span
-                  className="text_BodySemibold hover-underline"
+                <div
+                  onClick={[Function]}
+                  onMouseDown={[Function]}
+                  onMouseUp={[Function]}
                   style={
                     Object {
-                      "color": "#ff4d61",
+                      "alignItems": "center",
+                      "borderRadius": 0,
+                      "cursor": "pointer",
+                      "display": "flex",
+                      "flexDirection": "row",
+                      "height": undefined,
+                      "justifyContent": "center",
+                      "lineHeight": 0,
+                      "minWidth": undefined,
+                      "position": "relative",
+                      "textAlign": "left",
+                      "transform": "none",
+                      "transition": "none",
                     }
                   }
                 >
-                  Remove account
-                </span>
+                  <div>
+                    <span
+                      className="icon color_red"
+                      onClick={null}
+                      style={
+                        Object {
+                          "marginRight": 8,
+                        }
+                      }
+                    >
+                      
+                    </span>
+                  </div>
+                  <span
+                    className="text_BodySemibold hover-underline"
+                    style={
+                      Object {
+                        "color": "#ff4d61",
+                      }
+                    }
+                  >
+                    Remove account
+                  </span>
+                </div>
               </div>
+              <div
+                className="box2_gap_vertical_small"
+              />
             </div>
           </div>
         </div>

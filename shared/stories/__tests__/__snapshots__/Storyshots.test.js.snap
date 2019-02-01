@@ -318563,21 +318563,38 @@ Array [
             />
           </div>
         </div>
-        <span
-          className="text_BodyTinySemibold"
+        <div
+          className="box2_vertical box2_fullWidth"
           style={
             Object {
-              "borderBottomColor": "rgba(0, 0, 0, 0.10)",
-              "borderBottomWidth": 1,
-              "borderStyle": "solid",
-              "paddingBottom": 4,
-              "paddingLeft": 4,
-              "paddingTop": 4,
+              "alignItems": "center",
+              "flex": 1,
+              "justifyContent": "center",
             }
           }
         >
-          ...
-        </span>
+          <img
+            draggable="false"
+            onClick={null}
+            srcSet="icons/icon-progress-grey-static.png 1x, icons/icon-progress-grey-static@2x.png 2x"
+            style={
+              Object {
+                "height": 32,
+                "userSelect": "none",
+                "width": 32,
+              }
+            }
+          />
+          <div
+            className="box2_gap_vertical_xtiny"
+          />
+          <span
+            className="text_BodySmallSemibold"
+            style={Object {}}
+          >
+            Loading
+          </span>
+        </div>
       </div>
     </div>
     <div

@@ -207,6 +207,221 @@ Array [
 ]
 `;
 
+exports[`Storyshots Chat/Conversation Exploding Explainer 1`] = `
+Array [
+  <div
+    style={
+      Object {
+        "height": "100%",
+        "width": "100%",
+      }
+    }
+  >
+    <div
+      onClick={[Function]}
+      style={
+        Object {
+          "alignItems": "center",
+          "backgroundColor": "rgba(0, 0, 0, 0.50)",
+          "bottom": 0,
+          "display": "flex",
+          "flexDirection": "column",
+          "justifyContent": "center",
+          "left": 0,
+          "paddingBottom": 16,
+          "paddingLeft": 40,
+          "paddingRight": 40,
+          "paddingTop": 16,
+          "position": "absolute",
+          "right": 0,
+          "top": 0,
+          "zIndex": 30,
+        }
+      }
+    >
+      <div
+        style={
+          Object {
+            "display": "flex",
+            "flexDirection": "row",
+            "maxHeight": "100%",
+            "maxWidth": "100%",
+            "position": "relative",
+          }
+        }
+      >
+        <div>
+          <span
+            className="icon color_white_90_on_white hover_color_white_40"
+            onClick={[Function]}
+            style={
+              Object {
+                "cursor": "pointer",
+                "padding": 8,
+                "position": "absolute",
+                "right": -32,
+              }
+            }
+          >
+            
+          </span>
+        </div>
+        <div
+          onClick={[Function]}
+          style={
+            Object {
+              "backgroundColor": "#ffffff",
+              "borderRadius": 4,
+              "boxShadow": "0 2px 5px 0 rgba(0, 0, 0, 0.20)",
+              "display": "flex",
+              "flex": 1,
+              "flexDirection": "column",
+              "maxWidth": "100%",
+              "position": "relative",
+            }
+          }
+        >
+          <div
+            className="box2_vertical box2_centered box2_centeredChildren"
+            style={
+              Object {
+                "backgroundColor": "#4C8EFF",
+                "borderRadius": 6,
+                "marginBottom": 40,
+                "marginLeft": 80,
+                "marginRight": 80,
+                "marginTop": 40,
+                "maxWidth": 560,
+                "minHeight": 440,
+                "padding": 16,
+              }
+            }
+          >
+            <img
+              draggable="false"
+              onClick={null}
+              srcSet="icons/icon-message-exploding-260.gif 1x, icons/icon-message-exploding-260@2x.gif 2x"
+              style={
+                Object {
+                  "userSelect": "none",
+                }
+              }
+            />
+            <span
+              className="text_Body text_center"
+              style={
+                Object {
+                  "color": "#ffffff",
+                  "paddingBottom": 12,
+                }
+              }
+            >
+              Exploding messages use temporary "ephemeral keys”, which enhance the security of very short-lived messages. We explain why they work well with short messages 
+              <span
+                className="text_BodyPrimaryLink underline hover-underline"
+                onClick={[Function]}
+                style={
+                  Object {
+                    "color": "#ffffff",
+                  }
+                }
+              >
+                on our blog.
+              </span>
+            </span>
+            <span
+              className="text_Body text_center"
+              style={
+                Object {
+                  "color": "#ffffff",
+                  "paddingBottom": 12,
+                }
+              }
+            >
+              As a reminder, all messages - exploding or not - are end-to-end encrypted. Keybase servers never have the keys to read your chats or files.
+            </span>
+            <div
+              style={
+                Object {
+                  "display": "flex",
+                  "flexDirection": "row",
+                  "marginTop": 12,
+                }
+              }
+            >
+              <div
+                onClick={[Function]}
+                onMouseDown={[Function]}
+                onMouseUp={[Function]}
+                style={
+                  Object {
+                    "alignItems": "center",
+                    "alignSelf": "center",
+                    "backgroundColor": "#ffffff",
+                    "borderRadius": 20,
+                    "cursor": "pointer",
+                    "display": "inline-block",
+                    "flexDirection": "column",
+                    "height": 32,
+                    "justifyContent": "center",
+                    "lineHeight": "inherit",
+                    "marginLeft": 8,
+                    "minWidth": undefined,
+                    "paddingLeft": 24,
+                    "paddingRight": 24,
+                    "position": "relative",
+                    "textAlign": "left",
+                    "transform": "none",
+                    "transition": "none",
+                  }
+                }
+              >
+                <div
+                  style={
+                    Object {
+                      "alignItems": "center",
+                      "display": "flex",
+                      "flexDirection": "row",
+                      "height": "100%",
+                      "justifyContent": "center",
+                      "position": "relative",
+                    }
+                  }
+                >
+                  <span
+                    className="text_BodyBig"
+                    style={
+                      Object {
+                        "color": "#4C8EFF",
+                        "textAlign": "center",
+                        "whiteSpace": "pre",
+                      }
+                    }
+                  >
+                    Got it
+                  </span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div
+      id="modal-root"
+    />
+  </div>,
+  <div
+    pointerEvents="box-none"
+    style={
+      Object {
+        "position": "absolute",
+      }
+    }
+  />,
+]
+`;
+
 exports[`Storyshots Chat/Conversation/Account payments Loading 1`] = `
 Array [
   <div
@@ -71756,6 +71971,65 @@ Array [
                     draggable="false"
                     onClick={[Function]}
                     srcSet="icons/icon-team-placeholder-avatar-256.png 1x, icons/icon-team-placeholder-avatar-256@2x.png 2x"
+                    style={
+                      Object {
+                        "cursor": "pointer",
+                        "userSelect": "none",
+                      }
+                    }
+                    title="hint text"
+                  />
+                </span>
+              </div>
+            </div>
+          </div>
+          <div
+            style={
+              Object {
+                "flexShrink": 0,
+              }
+            }
+          >
+            <span
+              className="text_Body"
+              style={Object {}}
+            >
+              260
+            </span>
+            <div
+              style={
+                Object {
+                  "alignItems": "flex-start",
+                  "display": "flex",
+                  "flexDirection": "row",
+                  "flexShrink": 0,
+                  "flexWrap": "wrap",
+                  "justifyContent": "flex-start",
+                }
+              }
+            >
+              <div>
+                <span
+                  alt="hint text"
+                  className="icon color_black_50 hover_color_black_75"
+                  onClick={[Function]}
+                  onMouseEnter={[Function]}
+                  onMouseLeave={[Function]}
+                  style={
+                    Object {
+                      "borderColor": "rgba(0, 0, 0, 0.10)",
+                      "borderStyle": "solid",
+                      "borderWidth": 1,
+                      "cursor": "pointer",
+                      "display": "inline-block",
+                      "margin": 5,
+                    }
+                  }
+                >
+                  <img
+                    draggable="false"
+                    onClick={[Function]}
+                    srcSet="icons/icon-message-exploding-260.gif 1x, icons/icon-message-exploding-260@2x.gif 2x"
                     style={
                       Object {
                         "cursor": "pointer",

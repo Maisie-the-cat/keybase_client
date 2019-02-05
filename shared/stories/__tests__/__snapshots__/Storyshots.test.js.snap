@@ -162114,37 +162114,29 @@ Array [
                 >
                   foo
                 </span>
-                <div
+                <span
+                  className="text_BodySmall"
                   style={
                     Object {
-                      "alignItems": "center",
-                      "alignSelf": "flex-start",
-                      "backgroundColor": "#ff4d61",
-                      "borderRadius": 2,
-                      "display": "flex",
-                      "flexDirection": "column",
-                      "paddingBottom": 1,
-                      "paddingLeft": 2,
-                      "paddingRight": 3,
+                      "color": "#ff4d61",
                     }
                   }
                 >
+                  Upload has failed.
+                   
                   <span
-                    className="text_Header"
+                    className="text_BodySmall underline"
+                    onClick={[Function]}
                     style={
                       Object {
-                        "color": "#ffffff",
-                        "display": "block",
-                        "fontSize": 11,
-                        "fontWeight": "700",
-                        "lineHeight": "11px",
-                        "paddingTop": 1,
+                        "color": "#ff4d61",
+                        "cursor": "pointer",
                       }
                     }
                   >
-                    UPLOAD ERROR
+                    Retry
                   </span>
-                </div>
+                </span>
               </div>
             </div>
             <div

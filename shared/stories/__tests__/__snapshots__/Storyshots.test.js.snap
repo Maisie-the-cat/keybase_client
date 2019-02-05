@@ -150708,9 +150708,12 @@ Array [
               }
             >
               <div
+                onDragOver={null}
                 style={
                   Object {
-                    "flexGrow": 1,
+                    "display": "flex",
+                    "flex": 1,
+                    "flexDirection": "column",
                     "position": "relative",
                   }
                 }
@@ -150718,966 +150721,975 @@ Array [
                 <div
                   style={
                     Object {
-                      "bottom": 0,
-                      "left": 0,
-                      "position": "absolute",
-                      "right": 0,
-                      "top": 0,
+                      "flexGrow": 1,
+                      "position": "relative",
                     }
                   }
                 >
                   <div
                     style={
                       Object {
-                        "height": "100%",
-                        "overflowY": "auto",
-                        "width": "100%",
+                        "bottom": 0,
+                        "left": 0,
+                        "position": "absolute",
+                        "right": 0,
+                        "top": 0,
                       }
                     }
                   >
                     <div
-                      className="ReactListMock"
+                      style={
+                        Object {
+                          "height": "100%",
+                          "overflowY": "auto",
+                          "width": "100%",
+                        }
+                      }
                     >
                       <div
-                        style={
-                          Object {
-                            "display": "flex",
-                            "flexDirection": "column",
-                            "flexShrink": 0,
-                            "height": 40,
-                          }
-                        }
+                        className="ReactListMock"
                       >
                         <div
-                          className="emotion-0"
                           style={
                             Object {
-                              "alignItems": "center",
                               "display": "flex",
-                              "flex": 1,
-                              "flexDirection": "row",
-                              "minWidth": 0,
-                              "paddingLeft": 16,
-                              "paddingRight": 16,
+                              "flexDirection": "column",
+                              "flexShrink": 0,
+                              "height": 40,
                             }
                           }
                         >
                           <div
-                            onClick={[Function]}
-                            onMouseDown={[Function]}
-                            onMouseUp={[Function]}
+                            className="emotion-0"
                             style={
                               Object {
-                                "alignItems": "stretch",
-                                "borderRadius": 0,
-                                "cursor": "pointer",
+                                "alignItems": "center",
                                 "display": "flex",
                                 "flex": 1,
                                 "flexDirection": "row",
-                                "height": undefined,
-                                "lineHeight": undefined,
-                                "minWidth": undefined,
-                                "position": "relative",
-                                "textAlign": "left",
-                                "transform": "none",
-                                "transition": "none",
+                                "minWidth": 0,
+                                "paddingLeft": 16,
+                                "paddingRight": 16,
                               }
                             }
                           >
                             <div
+                              onClick={[Function]}
+                              onMouseDown={[Function]}
+                              onMouseUp={[Function]}
                               style={
                                 Object {
-                                  "marginRight": 16,
-                                }
-                              }
-                            >
-                              <div>
-                                <span
-                                  className="icon color_grey"
-                                  onClick={null}
-                                  style={
-                                    Object {
-                                      "fontSize": 32,
-                                    }
-                                  }
-                                >
-                                  
-                                </span>
-                              </div>
-                            </div>
-                            <div
-                              style={
-                                Object {
+                                  "alignItems": "stretch",
+                                  "borderRadius": 0,
+                                  "cursor": "pointer",
                                   "display": "flex",
                                   "flex": 1,
-                                  "flexDirection": "column",
-                                  "justifyContent": "center",
-                                  "minWidth": 0,
-                                  "width": 0,
+                                  "flexDirection": "row",
+                                  "height": undefined,
+                                  "lineHeight": undefined,
+                                  "minWidth": undefined,
+                                  "position": "relative",
+                                  "textAlign": "left",
+                                  "transform": "none",
+                                  "transition": "none",
                                 }
                               }
                             >
                               <div
-                                className="box2_horizontal box2_fullWidth"
-                              >
-                                <span
-                                  className="text_BodySemibold"
-                                  style={
-                                    Object {
-                                      "color": "rgba(0, 0, 0, 0.75)",
-                                      "overflow": "hidden",
-                                      "textOverflow": "ellipsis",
-                                      "whiteSpace": "nowrap",
-                                    }
+                                style={
+                                  Object {
+                                    "marginRight": 16,
                                   }
-                                >
-                                  me
-                                </span>
-                              </div>
-                            </div>
-                          </div>
-                        </div>
-                        <div
-                          style={
-                            Object {
-                              "backgroundColor": "rgba(0, 0, 0, 0.05)",
-                              "flex": 1,
-                              "marginLeft": 48,
-                              "maxHeight": 1,
-                              "minHeight": 1,
-                            }
-                          }
-                        />
-                      </div>
-                      <div
-                        style={
-                          Object {
-                            "display": "flex",
-                            "flexDirection": "column",
-                            "flexShrink": 0,
-                            "height": 40,
-                          }
-                        }
-                      >
-                        <div
-                          className="emotion-0"
-                          style={
-                            Object {
-                              "alignItems": "center",
-                              "display": "flex",
-                              "flex": 1,
-                              "flexDirection": "row",
-                              "minWidth": 0,
-                              "paddingLeft": 16,
-                              "paddingRight": 16,
-                            }
-                          }
-                        >
-                          <div
-                            onClick={[Function]}
-                            onMouseDown={[Function]}
-                            onMouseUp={[Function]}
-                            style={
-                              Object {
-                                "alignItems": "stretch",
-                                "borderRadius": 0,
-                                "cursor": "pointer",
-                                "display": "flex",
-                                "flex": 1,
-                                "flexDirection": "row",
-                                "height": undefined,
-                                "lineHeight": undefined,
-                                "minWidth": undefined,
-                                "position": "relative",
-                                "textAlign": "left",
-                                "transform": "none",
-                                "transition": "none",
-                              }
-                            }
-                          >
-                            <div
-                              style={
-                                Object {
-                                  "marginRight": 16,
                                 }
-                              }
-                            >
-                              <div>
-                                <span
-                                  className="icon color_grey"
-                                  onClick={null}
-                                  style={
-                                    Object {
-                                      "fontSize": 32,
-                                    }
-                                  }
-                                >
-                                  
-                                </span>
-                              </div>
-                            </div>
-                            <div
-                              style={
-                                Object {
-                                  "display": "flex",
-                                  "flex": 1,
-                                  "flexDirection": "column",
-                                  "justifyContent": "center",
-                                  "minWidth": 0,
-                                  "width": 0,
-                                }
-                              }
-                            >
-                              <div
-                                className="box2_horizontal box2_fullWidth"
                               >
-                                <span
-                                  className="text_BodySemibold"
-                                  style={
-                                    Object {
-                                      "color": "rgba(0, 0, 0, 0.75)",
-                                      "overflow": "hidden",
-                                      "textOverflow": "ellipsis",
-                                      "whiteSpace": "nowrap",
-                                    }
-                                  }
-                                >
-                                  me,empty
-                                </span>
-                                <div
-                                  style={
-                                    Object {
-                                      "alignItems": "center",
-                                      "alignSelf": "flex-start",
-                                      "backgroundColor": "#cccccc",
-                                      "borderRadius": 2,
-                                      "display": "flex",
-                                      "flexDirection": "column",
-                                      "marginLeft": 8,
-                                      "marginTop": 2,
-                                      "paddingBottom": 1,
-                                      "paddingLeft": 2,
-                                      "paddingRight": 3,
-                                    }
-                                  }
-                                >
+                                <div>
                                   <span
-                                    className="text_Header"
+                                    className="icon color_grey"
+                                    onClick={null}
                                     style={
                                       Object {
-                                        "color": "#ffffff",
-                                        "display": "block",
-                                        "fontSize": 11,
-                                        "fontWeight": "700",
-                                        "lineHeight": "13px",
+                                        "fontSize": 32,
                                       }
                                     }
                                   >
-                                    EMPTY
+                                    
+                                  </span>
+                                </div>
+                              </div>
+                              <div
+                                style={
+                                  Object {
+                                    "display": "flex",
+                                    "flex": 1,
+                                    "flexDirection": "column",
+                                    "justifyContent": "center",
+                                    "minWidth": 0,
+                                    "width": 0,
+                                  }
+                                }
+                              >
+                                <div
+                                  className="box2_horizontal box2_fullWidth"
+                                >
+                                  <span
+                                    className="text_BodySemibold"
+                                    style={
+                                      Object {
+                                        "color": "rgba(0, 0, 0, 0.75)",
+                                        "overflow": "hidden",
+                                        "textOverflow": "ellipsis",
+                                        "whiteSpace": "nowrap",
+                                      }
+                                    }
+                                  >
+                                    me
                                   </span>
                                 </div>
                               </div>
                             </div>
                           </div>
+                          <div
+                            style={
+                              Object {
+                                "backgroundColor": "rgba(0, 0, 0, 0.05)",
+                                "flex": 1,
+                                "marginLeft": 48,
+                                "maxHeight": 1,
+                                "minHeight": 1,
+                              }
+                            }
+                          />
                         </div>
                         <div
                           style={
                             Object {
-                              "backgroundColor": "rgba(0, 0, 0, 0.05)",
-                              "flex": 1,
-                              "marginLeft": 48,
-                              "maxHeight": 1,
-                              "minHeight": 1,
-                            }
-                          }
-                        />
-                      </div>
-                      <div
-                        style={
-                          Object {
-                            "display": "flex",
-                            "flexDirection": "column",
-                            "flexShrink": 0,
-                            "height": 40,
-                          }
-                        }
-                      >
-                        <div
-                          className="emotion-0"
-                          style={
-                            Object {
-                              "alignItems": "center",
                               "display": "flex",
-                              "flex": 1,
-                              "flexDirection": "row",
-                              "minWidth": 0,
-                              "paddingLeft": 16,
-                              "paddingRight": 16,
+                              "flexDirection": "column",
+                              "flexShrink": 0,
+                              "height": 40,
                             }
                           }
                         >
                           <div
-                            onClick={[Function]}
-                            onMouseDown={[Function]}
-                            onMouseUp={[Function]}
+                            className="emotion-0"
                             style={
                               Object {
-                                "alignItems": "stretch",
-                                "borderRadius": 0,
-                                "cursor": "pointer",
+                                "alignItems": "center",
                                 "display": "flex",
                                 "flex": 1,
                                 "flexDirection": "row",
-                                "height": undefined,
-                                "lineHeight": undefined,
-                                "minWidth": undefined,
-                                "position": "relative",
-                                "textAlign": "left",
-                                "transform": "none",
-                                "transition": "none",
+                                "minWidth": 0,
+                                "paddingLeft": 16,
+                                "paddingRight": 16,
                               }
                             }
                           >
                             <div
+                              onClick={[Function]}
+                              onMouseDown={[Function]}
+                              onMouseUp={[Function]}
                               style={
                                 Object {
-                                  "marginRight": 16,
-                                }
-                              }
-                            >
-                              <div>
-                                <span
-                                  className="icon color_grey"
-                                  onClick={null}
-                                  style={
-                                    Object {
-                                      "fontSize": 32,
-                                    }
-                                  }
-                                >
-                                  
-                                </span>
-                              </div>
-                            </div>
-                            <div
-                              style={
-                                Object {
+                                  "alignItems": "stretch",
+                                  "borderRadius": 0,
+                                  "cursor": "pointer",
                                   "display": "flex",
                                   "flex": 1,
-                                  "flexDirection": "column",
-                                  "justifyContent": "center",
-                                  "minWidth": 0,
-                                  "width": 0,
+                                  "flexDirection": "row",
+                                  "height": undefined,
+                                  "lineHeight": undefined,
+                                  "minWidth": undefined,
+                                  "position": "relative",
+                                  "textAlign": "left",
+                                  "transform": "none",
+                                  "transition": "none",
                                 }
                               }
                             >
                               <div
-                                className="box2_horizontal box2_fullWidth"
-                              >
-                                <span
-                                  className="text_BodySemibold"
-                                  style={
-                                    Object {
-                                      "color": "rgba(0, 0, 0, 0.75)",
-                                      "overflow": "hidden",
-                                      "textOverflow": "ellipsis",
-                                      "whiteSpace": "nowrap",
-                                    }
+                                style={
+                                  Object {
+                                    "marginRight": 16,
                                   }
+                                }
+                              >
+                                <div>
+                                  <span
+                                    className="icon color_grey"
+                                    onClick={null}
+                                    style={
+                                      Object {
+                                        "fontSize": 32,
+                                      }
+                                    }
+                                  >
+                                    
+                                  </span>
+                                </div>
+                              </div>
+                              <div
+                                style={
+                                  Object {
+                                    "display": "flex",
+                                    "flex": 1,
+                                    "flexDirection": "column",
+                                    "justifyContent": "center",
+                                    "minWidth": 0,
+                                    "width": 0,
+                                  }
+                                }
+                              >
+                                <div
+                                  className="box2_horizontal box2_fullWidth"
                                 >
-                                  me,abc,def
-                                </span>
+                                  <span
+                                    className="text_BodySemibold"
+                                    style={
+                                      Object {
+                                        "color": "rgba(0, 0, 0, 0.75)",
+                                        "overflow": "hidden",
+                                        "textOverflow": "ellipsis",
+                                        "whiteSpace": "nowrap",
+                                      }
+                                    }
+                                  >
+                                    me,empty
+                                  </span>
+                                  <div
+                                    style={
+                                      Object {
+                                        "alignItems": "center",
+                                        "alignSelf": "flex-start",
+                                        "backgroundColor": "#cccccc",
+                                        "borderRadius": 2,
+                                        "display": "flex",
+                                        "flexDirection": "column",
+                                        "marginLeft": 8,
+                                        "marginTop": 2,
+                                        "paddingBottom": 1,
+                                        "paddingLeft": 2,
+                                        "paddingRight": 3,
+                                      }
+                                    }
+                                  >
+                                    <span
+                                      className="text_Header"
+                                      style={
+                                        Object {
+                                          "color": "#ffffff",
+                                          "display": "block",
+                                          "fontSize": 11,
+                                          "fontWeight": "700",
+                                          "lineHeight": "13px",
+                                        }
+                                      }
+                                    >
+                                      EMPTY
+                                    </span>
+                                  </div>
+                                </div>
                               </div>
                             </div>
                           </div>
+                          <div
+                            style={
+                              Object {
+                                "backgroundColor": "rgba(0, 0, 0, 0.05)",
+                                "flex": 1,
+                                "marginLeft": 48,
+                                "maxHeight": 1,
+                                "minHeight": 1,
+                              }
+                            }
+                          />
                         </div>
                         <div
                           style={
                             Object {
-                              "backgroundColor": "rgba(0, 0, 0, 0.05)",
-                              "flex": 1,
-                              "marginLeft": 48,
-                              "maxHeight": 1,
-                              "minHeight": 1,
-                            }
-                          }
-                        />
-                      </div>
-                      <div
-                        style={
-                          Object {
-                            "display": "flex",
-                            "flexDirection": "column",
-                            "flexShrink": 0,
-                            "height": 40,
-                          }
-                        }
-                      >
-                        <div
-                          className="emotion-0"
-                          style={
-                            Object {
-                              "alignItems": "center",
                               "display": "flex",
-                              "flex": 1,
-                              "flexDirection": "row",
-                              "minWidth": 0,
-                              "paddingLeft": 16,
-                              "paddingRight": 16,
+                              "flexDirection": "column",
+                              "flexShrink": 0,
+                              "height": 40,
                             }
                           }
                         >
                           <div
-                            onClick={[Function]}
-                            onMouseDown={[Function]}
-                            onMouseUp={[Function]}
+                            className="emotion-0"
                             style={
                               Object {
-                                "alignItems": "stretch",
-                                "borderRadius": 0,
-                                "cursor": "pointer",
+                                "alignItems": "center",
                                 "display": "flex",
                                 "flex": 1,
                                 "flexDirection": "row",
-                                "height": undefined,
-                                "lineHeight": undefined,
-                                "minWidth": undefined,
-                                "position": "relative",
-                                "textAlign": "left",
-                                "transform": "none",
-                                "transition": "none",
+                                "minWidth": 0,
+                                "paddingLeft": 16,
+                                "paddingRight": 16,
                               }
                             }
                           >
                             <div
+                              onClick={[Function]}
+                              onMouseDown={[Function]}
+                              onMouseUp={[Function]}
                               style={
                                 Object {
-                                  "marginRight": 16,
-                                }
-                              }
-                            >
-                              <div>
-                                <span
-                                  className="icon color_grey"
-                                  onClick={null}
-                                  style={
-                                    Object {
-                                      "fontSize": 32,
-                                    }
-                                  }
-                                >
-                                  
-                                </span>
-                              </div>
-                            </div>
-                            <div
-                              style={
-                                Object {
+                                  "alignItems": "stretch",
+                                  "borderRadius": 0,
+                                  "cursor": "pointer",
                                   "display": "flex",
                                   "flex": 1,
-                                  "flexDirection": "column",
-                                  "justifyContent": "center",
-                                  "minWidth": 0,
-                                  "width": 0,
+                                  "flexDirection": "row",
+                                  "height": undefined,
+                                  "lineHeight": undefined,
+                                  "minWidth": undefined,
+                                  "position": "relative",
+                                  "textAlign": "left",
+                                  "transform": "none",
+                                  "transition": "none",
                                 }
                               }
                             >
                               <div
-                                className="box2_horizontal box2_fullWidth"
-                              >
-                                <span
-                                  className="text_BodySemibold"
-                                  style={
-                                    Object {
-                                      "color": "rgba(0, 0, 0, 0.75)",
-                                      "overflow": "hidden",
-                                      "textOverflow": "ellipsis",
-                                      "whiteSpace": "nowrap",
-                                    }
+                                style={
+                                  Object {
+                                    "marginRight": 16,
                                   }
+                                }
+                              >
+                                <div>
+                                  <span
+                                    className="icon color_grey"
+                                    onClick={null}
+                                    style={
+                                      Object {
+                                        "fontSize": 32,
+                                      }
+                                    }
+                                  >
+                                    
+                                  </span>
+                                </div>
+                              </div>
+                              <div
+                                style={
+                                  Object {
+                                    "display": "flex",
+                                    "flex": 1,
+                                    "flexDirection": "column",
+                                    "justifyContent": "center",
+                                    "minWidth": 0,
+                                    "width": 0,
+                                  }
+                                }
+                              >
+                                <div
+                                  className="box2_horizontal box2_fullWidth"
                                 >
-                                  me,abc,def,ghi
-                                </span>
+                                  <span
+                                    className="text_BodySemibold"
+                                    style={
+                                      Object {
+                                        "color": "rgba(0, 0, 0, 0.75)",
+                                        "overflow": "hidden",
+                                        "textOverflow": "ellipsis",
+                                        "whiteSpace": "nowrap",
+                                      }
+                                    }
+                                  >
+                                    me,abc,def
+                                  </span>
+                                </div>
                               </div>
                             </div>
                           </div>
+                          <div
+                            style={
+                              Object {
+                                "backgroundColor": "rgba(0, 0, 0, 0.05)",
+                                "flex": 1,
+                                "marginLeft": 48,
+                                "maxHeight": 1,
+                                "minHeight": 1,
+                              }
+                            }
+                          />
                         </div>
                         <div
                           style={
                             Object {
-                              "backgroundColor": "rgba(0, 0, 0, 0.05)",
-                              "flex": 1,
-                              "marginLeft": 48,
-                              "maxHeight": 1,
-                              "minHeight": 1,
-                            }
-                          }
-                        />
-                      </div>
-                      <div
-                        style={
-                          Object {
-                            "display": "flex",
-                            "flexDirection": "column",
-                            "flexShrink": 0,
-                            "height": 40,
-                          }
-                        }
-                      >
-                        <div
-                          className="emotion-0"
-                          style={
-                            Object {
-                              "alignItems": "center",
                               "display": "flex",
-                              "flex": 1,
-                              "flexDirection": "row",
-                              "minWidth": 0,
-                              "paddingLeft": 16,
-                              "paddingRight": 16,
+                              "flexDirection": "column",
+                              "flexShrink": 0,
+                              "height": 40,
                             }
                           }
                         >
                           <div
-                            onClick={[Function]}
-                            onMouseDown={[Function]}
-                            onMouseUp={[Function]}
+                            className="emotion-0"
                             style={
                               Object {
-                                "alignItems": "stretch",
-                                "borderRadius": 0,
-                                "cursor": "pointer",
+                                "alignItems": "center",
                                 "display": "flex",
                                 "flex": 1,
                                 "flexDirection": "row",
-                                "height": undefined,
-                                "lineHeight": undefined,
-                                "minWidth": undefined,
-                                "position": "relative",
-                                "textAlign": "left",
-                                "transform": "none",
-                                "transition": "none",
+                                "minWidth": 0,
+                                "paddingLeft": 16,
+                                "paddingRight": 16,
                               }
                             }
                           >
                             <div
+                              onClick={[Function]}
+                              onMouseDown={[Function]}
+                              onMouseUp={[Function]}
                               style={
                                 Object {
-                                  "marginRight": 16,
-                                }
-                              }
-                            >
-                              <div>
-                                <span
-                                  className="icon color_grey"
-                                  onClick={null}
-                                  style={
-                                    Object {
-                                      "fontSize": 32,
-                                    }
-                                  }
-                                >
-                                  
-                                </span>
-                              </div>
-                            </div>
-                            <div
-                              style={
-                                Object {
+                                  "alignItems": "stretch",
+                                  "borderRadius": 0,
+                                  "cursor": "pointer",
                                   "display": "flex",
                                   "flex": 1,
-                                  "flexDirection": "column",
-                                  "justifyContent": "center",
-                                  "minWidth": 0,
-                                  "width": 0,
+                                  "flexDirection": "row",
+                                  "height": undefined,
+                                  "lineHeight": undefined,
+                                  "minWidth": undefined,
+                                  "position": "relative",
+                                  "textAlign": "left",
+                                  "transform": "none",
+                                  "transition": "none",
                                 }
                               }
                             >
                               <div
-                                className="box2_horizontal box2_fullWidth"
-                              >
-                                <span
-                                  className="text_BodySemibold"
-                                  style={
-                                    Object {
-                                      "color": "rgba(0, 0, 0, 0.75)",
-                                      "overflow": "hidden",
-                                      "textOverflow": "ellipsis",
-                                      "whiteSpace": "nowrap",
-                                    }
+                                style={
+                                  Object {
+                                    "marginRight": 16,
                                   }
+                                }
+                              >
+                                <div>
+                                  <span
+                                    className="icon color_grey"
+                                    onClick={null}
+                                    style={
+                                      Object {
+                                        "fontSize": 32,
+                                      }
+                                    }
+                                  >
+                                    
+                                  </span>
+                                </div>
+                              </div>
+                              <div
+                                style={
+                                  Object {
+                                    "display": "flex",
+                                    "flex": 1,
+                                    "flexDirection": "column",
+                                    "justifyContent": "center",
+                                    "minWidth": 0,
+                                    "width": 0,
+                                  }
+                                }
+                              >
+                                <div
+                                  className="box2_horizontal box2_fullWidth"
                                 >
-                                  me,def
-                                </span>
+                                  <span
+                                    className="text_BodySemibold"
+                                    style={
+                                      Object {
+                                        "color": "rgba(0, 0, 0, 0.75)",
+                                        "overflow": "hidden",
+                                        "textOverflow": "ellipsis",
+                                        "whiteSpace": "nowrap",
+                                      }
+                                    }
+                                  >
+                                    me,abc,def,ghi
+                                  </span>
+                                </div>
                               </div>
                             </div>
                           </div>
+                          <div
+                            style={
+                              Object {
+                                "backgroundColor": "rgba(0, 0, 0, 0.05)",
+                                "flex": 1,
+                                "marginLeft": 48,
+                                "maxHeight": 1,
+                                "minHeight": 1,
+                              }
+                            }
+                          />
                         </div>
                         <div
                           style={
                             Object {
-                              "backgroundColor": "rgba(0, 0, 0, 0.05)",
-                              "flex": 1,
-                              "marginLeft": 48,
-                              "maxHeight": 1,
-                              "minHeight": 1,
-                            }
-                          }
-                        />
-                      </div>
-                      <div
-                        style={
-                          Object {
-                            "display": "flex",
-                            "flexDirection": "column",
-                            "flexShrink": 0,
-                            "height": 40,
-                          }
-                        }
-                      >
-                        <div
-                          className="emotion-0"
-                          style={
-                            Object {
-                              "alignItems": "center",
                               "display": "flex",
-                              "flex": 1,
-                              "flexDirection": "row",
-                              "minWidth": 0,
-                              "paddingLeft": 16,
-                              "paddingRight": 16,
+                              "flexDirection": "column",
+                              "flexShrink": 0,
+                              "height": 40,
                             }
                           }
                         >
                           <div
-                            onClick={[Function]}
-                            onMouseDown={[Function]}
-                            onMouseUp={[Function]}
+                            className="emotion-0"
                             style={
                               Object {
-                                "alignItems": "stretch",
-                                "borderRadius": 0,
-                                "cursor": "pointer",
+                                "alignItems": "center",
                                 "display": "flex",
                                 "flex": 1,
                                 "flexDirection": "row",
-                                "height": undefined,
-                                "lineHeight": undefined,
-                                "minWidth": undefined,
-                                "position": "relative",
-                                "textAlign": "left",
-                                "transform": "none",
-                                "transition": "none",
+                                "minWidth": 0,
+                                "paddingLeft": 16,
+                                "paddingRight": 16,
                               }
                             }
                           >
                             <div
+                              onClick={[Function]}
+                              onMouseDown={[Function]}
+                              onMouseUp={[Function]}
                               style={
                                 Object {
-                                  "marginRight": 16,
-                                }
-                              }
-                            >
-                              <div>
-                                <span
-                                  className="icon color_grey"
-                                  onClick={null}
-                                  style={
-                                    Object {
-                                      "fontSize": 32,
-                                    }
-                                  }
-                                >
-                                  
-                                </span>
-                              </div>
-                            </div>
-                            <div
-                              style={
-                                Object {
+                                  "alignItems": "stretch",
+                                  "borderRadius": 0,
+                                  "cursor": "pointer",
                                   "display": "flex",
                                   "flex": 1,
-                                  "flexDirection": "column",
-                                  "justifyContent": "center",
-                                  "minWidth": 0,
-                                  "width": 0,
+                                  "flexDirection": "row",
+                                  "height": undefined,
+                                  "lineHeight": undefined,
+                                  "minWidth": undefined,
+                                  "position": "relative",
+                                  "textAlign": "left",
+                                  "transform": "none",
+                                  "transition": "none",
                                 }
                               }
                             >
                               <div
-                                className="box2_horizontal box2_fullWidth"
-                              >
-                                <span
-                                  className="text_BodySemibold"
-                                  style={
-                                    Object {
-                                      "color": "rgba(0, 0, 0, 0.75)",
-                                      "overflow": "hidden",
-                                      "textOverflow": "ellipsis",
-                                      "whiteSpace": "nowrap",
-                                    }
+                                style={
+                                  Object {
+                                    "marginRight": 16,
                                   }
+                                }
+                              >
+                                <div>
+                                  <span
+                                    className="icon color_grey"
+                                    onClick={null}
+                                    style={
+                                      Object {
+                                        "fontSize": 32,
+                                      }
+                                    }
+                                  >
+                                    
+                                  </span>
+                                </div>
+                              </div>
+                              <div
+                                style={
+                                  Object {
+                                    "display": "flex",
+                                    "flex": 1,
+                                    "flexDirection": "column",
+                                    "justifyContent": "center",
+                                    "minWidth": 0,
+                                    "width": 0,
+                                  }
+                                }
+                              >
+                                <div
+                                  className="box2_horizontal box2_fullWidth"
                                 >
-                                  me,def,ghi
-                                </span>
+                                  <span
+                                    className="text_BodySemibold"
+                                    style={
+                                      Object {
+                                        "color": "rgba(0, 0, 0, 0.75)",
+                                        "overflow": "hidden",
+                                        "textOverflow": "ellipsis",
+                                        "whiteSpace": "nowrap",
+                                      }
+                                    }
+                                  >
+                                    me,def
+                                  </span>
+                                </div>
                               </div>
                             </div>
                           </div>
+                          <div
+                            style={
+                              Object {
+                                "backgroundColor": "rgba(0, 0, 0, 0.05)",
+                                "flex": 1,
+                                "marginLeft": 48,
+                                "maxHeight": 1,
+                                "minHeight": 1,
+                              }
+                            }
+                          />
                         </div>
                         <div
                           style={
                             Object {
-                              "backgroundColor": "rgba(0, 0, 0, 0.05)",
-                              "flex": 1,
-                              "marginLeft": 48,
-                              "maxHeight": 1,
-                              "minHeight": 1,
-                            }
-                          }
-                        />
-                      </div>
-                      <div
-                        style={
-                          Object {
-                            "display": "flex",
-                            "flexDirection": "column",
-                            "flexShrink": 0,
-                            "height": 40,
-                          }
-                        }
-                      >
-                        <div
-                          className="emotion-0"
-                          style={
-                            Object {
-                              "alignItems": "center",
                               "display": "flex",
-                              "flex": 1,
-                              "flexDirection": "row",
-                              "minWidth": 0,
-                              "paddingLeft": 16,
-                              "paddingRight": 16,
+                              "flexDirection": "column",
+                              "flexShrink": 0,
+                              "height": 40,
                             }
                           }
                         >
                           <div
-                            onClick={[Function]}
-                            onMouseDown={[Function]}
-                            onMouseUp={[Function]}
+                            className="emotion-0"
                             style={
                               Object {
-                                "alignItems": "stretch",
-                                "borderRadius": 0,
-                                "cursor": "pointer",
+                                "alignItems": "center",
                                 "display": "flex",
                                 "flex": 1,
                                 "flexDirection": "row",
-                                "height": undefined,
-                                "lineHeight": undefined,
-                                "minWidth": undefined,
-                                "position": "relative",
-                                "textAlign": "left",
-                                "transform": "none",
-                                "transition": "none",
+                                "minWidth": 0,
+                                "paddingLeft": 16,
+                                "paddingRight": 16,
                               }
                             }
                           >
                             <div
+                              onClick={[Function]}
+                              onMouseDown={[Function]}
+                              onMouseUp={[Function]}
                               style={
                                 Object {
-                                  "marginRight": 16,
-                                }
-                              }
-                            >
-                              <div>
-                                <span
-                                  className="icon color_grey"
-                                  onClick={null}
-                                  style={
-                                    Object {
-                                      "fontSize": 32,
-                                    }
-                                  }
-                                >
-                                  
-                                </span>
-                              </div>
-                            </div>
-                            <div
-                              style={
-                                Object {
+                                  "alignItems": "stretch",
+                                  "borderRadius": 0,
+                                  "cursor": "pointer",
                                   "display": "flex",
                                   "flex": 1,
-                                  "flexDirection": "column",
-                                  "justifyContent": "center",
-                                  "minWidth": 0,
-                                  "width": 0,
+                                  "flexDirection": "row",
+                                  "height": undefined,
+                                  "lineHeight": undefined,
+                                  "minWidth": undefined,
+                                  "position": "relative",
+                                  "textAlign": "left",
+                                  "transform": "none",
+                                  "transition": "none",
                                 }
                               }
                             >
                               <div
-                                className="box2_horizontal box2_fullWidth"
-                              >
-                                <span
-                                  className="text_BodySemibold"
-                                  style={
-                                    Object {
-                                      "color": "rgba(0, 0, 0, 0.75)",
-                                      "overflow": "hidden",
-                                      "textOverflow": "ellipsis",
-                                      "whiteSpace": "nowrap",
-                                    }
+                                style={
+                                  Object {
+                                    "marginRight": 16,
                                   }
+                                }
+                              >
+                                <div>
+                                  <span
+                                    className="icon color_grey"
+                                    onClick={null}
+                                    style={
+                                      Object {
+                                        "fontSize": 32,
+                                      }
+                                    }
+                                  >
+                                    
+                                  </span>
+                                </div>
+                              </div>
+                              <div
+                                style={
+                                  Object {
+                                    "display": "flex",
+                                    "flex": 1,
+                                    "flexDirection": "column",
+                                    "justifyContent": "center",
+                                    "minWidth": 0,
+                                    "width": 0,
+                                  }
+                                }
+                              >
+                                <div
+                                  className="box2_horizontal box2_fullWidth"
                                 >
-                                  me,ghi
-                                </span>
+                                  <span
+                                    className="text_BodySemibold"
+                                    style={
+                                      Object {
+                                        "color": "rgba(0, 0, 0, 0.75)",
+                                        "overflow": "hidden",
+                                        "textOverflow": "ellipsis",
+                                        "whiteSpace": "nowrap",
+                                      }
+                                    }
+                                  >
+                                    me,def,ghi
+                                  </span>
+                                </div>
                               </div>
                             </div>
                           </div>
+                          <div
+                            style={
+                              Object {
+                                "backgroundColor": "rgba(0, 0, 0, 0.05)",
+                                "flex": 1,
+                                "marginLeft": 48,
+                                "maxHeight": 1,
+                                "minHeight": 1,
+                              }
+                            }
+                          />
                         </div>
                         <div
                           style={
                             Object {
-                              "backgroundColor": "rgba(0, 0, 0, 0.05)",
-                              "flex": 1,
-                              "marginLeft": 48,
-                              "maxHeight": 1,
-                              "minHeight": 1,
-                            }
-                          }
-                        />
-                      </div>
-                      <div
-                        style={
-                          Object {
-                            "display": "flex",
-                            "flexDirection": "column",
-                            "flexShrink": 0,
-                            "height": 40,
-                          }
-                        }
-                      >
-                        <div
-                          className="emotion-0"
-                          style={
-                            Object {
-                              "alignItems": "center",
                               "display": "flex",
-                              "flex": 1,
-                              "flexDirection": "row",
-                              "minWidth": 0,
-                              "paddingLeft": 16,
-                              "paddingRight": 16,
+                              "flexDirection": "column",
+                              "flexShrink": 0,
+                              "height": 40,
                             }
                           }
                         >
                           <div
-                            onClick={[Function]}
-                            onMouseDown={[Function]}
-                            onMouseUp={[Function]}
+                            className="emotion-0"
                             style={
                               Object {
-                                "alignItems": "stretch",
-                                "borderRadius": 0,
-                                "cursor": "pointer",
+                                "alignItems": "center",
                                 "display": "flex",
                                 "flex": 1,
                                 "flexDirection": "row",
-                                "height": undefined,
-                                "lineHeight": undefined,
-                                "minWidth": undefined,
-                                "position": "relative",
-                                "textAlign": "left",
-                                "transform": "none",
-                                "transition": "none",
+                                "minWidth": 0,
+                                "paddingLeft": 16,
+                                "paddingRight": 16,
                               }
                             }
                           >
                             <div
+                              onClick={[Function]}
+                              onMouseDown={[Function]}
+                              onMouseUp={[Function]}
                               style={
                                 Object {
-                                  "marginRight": 16,
-                                }
-                              }
-                            >
-                              <div>
-                                <span
-                                  className="icon color_grey"
-                                  onClick={null}
-                                  style={
-                                    Object {
-                                      "fontSize": 32,
-                                    }
-                                  }
-                                >
-                                  
-                                </span>
-                              </div>
-                            </div>
-                            <div
-                              style={
-                                Object {
+                                  "alignItems": "stretch",
+                                  "borderRadius": 0,
+                                  "cursor": "pointer",
                                   "display": "flex",
                                   "flex": 1,
-                                  "flexDirection": "column",
-                                  "justifyContent": "center",
-                                  "minWidth": 0,
-                                  "width": 0,
+                                  "flexDirection": "row",
+                                  "height": undefined,
+                                  "lineHeight": undefined,
+                                  "minWidth": undefined,
+                                  "position": "relative",
+                                  "textAlign": "left",
+                                  "transform": "none",
+                                  "transition": "none",
                                 }
                               }
                             >
                               <div
-                                className="box2_horizontal box2_fullWidth"
-                              >
-                                <span
-                                  className="text_BodySemibold"
-                                  style={
-                                    Object {
-                                      "color": "rgba(0, 0, 0, 0.75)",
-                                      "overflow": "hidden",
-                                      "textOverflow": "ellipsis",
-                                      "whiteSpace": "nowrap",
-                                    }
+                                style={
+                                  Object {
+                                    "marginRight": 16,
                                   }
+                                }
+                              >
+                                <div>
+                                  <span
+                                    className="icon color_grey"
+                                    onClick={null}
+                                    style={
+                                      Object {
+                                        "fontSize": 32,
+                                      }
+                                    }
+                                  >
+                                    
+                                  </span>
+                                </div>
+                              </div>
+                              <div
+                                style={
+                                  Object {
+                                    "display": "flex",
+                                    "flex": 1,
+                                    "flexDirection": "column",
+                                    "justifyContent": "center",
+                                    "minWidth": 0,
+                                    "width": 0,
+                                  }
+                                }
+                              >
+                                <div
+                                  className="box2_horizontal box2_fullWidth"
                                 >
-                                  me,abc,ghi
-                                </span>
+                                  <span
+                                    className="text_BodySemibold"
+                                    style={
+                                      Object {
+                                        "color": "rgba(0, 0, 0, 0.75)",
+                                        "overflow": "hidden",
+                                        "textOverflow": "ellipsis",
+                                        "whiteSpace": "nowrap",
+                                      }
+                                    }
+                                  >
+                                    me,ghi
+                                  </span>
+                                </div>
                               </div>
                             </div>
                           </div>
+                          <div
+                            style={
+                              Object {
+                                "backgroundColor": "rgba(0, 0, 0, 0.05)",
+                                "flex": 1,
+                                "marginLeft": 48,
+                                "maxHeight": 1,
+                                "minHeight": 1,
+                              }
+                            }
+                          />
                         </div>
                         <div
                           style={
                             Object {
-                              "backgroundColor": "rgba(0, 0, 0, 0.05)",
-                              "flex": 1,
-                              "marginLeft": 48,
-                              "maxHeight": 1,
-                              "minHeight": 1,
+                              "display": "flex",
+                              "flexDirection": "column",
+                              "flexShrink": 0,
+                              "height": 40,
+                            }
+                          }
+                        >
+                          <div
+                            className="emotion-0"
+                            style={
+                              Object {
+                                "alignItems": "center",
+                                "display": "flex",
+                                "flex": 1,
+                                "flexDirection": "row",
+                                "minWidth": 0,
+                                "paddingLeft": 16,
+                                "paddingRight": 16,
+                              }
+                            }
+                          >
+                            <div
+                              onClick={[Function]}
+                              onMouseDown={[Function]}
+                              onMouseUp={[Function]}
+                              style={
+                                Object {
+                                  "alignItems": "stretch",
+                                  "borderRadius": 0,
+                                  "cursor": "pointer",
+                                  "display": "flex",
+                                  "flex": 1,
+                                  "flexDirection": "row",
+                                  "height": undefined,
+                                  "lineHeight": undefined,
+                                  "minWidth": undefined,
+                                  "position": "relative",
+                                  "textAlign": "left",
+                                  "transform": "none",
+                                  "transition": "none",
+                                }
+                              }
+                            >
+                              <div
+                                style={
+                                  Object {
+                                    "marginRight": 16,
+                                  }
+                                }
+                              >
+                                <div>
+                                  <span
+                                    className="icon color_grey"
+                                    onClick={null}
+                                    style={
+                                      Object {
+                                        "fontSize": 32,
+                                      }
+                                    }
+                                  >
+                                    
+                                  </span>
+                                </div>
+                              </div>
+                              <div
+                                style={
+                                  Object {
+                                    "display": "flex",
+                                    "flex": 1,
+                                    "flexDirection": "column",
+                                    "justifyContent": "center",
+                                    "minWidth": 0,
+                                    "width": 0,
+                                  }
+                                }
+                              >
+                                <div
+                                  className="box2_horizontal box2_fullWidth"
+                                >
+                                  <span
+                                    className="text_BodySemibold"
+                                    style={
+                                      Object {
+                                        "color": "rgba(0, 0, 0, 0.75)",
+                                        "overflow": "hidden",
+                                        "textOverflow": "ellipsis",
+                                        "whiteSpace": "nowrap",
+                                      }
+                                    }
+                                  >
+                                    me,abc,ghi
+                                  </span>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                          <div
+                            style={
+                              Object {
+                                "backgroundColor": "rgba(0, 0, 0, 0.05)",
+                                "flex": 1,
+                                "marginLeft": 48,
+                                "maxHeight": 1,
+                                "minHeight": 1,
+                              }
+                            }
+                          />
+                        </div>
+                        <div
+                          style={
+                            Object {
+                              "display": "flex",
+                              "flexDirection": "column",
+                              "flexShrink": 0,
+                              "height": 40,
+                            }
+                          }
+                        />
+                        <div
+                          style={
+                            Object {
+                              "display": "flex",
+                              "flexDirection": "column",
+                              "flexShrink": 0,
+                              "height": 40,
                             }
                           }
                         />
                       </div>
-                      <div
-                        style={
-                          Object {
-                            "display": "flex",
-                            "flexDirection": "column",
-                            "flexShrink": 0,
-                            "height": 40,
-                          }
-                        }
-                      />
-                      <div
-                        style={
-                          Object {
-                            "display": "flex",
-                            "flexDirection": "column",
-                            "flexShrink": 0,
-                            "height": 40,
-                          }
-                        }
-                      />
                     </div>
                   </div>
                 </div>
@@ -157407,1033 +157419,1045 @@ Array [
             }
           }
         />
-        <div>
-          <div
-            style={
-              Object {
-                "backgroundColor": "#F7F9FC",
-                "display": "flex",
-                "flexDirection": "row",
-                "paddingLeft": 16,
-              }
-            }
-          >
-            <div
-              onClick={[Function]}
-              onMouseDown={[Function]}
-              onMouseUp={[Function]}
-              style={
-                Object {
-                  "alignItems": "center",
-                  "borderRadius": 0,
-                  "cursor": "pointer",
-                  "display": "flex",
-                  "flexDirection": "row",
-                  "height": undefined,
-                  "justifyContent": "flex-start",
-                  "lineHeight": 0,
-                  "minHeight": 24,
-                  "minWidth": undefined,
-                  "position": "relative",
-                  "textAlign": "left",
-                  "transform": "none",
-                  "transition": "none",
-                }
-              }
-            >
-              <div>
-                <div>
-                  <span
-                    className="icon color_black_50"
-                    onClick={null}
-                    style={
-                      Object {
-                        "fontSize": 11,
-                        "marginRight": 4,
-                      }
-                    }
-                  >
-                    
-                  </span>
-                </div>
-              </div>
-              <span
-                className="text_BodySmallSemibold"
-                style={Object {}}
-              >
-                Name ascending
-              </span>
-            </div>
-            <div
-              style={
-                Object {
-                  "alignItems": "center",
-                  "display": "flex",
-                  "flexDirection": "row",
-                  "marginLeft": "auto",
-                  "marginRight": 32,
-                }
-              }
-            >
-              <span
-                className="text_BodySmall"
-                style={Object {}}
-              >
-                 Loading ... 
-              </span>
-            </div>
-          </div>
-        </div>
         <div
+          onDragOver={null}
           style={
             Object {
-              "flexGrow": 1,
+              "display": "flex",
+              "flex": 1,
+              "flexDirection": "column",
               "position": "relative",
             }
           }
         >
+          <div>
+            <div
+              style={
+                Object {
+                  "backgroundColor": "#F7F9FC",
+                  "display": "flex",
+                  "flexDirection": "row",
+                  "paddingLeft": 16,
+                }
+              }
+            >
+              <div
+                onClick={[Function]}
+                onMouseDown={[Function]}
+                onMouseUp={[Function]}
+                style={
+                  Object {
+                    "alignItems": "center",
+                    "borderRadius": 0,
+                    "cursor": "pointer",
+                    "display": "flex",
+                    "flexDirection": "row",
+                    "height": undefined,
+                    "justifyContent": "flex-start",
+                    "lineHeight": 0,
+                    "minHeight": 24,
+                    "minWidth": undefined,
+                    "position": "relative",
+                    "textAlign": "left",
+                    "transform": "none",
+                    "transition": "none",
+                  }
+                }
+              >
+                <div>
+                  <div>
+                    <span
+                      className="icon color_black_50"
+                      onClick={null}
+                      style={
+                        Object {
+                          "fontSize": 11,
+                          "marginRight": 4,
+                        }
+                      }
+                    >
+                      
+                    </span>
+                  </div>
+                </div>
+                <span
+                  className="text_BodySmallSemibold"
+                  style={Object {}}
+                >
+                  Name ascending
+                </span>
+              </div>
+              <div
+                style={
+                  Object {
+                    "alignItems": "center",
+                    "display": "flex",
+                    "flexDirection": "row",
+                    "marginLeft": "auto",
+                    "marginRight": 32,
+                  }
+                }
+              >
+                <span
+                  className="text_BodySmall"
+                  style={Object {}}
+                >
+                   Loading ... 
+                </span>
+              </div>
+            </div>
+          </div>
           <div
             style={
               Object {
-                "bottom": 0,
-                "left": 0,
-                "position": "absolute",
-                "right": 0,
-                "top": 0,
+                "flexGrow": 1,
+                "position": "relative",
               }
             }
           >
             <div
               style={
                 Object {
-                  "height": "100%",
-                  "overflowY": "auto",
-                  "width": "100%",
+                  "bottom": 0,
+                  "left": 0,
+                  "position": "absolute",
+                  "right": 0,
+                  "top": 0,
                 }
               }
             >
               <div
-                className="ReactListMock"
+                style={
+                  Object {
+                    "height": "100%",
+                    "overflowY": "auto",
+                    "width": "100%",
+                  }
+                }
               >
                 <div
-                  style={
-                    Object {
-                      "display": "flex",
-                      "flexDirection": "column",
-                      "flexShrink": 0,
-                      "height": 40,
-                    }
-                  }
+                  className="ReactListMock"
                 >
                   <div
-                    className="emotion-0"
                     style={
                       Object {
-                        "alignItems": "center",
                         "display": "flex",
-                        "flex": 1,
-                        "flexDirection": "row",
-                        "minWidth": 0,
-                        "paddingLeft": 16,
-                        "paddingRight": 16,
+                        "flexDirection": "column",
+                        "flexShrink": 0,
+                        "height": 40,
                       }
                     }
                   >
                     <div
-                      onClick={[Function]}
-                      onMouseDown={[Function]}
-                      onMouseUp={[Function]}
+                      className="emotion-0"
                       style={
                         Object {
-                          "alignItems": "stretch",
-                          "borderRadius": 0,
-                          "cursor": "pointer",
+                          "alignItems": "center",
                           "display": "flex",
                           "flex": 1,
                           "flexDirection": "row",
-                          "height": undefined,
-                          "lineHeight": undefined,
-                          "minWidth": undefined,
-                          "position": "relative",
-                          "textAlign": "left",
-                          "transform": "none",
-                          "transition": "none",
+                          "minWidth": 0,
+                          "paddingLeft": 16,
+                          "paddingRight": 16,
                         }
                       }
                     >
                       <div
+                        onClick={[Function]}
+                        onMouseDown={[Function]}
+                        onMouseUp={[Function]}
                         style={
                           Object {
-                            "marginRight": 16,
-                          }
-                        }
-                      >
-                        <div>
-                          <span
-                            className="icon color_grey"
-                            onClick={null}
-                            style={
-                              Object {
-                                "fontSize": 32,
-                              }
-                            }
-                          >
-                            
-                          </span>
-                        </div>
-                      </div>
-                      <div
-                        style={
-                          Object {
+                            "alignItems": "stretch",
+                            "borderRadius": 0,
+                            "cursor": "pointer",
                             "display": "flex",
                             "flex": 1,
-                            "flexDirection": "column",
-                            "justifyContent": "center",
-                            "minWidth": 0,
-                            "width": 0,
+                            "flexDirection": "row",
+                            "height": undefined,
+                            "lineHeight": undefined,
+                            "minWidth": undefined,
+                            "position": "relative",
+                            "textAlign": "left",
+                            "transform": "none",
+                            "transition": "none",
                           }
                         }
                       >
                         <div
-                          className="box2_horizontal box2_fullWidth"
-                        >
-                          <span
-                            className="text_BodySemibold"
-                            style={
-                              Object {
-                                "color": "rgba(0, 0, 0, 0.75)",
-                                "overflow": "hidden",
-                                "textOverflow": "ellipsis",
-                                "whiteSpace": "nowrap",
-                              }
+                          style={
+                            Object {
+                              "marginRight": 16,
                             }
-                          >
-                            me
-                          </span>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                  <div
-                    style={
-                      Object {
-                        "backgroundColor": "rgba(0, 0, 0, 0.05)",
-                        "flex": 1,
-                        "marginLeft": 48,
-                        "maxHeight": 1,
-                        "minHeight": 1,
-                      }
-                    }
-                  />
-                </div>
-                <div
-                  style={
-                    Object {
-                      "display": "flex",
-                      "flexDirection": "column",
-                      "flexShrink": 0,
-                      "height": 40,
-                    }
-                  }
-                >
-                  <div
-                    className="emotion-0"
-                    style={
-                      Object {
-                        "alignItems": "center",
-                        "display": "flex",
-                        "flex": 1,
-                        "flexDirection": "row",
-                        "minWidth": 0,
-                        "paddingLeft": 16,
-                        "paddingRight": 16,
-                      }
-                    }
-                  >
-                    <div
-                      onClick={[Function]}
-                      onMouseDown={[Function]}
-                      onMouseUp={[Function]}
-                      style={
-                        Object {
-                          "alignItems": "stretch",
-                          "borderRadius": 0,
-                          "cursor": "pointer",
-                          "display": "flex",
-                          "flex": 1,
-                          "flexDirection": "row",
-                          "height": undefined,
-                          "lineHeight": undefined,
-                          "minWidth": undefined,
-                          "position": "relative",
-                          "textAlign": "left",
-                          "transform": "none",
-                          "transition": "none",
-                        }
-                      }
-                    >
-                      <div
-                        style={
-                          Object {
-                            "marginRight": 16,
                           }
-                        }
-                      >
-                        <div>
-                          <span
-                            className="icon color_grey"
-                            onClick={null}
-                            style={
-                              Object {
-                                "fontSize": 32,
-                              }
-                            }
-                          >
-                            
-                          </span>
-                        </div>
-                      </div>
-                      <div
-                        style={
-                          Object {
-                            "display": "flex",
-                            "flex": 1,
-                            "flexDirection": "column",
-                            "justifyContent": "center",
-                            "minWidth": 0,
-                            "width": 0,
-                          }
-                        }
-                      >
-                        <div
-                          className="box2_horizontal box2_fullWidth"
                         >
-                          <span
-                            className="text_BodySemibold"
-                            style={
-                              Object {
-                                "color": "rgba(0, 0, 0, 0.75)",
-                                "overflow": "hidden",
-                                "textOverflow": "ellipsis",
-                                "whiteSpace": "nowrap",
-                              }
-                            }
-                          >
-                            me,empty
-                          </span>
-                          <div
-                            style={
-                              Object {
-                                "alignItems": "center",
-                                "alignSelf": "flex-start",
-                                "backgroundColor": "#cccccc",
-                                "borderRadius": 2,
-                                "display": "flex",
-                                "flexDirection": "column",
-                                "marginLeft": 8,
-                                "marginTop": 2,
-                                "paddingBottom": 1,
-                                "paddingLeft": 2,
-                                "paddingRight": 3,
-                              }
-                            }
-                          >
+                          <div>
                             <span
-                              className="text_Header"
+                              className="icon color_grey"
+                              onClick={null}
                               style={
                                 Object {
-                                  "color": "#ffffff",
-                                  "display": "block",
-                                  "fontSize": 11,
-                                  "fontWeight": "700",
-                                  "lineHeight": "13px",
+                                  "fontSize": 32,
                                 }
                               }
                             >
-                              EMPTY
+                              
+                            </span>
+                          </div>
+                        </div>
+                        <div
+                          style={
+                            Object {
+                              "display": "flex",
+                              "flex": 1,
+                              "flexDirection": "column",
+                              "justifyContent": "center",
+                              "minWidth": 0,
+                              "width": 0,
+                            }
+                          }
+                        >
+                          <div
+                            className="box2_horizontal box2_fullWidth"
+                          >
+                            <span
+                              className="text_BodySemibold"
+                              style={
+                                Object {
+                                  "color": "rgba(0, 0, 0, 0.75)",
+                                  "overflow": "hidden",
+                                  "textOverflow": "ellipsis",
+                                  "whiteSpace": "nowrap",
+                                }
+                              }
+                            >
+                              me
                             </span>
                           </div>
                         </div>
                       </div>
                     </div>
+                    <div
+                      style={
+                        Object {
+                          "backgroundColor": "rgba(0, 0, 0, 0.05)",
+                          "flex": 1,
+                          "marginLeft": 48,
+                          "maxHeight": 1,
+                          "minHeight": 1,
+                        }
+                      }
+                    />
                   </div>
                   <div
                     style={
                       Object {
-                        "backgroundColor": "rgba(0, 0, 0, 0.05)",
-                        "flex": 1,
-                        "marginLeft": 48,
-                        "maxHeight": 1,
-                        "minHeight": 1,
-                      }
-                    }
-                  />
-                </div>
-                <div
-                  style={
-                    Object {
-                      "display": "flex",
-                      "flexDirection": "column",
-                      "flexShrink": 0,
-                      "height": 40,
-                    }
-                  }
-                >
-                  <div
-                    className="emotion-0"
-                    style={
-                      Object {
-                        "alignItems": "center",
                         "display": "flex",
-                        "flex": 1,
-                        "flexDirection": "row",
-                        "minWidth": 0,
-                        "paddingLeft": 16,
-                        "paddingRight": 16,
+                        "flexDirection": "column",
+                        "flexShrink": 0,
+                        "height": 40,
                       }
                     }
                   >
                     <div
-                      onClick={[Function]}
-                      onMouseDown={[Function]}
-                      onMouseUp={[Function]}
+                      className="emotion-0"
                       style={
                         Object {
-                          "alignItems": "stretch",
-                          "borderRadius": 0,
-                          "cursor": "pointer",
+                          "alignItems": "center",
                           "display": "flex",
                           "flex": 1,
                           "flexDirection": "row",
-                          "height": undefined,
-                          "lineHeight": undefined,
-                          "minWidth": undefined,
-                          "position": "relative",
-                          "textAlign": "left",
-                          "transform": "none",
-                          "transition": "none",
+                          "minWidth": 0,
+                          "paddingLeft": 16,
+                          "paddingRight": 16,
                         }
                       }
                     >
                       <div
+                        onClick={[Function]}
+                        onMouseDown={[Function]}
+                        onMouseUp={[Function]}
                         style={
                           Object {
-                            "marginRight": 16,
-                          }
-                        }
-                      >
-                        <div>
-                          <span
-                            className="icon color_grey"
-                            onClick={null}
-                            style={
-                              Object {
-                                "fontSize": 32,
-                              }
-                            }
-                          >
-                            
-                          </span>
-                        </div>
-                      </div>
-                      <div
-                        style={
-                          Object {
+                            "alignItems": "stretch",
+                            "borderRadius": 0,
+                            "cursor": "pointer",
                             "display": "flex",
                             "flex": 1,
-                            "flexDirection": "column",
-                            "justifyContent": "center",
-                            "minWidth": 0,
-                            "width": 0,
+                            "flexDirection": "row",
+                            "height": undefined,
+                            "lineHeight": undefined,
+                            "minWidth": undefined,
+                            "position": "relative",
+                            "textAlign": "left",
+                            "transform": "none",
+                            "transition": "none",
                           }
                         }
                       >
                         <div
-                          className="box2_horizontal box2_fullWidth"
-                        >
-                          <span
-                            className="text_BodySemibold"
-                            style={
-                              Object {
-                                "color": "rgba(0, 0, 0, 0.75)",
-                                "overflow": "hidden",
-                                "textOverflow": "ellipsis",
-                                "whiteSpace": "nowrap",
-                              }
+                          style={
+                            Object {
+                              "marginRight": 16,
                             }
+                          }
+                        >
+                          <div>
+                            <span
+                              className="icon color_grey"
+                              onClick={null}
+                              style={
+                                Object {
+                                  "fontSize": 32,
+                                }
+                              }
+                            >
+                              
+                            </span>
+                          </div>
+                        </div>
+                        <div
+                          style={
+                            Object {
+                              "display": "flex",
+                              "flex": 1,
+                              "flexDirection": "column",
+                              "justifyContent": "center",
+                              "minWidth": 0,
+                              "width": 0,
+                            }
+                          }
+                        >
+                          <div
+                            className="box2_horizontal box2_fullWidth"
                           >
-                            me,abc,def
-                          </span>
+                            <span
+                              className="text_BodySemibold"
+                              style={
+                                Object {
+                                  "color": "rgba(0, 0, 0, 0.75)",
+                                  "overflow": "hidden",
+                                  "textOverflow": "ellipsis",
+                                  "whiteSpace": "nowrap",
+                                }
+                              }
+                            >
+                              me,empty
+                            </span>
+                            <div
+                              style={
+                                Object {
+                                  "alignItems": "center",
+                                  "alignSelf": "flex-start",
+                                  "backgroundColor": "#cccccc",
+                                  "borderRadius": 2,
+                                  "display": "flex",
+                                  "flexDirection": "column",
+                                  "marginLeft": 8,
+                                  "marginTop": 2,
+                                  "paddingBottom": 1,
+                                  "paddingLeft": 2,
+                                  "paddingRight": 3,
+                                }
+                              }
+                            >
+                              <span
+                                className="text_Header"
+                                style={
+                                  Object {
+                                    "color": "#ffffff",
+                                    "display": "block",
+                                    "fontSize": 11,
+                                    "fontWeight": "700",
+                                    "lineHeight": "13px",
+                                  }
+                                }
+                              >
+                                EMPTY
+                              </span>
+                            </div>
+                          </div>
                         </div>
                       </div>
                     </div>
+                    <div
+                      style={
+                        Object {
+                          "backgroundColor": "rgba(0, 0, 0, 0.05)",
+                          "flex": 1,
+                          "marginLeft": 48,
+                          "maxHeight": 1,
+                          "minHeight": 1,
+                        }
+                      }
+                    />
                   </div>
                   <div
                     style={
                       Object {
-                        "backgroundColor": "rgba(0, 0, 0, 0.05)",
-                        "flex": 1,
-                        "marginLeft": 48,
-                        "maxHeight": 1,
-                        "minHeight": 1,
-                      }
-                    }
-                  />
-                </div>
-                <div
-                  style={
-                    Object {
-                      "display": "flex",
-                      "flexDirection": "column",
-                      "flexShrink": 0,
-                      "height": 40,
-                    }
-                  }
-                >
-                  <div
-                    className="emotion-0"
-                    style={
-                      Object {
-                        "alignItems": "center",
                         "display": "flex",
-                        "flex": 1,
-                        "flexDirection": "row",
-                        "minWidth": 0,
-                        "paddingLeft": 16,
-                        "paddingRight": 16,
+                        "flexDirection": "column",
+                        "flexShrink": 0,
+                        "height": 40,
                       }
                     }
                   >
                     <div
-                      onClick={[Function]}
-                      onMouseDown={[Function]}
-                      onMouseUp={[Function]}
+                      className="emotion-0"
                       style={
                         Object {
-                          "alignItems": "stretch",
-                          "borderRadius": 0,
-                          "cursor": "pointer",
+                          "alignItems": "center",
                           "display": "flex",
                           "flex": 1,
                           "flexDirection": "row",
-                          "height": undefined,
-                          "lineHeight": undefined,
-                          "minWidth": undefined,
-                          "position": "relative",
-                          "textAlign": "left",
-                          "transform": "none",
-                          "transition": "none",
+                          "minWidth": 0,
+                          "paddingLeft": 16,
+                          "paddingRight": 16,
                         }
                       }
                     >
                       <div
+                        onClick={[Function]}
+                        onMouseDown={[Function]}
+                        onMouseUp={[Function]}
                         style={
                           Object {
-                            "marginRight": 16,
-                          }
-                        }
-                      >
-                        <div>
-                          <span
-                            className="icon color_grey"
-                            onClick={null}
-                            style={
-                              Object {
-                                "fontSize": 32,
-                              }
-                            }
-                          >
-                            
-                          </span>
-                        </div>
-                      </div>
-                      <div
-                        style={
-                          Object {
+                            "alignItems": "stretch",
+                            "borderRadius": 0,
+                            "cursor": "pointer",
                             "display": "flex",
                             "flex": 1,
-                            "flexDirection": "column",
-                            "justifyContent": "center",
-                            "minWidth": 0,
-                            "width": 0,
+                            "flexDirection": "row",
+                            "height": undefined,
+                            "lineHeight": undefined,
+                            "minWidth": undefined,
+                            "position": "relative",
+                            "textAlign": "left",
+                            "transform": "none",
+                            "transition": "none",
                           }
                         }
                       >
                         <div
-                          className="box2_horizontal box2_fullWidth"
-                        >
-                          <span
-                            className="text_BodySemibold"
-                            style={
-                              Object {
-                                "color": "rgba(0, 0, 0, 0.75)",
-                                "overflow": "hidden",
-                                "textOverflow": "ellipsis",
-                                "whiteSpace": "nowrap",
-                              }
+                          style={
+                            Object {
+                              "marginRight": 16,
                             }
+                          }
+                        >
+                          <div>
+                            <span
+                              className="icon color_grey"
+                              onClick={null}
+                              style={
+                                Object {
+                                  "fontSize": 32,
+                                }
+                              }
+                            >
+                              
+                            </span>
+                          </div>
+                        </div>
+                        <div
+                          style={
+                            Object {
+                              "display": "flex",
+                              "flex": 1,
+                              "flexDirection": "column",
+                              "justifyContent": "center",
+                              "minWidth": 0,
+                              "width": 0,
+                            }
+                          }
+                        >
+                          <div
+                            className="box2_horizontal box2_fullWidth"
                           >
-                            me,abc,def,ghi
-                          </span>
+                            <span
+                              className="text_BodySemibold"
+                              style={
+                                Object {
+                                  "color": "rgba(0, 0, 0, 0.75)",
+                                  "overflow": "hidden",
+                                  "textOverflow": "ellipsis",
+                                  "whiteSpace": "nowrap",
+                                }
+                              }
+                            >
+                              me,abc,def
+                            </span>
+                          </div>
                         </div>
                       </div>
                     </div>
+                    <div
+                      style={
+                        Object {
+                          "backgroundColor": "rgba(0, 0, 0, 0.05)",
+                          "flex": 1,
+                          "marginLeft": 48,
+                          "maxHeight": 1,
+                          "minHeight": 1,
+                        }
+                      }
+                    />
                   </div>
                   <div
                     style={
                       Object {
-                        "backgroundColor": "rgba(0, 0, 0, 0.05)",
-                        "flex": 1,
-                        "marginLeft": 48,
-                        "maxHeight": 1,
-                        "minHeight": 1,
-                      }
-                    }
-                  />
-                </div>
-                <div
-                  style={
-                    Object {
-                      "display": "flex",
-                      "flexDirection": "column",
-                      "flexShrink": 0,
-                      "height": 40,
-                    }
-                  }
-                >
-                  <div
-                    className="emotion-0"
-                    style={
-                      Object {
-                        "alignItems": "center",
                         "display": "flex",
-                        "flex": 1,
-                        "flexDirection": "row",
-                        "minWidth": 0,
-                        "paddingLeft": 16,
-                        "paddingRight": 16,
+                        "flexDirection": "column",
+                        "flexShrink": 0,
+                        "height": 40,
                       }
                     }
                   >
                     <div
-                      onClick={[Function]}
-                      onMouseDown={[Function]}
-                      onMouseUp={[Function]}
+                      className="emotion-0"
                       style={
                         Object {
-                          "alignItems": "stretch",
-                          "borderRadius": 0,
-                          "cursor": "pointer",
+                          "alignItems": "center",
                           "display": "flex",
                           "flex": 1,
                           "flexDirection": "row",
-                          "height": undefined,
-                          "lineHeight": undefined,
-                          "minWidth": undefined,
-                          "position": "relative",
-                          "textAlign": "left",
-                          "transform": "none",
-                          "transition": "none",
+                          "minWidth": 0,
+                          "paddingLeft": 16,
+                          "paddingRight": 16,
                         }
                       }
                     >
                       <div
+                        onClick={[Function]}
+                        onMouseDown={[Function]}
+                        onMouseUp={[Function]}
                         style={
                           Object {
-                            "marginRight": 16,
-                          }
-                        }
-                      >
-                        <div>
-                          <span
-                            className="icon color_grey"
-                            onClick={null}
-                            style={
-                              Object {
-                                "fontSize": 32,
-                              }
-                            }
-                          >
-                            
-                          </span>
-                        </div>
-                      </div>
-                      <div
-                        style={
-                          Object {
+                            "alignItems": "stretch",
+                            "borderRadius": 0,
+                            "cursor": "pointer",
                             "display": "flex",
                             "flex": 1,
-                            "flexDirection": "column",
-                            "justifyContent": "center",
-                            "minWidth": 0,
-                            "width": 0,
+                            "flexDirection": "row",
+                            "height": undefined,
+                            "lineHeight": undefined,
+                            "minWidth": undefined,
+                            "position": "relative",
+                            "textAlign": "left",
+                            "transform": "none",
+                            "transition": "none",
                           }
                         }
                       >
                         <div
-                          className="box2_horizontal box2_fullWidth"
-                        >
-                          <span
-                            className="text_BodySemibold"
-                            style={
-                              Object {
-                                "color": "rgba(0, 0, 0, 0.75)",
-                                "overflow": "hidden",
-                                "textOverflow": "ellipsis",
-                                "whiteSpace": "nowrap",
-                              }
+                          style={
+                            Object {
+                              "marginRight": 16,
                             }
+                          }
+                        >
+                          <div>
+                            <span
+                              className="icon color_grey"
+                              onClick={null}
+                              style={
+                                Object {
+                                  "fontSize": 32,
+                                }
+                              }
+                            >
+                              
+                            </span>
+                          </div>
+                        </div>
+                        <div
+                          style={
+                            Object {
+                              "display": "flex",
+                              "flex": 1,
+                              "flexDirection": "column",
+                              "justifyContent": "center",
+                              "minWidth": 0,
+                              "width": 0,
+                            }
+                          }
+                        >
+                          <div
+                            className="box2_horizontal box2_fullWidth"
                           >
-                            me,def
-                          </span>
+                            <span
+                              className="text_BodySemibold"
+                              style={
+                                Object {
+                                  "color": "rgba(0, 0, 0, 0.75)",
+                                  "overflow": "hidden",
+                                  "textOverflow": "ellipsis",
+                                  "whiteSpace": "nowrap",
+                                }
+                              }
+                            >
+                              me,abc,def,ghi
+                            </span>
+                          </div>
                         </div>
                       </div>
                     </div>
+                    <div
+                      style={
+                        Object {
+                          "backgroundColor": "rgba(0, 0, 0, 0.05)",
+                          "flex": 1,
+                          "marginLeft": 48,
+                          "maxHeight": 1,
+                          "minHeight": 1,
+                        }
+                      }
+                    />
                   </div>
                   <div
                     style={
                       Object {
-                        "backgroundColor": "rgba(0, 0, 0, 0.05)",
-                        "flex": 1,
-                        "marginLeft": 48,
-                        "maxHeight": 1,
-                        "minHeight": 1,
-                      }
-                    }
-                  />
-                </div>
-                <div
-                  style={
-                    Object {
-                      "display": "flex",
-                      "flexDirection": "column",
-                      "flexShrink": 0,
-                      "height": 40,
-                    }
-                  }
-                >
-                  <div
-                    className="emotion-0"
-                    style={
-                      Object {
-                        "alignItems": "center",
                         "display": "flex",
-                        "flex": 1,
-                        "flexDirection": "row",
-                        "minWidth": 0,
-                        "paddingLeft": 16,
-                        "paddingRight": 16,
+                        "flexDirection": "column",
+                        "flexShrink": 0,
+                        "height": 40,
                       }
                     }
                   >
                     <div
-                      onClick={[Function]}
-                      onMouseDown={[Function]}
-                      onMouseUp={[Function]}
+                      className="emotion-0"
                       style={
                         Object {
-                          "alignItems": "stretch",
-                          "borderRadius": 0,
-                          "cursor": "pointer",
+                          "alignItems": "center",
                           "display": "flex",
                           "flex": 1,
                           "flexDirection": "row",
-                          "height": undefined,
-                          "lineHeight": undefined,
-                          "minWidth": undefined,
-                          "position": "relative",
-                          "textAlign": "left",
-                          "transform": "none",
-                          "transition": "none",
+                          "minWidth": 0,
+                          "paddingLeft": 16,
+                          "paddingRight": 16,
                         }
                       }
                     >
                       <div
+                        onClick={[Function]}
+                        onMouseDown={[Function]}
+                        onMouseUp={[Function]}
                         style={
                           Object {
-                            "marginRight": 16,
-                          }
-                        }
-                      >
-                        <div>
-                          <span
-                            className="icon color_grey"
-                            onClick={null}
-                            style={
-                              Object {
-                                "fontSize": 32,
-                              }
-                            }
-                          >
-                            
-                          </span>
-                        </div>
-                      </div>
-                      <div
-                        style={
-                          Object {
+                            "alignItems": "stretch",
+                            "borderRadius": 0,
+                            "cursor": "pointer",
                             "display": "flex",
                             "flex": 1,
-                            "flexDirection": "column",
-                            "justifyContent": "center",
-                            "minWidth": 0,
-                            "width": 0,
+                            "flexDirection": "row",
+                            "height": undefined,
+                            "lineHeight": undefined,
+                            "minWidth": undefined,
+                            "position": "relative",
+                            "textAlign": "left",
+                            "transform": "none",
+                            "transition": "none",
                           }
                         }
                       >
                         <div
-                          className="box2_horizontal box2_fullWidth"
-                        >
-                          <span
-                            className="text_BodySemibold"
-                            style={
-                              Object {
-                                "color": "rgba(0, 0, 0, 0.75)",
-                                "overflow": "hidden",
-                                "textOverflow": "ellipsis",
-                                "whiteSpace": "nowrap",
-                              }
+                          style={
+                            Object {
+                              "marginRight": 16,
                             }
+                          }
+                        >
+                          <div>
+                            <span
+                              className="icon color_grey"
+                              onClick={null}
+                              style={
+                                Object {
+                                  "fontSize": 32,
+                                }
+                              }
+                            >
+                              
+                            </span>
+                          </div>
+                        </div>
+                        <div
+                          style={
+                            Object {
+                              "display": "flex",
+                              "flex": 1,
+                              "flexDirection": "column",
+                              "justifyContent": "center",
+                              "minWidth": 0,
+                              "width": 0,
+                            }
+                          }
+                        >
+                          <div
+                            className="box2_horizontal box2_fullWidth"
                           >
-                            me,def,ghi
-                          </span>
+                            <span
+                              className="text_BodySemibold"
+                              style={
+                                Object {
+                                  "color": "rgba(0, 0, 0, 0.75)",
+                                  "overflow": "hidden",
+                                  "textOverflow": "ellipsis",
+                                  "whiteSpace": "nowrap",
+                                }
+                              }
+                            >
+                              me,def
+                            </span>
+                          </div>
                         </div>
                       </div>
                     </div>
+                    <div
+                      style={
+                        Object {
+                          "backgroundColor": "rgba(0, 0, 0, 0.05)",
+                          "flex": 1,
+                          "marginLeft": 48,
+                          "maxHeight": 1,
+                          "minHeight": 1,
+                        }
+                      }
+                    />
                   </div>
                   <div
                     style={
                       Object {
-                        "backgroundColor": "rgba(0, 0, 0, 0.05)",
-                        "flex": 1,
-                        "marginLeft": 48,
-                        "maxHeight": 1,
-                        "minHeight": 1,
-                      }
-                    }
-                  />
-                </div>
-                <div
-                  style={
-                    Object {
-                      "display": "flex",
-                      "flexDirection": "column",
-                      "flexShrink": 0,
-                      "height": 40,
-                    }
-                  }
-                >
-                  <div
-                    className="emotion-0"
-                    style={
-                      Object {
-                        "alignItems": "center",
                         "display": "flex",
-                        "flex": 1,
-                        "flexDirection": "row",
-                        "minWidth": 0,
-                        "paddingLeft": 16,
-                        "paddingRight": 16,
+                        "flexDirection": "column",
+                        "flexShrink": 0,
+                        "height": 40,
                       }
                     }
                   >
                     <div
-                      onClick={[Function]}
-                      onMouseDown={[Function]}
-                      onMouseUp={[Function]}
+                      className="emotion-0"
                       style={
                         Object {
-                          "alignItems": "stretch",
-                          "borderRadius": 0,
-                          "cursor": "pointer",
+                          "alignItems": "center",
                           "display": "flex",
                           "flex": 1,
                           "flexDirection": "row",
-                          "height": undefined,
-                          "lineHeight": undefined,
-                          "minWidth": undefined,
-                          "position": "relative",
-                          "textAlign": "left",
-                          "transform": "none",
-                          "transition": "none",
+                          "minWidth": 0,
+                          "paddingLeft": 16,
+                          "paddingRight": 16,
                         }
                       }
                     >
                       <div
+                        onClick={[Function]}
+                        onMouseDown={[Function]}
+                        onMouseUp={[Function]}
                         style={
                           Object {
-                            "marginRight": 16,
-                          }
-                        }
-                      >
-                        <div>
-                          <span
-                            className="icon color_grey"
-                            onClick={null}
-                            style={
-                              Object {
-                                "fontSize": 32,
-                              }
-                            }
-                          >
-                            
-                          </span>
-                        </div>
-                      </div>
-                      <div
-                        style={
-                          Object {
+                            "alignItems": "stretch",
+                            "borderRadius": 0,
+                            "cursor": "pointer",
                             "display": "flex",
                             "flex": 1,
-                            "flexDirection": "column",
-                            "justifyContent": "center",
-                            "minWidth": 0,
-                            "width": 0,
+                            "flexDirection": "row",
+                            "height": undefined,
+                            "lineHeight": undefined,
+                            "minWidth": undefined,
+                            "position": "relative",
+                            "textAlign": "left",
+                            "transform": "none",
+                            "transition": "none",
                           }
                         }
                       >
                         <div
-                          className="box2_horizontal box2_fullWidth"
-                        >
-                          <span
-                            className="text_BodySemibold"
-                            style={
-                              Object {
-                                "color": "rgba(0, 0, 0, 0.75)",
-                                "overflow": "hidden",
-                                "textOverflow": "ellipsis",
-                                "whiteSpace": "nowrap",
-                              }
+                          style={
+                            Object {
+                              "marginRight": 16,
                             }
+                          }
+                        >
+                          <div>
+                            <span
+                              className="icon color_grey"
+                              onClick={null}
+                              style={
+                                Object {
+                                  "fontSize": 32,
+                                }
+                              }
+                            >
+                              
+                            </span>
+                          </div>
+                        </div>
+                        <div
+                          style={
+                            Object {
+                              "display": "flex",
+                              "flex": 1,
+                              "flexDirection": "column",
+                              "justifyContent": "center",
+                              "minWidth": 0,
+                              "width": 0,
+                            }
+                          }
+                        >
+                          <div
+                            className="box2_horizontal box2_fullWidth"
                           >
-                            me,ghi
-                          </span>
+                            <span
+                              className="text_BodySemibold"
+                              style={
+                                Object {
+                                  "color": "rgba(0, 0, 0, 0.75)",
+                                  "overflow": "hidden",
+                                  "textOverflow": "ellipsis",
+                                  "whiteSpace": "nowrap",
+                                }
+                              }
+                            >
+                              me,def,ghi
+                            </span>
+                          </div>
                         </div>
                       </div>
                     </div>
+                    <div
+                      style={
+                        Object {
+                          "backgroundColor": "rgba(0, 0, 0, 0.05)",
+                          "flex": 1,
+                          "marginLeft": 48,
+                          "maxHeight": 1,
+                          "minHeight": 1,
+                        }
+                      }
+                    />
                   </div>
                   <div
                     style={
                       Object {
-                        "backgroundColor": "rgba(0, 0, 0, 0.05)",
-                        "flex": 1,
-                        "marginLeft": 48,
-                        "maxHeight": 1,
-                        "minHeight": 1,
-                      }
-                    }
-                  />
-                </div>
-                <div
-                  style={
-                    Object {
-                      "display": "flex",
-                      "flexDirection": "column",
-                      "flexShrink": 0,
-                      "height": 40,
-                    }
-                  }
-                >
-                  <div
-                    className="emotion-0"
-                    style={
-                      Object {
-                        "alignItems": "center",
                         "display": "flex",
-                        "flex": 1,
-                        "flexDirection": "row",
-                        "minWidth": 0,
-                        "paddingLeft": 16,
-                        "paddingRight": 16,
+                        "flexDirection": "column",
+                        "flexShrink": 0,
+                        "height": 40,
                       }
                     }
                   >
                     <div
-                      onClick={[Function]}
-                      onMouseDown={[Function]}
-                      onMouseUp={[Function]}
+                      className="emotion-0"
                       style={
                         Object {
-                          "alignItems": "stretch",
-                          "borderRadius": 0,
-                          "cursor": "pointer",
+                          "alignItems": "center",
                           "display": "flex",
                           "flex": 1,
                           "flexDirection": "row",
-                          "height": undefined,
-                          "lineHeight": undefined,
-                          "minWidth": undefined,
-                          "position": "relative",
-                          "textAlign": "left",
-                          "transform": "none",
-                          "transition": "none",
+                          "minWidth": 0,
+                          "paddingLeft": 16,
+                          "paddingRight": 16,
                         }
                       }
                     >
                       <div
+                        onClick={[Function]}
+                        onMouseDown={[Function]}
+                        onMouseUp={[Function]}
                         style={
                           Object {
-                            "marginRight": 16,
-                          }
-                        }
-                      >
-                        <div>
-                          <span
-                            className="icon color_grey"
-                            onClick={null}
-                            style={
-                              Object {
-                                "fontSize": 32,
-                              }
-                            }
-                          >
-                            
-                          </span>
-                        </div>
-                      </div>
-                      <div
-                        style={
-                          Object {
+                            "alignItems": "stretch",
+                            "borderRadius": 0,
+                            "cursor": "pointer",
                             "display": "flex",
                             "flex": 1,
-                            "flexDirection": "column",
-                            "justifyContent": "center",
-                            "minWidth": 0,
-                            "width": 0,
+                            "flexDirection": "row",
+                            "height": undefined,
+                            "lineHeight": undefined,
+                            "minWidth": undefined,
+                            "position": "relative",
+                            "textAlign": "left",
+                            "transform": "none",
+                            "transition": "none",
                           }
                         }
                       >
                         <div
-                          className="box2_horizontal box2_fullWidth"
-                        >
-                          <span
-                            className="text_BodySemibold"
-                            style={
-                              Object {
-                                "color": "rgba(0, 0, 0, 0.75)",
-                                "overflow": "hidden",
-                                "textOverflow": "ellipsis",
-                                "whiteSpace": "nowrap",
-                              }
+                          style={
+                            Object {
+                              "marginRight": 16,
                             }
+                          }
+                        >
+                          <div>
+                            <span
+                              className="icon color_grey"
+                              onClick={null}
+                              style={
+                                Object {
+                                  "fontSize": 32,
+                                }
+                              }
+                            >
+                              
+                            </span>
+                          </div>
+                        </div>
+                        <div
+                          style={
+                            Object {
+                              "display": "flex",
+                              "flex": 1,
+                              "flexDirection": "column",
+                              "justifyContent": "center",
+                              "minWidth": 0,
+                              "width": 0,
+                            }
+                          }
+                        >
+                          <div
+                            className="box2_horizontal box2_fullWidth"
                           >
-                            me,abc,ghi
-                          </span>
+                            <span
+                              className="text_BodySemibold"
+                              style={
+                                Object {
+                                  "color": "rgba(0, 0, 0, 0.75)",
+                                  "overflow": "hidden",
+                                  "textOverflow": "ellipsis",
+                                  "whiteSpace": "nowrap",
+                                }
+                              }
+                            >
+                              me,ghi
+                            </span>
+                          </div>
                         </div>
                       </div>
                     </div>
+                    <div
+                      style={
+                        Object {
+                          "backgroundColor": "rgba(0, 0, 0, 0.05)",
+                          "flex": 1,
+                          "marginLeft": 48,
+                          "maxHeight": 1,
+                          "minHeight": 1,
+                        }
+                      }
+                    />
                   </div>
                   <div
                     style={
                       Object {
-                        "backgroundColor": "rgba(0, 0, 0, 0.05)",
-                        "flex": 1,
-                        "marginLeft": 48,
-                        "maxHeight": 1,
-                        "minHeight": 1,
+                        "display": "flex",
+                        "flexDirection": "column",
+                        "flexShrink": 0,
+                        "height": 40,
                       }
                     }
-                  />
+                  >
+                    <div
+                      className="emotion-0"
+                      style={
+                        Object {
+                          "alignItems": "center",
+                          "display": "flex",
+                          "flex": 1,
+                          "flexDirection": "row",
+                          "minWidth": 0,
+                          "paddingLeft": 16,
+                          "paddingRight": 16,
+                        }
+                      }
+                    >
+                      <div
+                        onClick={[Function]}
+                        onMouseDown={[Function]}
+                        onMouseUp={[Function]}
+                        style={
+                          Object {
+                            "alignItems": "stretch",
+                            "borderRadius": 0,
+                            "cursor": "pointer",
+                            "display": "flex",
+                            "flex": 1,
+                            "flexDirection": "row",
+                            "height": undefined,
+                            "lineHeight": undefined,
+                            "minWidth": undefined,
+                            "position": "relative",
+                            "textAlign": "left",
+                            "transform": "none",
+                            "transition": "none",
+                          }
+                        }
+                      >
+                        <div
+                          style={
+                            Object {
+                              "marginRight": 16,
+                            }
+                          }
+                        >
+                          <div>
+                            <span
+                              className="icon color_grey"
+                              onClick={null}
+                              style={
+                                Object {
+                                  "fontSize": 32,
+                                }
+                              }
+                            >
+                              
+                            </span>
+                          </div>
+                        </div>
+                        <div
+                          style={
+                            Object {
+                              "display": "flex",
+                              "flex": 1,
+                              "flexDirection": "column",
+                              "justifyContent": "center",
+                              "minWidth": 0,
+                              "width": 0,
+                            }
+                          }
+                        >
+                          <div
+                            className="box2_horizontal box2_fullWidth"
+                          >
+                            <span
+                              className="text_BodySemibold"
+                              style={
+                                Object {
+                                  "color": "rgba(0, 0, 0, 0.75)",
+                                  "overflow": "hidden",
+                                  "textOverflow": "ellipsis",
+                                  "whiteSpace": "nowrap",
+                                }
+                              }
+                            >
+                              me,abc,ghi
+                            </span>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <div
+                      style={
+                        Object {
+                          "backgroundColor": "rgba(0, 0, 0, 0.05)",
+                          "flex": 1,
+                          "marginLeft": 48,
+                          "maxHeight": 1,
+                          "minHeight": 1,
+                        }
+                      }
+                    />
+                  </div>
                 </div>
               </div>
             </div>

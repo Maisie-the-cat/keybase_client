@@ -6,16 +6,22 @@ import * as Styles from '../../../styles'
 import * as Kb from '../../../common-adapters'
 import ChooseView from './choose-view'
 
+type ClickableProps = {|
+  onClick: () => void,
+  setRef: (?React.Component<any>) => void,
+|}
+
+export type ClickableComponent = React.ComponentType<ClickableProps>
+
 type Props = {|
-  actionIconClassName?: string,
-  actionIconFontSize?: number,
-  actionIconWhite?: boolean,
+  clickable: ClickableComponent,
+  init: () => void,
   onHidden: () => void,
   path: Types.Path,
   routePath: I.List<string>,
 |}
 
-const PathItemAction = (props: Props & Kb.OverlayParentProps) => {
+const PathItemActionWithClickableComponent = Kb.OverlayParentHOC((props: Props & Kb.OverlayParentProps) => {
   const hideMenuOnce = (() => {
     let hideMenuCalled = false
     return () => {
@@ -28,17 +34,14 @@ const PathItemAction = (props: Props & Kb.OverlayParentProps) => {
     }
   })()
 
+  const onClick = () => {
+    props.init()
+    props.toggleShowingMenu()
+  }
+
   return (
-    <Kb.Box>
-      <Kb.ClickableBox onClick={props.toggleShowingMenu} ref={props.setAttachmentRef}>
-        <Kb.Icon
-          type="iconfont-ellipsis"
-          color={props.actionIconWhite ? Styles.globalColors.white : Styles.globalColors.black_50}
-          style={Kb.iconCastPlatformStyles(styles.actionIcon)}
-          fontSize={props.actionIconFontSize}
-          className={props.actionIconClassName}
-        />
-      </Kb.ClickableBox>
+    <>
+      <props.clickable onClick={onClick} setRef={props.setAttachmentRef} />
       {props.showingMenu && (
         <ChooseView
           path={props.path}
@@ -51,14 +54,11 @@ const PathItemAction = (props: Props & Kb.OverlayParentProps) => {
           }}
         />
       )}
-    </Kb.Box>
+    </>
   )
-}
+})
 
 const styles = Styles.styleSheetCreate({
-  actionIcon: {
-    padding: Styles.globalMargins.tiny,
-  },
   floatingContainer: Styles.platformStyles({
     common: {
       overflow: 'visible',
@@ -74,4 +74,4 @@ const styles = Styles.styleSheetCreate({
   }),
 })
 
-export default Kb.OverlayParentHOC(PathItemAction)
+export default PathItemActionWithClickableComponent

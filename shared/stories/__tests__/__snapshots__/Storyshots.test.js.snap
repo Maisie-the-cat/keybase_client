@@ -495268,6 +495268,915 @@ Array [
 ]
 `;
 
+exports[`Storyshots Wallets/Wallet/Settings Not funded account (can't make tx) 1`] = `
+Array [
+  .emotion-2 {
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-flex-direction: row;
+  -ms-flex-direction: row;
+  flex-direction: row;
+  cursor: pointer;
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  border-color: rgba(0,0,0,0.10);
+  border-radius: 4px;
+  border-style: solid;
+  border-width: 1px;
+  color: rgba(0,0,0,0.50);
+  padding-right: 16px;
+  width: 100%;
+}
+
+.emotion-2:hover {
+  border: solid 1px #4C8EFF;
+  color: #4C8EFF;
+}
+
+.emotion-1 {
+  -webkit-transition: opacity 0.1s ease-out;
+  transition: opacity 0.1s ease-out;
+  opacity: 0;
+}
+
+.emotion-1.active {
+  opacity: 1;
+}
+
+.emotion-1.visible {
+  opacity: 1;
+}
+
+.emotion-0:hover {
+  background-color: #fffdcc;
+}
+
+<div
+    style={
+      Object {
+        "height": "100%",
+        "width": "100%",
+      }
+    }
+  >
+    <div
+      className="box2_vertical box2_fullHeight box2_fullWidth"
+    >
+      <div
+        style={
+          Object {
+            "alignItems": "center",
+            "backgroundColor": "#ffffff",
+            "borderBottomColor": "rgba(0, 0, 0, 0.10)",
+            "borderBottomWidth": 1,
+            "borderStyle": "solid",
+            "display": "flex",
+            "flexDirection": "row",
+            "justifyContent": "flex-start",
+            "minHeight": 48,
+            "paddingLeft": 16,
+            "paddingRight": 16,
+            "position": "relative",
+          }
+        }
+      >
+        <div
+          className="box2_horizontal box2_centered box2_centeredChildren"
+          style={
+            Object {
+              "bottom": 0,
+              "flex": 1,
+              "left": 0,
+              "position": "absolute",
+              "right": 0,
+              "top": 0,
+            }
+          }
+        >
+          <div
+            className="box2_vertical box2_centered"
+          >
+            <span
+              className="text_BodyBig text_center"
+              style={Object {}}
+            >
+              Settings
+            </span>
+          </div>
+        </div>
+        <div
+          onClick={[Function]}
+          style={
+            Object {
+              "alignItems": "center",
+              "color": "rgba(0, 0, 0, 0.50)",
+              "cursor": "pointer",
+              "display": "flex",
+              "flexDirection": "row",
+              "position": "absolute",
+              "zIndex": 1,
+            }
+          }
+        >
+          <div>
+            <span
+              className="icon color_black_50 icon-gen-iconfont-arrow-left"
+              onClick={null}
+              style={
+                Object {
+                  "marginRight": 6,
+                }
+              }
+            />
+          </div>
+          <span
+            className="text_BodyPrimaryLink hover-underline"
+            onClick={[Function]}
+            style={
+              Object {
+                "cursor": "pointer",
+              }
+            }
+          >
+            Back
+          </span>
+        </div>
+      </div>
+      <div
+        style={
+          Object {
+            "display": "flex",
+            "flexGrow": 1,
+            "overflow": "auto",
+            "paddingTop": 12,
+            "width": "100%",
+          }
+        }
+      >
+        <div
+          style={
+            Object {
+              "flexGrow": 1,
+            }
+          }
+        >
+          <div
+            className="box2_vertical box2_fullHeight box2_fullWidth"
+            style={
+              Object {
+                "alignSelf": "flex-start",
+                "backgroundColor": "#ffffff",
+                "flexShrink": 0,
+                "paddingTop": 0,
+              }
+            }
+          >
+            <div
+              onClick={[Function]}
+              onMouseDown={[Function]}
+              onMouseUp={[Function]}
+              style={
+                Object {
+                  "alignItems": "stretch",
+                  "borderRadius": 0,
+                  "cursor": "pointer",
+                  "display": "flex",
+                  "flexDirection": "column",
+                  "flexShrink": 0,
+                  "height": undefined,
+                  "lineHeight": 0,
+                  "minWidth": undefined,
+                  "position": "relative",
+                  "textAlign": "left",
+                  "transform": "none",
+                  "transition": "none",
+                }
+              }
+            >
+              <div
+                className="box2_vertical box2_fullWidth"
+                style={
+                  Object {
+                    "alignItems": "flex-start",
+                    "flexShrink": 0,
+                    "paddingLeft": 16,
+                    "paddingRight": 16,
+                  }
+                }
+              >
+                <span
+                  className="text_BodySmallSemibold"
+                  style={Object {}}
+                >
+                  Account name
+                </span>
+                <div
+                  className="box2_gap_vertical_xtiny"
+                />
+                <div
+                  className="box2_horizontal box2_fullWidth"
+                >
+                  <span
+                    className="text_BodySemibold emotion-0"
+                    style={Object {}}
+                  >
+                    awesome account
+                  </span>
+                  <div>
+                    <span
+                      className="icon color_black_50 icon-gen-iconfont-edit"
+                      onClick={null}
+                      style={
+                        Object {
+                          "marginLeft": 4,
+                        }
+                      }
+                    />
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div
+              className="box2_gap_vertical_tiny"
+            />
+            <div
+              style={
+                Object {
+                  "backgroundColor": "rgba(0, 0, 0, 0.10)",
+                  "flex": 1,
+                  "marginBottom": 8,
+                  "marginTop": 8,
+                  "maxHeight": 1,
+                  "minHeight": 1,
+                }
+              }
+            />
+            <div
+              className="box2_gap_vertical_tiny"
+            />
+            <div
+              className="box2_vertical box2_fullWidth"
+              style={
+                Object {
+                  "alignItems": "flex-start",
+                  "flexShrink": 0,
+                  "paddingLeft": 16,
+                  "paddingRight": 16,
+                }
+              }
+            >
+              <span
+                className="text_BodySmallSemibold"
+                style={Object {}}
+              >
+                Stellar address
+              </span>
+              <div
+                className="box2_gap_vertical_tiny"
+              />
+              <div
+                className="box2_horizontal box2_centered"
+                style={
+                  Object {
+                    "alignItems": "center",
+                    "alignSelf": "flex-start",
+                    "backgroundColor": "#EBF2FC",
+                    "borderRadius": 4,
+                    "flexGrow": 1,
+                    "maxWidth": "100%",
+                    "overflow": "hidden",
+                    "position": "relative",
+                    "width": "100%",
+                  }
+                }
+              >
+                <div>
+                  <div
+                    className=" emotion-1"
+                    style={
+                      Object {
+                        "alignItems": "center",
+                        "backgroundColor": "rgba(0, 0, 0, 0.75)",
+                        "borderRadius": 4,
+                        "borderWidth": 0,
+                        "display": "flex",
+                        "justifyContent": "center",
+                        "margin": 4,
+                        "paddingBottom": 4,
+                        "paddingLeft": 8,
+                        "paddingRight": 8,
+                        "paddingTop": 4,
+                      }
+                    }
+                  >
+                    <span
+                      className="text_BodySmall"
+                      style={
+                        Object {
+                          "color": "#ffffff",
+                        }
+                      }
+                    >
+                      Copied to clipboard
+                    </span>
+                  </div>
+                </div>
+                <span
+                  className="text_Body text_center"
+                  style={
+                    Object {
+                      "WebkitBoxOrient": "vertical",
+                      "WebkitFontSmoothing": "antialiased",
+                      "WebkitLineClamp": 1,
+                      "color": "#4C8EFF",
+                      "cursor": "text",
+                      "display": "-webkit-box",
+                      "flexShrink": 1,
+                      "fontFamily": "Source Code Pro",
+                      "fontSize": 13,
+                      "fontWeight": 600,
+                      "marginBottom": 6,
+                      "marginLeft": 12,
+                      "marginRight": 12,
+                      "marginTop": 6,
+                      "minWidth": 0,
+                      "overflow": "hidden",
+                      "textAlign": "left",
+                      "textOverflow": "ellipsis",
+                      "textRendering": "optimizeLegibility",
+                      "userSelect": "all",
+                      "wordBreak": "break-all",
+                    }
+                  }
+                >
+                  NOACCOUNTID
+                </span>
+                <div
+                  onClick={[Function]}
+                  onMouseDown={[Function]}
+                  onMouseUp={[Function]}
+                  style={
+                    Object {
+                      "alignItems": "center",
+                      "alignSelf": "stretch",
+                      "backgroundColor": "#4C8EFF",
+                      "borderRadius": 4,
+                      "cursor": "pointer",
+                      "display": "flex",
+                      "flexDirection": "column",
+                      "height": undefined,
+                      "justifyContent": "center",
+                      "lineHeight": "inherit",
+                      "marginLeft": "auto",
+                      "minWidth": undefined,
+                      "paddingBottom": 6,
+                      "paddingLeft": 17,
+                      "paddingRight": 17,
+                      "paddingTop": 6,
+                      "position": "relative",
+                      "textAlign": "left",
+                      "transform": "none",
+                      "transition": "none",
+                    }
+                  }
+                >
+                  <div
+                    style={
+                      Object {
+                        "alignItems": "center",
+                        "display": "flex",
+                        "flexDirection": "row",
+                        "height": undefined,
+                        "justifyContent": "center",
+                        "position": "relative",
+                      }
+                    }
+                  >
+                    <div>
+                      <span
+                        className="icon color_white_90_on_white icon-gen-iconfont-clipboard"
+                        onClick={null}
+                      />
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div
+              className="box2_gap_vertical_tiny"
+            />
+            <div
+              style={
+                Object {
+                  "backgroundColor": "rgba(0, 0, 0, 0.10)",
+                  "flex": 1,
+                  "marginBottom": 8,
+                  "marginTop": 8,
+                  "maxHeight": 1,
+                  "minHeight": 1,
+                }
+              }
+            />
+            <div
+              className="box2_gap_vertical_tiny"
+            />
+            <div
+              className="box2_vertical box2_fullWidth"
+              style={
+                Object {
+                  "alignItems": "flex-start",
+                  "flexShrink": 0,
+                  "paddingLeft": 16,
+                  "paddingRight": 16,
+                }
+              }
+            >
+              <span
+                className="text_BodySmallSemibold"
+                style={Object {}}
+              >
+                Identity
+              </span>
+              <div
+                className="box2_horizontal box2_fullWidth"
+              >
+                <div
+                  className="avatar avatar-user-size-32"
+                >
+                  <div
+                    className="avatar-background avatar-user-size-32"
+                  />
+                  <div
+                    className="avatar-user-image avatar-user-size-32"
+                    style={
+                      Object {
+                        "backgroundImage": "-webkit-image-set(url('icons/icon-placeholder-avatar-256.png') 1x, url('icons/icon-placeholder-avatar-256.png') 2x, url('icons/icon-placeholder-avatar-192.png') 3x)",
+                        "opacity": undefined,
+                      }
+                    }
+                  />
+                </div>
+                <div
+                  className="box2_gap_horizontal_tiny"
+                />
+                <div
+                  className="box2_vertical box2_centered"
+                  style={
+                    Object {
+                      "flexGrow": 1,
+                      "flexShrink": 1,
+                    }
+                  }
+                >
+                  <span
+                    className="text_Body"
+                    style={Object {}}
+                  >
+                    This is your default payment account.
+                  </span>
+                  <span
+                    className="text_BodySmall"
+                    style={Object {}}
+                  >
+                    All transactions and overall activity are tied to your Keybase identity.
+                  </span>
+                </div>
+              </div>
+            </div>
+            <div
+              className="box2_gap_vertical_tiny"
+            />
+            <div
+              style={
+                Object {
+                  "backgroundColor": "rgba(0, 0, 0, 0.10)",
+                  "flex": 1,
+                  "marginBottom": 8,
+                  "marginTop": 8,
+                  "maxHeight": 1,
+                  "minHeight": 1,
+                }
+              }
+            />
+            <div
+              className="box2_gap_vertical_tiny"
+            />
+            <div
+              className="box2_vertical box2_fullWidth"
+              style={
+                Object {
+                  "alignItems": "flex-start",
+                  "flexShrink": 0,
+                  "paddingLeft": 16,
+                  "paddingRight": 16,
+                }
+              }
+            >
+              <span
+                className="text_BodySmallSemibold"
+                style={Object {}}
+              >
+                Display currency
+              </span>
+              <div
+                className="box2_gap_vertical_tiny"
+              />
+              <div
+                className="box2_horizontal box2_fullWidth"
+                style={
+                  Object {
+                    "alignItems": "center",
+                    "justifyContent": "flex-start",
+                  }
+                }
+              >
+                <div
+                  style={
+                    Object {
+                      "alignItems": "center",
+                      "flexShrink": 1,
+                      "marginBottom": 4,
+                      "width": 270,
+                    }
+                  }
+                >
+                  <div
+                    onClick={[Function]}
+                    onMouseDown={[Function]}
+                    onMouseUp={[Function]}
+                    style={
+                      Object {
+                        "alignItems": "stretch",
+                        "borderRadius": 0,
+                        "cursor": "pointer",
+                        "display": "flex",
+                        "flexDirection": "column",
+                        "height": undefined,
+                        "lineHeight": 0,
+                        "minWidth": undefined,
+                        "position": "relative",
+                        "textAlign": "left",
+                        "transform": "none",
+                        "transition": "none",
+                      }
+                    }
+                  >
+                    <div
+                      className="emotion-2"
+                      disabled={false}
+                    >
+                      <div
+                        style={
+                          Object {
+                            "alignItems": "center",
+                            "display": "flex",
+                            "justifyContent": "center",
+                            "minHeight": 32,
+                            "width": "100%",
+                          }
+                        }
+                      >
+                        <div
+                          className="box2_vertical box2_fullWidth box2_centeredChildren"
+                        >
+                          <span
+                            className="text_BodyBig text_center"
+                            style={Object {}}
+                          >
+                            XLM
+                          </span>
+                        </div>
+                      </div>
+                      <div>
+                        <span
+                          className="icon icon-gen-iconfont-caret-down"
+                          onClick={null}
+                          style={
+                            Object {
+                              "color": "inherit",
+                              "fontSize": 8,
+                              "hoverColor": "inherit",
+                              "marginTop": -8,
+                            }
+                          }
+                        />
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div
+                  className="box2_gap_horizontal_tiny"
+                />
+                <div
+                  style={
+                    Object {
+                      "alignItems": "center",
+                      "display": "flex",
+                      "flexDirection": "row",
+                      "height": 24,
+                      "justifyContent": "center",
+                    }
+                  }
+                />
+              </div>
+              <div
+                className="box2_gap_vertical_tiny"
+              />
+              <div
+                className="box2_vertical box2_fullWidth"
+              >
+                <span
+                  className="text_BodySmall"
+                  style={Object {}}
+                >
+                  The display currency appears:
+                </span>
+                <span
+                  className="text_BodySmall"
+                  style={Object {}}
+                >
+                  - near your Lumens balance
+                </span>
+                <span
+                  className="text_BodySmall"
+                  style={Object {}}
+                >
+                  - when sending or receiving Lumens
+                </span>
+              </div>
+            </div>
+            <div
+              className="box2_gap_vertical_tiny"
+            />
+            <div
+              style={
+                Object {
+                  "backgroundColor": "rgba(0, 0, 0, 0.10)",
+                  "flex": 1,
+                  "marginBottom": 8,
+                  "marginTop": 8,
+                  "maxHeight": 1,
+                  "minHeight": 1,
+                }
+              }
+            />
+            <div
+              className="box2_gap_vertical_tiny"
+            />
+            <div
+              className="box2_vertical box2_fullWidth"
+              style={
+                Object {
+                  "alignItems": "flex-start",
+                  "flexShrink": 0,
+                  "paddingLeft": 16,
+                  "paddingRight": 16,
+                }
+              }
+            >
+              <div>
+                <div
+                  onClick={[Function]}
+                  style={
+                    Object {
+                      "alignItems": "flex-start",
+                      "display": "flex",
+                      "flexDirection": "row",
+                      "paddingBottom": 2,
+                      "paddingTop": 2,
+                    }
+                  }
+                >
+                  <div
+                    style={
+                      Object {
+                        "backgroundColor": "inherit",
+                        "border": "solid 1px rgba(0, 0, 0, 0.10)",
+                        "borderRadius": 2,
+                        "height": 13,
+                        "marginRight": 8,
+                        "marginTop": 2,
+                        "opacity": 1,
+                        "position": "relative",
+                        "transition": "background 0.1s ease-out",
+                        "width": 13,
+                      }
+                    }
+                  >
+                    <div>
+                      <span
+                        className="icon color_white_90_on_white icon-gen-iconfont-check"
+                        onClick={null}
+                        style={
+                          Object {
+                            "fontSize": 9,
+                            "left": 1,
+                            "opacity": 0,
+                            "position": "absolute",
+                            "top": 1,
+                            "transition": "opacity 0.1s ease-out",
+                          }
+                        }
+                      />
+                    </div>
+                  </div>
+                  <span
+                    className="text_Body"
+                    style={
+                      Object {
+                        "color": "rgba(0, 0, 0, 0.75)",
+                        "opacity": 0.3,
+                      }
+                    }
+                  >
+                    Mobile only
+                  </span>
+                </div>
+              </div>
+              <div
+                className="box2_gap_vertical_tiny"
+              />
+              <span
+                className="text_BodySmall"
+                style={Object {}}
+              >
+                This setting can only be changed from a mobile device over 7 days old.
+              </span>
+            </div>
+            <div
+              className="box2_gap_vertical_tiny"
+            />
+            <div
+              style={
+                Object {
+                  "backgroundColor": "rgba(0, 0, 0, 0.10)",
+                  "flex": 1,
+                  "marginBottom": 8,
+                  "marginTop": 8,
+                  "maxHeight": 1,
+                  "minHeight": 1,
+                }
+              }
+            />
+            <div
+              className="box2_gap_vertical_tiny"
+            />
+            <div
+              className="box2_vertical box2_fullWidth"
+              style={
+                Object {
+                  "alignItems": "flex-start",
+                  "flexShrink": 0,
+                  "paddingLeft": 16,
+                  "paddingRight": 16,
+                }
+              }
+            >
+              <div
+                className="box2_horizontal box2_fullWidth"
+                style={
+                  Object {
+                    "alignSelf": "flex-start",
+                  }
+                }
+              >
+                <span
+                  className="text_BodySmallSemibold"
+                  style={Object {}}
+                >
+                  Inflation destination
+                </span>
+                <div
+                  className="box2_gap_horizontal_tiny"
+                />
+                <div
+                  onMouseEnter={[Function]}
+                  onMouseLeave={[Function]}
+                >
+                  <div>
+                    <span
+                      className="icon color_black_50 icon-gen-iconfont-question-mark"
+                      onClick={null}
+                    />
+                  </div>
+                </div>
+              </div>
+              <div
+                className="box2_gap_vertical_tiny"
+              />
+              <span
+                className="text_BodySmall"
+                style={Object {}}
+              >
+                Your account needs more funds to set an inflation destination.
+              </span>
+            </div>
+            <div
+              className="box2_gap_vertical_tiny"
+            />
+            <div
+              className="box2_vertical box2_fullWidth box2_no_shrink"
+              style={
+                Object {
+                  "marginTop": "auto",
+                }
+              }
+            >
+              <div
+                style={
+                  Object {
+                    "backgroundColor": "rgba(0, 0, 0, 0.10)",
+                    "flex": 1,
+                    "maxHeight": 1,
+                    "minHeight": 1,
+                  }
+                }
+              />
+              <div
+                className="box2_gap_vertical_small"
+              />
+              <div
+                className="box2_vertical box2_fullWidth box2_centeredChildren"
+              >
+                <div
+                  onClick={null}
+                  onMouseDown={[Function]}
+                  onMouseUp={[Function]}
+                  style={
+                    Object {
+                      "alignItems": "center",
+                      "borderRadius": 0,
+                      "display": "flex",
+                      "flexDirection": "row",
+                      "height": undefined,
+                      "justifyContent": "center",
+                      "lineHeight": 0,
+                      "minWidth": undefined,
+                      "position": "relative",
+                      "textAlign": "left",
+                      "transform": "none",
+                      "transition": "none",
+                    }
+                  }
+                >
+                  <div>
+                    <span
+                      className="icon color_red icon-gen-iconfont-trash"
+                      onClick={null}
+                      style={
+                        Object {
+                          "marginRight": 8,
+                          "opacity": 0.3,
+                        }
+                      }
+                    />
+                  </div>
+                  <span
+                    className="text_BodySemibold"
+                    style={
+                      Object {
+                        "color": "#ff4d61",
+                        "opacity": 0.3,
+                      }
+                    }
+                  >
+                    Remove account
+                  </span>
+                </div>
+                <span
+                  className="text_BodySmall text_center"
+                  style={Object {}}
+                >
+                  You can’t remove your default account.
+                </span>
+              </div>
+              <div
+                className="box2_gap_vertical_small"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div
+      id="modal-root"
+    />
+  </div>,
+  <div
+    pointerEvents="box-none"
+    style={
+      Object {
+        "position": "absolute",
+      }
+    }
+  />,
+]
+`;
+
 exports[`Storyshots Wallets/Wallet/Settings Secondary 1`] = `
 Array [
   .emotion-2 {

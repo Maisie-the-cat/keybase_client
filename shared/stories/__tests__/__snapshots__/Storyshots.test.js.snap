@@ -317007,35 +317007,48 @@ Array [
           </div>
         </div>
         <div
-          className="box2_vertical box2_fullWidth"
+          className="box2_vertical box2_fullHeight box2_fullWidth box2_centeredChildren box2_alignSelf_center"
           style={
             Object {
-              "alignItems": "center",
               "flex": 1,
-              "justifyContent": "center",
+              "maxWidth": 290,
+              "paddingBottom": 40,
             }
           }
         >
-          <img
-            draggable="false"
-            onClick={null}
-            srcSet="icons/icon-progress-grey-static.png 1x, icons/icon-progress-grey-static@2x.png 2x"
-            style={
-              Object {
-                "height": 32,
-                "userSelect": "none",
-                "width": 32,
+          <div>
+            <span
+              className="icon color_black_50 icon-gen-iconfont-keybase"
+              onClick={null}
+              style={
+                Object {
+                  "color": "#4C8EFF",
+                  "fontSize": 64,
+                }
               }
-            }
-          />
+            />
+          </div>
           <div
-            className="box2_gap_vertical_xtiny"
+            className="box2_gap_vertical_tiny"
           />
           <span
-            className="text_BodySmallSemibold"
+            className="text_BodyBig text_center"
             style={Object {}}
           >
-            Loading
+            Enter a 
+            Keybase
+             username above.
+          </span>
+          <div
+            className="box2_gap_vertical_tiny"
+          />
+          <span
+            className="text_BodySmall text_center"
+            style={Object {}}
+          >
+            Start a Keybase chat with anyone on 
+            Keybase
+            , even if they don’t have a Keybase account.
           </span>
         </div>
       </div>

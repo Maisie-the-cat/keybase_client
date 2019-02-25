@@ -344422,18 +344422,15 @@ Array [
         onMouseUp={[Function]}
         style={
           Object {
-            "alignItems": "center",
+            "alignItems": "stretch",
             "backgroundColor": "#ffffff",
             "borderRadius": 0,
             "cursor": "pointer",
             "display": "flex",
-            "flexDirection": "row",
+            "flexDirection": "column",
             "height": undefined,
             "lineHeight": 0,
             "minWidth": undefined,
-            "padding": 8,
-            "paddingLeft": 16,
-            "paddingRight": 40,
             "position": "relative",
             "textAlign": "left",
             "transform": "none",
@@ -344442,66 +344439,77 @@ Array [
           }
         }
       >
-        <div>
-          <span
-            className="icon color_white_90_on_white icon-gen-iconfont-check"
-            onClick={null}
-            style={
-              Object {
-                "alignSelf": "center",
-              }
-            }
-          />
-        </div>
         <div
           style={
             Object {
+              "alignItems": "center",
+              "borderRadius": 0,
               "display": "flex",
-              "flexDirection": "column",
+              "flexDirection": "row",
+              "padding": 8,
               "paddingLeft": 16,
+              "paddingRight": 40,
+              "width": "100%",
             }
           }
         >
+          <div>
+            <span
+              className="icon color_white_90_on_white icon-gen-iconfont-check"
+              onClick={null}
+              style={
+                Object {
+                  "alignSelf": "center",
+                }
+              }
+            />
+          </div>
           <div
             style={
               Object {
                 "display": "flex",
-                "flexDirection": "row",
+                "flexDirection": "column",
+                "paddingLeft": 16,
               }
             }
           >
-            <div>
-              <span
-                className="icon color_yellow2 icon-gen-iconfont-crown-owner"
-                onClick={null}
-                style={
-                  Object {
-                    "marginRight": 4,
-                  }
-                }
-              />
-            </div>
-            <span
-              className="text_BodyBig"
+            <div
               style={
                 Object {
-                  "color": "rgba(0, 0, 0, 0.85)",
+                  "display": "flex",
+                  "flexDirection": "row",
                 }
               }
             >
-              Owner
+              <div>
+                <span
+                  className="icon color_yellow2 icon-gen-iconfont-crown-owner"
+                  onClick={null}
+                  style={
+                    Object {
+                      "marginRight": 4,
+                    }
+                  }
+                />
+              </div>
+              <span
+                className="text_BodyBig"
+                style={
+                  Object {
+                    "color": "rgba(0, 0, 0, 0.85)",
+                  }
+                }
+              >
+                Owner
+              </span>
+            </div>
+            <span
+              className="text_BodySmall"
+              style={Object {}}
+            >
+              Gets all the admin rights + can delete team. (A team can have multiple owners.)
             </span>
           </div>
-          <span
-            className="text_BodySmall"
-            style={
-              Object {
-                "color": "rgba(0, 0, 0, 0.50)",
-              }
-            }
-          >
-            Gets all the admin rights + can delete team. (A team can have multiple owners.)
-          </span>
         </div>
       </div>
       <div
@@ -344512,18 +344520,15 @@ Array [
         onMouseUp={[Function]}
         style={
           Object {
-            "alignItems": "center",
+            "alignItems": "stretch",
             "backgroundColor": "#ffffff",
             "borderRadius": 0,
             "cursor": "pointer",
             "display": "flex",
-            "flexDirection": "row",
+            "flexDirection": "column",
             "height": undefined,
             "lineHeight": 0,
             "minWidth": undefined,
-            "padding": 8,
-            "paddingLeft": 16,
-            "paddingRight": 40,
             "position": "relative",
             "textAlign": "left",
             "transform": "none",
@@ -344532,66 +344537,77 @@ Array [
           }
         }
       >
-        <div>
-          <span
-            className="icon color_white_90_on_white icon-gen-iconfont-check"
-            onClick={null}
-            style={
-              Object {
-                "alignSelf": "center",
-              }
-            }
-          />
-        </div>
         <div
           style={
             Object {
+              "alignItems": "center",
+              "borderRadius": 0,
               "display": "flex",
-              "flexDirection": "column",
+              "flexDirection": "row",
+              "padding": 8,
               "paddingLeft": 16,
+              "paddingRight": 40,
+              "width": "100%",
             }
           }
         >
+          <div>
+            <span
+              className="icon color_white_90_on_white icon-gen-iconfont-check"
+              onClick={null}
+              style={
+                Object {
+                  "alignSelf": "center",
+                }
+              }
+            />
+          </div>
           <div
             style={
               Object {
                 "display": "flex",
-                "flexDirection": "row",
+                "flexDirection": "column",
+                "paddingLeft": 16,
               }
             }
           >
-            <div>
-              <span
-                className="icon color_black_50 icon-gen-iconfont-crown-admin"
-                onClick={null}
-                style={
-                  Object {
-                    "marginRight": 4,
-                  }
-                }
-              />
-            </div>
-            <span
-              className="text_BodyBig"
+            <div
               style={
                 Object {
-                  "color": "rgba(0, 0, 0, 0.85)",
+                  "display": "flex",
+                  "flexDirection": "row",
                 }
               }
             >
-              Admin
+              <div>
+                <span
+                  className="icon color_black_50 icon-gen-iconfont-crown-admin"
+                  onClick={null}
+                  style={
+                    Object {
+                      "marginRight": 4,
+                    }
+                  }
+                />
+              </div>
+              <span
+                className="text_BodyBig"
+                style={
+                  Object {
+                    "color": "rgba(0, 0, 0, 0.85)",
+                  }
+                }
+              >
+                Admin
+              </span>
+            </div>
+            <span
+              className="text_BodySmall"
+              style={Object {}}
+            >
+              Can manage team member roles, create subteams and channels, and write and read in chats and folders.
             </span>
           </div>
-          <span
-            className="text_BodySmall"
-            style={
-              Object {
-                "color": "rgba(0, 0, 0, 0.50)",
-              }
-            }
-          >
-            Can manage team member roles, create subteams and channels, and write and read in chats and folders.
-          </span>
         </div>
       </div>
       <div
@@ -344602,18 +344618,15 @@ Array [
         onMouseUp={[Function]}
         style={
           Object {
-            "alignItems": "center",
+            "alignItems": "stretch",
             "backgroundColor": "#4C8EFF",
             "borderRadius": 0,
             "cursor": "pointer",
             "display": "flex",
-            "flexDirection": "row",
+            "flexDirection": "column",
             "height": undefined,
             "lineHeight": 0,
             "minWidth": undefined,
-            "padding": 8,
-            "paddingLeft": 16,
-            "paddingRight": 40,
             "position": "relative",
             "textAlign": "left",
             "transform": "none",
@@ -344622,55 +344635,70 @@ Array [
           }
         }
       >
-        <div>
-          <span
-            className="icon color_white_90_on_white icon-gen-iconfont-check"
-            onClick={null}
-            style={
-              Object {
-                "alignSelf": "center",
-              }
-            }
-          />
-        </div>
         <div
           style={
             Object {
+              "alignItems": "center",
+              "borderRadius": 0,
               "display": "flex",
-              "flexDirection": "column",
+              "flexDirection": "row",
+              "padding": 8,
               "paddingLeft": 16,
+              "paddingRight": 40,
+              "width": "100%",
             }
           }
         >
+          <div>
+            <span
+              className="icon color_white_90_on_white icon-gen-iconfont-check"
+              onClick={null}
+              style={
+                Object {
+                  "alignSelf": "center",
+                }
+              }
+            />
+          </div>
           <div
             style={
               Object {
                 "display": "flex",
-                "flexDirection": "row",
+                "flexDirection": "column",
+                "paddingLeft": 16,
               }
             }
           >
+            <div
+              style={
+                Object {
+                  "display": "flex",
+                  "flexDirection": "row",
+                }
+              }
+            >
+              <span
+                className="text_BodyBig"
+                style={
+                  Object {
+                    "color": "#ffffff",
+                  }
+                }
+              >
+                Writer
+              </span>
+            </div>
             <span
-              className="text_BodyBig"
+              className="text_BodySmall"
               style={
                 Object {
                   "color": "#ffffff",
                 }
               }
             >
-              Writer
+              Can create channels, and write and read in chats and folders.
             </span>
           </div>
-          <span
-            className="text_BodySmall"
-            style={
-              Object {
-                "color": "#ffffff",
-              }
-            }
-          >
-            Can create channels, and write and read in chats and folders.
-          </span>
         </div>
       </div>
       <div
@@ -344681,18 +344709,15 @@ Array [
         onMouseUp={[Function]}
         style={
           Object {
-            "alignItems": "center",
+            "alignItems": "stretch",
             "backgroundColor": "#ffffff",
             "borderRadius": 0,
             "cursor": "pointer",
             "display": "flex",
-            "flexDirection": "row",
+            "flexDirection": "column",
             "height": undefined,
             "lineHeight": 0,
             "minWidth": undefined,
-            "padding": 8,
-            "paddingLeft": 16,
-            "paddingRight": 40,
             "position": "relative",
             "textAlign": "left",
             "transform": "none",
@@ -344701,55 +344726,66 @@ Array [
           }
         }
       >
-        <div>
-          <span
-            className="icon color_white_90_on_white icon-gen-iconfont-check"
-            onClick={null}
-            style={
-              Object {
-                "alignSelf": "center",
-              }
-            }
-          />
-        </div>
         <div
           style={
             Object {
+              "alignItems": "center",
+              "borderRadius": 0,
               "display": "flex",
-              "flexDirection": "column",
+              "flexDirection": "row",
+              "padding": 8,
               "paddingLeft": 16,
+              "paddingRight": 40,
+              "width": "100%",
             }
           }
         >
+          <div>
+            <span
+              className="icon color_white_90_on_white icon-gen-iconfont-check"
+              onClick={null}
+              style={
+                Object {
+                  "alignSelf": "center",
+                }
+              }
+            />
+          </div>
           <div
             style={
               Object {
                 "display": "flex",
-                "flexDirection": "row",
+                "flexDirection": "column",
+                "paddingLeft": 16,
               }
             }
           >
-            <span
-              className="text_BodyBig"
+            <div
               style={
                 Object {
-                  "color": "rgba(0, 0, 0, 0.85)",
+                  "display": "flex",
+                  "flexDirection": "row",
                 }
               }
             >
-              Reader
+              <span
+                className="text_BodyBig"
+                style={
+                  Object {
+                    "color": "rgba(0, 0, 0, 0.85)",
+                  }
+                }
+              >
+                Reader
+              </span>
+            </div>
+            <span
+              className="text_BodySmall"
+              style={Object {}}
+            >
+              Can write in chats but read only in folders.
             </span>
           </div>
-          <span
-            className="text_BodySmall"
-            style={
-              Object {
-                "color": "rgba(0, 0, 0, 0.50)",
-              }
-            }
-          >
-            Can write in chats but read only in folders.
-          </span>
         </div>
       </div>
       <div

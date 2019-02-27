@@ -3465,18 +3465,79 @@ Array [
       }
     >
       <div
-        style={Object {}}
+        style={
+          Object {
+            "border": "1px solid rgba(0, 0, 0, 0.20)",
+            "borderRadius": 4,
+            "boxShadow": "0 2px 5px 0 rgba(0, 0, 0, 0.20)",
+            "marginBottom": 4,
+            "marginLeft": 16,
+            "marginRight": 16,
+          }
+        }
       >
+        <div
+          className="box2_horizontal box2_fullWidth"
+          style={
+            Object {
+              "backgroundColor": "rgba(0, 0, 0, 0.05)",
+              "borderBottomWidth": 1,
+              "borderColor": "rgba(0, 0, 0, 0.10)",
+              "borderStyle": "solid",
+              "paddingBottom": 8,
+              "paddingLeft": 12,
+              "paddingRight": 12,
+              "paddingTop": 8,
+            }
+          }
+        >
+          <span
+            className="text_Body"
+            style={
+              Object {
+                "whiteSpace": "pre",
+              }
+            }
+          >
+            <span
+              className="text_Body"
+              style={
+                Object {
+                  "color": "inherit",
+                  "display": "block",
+                  "fontWeight": "inherit",
+                  "whiteSpace": "pre-wrap",
+                  "wordBreak": "break-word",
+                }
+              }
+            >
+              <span
+                className="text_BodySemibold"
+                style={
+                  Object {
+                    "WebkitFontSmoothing": "antialiased",
+                    "color": "inherit",
+                    "fontFamily": "Keybase",
+                    "fontWeight": 700,
+                    "textRendering": "optimizeLegibility",
+                    "whiteSpace": "pre-wrap",
+                    "wordBreak": "break-word",
+                  }
+                }
+              >
+                /flip
+              </span>
+               [options]
+Flip a cryptographic coin
+
+            </span>
+          </span>
+        </div>
         <div
           className=""
           style={
             Object {
-              "backgroundColor": "#f0f0f0",
-              "borderRadius": 4,
-              "boxShadow": "0 2px 5px 0 rgba(0, 0, 0, 0.20)",
-              "marginLeft": 15,
-              "marginRight": 15,
-              "maxHeight": 300,
+              "maxHeight": 200,
               "overflow": "auto",
             }
           }
@@ -3486,7 +3547,10 @@ Array [
               className="box2_vertical box2_centered"
               style={
                 Object {
-                  "padding": 8,
+                  "paddingBottom": 8,
+                  "paddingLeft": 12,
+                  "paddingRight": 12,
+                  "paddingTop": 8,
                 }
               }
             >
@@ -3559,12 +3623,12 @@ Array [
                     }
                   }
                 >
-                      Example commands:
-        /flip          coin flip
-        /flip 6        roll a 6-sided die (1..6)
-        /flip 10..20   pick a number 10 to 20 (inclusive)
-        /flip a,b,c,d  shuffle some options and pick where to eat or whom to wrestle
-        /flip cards    shuffle and deal a deck
+                  Example commands:
+    /flip          coin flip
+    /flip 6        roll a 6-sided die (1..6)
+    /flip 10..20   pick a number 10 to 20 (inclusive)
+    /flip a,b,c,d  shuffle some options and pick where to eat or whom to wrestle
+    /flip cards    shuffle and deal a deck
                 </span>
                 
 
@@ -3580,9 +3644,9 @@ Array [
                     }
                   }
                 >
-                      And for a quick game of face-up poker:
-        /flip cards 5 @user1 @user2 @user3
-            (shuffle a deck and deal 5 cards to 3 different people
+                  And for a quick game of face-up poker:
+    /flip cards 5 @user1 @user2 @user3
+        (shuffle a deck and deal 5 cards to 3 different people
                 </span>
                 
 
@@ -3598,9 +3662,9 @@ Array [
                     }
                   }
                 >
-                      The blog post announcing this feature and how it works:
+                  The blog post announcing this feature and how it works:
 
-                          
+                      
                   <span
                     className="text_BodyPrimaryLink hover-underline hover-underline"
                     onClick={[Function]}

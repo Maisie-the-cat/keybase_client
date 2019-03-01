@@ -2360,11 +2360,10 @@ Array [
           Object {
             "alignSelf": "flex-start",
             "borderColor": "#f0f0f0",
-            "borderRadius": 4,
+            "borderLeftWidth": 4,
             "borderStyle": "solid",
-            "borderWidth": 1,
             "marginTop": 4,
-            "padding": 8,
+            "paddingLeft": 8,
           }
         }
       >
@@ -2373,13 +2372,10 @@ Array [
         >
           <span
             className="text_Body"
-            style={
-              Object {
-                "color": "#ff4d61",
-              }
-            }
+            style={Object {}}
           >
-            Some players that committed to the coin flip failed to reveal their secrets in time:
+            Some players
+             that committed to the coin flip failed to reveal their secrets in time:
           </span>
           <div
             className="box2_gap_vertical_tiny"
@@ -2389,33 +2385,9 @@ Array [
           >
             <span
               className="text_BodySemibold"
-              style={
-                Object {
-                  "color": "#ff4d61",
-                }
-              }
+              style={Object {}}
             >
-              mikem (device: boombox)
-            </span>
-            <span
-              className="text_BodySemibold"
-              style={
-                Object {
-                  "color": "#ff4d61",
-                }
-              }
-            >
-              karenm (device: walkietalkie)
-            </span>
-            <span
-              className="text_BodySemibold"
-              style={
-                Object {
-                  "color": "#ff4d61",
-                }
-              }
-            >
-              dan (device: longer device name)
+              mikem (device: boombox), karenm (device: walkietalkie), dan (device: longer device name)
             </span>
           </div>
           <div
@@ -2425,34 +2397,22 @@ Array [
             className="box2_vertical box2_fullWidth"
           >
             <span
-              className="text_Body"
-              style={
-                Object {
-                  "color": "#ff4d61",
-                }
-              }
+              className="text_BodySemibold"
+              style={Object {}}
             >
               This could mean one of two things:
             </span>
             <span
               className="text_Body"
-              style={
-                Object {
-                  "color": "#ff4d61",
-                }
-              }
+              style={Object {}}
             >
-              1. Their client disconnected, or was otherwise incapacitated, and could not reveal their secret.
+              • Either their client disconnected and could not reveal their secret, or
             </span>
             <span
               className="text_Body"
-              style={
-                Object {
-                  "color": "#ff4d61",
-                }
-              }
+              style={Object {}}
             >
-              2. A small chance they disconnected on purpose in order to force a new flip. If you suspect this, then just ask them what happened.
+              • They're trying to cheat by disconnecting on purpose in order to force a new flip.
             </span>
           </div>
         </div>
@@ -2461,46 +2421,7 @@ Array [
         />
         <div
           className="box2_vertical box2_fullWidth"
-        >
-          <div
-            className="box2_horizontal box2_fullWidth"
-          >
-            <span
-              className="text_BodySmall"
-              style={Object {}}
-            >
-              Result
-            </span>
-          </div>
-          <span
-            className="text_Body"
-            style={
-              Object {
-                "cursor": "text",
-                "fontWeight": "600",
-                "userSelect": "text",
-                "whiteSpace": "pre",
-                "wordBreak": "break-all",
-              }
-            }
-          >
-            <span
-              className="text_Body"
-              style={
-                Object {
-                  "color": "inherit",
-                  "display": "block",
-                  "fontWeight": "inherit",
-                  "whiteSpace": "pre-wrap",
-                  "wordBreak": "break-word",
-                }
-              }
-            >
-              ???
-
-            </span>
-          </span>
-        </div>
+        />
       </div>
     </div>
     <div
@@ -2542,11 +2463,10 @@ Array [
           Object {
             "alignSelf": "flex-start",
             "borderColor": "#f0f0f0",
-            "borderRadius": 4,
+            "borderLeftWidth": 4,
             "borderStyle": "solid",
-            "borderWidth": 1,
             "marginTop": 4,
-            "padding": 8,
+            "paddingLeft": 8,
           }
         }
       >
@@ -2565,46 +2485,7 @@ Array [
         />
         <div
           className="box2_vertical box2_fullWidth"
-        >
-          <div
-            className="box2_horizontal box2_fullWidth"
-          >
-            <span
-              className="text_BodySmall"
-              style={Object {}}
-            >
-              Result
-            </span>
-          </div>
-          <span
-            className="text_Body"
-            style={
-              Object {
-                "cursor": "text",
-                "fontWeight": "600",
-                "userSelect": "text",
-                "whiteSpace": "pre",
-                "wordBreak": "break-all",
-              }
-            }
-          >
-            <span
-              className="text_Body"
-              style={
-                Object {
-                  "color": "inherit",
-                  "display": "block",
-                  "fontWeight": "inherit",
-                  "whiteSpace": "pre-wrap",
-                  "wordBreak": "break-word",
-                }
-              }
-            >
-              ???
-
-            </span>
-          </span>
-        </div>
+        />
       </div>
     </div>
     <div
@@ -2646,11 +2527,10 @@ Array [
           Object {
             "alignSelf": "flex-start",
             "borderColor": "#f0f0f0",
-            "borderRadius": 4,
+            "borderLeftWidth": 4,
             "borderStyle": "solid",
-            "borderWidth": 1,
             "marginTop": 4,
-            "padding": 8,
+            "paddingLeft": 8,
           }
         }
       >
@@ -2660,13 +2540,6 @@ Array [
           <div
             className="box2_vertical box2_centered"
           >
-            <span
-              className="text_BodySmall"
-              style={Object {}}
-            >
-              Commitments: 
-              0
-            </span>
             <div
               className="box2_vertical box2_centered"
               style={
@@ -2678,7 +2551,12 @@ Array [
             >
               <span
                 className="text_BodyItalic"
-                style={Object {}}
+                style={
+                  Object {
+                    "cursor": "text",
+                    "userSelect": "text",
+                  }
+                }
               >
                 Starting flip...
               </span>
@@ -2690,22 +2568,22 @@ Array [
           <div
             className="box2_vertical box2_centered"
           >
-            <span
-              className="text_BodySmall"
-              style={Object {}}
-            >
-              Secrets: 
-              0 / 0
-            </span>
             <div
-              className="box2_vertical box2_centered"
-              style={
-                Object {
-                  "height": 50,
-                  "width": 128,
+              className="box2_horizontal box2_fullWidth"
+            >
+              <span
+                className="text_BodySmallSemibold"
+                style={
+                  Object {
+                    "cursor": "text",
+                    "userSelect": "text",
+                  }
                 }
-              }
-            />
+              >
+                Collecting commitments: 
+                0
+              </span>
+            </div>
           </div>
         </div>
         <div
@@ -2713,46 +2591,7 @@ Array [
         />
         <div
           className="box2_vertical box2_fullWidth"
-        >
-          <div
-            className="box2_horizontal box2_fullWidth"
-          >
-            <span
-              className="text_BodySmall"
-              style={Object {}}
-            >
-              Result
-            </span>
-          </div>
-          <span
-            className="text_Body"
-            style={
-              Object {
-                "cursor": "text",
-                "fontWeight": "600",
-                "userSelect": "text",
-                "whiteSpace": "pre",
-                "wordBreak": "break-all",
-              }
-            }
-          >
-            <span
-              className="text_Body"
-              style={
-                Object {
-                  "color": "inherit",
-                  "display": "block",
-                  "fontWeight": "inherit",
-                  "whiteSpace": "pre-wrap",
-                  "wordBreak": "break-word",
-                }
-              }
-            >
-              ???
-
-            </span>
-          </span>
-        </div>
+        />
       </div>
     </div>
     <div
@@ -2794,11 +2633,10 @@ Array [
           Object {
             "alignSelf": "flex-start",
             "borderColor": "#f0f0f0",
-            "borderRadius": 4,
+            "borderLeftWidth": 4,
             "borderStyle": "solid",
-            "borderWidth": 1,
             "marginTop": 4,
-            "padding": 8,
+            "paddingLeft": 8,
           }
         }
       >
@@ -2808,13 +2646,6 @@ Array [
           <div
             className="box2_vertical box2_centered"
           >
-            <span
-              className="text_BodySmall"
-              style={Object {}}
-            >
-              Commitments: 
-              2
-            </span>
             <img
               src="data:image/png;base64, iVBORw0KGgoAAAANSUhEUgAAAQAAAABkCAIAAADmAnnJAAACxklEQVR4nOzdr2vVfxTH8buxL+wrihN/YDAoKiw4WRgy/QNExBURFCw24TZXtInJYbdYDVoMBrEMcSgoQxCDsomI+AMMDgYaDEP9B84Jy6/HIx70fT/3/dmTG8/Y7pm/g8qOlXI8uHiont//Uc+/1+PBlX31/PVGPV9dr+cfx+v53a/1/N3+ej49Vs8fNvdwYW89f/y7nq8097PcPM/ch3q+Ol3Pt7+q50sz9fx48zwvJur51ea93Gvu+fpkPb/d3POwubfl5h6693iqOb97ztF6DBkEQDQBEE0ARBMA0QRANAEQTQBEEwDRBEA0ARBNAEQTANEEQDQBEE0ARBMA0QRANAEQTQBEEwDRBEA0ARBNAEQTANEEQDQBEE0ARBMA0QRANAEQTQBEGzk3qBdknJit/8NaszBiofmAxSP1fO55PZ/f5AKLN818vdnM8a1ZtNHsuxg8bZ7/bLPQYaFZJHGy+ff/NYtCppoFFk+aRQ9ndtXzxWY+07zHB819/t8s5hh9Wc8/N+/xRnP/a8093Npaz6/V48GB5vy3zff1C0A0ARBNAEQTANEEQDQBEE0ARBMA0QRANAEQTQBEEwDRBEA0ARBNAEQTANEEQDQBEE0ARBMA0QRANAEQTQBEEwDRBEA0ARBNAEQTANEEQDQBEE0ARBMA0QRAtJHhbL0hptuwcn6inn9qNnBsTNbzqV/1/FmzSeVgs3nlUvOcc83GkT3N+UvNRpbu+35pvtfOZoPLluZzu+97rNmwcnh8c597szn/aDP/2dzzo2ZTzp/mnNPNc15u3tf75u9hW3POneZ+hs05882mGb8ARBMA0QRANAEQTQBEEwDRBEA0ARBNAEQTANEEQDQBEE0ARBMA0QRANAEQTQBEEwDRBEA0ARBNAEQTANEEQDQBEE0ARBMA0QRANAEQTQBEEwDRBEA0ARDtXwAAAP//CXFl07CQj7gAAAAASUVORK5CYII="
               style={
@@ -2831,22 +2662,22 @@ Array [
           <div
             className="box2_vertical box2_centered"
           >
-            <span
-              className="text_BodySmall"
-              style={Object {}}
-            >
-              Secrets: 
-              0 / 2
-            </span>
             <div
-              className="box2_vertical box2_centered"
-              style={
-                Object {
-                  "height": 50,
-                  "width": 128,
+              className="box2_horizontal box2_fullWidth"
+            >
+              <span
+                className="text_BodySmallSemibold"
+                style={
+                  Object {
+                    "cursor": "text",
+                    "userSelect": "text",
+                  }
                 }
-              }
-            />
+              >
+                Collecting commitments: 
+                2
+              </span>
+            </div>
           </div>
         </div>
         <div
@@ -2854,67 +2685,7 @@ Array [
         />
         <div
           className="box2_vertical box2_fullWidth"
-        >
-          <div
-            className="box2_horizontal box2_fullWidth"
-          >
-            <span
-              className="text_BodySmall"
-              style={Object {}}
-            >
-              Result
-            </span>
-            <div
-              className="box2_gap_horizontal_tiny"
-            />
-            <div
-              className="box2_horizontal box2_centered"
-              onMouseLeave={[Function]}
-              onMouseOver={[Function]}
-            >
-              <span
-                className="text_BodySmallPrimaryLink hover-underline"
-                onClick={[Function]}
-                style={
-                  Object {
-                    "cursor": "pointer",
-                    "lineHeight": "16px",
-                  }
-                }
-              >
-                View Participants
-              </span>
-            </div>
-          </div>
-          <span
-            className="text_Body"
-            style={
-              Object {
-                "cursor": "text",
-                "fontWeight": "600",
-                "userSelect": "text",
-                "whiteSpace": "pre",
-                "wordBreak": "break-all",
-              }
-            }
-          >
-            <span
-              className="text_Body"
-              style={
-                Object {
-                  "color": "inherit",
-                  "display": "block",
-                  "fontWeight": "inherit",
-                  "whiteSpace": "pre-wrap",
-                  "wordBreak": "break-word",
-                }
-              }
-            >
-              ???
-
-            </span>
-          </span>
-        </div>
+        />
       </div>
     </div>
     <div
@@ -3490,11 +3261,10 @@ Array [
           Object {
             "alignSelf": "flex-start",
             "borderColor": "#f0f0f0",
-            "borderRadius": 4,
+            "borderLeftWidth": 4,
             "borderStyle": "solid",
-            "borderWidth": 1,
             "marginTop": 4,
-            "padding": 8,
+            "paddingLeft": 8,
           }
         }
       >
@@ -3504,13 +3274,6 @@ Array [
           <div
             className="box2_vertical box2_centered"
           >
-            <span
-              className="text_BodySmall"
-              style={Object {}}
-            >
-              Commitments: 
-              4
-            </span>
             <img
               src="data:image/png;base64, iVBORw0KGgoAAAANSUhEUgAAAQAAAABkCAIAAADmAnnJAAACxklEQVR4nOzdr2vVfxTH8buxL+wrihN/YDAoKiw4WRgy/QNExBURFCw24TZXtInJYbdYDVoMBrEMcSgoQxCDsomI+AMMDgYaDEP9B84Jy6/HIx70fT/3/dmTG8/Y7pm/g8qOlXI8uHiont//Uc+/1+PBlX31/PVGPV9dr+cfx+v53a/1/N3+ej49Vs8fNvdwYW89f/y7nq8097PcPM/ch3q+Ol3Pt7+q50sz9fx48zwvJur51ea93Gvu+fpkPb/d3POwubfl5h6693iqOb97ztF6DBkEQDQBEE0ARBMA0QRANAEQTQBEEwDRBEA0ARBNAEQTANEEQDQBEE0ARBMA0QRANAEQTQBEEwDRBEA0ARBNAEQTANEEQDQBEE0ARBMA0QRANAEQTQBEGzk3qBdknJit/8NaszBiofmAxSP1fO55PZ/f5AKLN818vdnM8a1ZtNHsuxg8bZ7/bLPQYaFZJHGy+ff/NYtCppoFFk+aRQ9ndtXzxWY+07zHB819/t8s5hh9Wc8/N+/xRnP/a8093Npaz6/V48GB5vy3zff1C0A0ARBNAEQTANEEQDQBEE0ARBMA0QRANAEQTQBEEwDRBEA0ARBNAEQTANEEQDQBEE0ARBMA0QRANAEQTQBEEwDRBEA0ARBNAEQTANEEQDQBEE0ARBMA0QRAtJHhbL0hptuwcn6inn9qNnBsTNbzqV/1/FmzSeVgs3nlUvOcc83GkT3N+UvNRpbu+35pvtfOZoPLluZzu+97rNmwcnh8c597szn/aDP/2dzzo2ZTzp/mnNPNc15u3tf75u9hW3POneZ+hs05882mGb8ARBMA0QRANAEQTQBEEwDRBEA0ARBNAEQTANEEQDQBEE0ARBMA0QRANAEQTQBEEwDRBEA0ARBNAEQTANEEQDQBEE0ARBMA0QRANAEQTQBEEwDRBEA0ARDtXwAAAP//CXFl07CQj7gAAAAASUVORK5CYII="
               style={
@@ -3527,13 +3290,6 @@ Array [
           <div
             className="box2_vertical box2_centered"
           >
-            <span
-              className="text_BodySmall"
-              style={Object {}}
-            >
-              Secrets: 
-              0 / 4
-            </span>
             <img
               src="data:image/png;base64, iVBORw0KGgoAAAANSUhEUgAAAQAAAABkCAIAAADmAnnJAAACV0lEQVR4nOzdPWtfBRyG4SgBEVFQNBhURB1cFFHRwUVw9QM4OLiJ+K1E3DXq4qaI4uQgiEF8KV06tJRCl1JKupf/Q+l8X9f4nCEhOTdn/B1ffHd02NnYnxj7+dg/HvtPY/9z7O+N/cWxXx3782P/b+y3xn469tfG/vXY/xj7G2N/ZOwPj/1k7E+O/ZuxPzP2G2P/aOz/j339358b+0tjf3TsXxye158NEgRAmgBIEwBpAiBNAKQJgDQBkCYA0gRAmgBIEwBpAiBNAKQJgDQBkCYA0gRAmgBIEwBpAiBNAKQJgDQBkCYA0gRAmgBIEwBpAiBNAKQJgDQBkHZ89OV4sg5brAME18e+DkC8cJ/f7F6Pjf3fsV8b+6Wxvzn2H8f+/th/G/uHY3917FfGvg5//DP2z8f+89hfHvvfY39r7Bdj/33sH4x9vSffjv3dsb9zePYFIE0ApAmANAGQJgDSBECaAEgTAGkCIE0ApAmANAGQJgDSBECaAEgTAGkCIE0ApAmANAGQJgDSBECaAEgTAGkCIE0ApAmANAGQJgDSBECaAEgTAGkCIO2hi7Px5PbYj8e+LsFcHvvTYz8d+ysP+HN/HftnY/9q7DfH/vbY18WXp8a+LtasizjnYz8Z+19jf33sP4z9k7F/P/Z1MejZsT8+9l/Gvt7PT8d+5/DsC0CaAEgTAGkCIE0ApAmANAGQJgDSBECaAEgTAGkCIE0ApAmANAGQJgDSBECaAEgTAGkCIE0ApAmANAGQJgDSBECaAEgTAGkCIE0ApAmANAGQJgDS7gYAAP//uv4yGmIckmcAAAAASUVORK5CYII="
               style={
@@ -3544,73 +3300,50 @@ Array [
               }
             />
           </div>
+          <div
+            className="box2_gap_horizontal_tiny"
+          />
+          <div
+            className="box2_vertical box2_centered"
+          >
+            <div
+              className="box2_vertical box2_centered"
+              onMouseLeave={[Function]}
+              onMouseOver={[Function]}
+            >
+              <span
+                className="text_BodySmall"
+                style={
+                  Object {
+                    "cursor": "text",
+                    "userSelect": "text",
+                  }
+                }
+              >
+                Secured by 
+              </span>
+              <span
+                className="text_BodySmallPrimaryLink hover-underline"
+                onClick={[Function]}
+                style={
+                  Object {
+                    "cursor": "text",
+                    "lineHeight": "16px",
+                    "userSelect": "text",
+                  }
+                }
+              >
+                4 participants
+              </span>
+            </div>
+          </div>
         </div>
         <div
           className="box2_gap_vertical_tiny"
         />
         <div
           className="box2_vertical box2_fullWidth"
-        >
-          <div
-            className="box2_horizontal box2_fullWidth"
-          >
-            <span
-              className="text_BodySmall"
-              style={Object {}}
-            >
-              Result
-            </span>
-            <div
-              className="box2_gap_horizontal_tiny"
-            />
-            <div
-              className="box2_horizontal box2_centered"
-              onMouseLeave={[Function]}
-              onMouseOver={[Function]}
-            >
-              <span
-                className="text_BodySmallPrimaryLink hover-underline"
-                onClick={[Function]}
-                style={
-                  Object {
-                    "cursor": "pointer",
-                    "lineHeight": "16px",
-                  }
-                }
-              >
-                View Participants
-              </span>
-            </div>
-          </div>
-          <span
-            className="text_Body"
-            style={
-              Object {
-                "cursor": "text",
-                "fontWeight": "600",
-                "userSelect": "text",
-                "whiteSpace": "pre",
-                "wordBreak": "break-all",
-              }
-            }
-          >
-            <span
-              className="text_Body"
-              style={
-                Object {
-                  "color": "inherit",
-                  "display": "block",
-                  "fontWeight": "inherit",
-                  "whiteSpace": "pre-wrap",
-                  "wordBreak": "break-word",
-                }
-              }
-            >
-              HEADS
-
-            </span>
-          </span>
-        </div>
+        />
       </div>
     </div>
     <div
@@ -61747,6 +61480,25 @@ Array [
               <div>
                 <span
                   alt="hint text"
+                  className="icon color_black_50 hover_color_black icon-gen-iconfont-circle"
+                  onClick={[Function]}
+                  onMouseEnter={[Function]}
+                  onMouseLeave={[Function]}
+                  style={
+                    Object {
+                      "borderColor": "rgba(0, 0, 0, 0.10)",
+                      "borderStyle": "solid",
+                      "borderWidth": 1,
+                      "cursor": "pointer",
+                      "display": "inline-block",
+                      "margin": 5,
+                    }
+                  }
+                />
+              </div>
+              <div>
+                <span
+                  alt="hint text"
                   className="icon color_black_50 hover_color_black icon-gen-iconfont-clipboard"
                   onClick={[Function]}
                   onMouseEnter={[Function]}
@@ -61786,6 +61538,82 @@ Array [
                 <span
                   alt="hint text"
                   className="icon color_black_20 hover_color_black_50 icon-gen-iconfont-close"
+                  onClick={[Function]}
+                  onMouseEnter={[Function]}
+                  onMouseLeave={[Function]}
+                  style={
+                    Object {
+                      "borderColor": "rgba(0, 0, 0, 0.10)",
+                      "borderStyle": "solid",
+                      "borderWidth": 1,
+                      "cursor": "pointer",
+                      "display": "inline-block",
+                      "margin": 5,
+                    }
+                  }
+                />
+              </div>
+              <div>
+                <span
+                  alt="hint text"
+                  className="icon color_black_50 hover_color_black icon-gen-iconfont-cloud"
+                  onClick={[Function]}
+                  onMouseEnter={[Function]}
+                  onMouseLeave={[Function]}
+                  style={
+                    Object {
+                      "borderColor": "rgba(0, 0, 0, 0.10)",
+                      "borderStyle": "solid",
+                      "borderWidth": 1,
+                      "cursor": "pointer",
+                      "display": "inline-block",
+                      "margin": 5,
+                    }
+                  }
+                />
+              </div>
+              <div>
+                <span
+                  alt="hint text"
+                  className="icon color_black_50 hover_color_black icon-gen-iconfont-club"
+                  onClick={[Function]}
+                  onMouseEnter={[Function]}
+                  onMouseLeave={[Function]}
+                  style={
+                    Object {
+                      "borderColor": "rgba(0, 0, 0, 0.10)",
+                      "borderStyle": "solid",
+                      "borderWidth": 1,
+                      "cursor": "pointer",
+                      "display": "inline-block",
+                      "margin": 5,
+                    }
+                  }
+                />
+              </div>
+              <div>
+                <span
+                  alt="hint text"
+                  className="icon color_black_50 hover_color_black icon-gen-iconfont-coin"
+                  onClick={[Function]}
+                  onMouseEnter={[Function]}
+                  onMouseLeave={[Function]}
+                  style={
+                    Object {
+                      "borderColor": "rgba(0, 0, 0, 0.10)",
+                      "borderStyle": "solid",
+                      "borderWidth": 1,
+                      "cursor": "pointer",
+                      "display": "inline-block",
+                      "margin": 5,
+                    }
+                  }
+                />
+              </div>
+              <div>
+                <span
+                  alt="hint text"
+                  className="icon color_black_50 hover_color_black icon-gen-iconfont-coin-stack"
                   onClick={[Function]}
                   onMouseEnter={[Function]}
                   onMouseLeave={[Function]}
@@ -61881,6 +61709,25 @@ Array [
                 <span
                   alt="hint text"
                   className="icon color_black_50 hover_color_black icon-gen-iconfont-crown-owner"
+                  onClick={[Function]}
+                  onMouseEnter={[Function]}
+                  onMouseLeave={[Function]}
+                  style={
+                    Object {
+                      "borderColor": "rgba(0, 0, 0, 0.10)",
+                      "borderStyle": "solid",
+                      "borderWidth": 1,
+                      "cursor": "pointer",
+                      "display": "inline-block",
+                      "margin": 5,
+                    }
+                  }
+                />
+              </div>
+              <div>
+                <span
+                  alt="hint text"
+                  className="icon color_black_50 hover_color_black icon-gen-iconfont-diamond"
                   onClick={[Function]}
                   onMouseEnter={[Function]}
                   onMouseLeave={[Function]}
@@ -62014,6 +61861,25 @@ Array [
                 <span
                   alt="hint text"
                   className="icon color_black_50 hover_color_black icon-gen-iconfont-exclamation"
+                  onClick={[Function]}
+                  onMouseEnter={[Function]}
+                  onMouseLeave={[Function]}
+                  style={
+                    Object {
+                      "borderColor": "rgba(0, 0, 0, 0.10)",
+                      "borderStyle": "solid",
+                      "borderWidth": 1,
+                      "cursor": "pointer",
+                      "display": "inline-block",
+                      "margin": 5,
+                    }
+                  }
+                />
+              </div>
+              <div>
+                <span
+                  alt="hint text"
+                  className="icon color_black_50 hover_color_black icon-gen-iconfont-file"
                   onClick={[Function]}
                   onMouseEnter={[Function]}
                   onMouseLeave={[Function]}
@@ -62298,6 +62164,44 @@ Array [
               <div>
                 <span
                   alt="hint text"
+                  className="icon color_black_50 hover_color_black icon-gen-iconfont-heads"
+                  onClick={[Function]}
+                  onMouseEnter={[Function]}
+                  onMouseLeave={[Function]}
+                  style={
+                    Object {
+                      "borderColor": "rgba(0, 0, 0, 0.10)",
+                      "borderStyle": "solid",
+                      "borderWidth": 1,
+                      "cursor": "pointer",
+                      "display": "inline-block",
+                      "margin": 5,
+                    }
+                  }
+                />
+              </div>
+              <div>
+                <span
+                  alt="hint text"
+                  className="icon color_black_50 hover_color_black icon-gen-iconfont-heart"
+                  onClick={[Function]}
+                  onMouseEnter={[Function]}
+                  onMouseLeave={[Function]}
+                  style={
+                    Object {
+                      "borderColor": "rgba(0, 0, 0, 0.10)",
+                      "borderStyle": "solid",
+                      "borderWidth": 1,
+                      "cursor": "pointer",
+                      "display": "inline-block",
+                      "margin": 5,
+                    }
+                  }
+                />
+              </div>
+              <div>
+                <span
+                  alt="hint text"
                   className="icon color_black_50 hover_color_black icon-gen-iconfont-identity-bitcoin"
                   onClick={[Function]}
                   onMouseEnter={[Function]}
@@ -62375,6 +62279,25 @@ Array [
                 <span
                   alt="hint text"
                   className="icon color_black_50 hover_color_black icon-gen-iconfont-identity-hn"
+                  onClick={[Function]}
+                  onMouseEnter={[Function]}
+                  onMouseLeave={[Function]}
+                  style={
+                    Object {
+                      "borderColor": "rgba(0, 0, 0, 0.10)",
+                      "borderStyle": "solid",
+                      "borderWidth": 1,
+                      "cursor": "pointer",
+                      "display": "inline-block",
+                      "margin": 5,
+                    }
+                  }
+                />
+              </div>
+              <div>
+                <span
+                  alt="hint text"
+                  className="icon color_black_50 hover_color_black icon-gen-iconfont-identity-mastodon"
                   onClick={[Function]}
                   onMouseEnter={[Function]}
                   onMouseLeave={[Function]}
@@ -63001,6 +62924,25 @@ Array [
               <div>
                 <span
                   alt="hint text"
+                  className="icon color_black_50 hover_color_black icon-gen-iconfont-spade"
+                  onClick={[Function]}
+                  onMouseEnter={[Function]}
+                  onMouseLeave={[Function]}
+                  style={
+                    Object {
+                      "borderColor": "rgba(0, 0, 0, 0.10)",
+                      "borderStyle": "solid",
+                      "borderWidth": 1,
+                      "cursor": "pointer",
+                      "display": "inline-block",
+                      "margin": 5,
+                    }
+                  }
+                />
+              </div>
+              <div>
+                <span
+                  alt="hint text"
                   className="icon color_black_50 hover_color_black icon-gen-iconfont-star"
                   onClick={[Function]}
                   onMouseEnter={[Function]}
@@ -63059,6 +63001,25 @@ Array [
                 <span
                   alt="hint text"
                   className="icon color_black_50 hover_color_black icon-gen-iconfont-success"
+                  onClick={[Function]}
+                  onMouseEnter={[Function]}
+                  onMouseLeave={[Function]}
+                  style={
+                    Object {
+                      "borderColor": "rgba(0, 0, 0, 0.10)",
+                      "borderStyle": "solid",
+                      "borderWidth": 1,
+                      "cursor": "pointer",
+                      "display": "inline-block",
+                      "margin": 5,
+                    }
+                  }
+                />
+              </div>
+              <div>
+                <span
+                  alt="hint text"
+                  className="icon color_black_50 hover_color_black icon-gen-iconfont-tails"
                   onClick={[Function]}
                   onMouseEnter={[Function]}
                   onMouseLeave={[Function]}
@@ -68427,6 +68388,70 @@ Array [
                     draggable="false"
                     onClick={[Function]}
                     srcSet="icons/icon-bitcoin-logo-48.png 1x, icons/icon-bitcoin-logo-48@2x.png 2x"
+                    style={
+                      Object {
+                        "cursor": "pointer",
+                        "userSelect": "none",
+                      }
+                    }
+                    title="hint text"
+                  />
+                </span>
+              </div>
+              <div>
+                <span
+                  alt="hint text"
+                  className="icon color_black_50 hover_color_black icon-gen-icon-coin-heads-48-48"
+                  onClick={[Function]}
+                  onMouseEnter={[Function]}
+                  onMouseLeave={[Function]}
+                  style={
+                    Object {
+                      "borderColor": "rgba(0, 0, 0, 0.10)",
+                      "borderStyle": "solid",
+                      "borderWidth": 1,
+                      "cursor": "pointer",
+                      "display": "inline-block",
+                      "margin": 5,
+                    }
+                  }
+                >
+                  <img
+                    draggable="false"
+                    onClick={[Function]}
+                    srcSet="icons/icon-coin-heads-48-48.png 1x, icons/icon-coin-heads-48-48@2x.png 2x"
+                    style={
+                      Object {
+                        "cursor": "pointer",
+                        "userSelect": "none",
+                      }
+                    }
+                    title="hint text"
+                  />
+                </span>
+              </div>
+              <div>
+                <span
+                  alt="hint text"
+                  className="icon color_black_50 hover_color_black icon-gen-icon-coin-tails-48-48"
+                  onClick={[Function]}
+                  onMouseEnter={[Function]}
+                  onMouseLeave={[Function]}
+                  style={
+                    Object {
+                      "borderColor": "rgba(0, 0, 0, 0.10)",
+                      "borderStyle": "solid",
+                      "borderWidth": 1,
+                      "cursor": "pointer",
+                      "display": "inline-block",
+                      "margin": 5,
+                    }
+                  }
+                >
+                  <img
+                    draggable="false"
+                    onClick={[Function]}
+                    srcSet="icons/icon-coin-tails-48-48.png 1x, icons/icon-coin-tails-48-48@2x.png 2x"
                     style={
                       Object {
                         "cursor": "pointer",

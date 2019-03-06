@@ -2445,8 +2445,7 @@ Array [
               }
             }
           >
-            Some players
-             that committed to the coin flip failed to reveal their secrets in time:
+            Uh oh, a participant disappeared:
           </span>
           <div
             className="box2_gap_vertical_tiny"
@@ -2474,17 +2473,6 @@ Array [
             className="box2_vertical box2_fullWidth"
           >
             <span
-              className="text_BodySemibold"
-              style={
-                Object {
-                  "cursor": "text",
-                  "userSelect": "text",
-                }
-              }
-            >
-              This could mean one of two things:
-            </span>
-            <span
               className="text_Body"
               style={
                 Object {
@@ -2493,18 +2481,7 @@ Array [
                 }
               }
             >
-              • Either their client disconnected and could not reveal their secret, or
-            </span>
-            <span
-              className="text_Body"
-              style={
-                Object {
-                  "cursor": "text",
-                  "userSelect": "text",
-                }
-              }
-            >
-              • They're trying to cheat by disconnecting on purpose in order to force a new flip.
+              It was likely a network problem, but they could be a jerk.
             </span>
           </div>
         </div>

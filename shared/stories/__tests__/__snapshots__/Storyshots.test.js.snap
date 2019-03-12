@@ -39766,12 +39766,7 @@ Array [
                 </div>
                 <span
                   className="text_BodyPrimaryLink hover-underline"
-                  onClick={[Function]}
-                  style={
-                    Object {
-                      "cursor": "pointer",
-                    }
-                  }
+                  style={Object {}}
                 >
                   Back
                 </span>
@@ -40083,375 +40078,439 @@ Array [
       }
     >
       <div
+        onClick={[Function]}
         style={
           Object {
             "alignItems": "center",
+            "backgroundColor": "rgba(0, 0, 0, 0.50)",
+            "bottom": 0,
             "display": "flex",
             "flexDirection": "column",
-            "paddingBottom": 24,
+            "justifyContent": "center",
+            "left": 0,
+            "paddingBottom": 16,
             "paddingLeft": 40,
             "paddingRight": 40,
-            "paddingTop": 24,
+            "paddingTop": 16,
+            "position": "absolute",
+            "right": 0,
+            "top": 0,
+            "zIndex": 30,
           }
         }
       >
         <div
-          className="avatar avatar-team-size-32"
-        >
-          <div
-            className="avatar-background avatar-team-size-32"
-          />
-          <div
-            className="avatar-user-image avatar-team-size-32"
-            style={
-              Object {
-                "backgroundImage": "-webkit-image-set(url('icons/icon-team-placeholder-avatar-256.png') 1x, url('icons/icon-team-placeholder-avatar-256.png') 2x, url('icons/icon-team-placeholder-avatar-192.png') 3x)",
-                "opacity": undefined,
-              }
-            }
-          />
-          <div
-            className="avatar-border-team avatar-team-size-32"
-            style={
-              Object {
-                "boxShadow": "0px 0px 0px 1px rgba(0, 0, 0, 0.10) inset",
-              }
-            }
-          />
-        </div>
-        <span
-          className="text_BodySmallSemibold"
           style={
             Object {
-              "marginTop": 4,
-            }
-          }
-        >
-          stripe.usa
-        </span>
-        <span
-          className="text_Header"
-          style={
-            Object {
-              "marginBottom": 8,
-              "marginTop": 8,
-            }
-          }
-        >
-          Edit #
-          general
-        </span>
-        <div
-          style={
-            Object {
-              "position": "relative",
-            }
-          }
-        >
-          <div
-            style={
-              Object {
-                "alignItems": "center",
-                "display": "flex",
-                "flexDirection": "column",
-                "marginBottom": 16,
-                "marginTop": 16,
-              }
-            }
-          >
-            <style>
-              ::-webkit-input-placeholder { color: rgba(0,0,0,.4); }
-            </style>
-            <span
-              className="text_BodySmallSemibold text_center"
-              style={
-                Object {
-                  "color": "#4C8EFF",
-                  "display": "block",
-                  "minHeight": "17px",
-                }
-              }
-            >
-              Channel name
-            </span>
-            <input
-              onBlur={[Function]}
-              onChange={[Function]}
-              onCompositionEnd={[Function]}
-              onCompositionStart={[Function]}
-              onFocus={[Function]}
-              onKeyDown={[Function]}
-              onKeyUp={[Function]}
-              placeholder="Channel name"
-              readOnly="readonly"
-              style={
-                Object {
-                  "WebkitFontSmoothing": "antialiased",
-                  "backgroundColor": "rgba(0, 0, 0, 0)",
-                  "border": "none",
-                  "borderBottom": "1px solid rgba(0, 0, 0, 0.10)",
-                  "color": "rgba(0, 0, 0, 0.85)",
-                  "flex": 1,
-                  "fontFamily": "Keybase",
-                  "fontSize": 18,
-                  "fontWeight": 700,
-                  "height": 28,
-                  "lineHeight": "22px",
-                  "maxWidth": 460,
-                  "minWidth": 333,
-                  "outlineWidth": 0,
-                  "textAlign": "center",
-                  "textRendering": "optimizeLegibility",
-                }
-              }
-              type="text"
-              value="general"
-            />
-          </div>
-          <span
-            className="text_BodySmall text_center"
-            style={
-              Object {
-                "left": 0,
-                "position": "absolute",
-                "right": 0,
-                "top": 60,
-              }
-            }
-          >
-            #general can’t be renamed or deleted.
-          </span>
-          <div
-            style={
-              Object {
-                "alignItems": "center",
-                "display": "flex",
-                "flexDirection": "column",
-                "marginBottom": 16,
-                "marginTop": 16,
-              }
-            }
-          >
-            <style>
-              ::-webkit-input-placeholder { color: rgba(0,0,0,.4); }
-            </style>
-            <span
-              className="text_BodySmallSemibold text_center"
-              style={
-                Object {
-                  "color": "#4C8EFF",
-                  "display": "block",
-                  "minHeight": "17px",
-                }
-              }
-            />
-            <input
-              onBlur={[Function]}
-              onChange={[Function]}
-              onCompositionEnd={[Function]}
-              onCompositionStart={[Function]}
-              onFocus={[Function]}
-              onKeyDown={[Function]}
-              onKeyUp={[Function]}
-              placeholder="Description or topic (optional)"
-              style={
-                Object {
-                  "WebkitFontSmoothing": "antialiased",
-                  "backgroundColor": "rgba(0, 0, 0, 0)",
-                  "border": "none",
-                  "borderBottom": "1px solid rgba(0, 0, 0, 0.10)",
-                  "color": "rgba(0, 0, 0, 0.85)",
-                  "flex": 1,
-                  "fontFamily": "Keybase",
-                  "fontSize": 18,
-                  "fontWeight": 700,
-                  "height": 28,
-                  "lineHeight": "22px",
-                  "maxWidth": 460,
-                  "minWidth": 333,
-                  "outlineWidth": 0,
-                  "textAlign": "center",
-                  "textRendering": "optimizeLegibility",
-                }
-              }
-              type="text"
-              value=""
-            />
-          </div>
-        </div>
-        <div
-          style={
-            Object {
-              "alignItems": "flex-end",
-              "alignSelf": "stretch",
               "display": "flex",
-              "flex": 1,
               "flexDirection": "row",
-              "justifyContent": "center",
-              "minWidth": "500px",
+              "maxHeight": "100%",
+              "maxWidth": "100%",
               "position": "relative",
             }
           }
         >
-          <div
-            style={
-              Object {
-                "display": "flex",
-                "flexDirection": "row",
-                "left": 0,
-                "opacity": 0.5,
-                "position": "absolute",
-              }
-            }
-          >
-            <div>
-              <span
-                className="icon color_red icon-gen-iconfont-trash"
-                onClick={null}
-                style={
-                  Object {
-                    "marginRight": 8,
-                  }
-                }
-              />
-            </div>
+          <div>
             <span
-              className="text_BodyBigLink hover-underline"
+              className="icon color_white_90_on_white hover_color_white_40 icon-gen-iconfont-close"
               onClick={[Function]}
               style={
                 Object {
-                  "color": "#ff4d61",
                   "cursor": "pointer",
-                }
-              }
-            >
-              Delete channel
-            </span>
-          </div>
-          <div
-            style={
-              Object {
-                "alignItems": "center",
-                "display": "flex",
-                "flexDirection": "row",
-                "justifyContent": "center",
-                "minHeight": 64,
-                "width": "100%",
-              }
-            }
-          >
-            <div
-              onClick={[Function]}
-              onMouseDown={[Function]}
-              onMouseUp={[Function]}
-              style={
-                Object {
-                  "alignItems": "center",
-                  "alignSelf": "center",
-                  "backgroundColor": "#e6e6e6",
-                  "borderRadius": 4,
-                  "cursor": "pointer",
-                  "display": "inline-block",
-                  "flexDirection": "column",
-                  "height": 32,
-                  "justifyContent": "center",
-                  "lineHeight": "inherit",
-                  "minWidth": undefined,
-                  "paddingLeft": 24,
-                  "paddingRight": 24,
-                  "position": "relative",
-                  "textAlign": "left",
-                  "transform": "none",
-                  "transition": "none",
-                }
-              }
-            >
-              <div
-                style={
-                  Object {
-                    "alignItems": "center",
-                    "display": "flex",
-                    "flexDirection": "row",
-                    "height": "100%",
-                    "justifyContent": "center",
-                    "position": "relative",
-                  }
-                }
-              >
-                <span
-                  className="text_BodyBig"
-                  style={
-                    Object {
-                      "color": "rgba(0, 0, 0, 0.85)",
-                      "textAlign": "center",
-                      "whiteSpace": "pre",
-                    }
-                  }
-                >
-                  Cancel
-                </span>
-              </div>
-            </div>
-            <div
-              style={
-                Object {
-                  "flexShrink": 0,
-                  "height": 8,
-                  "width": 8,
+                  "padding": 8,
+                  "position": "absolute",
+                  "right": -32,
                 }
               }
             />
+          </div>
+          <div
+            onClick={[Function]}
+            style={
+              Object {
+                "backgroundColor": "#ffffff",
+                "borderRadius": 4,
+                "boxShadow": "0 2px 5px 0 rgba(0, 0, 0, 0.20)",
+                "display": "flex",
+                "flex": 1,
+                "flexDirection": "column",
+                "maxWidth": "100%",
+                "position": "relative",
+              }
+            }
+          >
             <div
-              onClick={null}
-              onMouseDown={[Function]}
-              onMouseUp={[Function]}
               style={
                 Object {
                   "alignItems": "center",
-                  "alignSelf": "center",
-                  "backgroundColor": "#4C8EFF",
-                  "borderRadius": 4,
-                  "display": "inline-block",
+                  "display": "flex",
                   "flexDirection": "column",
-                  "height": 32,
-                  "justifyContent": "center",
-                  "lineHeight": "inherit",
-                  "marginLeft": 8,
-                  "minWidth": undefined,
-                  "opacity": 0.3,
-                  "paddingLeft": 24,
-                  "paddingRight": 24,
-                  "position": "relative",
-                  "textAlign": "left",
-                  "transform": "none",
-                  "transition": "none",
+                  "paddingBottom": 24,
+                  "paddingLeft": 40,
+                  "paddingRight": 40,
+                  "paddingTop": 24,
                 }
               }
             >
               <div
+                className="avatar avatar-team-size-32"
+              >
+                <div
+                  className="avatar-background avatar-team-size-32"
+                />
+                <div
+                  className="avatar-user-image avatar-team-size-32"
+                  style={
+                    Object {
+                      "backgroundImage": "-webkit-image-set(url('icons/icon-team-placeholder-avatar-256.png') 1x, url('icons/icon-team-placeholder-avatar-256.png') 2x, url('icons/icon-team-placeholder-avatar-192.png') 3x)",
+                      "opacity": undefined,
+                    }
+                  }
+                />
+                <div
+                  className="avatar-border-team avatar-team-size-32"
+                  style={
+                    Object {
+                      "boxShadow": "0px 0px 0px 1px rgba(0, 0, 0, 0.10) inset",
+                    }
+                  }
+                />
+              </div>
+              <span
+                className="text_BodySmallSemibold"
                 style={
                   Object {
-                    "alignItems": "center",
-                    "display": "flex",
-                    "flexDirection": "row",
-                    "height": "100%",
-                    "justifyContent": "center",
+                    "marginTop": 4,
+                  }
+                }
+              >
+                stripe.usa
+              </span>
+              <span
+                className="text_Header"
+                style={
+                  Object {
+                    "marginBottom": 8,
+                    "marginTop": 8,
+                  }
+                }
+              >
+                Edit #general
+              </span>
+              <div
+                style={
+                  Object {
                     "position": "relative",
                   }
                 }
               >
-                <span
-                  className="text_BodyBig"
+                <div
                   style={
                     Object {
-                      "color": "#ffffff",
-                      "textAlign": "center",
-                      "whiteSpace": "pre",
+                      "alignItems": "center",
+                      "display": "flex",
+                      "flexDirection": "column",
+                      "marginBottom": 16,
+                      "marginTop": 16,
                     }
                   }
                 >
-                  Save
+                  <style>
+                    ::-webkit-input-placeholder { color: rgba(0,0,0,.4); }
+                  </style>
+                  <span
+                    className="text_BodySmallSemibold text_center"
+                    style={
+                      Object {
+                        "color": "#4C8EFF",
+                        "display": "block",
+                        "minHeight": "17px",
+                      }
+                    }
+                  >
+                    Channel name
+                  </span>
+                  <input
+                    onBlur={[Function]}
+                    onChange={[Function]}
+                    onCompositionEnd={[Function]}
+                    onCompositionStart={[Function]}
+                    onFocus={[Function]}
+                    onKeyDown={[Function]}
+                    onKeyUp={[Function]}
+                    placeholder="Channel name"
+                    readOnly="readonly"
+                    style={
+                      Object {
+                        "WebkitFontSmoothing": "antialiased",
+                        "backgroundColor": "rgba(0, 0, 0, 0)",
+                        "border": "none",
+                        "borderBottom": "1px solid rgba(0, 0, 0, 0.10)",
+                        "color": "rgba(0, 0, 0, 0.85)",
+                        "flex": 1,
+                        "fontFamily": "Keybase",
+                        "fontSize": 18,
+                        "fontWeight": 700,
+                        "height": 28,
+                        "lineHeight": "22px",
+                        "maxWidth": 460,
+                        "minWidth": 333,
+                        "outlineWidth": 0,
+                        "textAlign": "center",
+                        "textRendering": "optimizeLegibility",
+                      }
+                    }
+                    type="text"
+                    value="general"
+                  />
+                </div>
+                <span
+                  className="text_BodySmall text_center"
+                  style={
+                    Object {
+                      "left": 0,
+                      "position": "absolute",
+                      "right": 0,
+                      "top": 60,
+                    }
+                  }
+                >
+                  #general can’t be renamed or deleted.
                 </span>
+                <div
+                  style={
+                    Object {
+                      "alignItems": "center",
+                      "display": "flex",
+                      "flexDirection": "column",
+                      "marginBottom": 16,
+                      "marginTop": 16,
+                    }
+                  }
+                >
+                  <style>
+                    ::-webkit-input-placeholder { color: rgba(0,0,0,.4); }
+                  </style>
+                  <span
+                    className="text_BodySmallSemibold text_center"
+                    style={
+                      Object {
+                        "color": "#4C8EFF",
+                        "display": "block",
+                        "minHeight": "17px",
+                      }
+                    }
+                  />
+                  <input
+                    onBlur={[Function]}
+                    onChange={[Function]}
+                    onCompositionEnd={[Function]}
+                    onCompositionStart={[Function]}
+                    onFocus={[Function]}
+                    onKeyDown={[Function]}
+                    onKeyUp={[Function]}
+                    placeholder="Description or topic (optional)"
+                    style={
+                      Object {
+                        "WebkitFontSmoothing": "antialiased",
+                        "backgroundColor": "rgba(0, 0, 0, 0)",
+                        "border": "none",
+                        "borderBottom": "1px solid rgba(0, 0, 0, 0.10)",
+                        "color": "rgba(0, 0, 0, 0.85)",
+                        "flex": 1,
+                        "fontFamily": "Keybase",
+                        "fontSize": 18,
+                        "fontWeight": 700,
+                        "height": 28,
+                        "lineHeight": "22px",
+                        "maxWidth": 460,
+                        "minWidth": 333,
+                        "outlineWidth": 0,
+                        "textAlign": "center",
+                        "textRendering": "optimizeLegibility",
+                      }
+                    }
+                    type="text"
+                    value=""
+                  />
+                </div>
+              </div>
+              <div
+                style={
+                  Object {
+                    "alignItems": "flex-end",
+                    "alignSelf": "stretch",
+                    "display": "flex",
+                    "flex": 1,
+                    "flexDirection": "row",
+                    "justifyContent": "center",
+                    "minWidth": "500px",
+                    "position": "relative",
+                  }
+                }
+              >
+                <div
+                  style={
+                    Object {
+                      "display": "flex",
+                      "flexDirection": "row",
+                      "left": 0,
+                      "opacity": 0.5,
+                      "position": "absolute",
+                    }
+                  }
+                >
+                  <div>
+                    <span
+                      className="icon color_red icon-gen-iconfont-trash"
+                      onClick={null}
+                      style={
+                        Object {
+                          "marginRight": 8,
+                        }
+                      }
+                    />
+                  </div>
+                  <span
+                    className="text_BodyBigLink hover-underline"
+                    onClick={[Function]}
+                    style={
+                      Object {
+                        "color": "#ff4d61",
+                        "cursor": "pointer",
+                      }
+                    }
+                  >
+                    Delete channel
+                  </span>
+                </div>
+                <div
+                  style={
+                    Object {
+                      "alignItems": "center",
+                      "display": "flex",
+                      "flexDirection": "row",
+                      "justifyContent": "center",
+                      "minHeight": 64,
+                      "width": "100%",
+                    }
+                  }
+                >
+                  <div
+                    onClick={[Function]}
+                    onMouseDown={[Function]}
+                    onMouseUp={[Function]}
+                    style={
+                      Object {
+                        "alignItems": "center",
+                        "alignSelf": "center",
+                        "backgroundColor": "#e6e6e6",
+                        "borderRadius": 4,
+                        "cursor": "pointer",
+                        "display": "inline-block",
+                        "flexDirection": "column",
+                        "height": 32,
+                        "justifyContent": "center",
+                        "lineHeight": "inherit",
+                        "minWidth": undefined,
+                        "paddingLeft": 24,
+                        "paddingRight": 24,
+                        "position": "relative",
+                        "textAlign": "left",
+                        "transform": "none",
+                        "transition": "none",
+                      }
+                    }
+                  >
+                    <div
+                      style={
+                        Object {
+                          "alignItems": "center",
+                          "display": "flex",
+                          "flexDirection": "row",
+                          "height": "100%",
+                          "justifyContent": "center",
+                          "position": "relative",
+                        }
+                      }
+                    >
+                      <span
+                        className="text_BodyBig"
+                        style={
+                          Object {
+                            "color": "rgba(0, 0, 0, 0.85)",
+                            "textAlign": "center",
+                            "whiteSpace": "pre",
+                          }
+                        }
+                      >
+                        Cancel
+                      </span>
+                    </div>
+                  </div>
+                  <div
+                    style={
+                      Object {
+                        "flexShrink": 0,
+                        "height": 8,
+                        "width": 8,
+                      }
+                    }
+                  />
+                  <div
+                    onClick={null}
+                    onMouseDown={[Function]}
+                    onMouseUp={[Function]}
+                    style={
+                      Object {
+                        "alignItems": "center",
+                        "alignSelf": "center",
+                        "backgroundColor": "#4C8EFF",
+                        "borderRadius": 4,
+                        "display": "inline-block",
+                        "flexDirection": "column",
+                        "height": 32,
+                        "justifyContent": "center",
+                        "lineHeight": "inherit",
+                        "marginLeft": 8,
+                        "minWidth": undefined,
+                        "opacity": 0.3,
+                        "paddingLeft": 24,
+                        "paddingRight": 24,
+                        "position": "relative",
+                        "textAlign": "left",
+                        "transform": "none",
+                        "transition": "none",
+                      }
+                    }
+                  >
+                    <div
+                      style={
+                        Object {
+                          "alignItems": "center",
+                          "display": "flex",
+                          "flexDirection": "row",
+                          "height": "100%",
+                          "justifyContent": "center",
+                          "position": "relative",
+                        }
+                      }
+                    >
+                      <span
+                        className="text_BodyBig"
+                        style={
+                          Object {
+                            "color": "#ffffff",
+                            "textAlign": "center",
+                            "whiteSpace": "pre",
+                          }
+                        }
+                      >
+                        Save
+                      </span>
+                    </div>
+                  </div>
+                </div>
               </div>
             </div>
           </div>
@@ -40492,361 +40551,426 @@ Array [
       }
     >
       <div
+        onClick={[Function]}
         style={
           Object {
             "alignItems": "center",
+            "backgroundColor": "rgba(0, 0, 0, 0.50)",
+            "bottom": 0,
             "display": "flex",
             "flexDirection": "column",
-            "paddingBottom": 24,
+            "justifyContent": "center",
+            "left": 0,
+            "paddingBottom": 16,
             "paddingLeft": 40,
             "paddingRight": 40,
-            "paddingTop": 24,
+            "paddingTop": 16,
+            "position": "absolute",
+            "right": 0,
+            "top": 0,
+            "zIndex": 30,
           }
         }
       >
         <div
-          className="avatar avatar-team-size-32"
-        >
-          <div
-            className="avatar-background avatar-team-size-32"
-          />
-          <div
-            className="avatar-user-image avatar-team-size-32"
-            style={
-              Object {
-                "backgroundImage": "-webkit-image-set(url('icons/icon-team-placeholder-avatar-256.png') 1x, url('icons/icon-team-placeholder-avatar-256.png') 2x, url('icons/icon-team-placeholder-avatar-192.png') 3x)",
-                "opacity": undefined,
-              }
-            }
-          />
-          <div
-            className="avatar-border-team avatar-team-size-32"
-            style={
-              Object {
-                "boxShadow": "0px 0px 0px 1px rgba(0, 0, 0, 0.10) inset",
-              }
-            }
-          />
-        </div>
-        <span
-          className="text_BodySmallSemibold"
           style={
             Object {
-              "marginTop": 4,
-            }
-          }
-        >
-          stripe.usa
-        </span>
-        <img
-          draggable="false"
-          onClick={null}
-          srcSet="icons/icon-progress-grey-static.png 1x, icons/icon-progress-grey-static@2x.png 2x"
-          style={
-            Object {
-              "marginBottom": 8,
-              "marginTop": 8,
-              "userSelect": "none",
-              "width": 20,
-            }
-          }
-        />
-        <div
-          style={
-            Object {
-              "position": "relative",
-            }
-          }
-        >
-          <div
-            style={
-              Object {
-                "alignItems": "center",
-                "display": "flex",
-                "flexDirection": "column",
-                "marginBottom": 16,
-                "marginTop": 16,
-              }
-            }
-          >
-            <style>
-              ::-webkit-input-placeholder { color: rgba(0,0,0,.4); }
-            </style>
-            <span
-              className="text_BodySmallSemibold text_center"
-              style={
-                Object {
-                  "color": "#4C8EFF",
-                  "display": "block",
-                  "minHeight": "17px",
-                }
-              }
-            />
-            <input
-              onBlur={[Function]}
-              onChange={[Function]}
-              onCompositionEnd={[Function]}
-              onCompositionStart={[Function]}
-              onFocus={[Function]}
-              onKeyDown={[Function]}
-              onKeyUp={[Function]}
-              placeholder="Loading channel name..."
-              readOnly="readonly"
-              style={
-                Object {
-                  "WebkitFontSmoothing": "antialiased",
-                  "backgroundColor": "rgba(0, 0, 0, 0)",
-                  "border": "none",
-                  "borderBottom": "1px solid rgba(0, 0, 0, 0.10)",
-                  "color": "rgba(0, 0, 0, 0.85)",
-                  "flex": 1,
-                  "fontFamily": "Keybase",
-                  "fontSize": 18,
-                  "fontWeight": 700,
-                  "height": 28,
-                  "lineHeight": "22px",
-                  "maxWidth": 460,
-                  "minWidth": 333,
-                  "outlineWidth": 0,
-                  "textAlign": "center",
-                  "textRendering": "optimizeLegibility",
-                }
-              }
-              type="text"
-              value=""
-            />
-          </div>
-          <div
-            style={
-              Object {
-                "alignItems": "center",
-                "display": "flex",
-                "flexDirection": "column",
-                "marginBottom": 16,
-                "marginTop": 16,
-              }
-            }
-          >
-            <style>
-              ::-webkit-input-placeholder { color: rgba(0,0,0,.4); }
-            </style>
-            <span
-              className="text_BodySmallSemibold text_center"
-              style={
-                Object {
-                  "color": "#4C8EFF",
-                  "display": "block",
-                  "minHeight": "17px",
-                }
-              }
-            />
-            <input
-              onBlur={[Function]}
-              onChange={[Function]}
-              onCompositionEnd={[Function]}
-              onCompositionStart={[Function]}
-              onFocus={[Function]}
-              onKeyDown={[Function]}
-              onKeyUp={[Function]}
-              placeholder="Loading channel description..."
-              readOnly="readonly"
-              style={
-                Object {
-                  "WebkitFontSmoothing": "antialiased",
-                  "backgroundColor": "rgba(0, 0, 0, 0)",
-                  "border": "none",
-                  "borderBottom": "1px solid rgba(0, 0, 0, 0.10)",
-                  "color": "rgba(0, 0, 0, 0.85)",
-                  "flex": 1,
-                  "fontFamily": "Keybase",
-                  "fontSize": 18,
-                  "fontWeight": 700,
-                  "height": 28,
-                  "lineHeight": "22px",
-                  "maxWidth": 460,
-                  "minWidth": 333,
-                  "outlineWidth": 0,
-                  "textAlign": "center",
-                  "textRendering": "optimizeLegibility",
-                }
-              }
-              type="text"
-              value=""
-            />
-          </div>
-        </div>
-        <div
-          style={
-            Object {
-              "alignItems": "flex-end",
-              "alignSelf": "stretch",
               "display": "flex",
-              "flex": 1,
               "flexDirection": "row",
-              "justifyContent": "center",
-              "minWidth": "500px",
+              "maxHeight": "100%",
+              "maxWidth": "100%",
               "position": "relative",
             }
           }
         >
+          <div>
+            <span
+              className="icon color_white_90_on_white hover_color_white_40 icon-gen-iconfont-close"
+              onClick={[Function]}
+              style={
+                Object {
+                  "cursor": "pointer",
+                  "padding": 8,
+                  "position": "absolute",
+                  "right": -32,
+                }
+              }
+            />
+          </div>
           <div
+            onClick={[Function]}
             style={
               Object {
+                "backgroundColor": "#ffffff",
+                "borderRadius": 4,
+                "boxShadow": "0 2px 5px 0 rgba(0, 0, 0, 0.20)",
                 "display": "flex",
-                "flexDirection": "row",
-                "left": 0,
-                "position": "absolute",
+                "flex": 1,
+                "flexDirection": "column",
+                "maxWidth": "100%",
+                "position": "relative",
               }
             }
           >
-            <div>
+            <div
+              style={
+                Object {
+                  "alignItems": "center",
+                  "display": "flex",
+                  "flexDirection": "column",
+                  "paddingBottom": 24,
+                  "paddingLeft": 40,
+                  "paddingRight": 40,
+                  "paddingTop": 24,
+                }
+              }
+            >
+              <div
+                className="avatar avatar-team-size-32"
+              >
+                <div
+                  className="avatar-background avatar-team-size-32"
+                />
+                <div
+                  className="avatar-user-image avatar-team-size-32"
+                  style={
+                    Object {
+                      "backgroundImage": "-webkit-image-set(url('icons/icon-team-placeholder-avatar-256.png') 1x, url('icons/icon-team-placeholder-avatar-256.png') 2x, url('icons/icon-team-placeholder-avatar-192.png') 3x)",
+                      "opacity": undefined,
+                    }
+                  }
+                />
+                <div
+                  className="avatar-border-team avatar-team-size-32"
+                  style={
+                    Object {
+                      "boxShadow": "0px 0px 0px 1px rgba(0, 0, 0, 0.10) inset",
+                    }
+                  }
+                />
+              </div>
               <span
-                className="icon color_red icon-gen-iconfont-trash"
-                onClick={null}
+                className="text_BodySmallSemibold"
                 style={
                   Object {
-                    "marginRight": 8,
+                    "marginTop": 4,
+                  }
+                }
+              >
+                stripe.usa
+              </span>
+              <img
+                draggable="false"
+                onClick={null}
+                srcSet="icons/icon-progress-grey-static.png 1x, icons/icon-progress-grey-static@2x.png 2x"
+                style={
+                  Object {
+                    "marginBottom": 8,
+                    "marginTop": 8,
+                    "userSelect": "none",
+                    "width": 20,
                   }
                 }
               />
-            </div>
-            <span
-              className="text_BodyBigLink hover-underline"
-              onClick={[Function]}
-              style={
-                Object {
-                  "color": "#ff4d61",
-                  "cursor": "pointer",
-                }
-              }
-            >
-              Delete channel
-            </span>
-          </div>
-          <div
-            style={
-              Object {
-                "alignItems": "center",
-                "display": "flex",
-                "flexDirection": "row",
-                "justifyContent": "center",
-                "minHeight": 64,
-                "width": "100%",
-              }
-            }
-          >
-            <div
-              onClick={[Function]}
-              onMouseDown={[Function]}
-              onMouseUp={[Function]}
-              style={
-                Object {
-                  "alignItems": "center",
-                  "alignSelf": "center",
-                  "backgroundColor": "#e6e6e6",
-                  "borderRadius": 4,
-                  "cursor": "pointer",
-                  "display": "inline-block",
-                  "flexDirection": "column",
-                  "height": 32,
-                  "justifyContent": "center",
-                  "lineHeight": "inherit",
-                  "minWidth": undefined,
-                  "paddingLeft": 24,
-                  "paddingRight": 24,
-                  "position": "relative",
-                  "textAlign": "left",
-                  "transform": "none",
-                  "transition": "none",
-                }
-              }
-            >
               <div
                 style={
                   Object {
-                    "alignItems": "center",
-                    "display": "flex",
-                    "flexDirection": "row",
-                    "height": "100%",
-                    "justifyContent": "center",
                     "position": "relative",
                   }
                 }
               >
-                <span
-                  className="text_BodyBig"
+                <div
                   style={
                     Object {
-                      "color": "rgba(0, 0, 0, 0.85)",
-                      "textAlign": "center",
-                      "whiteSpace": "pre",
+                      "alignItems": "center",
+                      "display": "flex",
+                      "flexDirection": "column",
+                      "marginBottom": 16,
+                      "marginTop": 16,
                     }
                   }
                 >
-                  Cancel
-                </span>
+                  <style>
+                    ::-webkit-input-placeholder { color: rgba(0,0,0,.4); }
+                  </style>
+                  <span
+                    className="text_BodySmallSemibold text_center"
+                    style={
+                      Object {
+                        "color": "#4C8EFF",
+                        "display": "block",
+                        "minHeight": "17px",
+                      }
+                    }
+                  />
+                  <input
+                    onBlur={[Function]}
+                    onChange={[Function]}
+                    onCompositionEnd={[Function]}
+                    onCompositionStart={[Function]}
+                    onFocus={[Function]}
+                    onKeyDown={[Function]}
+                    onKeyUp={[Function]}
+                    placeholder="Loading channel name..."
+                    readOnly="readonly"
+                    style={
+                      Object {
+                        "WebkitFontSmoothing": "antialiased",
+                        "backgroundColor": "rgba(0, 0, 0, 0)",
+                        "border": "none",
+                        "borderBottom": "1px solid rgba(0, 0, 0, 0.10)",
+                        "color": "rgba(0, 0, 0, 0.85)",
+                        "flex": 1,
+                        "fontFamily": "Keybase",
+                        "fontSize": 18,
+                        "fontWeight": 700,
+                        "height": 28,
+                        "lineHeight": "22px",
+                        "maxWidth": 460,
+                        "minWidth": 333,
+                        "outlineWidth": 0,
+                        "textAlign": "center",
+                        "textRendering": "optimizeLegibility",
+                      }
+                    }
+                    type="text"
+                    value=""
+                  />
+                </div>
+                <div
+                  style={
+                    Object {
+                      "alignItems": "center",
+                      "display": "flex",
+                      "flexDirection": "column",
+                      "marginBottom": 16,
+                      "marginTop": 16,
+                    }
+                  }
+                >
+                  <style>
+                    ::-webkit-input-placeholder { color: rgba(0,0,0,.4); }
+                  </style>
+                  <span
+                    className="text_BodySmallSemibold text_center"
+                    style={
+                      Object {
+                        "color": "#4C8EFF",
+                        "display": "block",
+                        "minHeight": "17px",
+                      }
+                    }
+                  />
+                  <input
+                    onBlur={[Function]}
+                    onChange={[Function]}
+                    onCompositionEnd={[Function]}
+                    onCompositionStart={[Function]}
+                    onFocus={[Function]}
+                    onKeyDown={[Function]}
+                    onKeyUp={[Function]}
+                    placeholder="Loading channel description..."
+                    readOnly="readonly"
+                    style={
+                      Object {
+                        "WebkitFontSmoothing": "antialiased",
+                        "backgroundColor": "rgba(0, 0, 0, 0)",
+                        "border": "none",
+                        "borderBottom": "1px solid rgba(0, 0, 0, 0.10)",
+                        "color": "rgba(0, 0, 0, 0.85)",
+                        "flex": 1,
+                        "fontFamily": "Keybase",
+                        "fontSize": 18,
+                        "fontWeight": 700,
+                        "height": 28,
+                        "lineHeight": "22px",
+                        "maxWidth": 460,
+                        "minWidth": 333,
+                        "outlineWidth": 0,
+                        "textAlign": "center",
+                        "textRendering": "optimizeLegibility",
+                      }
+                    }
+                    type="text"
+                    value=""
+                  />
+                </div>
               </div>
-            </div>
-            <div
-              style={
-                Object {
-                  "flexShrink": 0,
-                  "height": 8,
-                  "width": 8,
-                }
-              }
-            />
-            <div
-              onClick={null}
-              onMouseDown={[Function]}
-              onMouseUp={[Function]}
-              style={
-                Object {
-                  "alignItems": "center",
-                  "alignSelf": "center",
-                  "backgroundColor": "#4C8EFF",
-                  "borderRadius": 4,
-                  "display": "inline-block",
-                  "flexDirection": "column",
-                  "height": 32,
-                  "justifyContent": "center",
-                  "lineHeight": "inherit",
-                  "marginLeft": 8,
-                  "minWidth": undefined,
-                  "opacity": 0.3,
-                  "paddingLeft": 24,
-                  "paddingRight": 24,
-                  "position": "relative",
-                  "textAlign": "left",
-                  "transform": "none",
-                  "transition": "none",
-                }
-              }
-            >
               <div
                 style={
                   Object {
-                    "alignItems": "center",
+                    "alignItems": "flex-end",
+                    "alignSelf": "stretch",
                     "display": "flex",
+                    "flex": 1,
                     "flexDirection": "row",
-                    "height": "100%",
                     "justifyContent": "center",
+                    "minWidth": "500px",
                     "position": "relative",
                   }
                 }
               >
-                <span
-                  className="text_BodyBig"
+                <div
                   style={
                     Object {
-                      "color": "#ffffff",
-                      "textAlign": "center",
-                      "whiteSpace": "pre",
+                      "display": "flex",
+                      "flexDirection": "row",
+                      "left": 0,
+                      "position": "absolute",
                     }
                   }
                 >
-                  Save
-                </span>
+                  <div>
+                    <span
+                      className="icon color_red icon-gen-iconfont-trash"
+                      onClick={null}
+                      style={
+                        Object {
+                          "marginRight": 8,
+                        }
+                      }
+                    />
+                  </div>
+                  <span
+                    className="text_BodyBigLink hover-underline"
+                    onClick={[Function]}
+                    style={
+                      Object {
+                        "color": "#ff4d61",
+                        "cursor": "pointer",
+                      }
+                    }
+                  >
+                    Delete channel
+                  </span>
+                </div>
+                <div
+                  style={
+                    Object {
+                      "alignItems": "center",
+                      "display": "flex",
+                      "flexDirection": "row",
+                      "justifyContent": "center",
+                      "minHeight": 64,
+                      "width": "100%",
+                    }
+                  }
+                >
+                  <div
+                    onClick={[Function]}
+                    onMouseDown={[Function]}
+                    onMouseUp={[Function]}
+                    style={
+                      Object {
+                        "alignItems": "center",
+                        "alignSelf": "center",
+                        "backgroundColor": "#e6e6e6",
+                        "borderRadius": 4,
+                        "cursor": "pointer",
+                        "display": "inline-block",
+                        "flexDirection": "column",
+                        "height": 32,
+                        "justifyContent": "center",
+                        "lineHeight": "inherit",
+                        "minWidth": undefined,
+                        "paddingLeft": 24,
+                        "paddingRight": 24,
+                        "position": "relative",
+                        "textAlign": "left",
+                        "transform": "none",
+                        "transition": "none",
+                      }
+                    }
+                  >
+                    <div
+                      style={
+                        Object {
+                          "alignItems": "center",
+                          "display": "flex",
+                          "flexDirection": "row",
+                          "height": "100%",
+                          "justifyContent": "center",
+                          "position": "relative",
+                        }
+                      }
+                    >
+                      <span
+                        className="text_BodyBig"
+                        style={
+                          Object {
+                            "color": "rgba(0, 0, 0, 0.85)",
+                            "textAlign": "center",
+                            "whiteSpace": "pre",
+                          }
+                        }
+                      >
+                        Cancel
+                      </span>
+                    </div>
+                  </div>
+                  <div
+                    style={
+                      Object {
+                        "flexShrink": 0,
+                        "height": 8,
+                        "width": 8,
+                      }
+                    }
+                  />
+                  <div
+                    onClick={null}
+                    onMouseDown={[Function]}
+                    onMouseUp={[Function]}
+                    style={
+                      Object {
+                        "alignItems": "center",
+                        "alignSelf": "center",
+                        "backgroundColor": "#4C8EFF",
+                        "borderRadius": 4,
+                        "display": "inline-block",
+                        "flexDirection": "column",
+                        "height": 32,
+                        "justifyContent": "center",
+                        "lineHeight": "inherit",
+                        "marginLeft": 8,
+                        "minWidth": undefined,
+                        "opacity": 0.3,
+                        "paddingLeft": 24,
+                        "paddingRight": 24,
+                        "position": "relative",
+                        "textAlign": "left",
+                        "transform": "none",
+                        "transition": "none",
+                      }
+                    }
+                  >
+                    <div
+                      style={
+                        Object {
+                          "alignItems": "center",
+                          "display": "flex",
+                          "flexDirection": "row",
+                          "height": "100%",
+                          "justifyContent": "center",
+                          "position": "relative",
+                        }
+                      }
+                    >
+                      <span
+                        className="text_BodyBig"
+                        style={
+                          Object {
+                            "color": "#ffffff",
+                            "textAlign": "center",
+                            "whiteSpace": "pre",
+                          }
+                        }
+                      >
+                        Save
+                      </span>
+                    </div>
+                  </div>
+                </div>
               </div>
             </div>
           </div>
@@ -40887,360 +41011,424 @@ Array [
       }
     >
       <div
+        onClick={[Function]}
         style={
           Object {
             "alignItems": "center",
+            "backgroundColor": "rgba(0, 0, 0, 0.50)",
+            "bottom": 0,
             "display": "flex",
             "flexDirection": "column",
-            "paddingBottom": 24,
+            "justifyContent": "center",
+            "left": 0,
+            "paddingBottom": 16,
             "paddingLeft": 40,
             "paddingRight": 40,
-            "paddingTop": 24,
+            "paddingTop": 16,
+            "position": "absolute",
+            "right": 0,
+            "top": 0,
+            "zIndex": 30,
           }
         }
       >
         <div
-          className="avatar avatar-team-size-32"
-        >
-          <div
-            className="avatar-background avatar-team-size-32"
-          />
-          <div
-            className="avatar-user-image avatar-team-size-32"
-            style={
-              Object {
-                "backgroundImage": "-webkit-image-set(url('icons/icon-team-placeholder-avatar-256.png') 1x, url('icons/icon-team-placeholder-avatar-256.png') 2x, url('icons/icon-team-placeholder-avatar-192.png') 3x)",
-                "opacity": undefined,
-              }
-            }
-          />
-          <div
-            className="avatar-border-team avatar-team-size-32"
-            style={
-              Object {
-                "boxShadow": "0px 0px 0px 1px rgba(0, 0, 0, 0.10) inset",
-              }
-            }
-          />
-        </div>
-        <span
-          className="text_BodySmallSemibold"
           style={
             Object {
-              "marginTop": 4,
-            }
-          }
-        >
-          stripe.usa
-        </span>
-        <span
-          className="text_Header"
-          style={
-            Object {
-              "marginBottom": 8,
-              "marginTop": 8,
-            }
-          }
-        >
-          Edit #
-          takeover
-        </span>
-        <div
-          style={
-            Object {
-              "position": "relative",
-            }
-          }
-        >
-          <div
-            style={
-              Object {
-                "alignItems": "center",
-                "display": "flex",
-                "flexDirection": "column",
-                "marginBottom": 16,
-                "marginTop": 16,
-              }
-            }
-          >
-            <style>
-              ::-webkit-input-placeholder { color: rgba(0,0,0,.4); }
-            </style>
-            <span
-              className="text_BodySmallSemibold text_center"
-              style={
-                Object {
-                  "color": "#4C8EFF",
-                  "display": "block",
-                  "minHeight": "17px",
-                }
-              }
-            >
-              Channel name
-            </span>
-            <input
-              onBlur={[Function]}
-              onChange={[Function]}
-              onCompositionEnd={[Function]}
-              onCompositionStart={[Function]}
-              onFocus={[Function]}
-              onKeyDown={[Function]}
-              onKeyUp={[Function]}
-              placeholder="Channel name"
-              style={
-                Object {
-                  "WebkitFontSmoothing": "antialiased",
-                  "backgroundColor": "rgba(0, 0, 0, 0)",
-                  "border": "none",
-                  "borderBottom": "1px solid rgba(0, 0, 0, 0.10)",
-                  "color": "rgba(0, 0, 0, 0.85)",
-                  "flex": 1,
-                  "fontFamily": "Keybase",
-                  "fontSize": 18,
-                  "fontWeight": 700,
-                  "height": 28,
-                  "lineHeight": "22px",
-                  "maxWidth": 460,
-                  "minWidth": 333,
-                  "outlineWidth": 0,
-                  "textAlign": "center",
-                  "textRendering": "optimizeLegibility",
-                }
-              }
-              type="text"
-              value="takeover"
-            />
-          </div>
-          <div
-            style={
-              Object {
-                "alignItems": "center",
-                "display": "flex",
-                "flexDirection": "column",
-                "marginBottom": 16,
-                "marginTop": 16,
-              }
-            }
-          >
-            <style>
-              ::-webkit-input-placeholder { color: rgba(0,0,0,.4); }
-            </style>
-            <span
-              className="text_BodySmallSemibold text_center"
-              style={
-                Object {
-                  "color": "#4C8EFF",
-                  "display": "block",
-                  "minHeight": "17px",
-                }
-              }
-            />
-            <input
-              onBlur={[Function]}
-              onChange={[Function]}
-              onCompositionEnd={[Function]}
-              onCompositionStart={[Function]}
-              onFocus={[Function]}
-              onKeyDown={[Function]}
-              onKeyUp={[Function]}
-              placeholder="Description or topic (optional)"
-              style={
-                Object {
-                  "WebkitFontSmoothing": "antialiased",
-                  "backgroundColor": "rgba(0, 0, 0, 0)",
-                  "border": "none",
-                  "borderBottom": "1px solid rgba(0, 0, 0, 0.10)",
-                  "color": "rgba(0, 0, 0, 0.85)",
-                  "flex": 1,
-                  "fontFamily": "Keybase",
-                  "fontSize": 18,
-                  "fontWeight": 700,
-                  "height": 28,
-                  "lineHeight": "22px",
-                  "maxWidth": 460,
-                  "minWidth": 333,
-                  "outlineWidth": 0,
-                  "textAlign": "center",
-                  "textRendering": "optimizeLegibility",
-                }
-              }
-              type="text"
-              value=""
-            />
-          </div>
-        </div>
-        <div
-          style={
-            Object {
-              "alignItems": "flex-end",
-              "alignSelf": "stretch",
               "display": "flex",
-              "flex": 1,
               "flexDirection": "row",
-              "justifyContent": "center",
-              "minWidth": "500px",
+              "maxHeight": "100%",
+              "maxWidth": "100%",
               "position": "relative",
             }
           }
         >
-          <div
-            style={
-              Object {
-                "display": "flex",
-                "flexDirection": "row",
-                "left": 0,
-                "position": "absolute",
-              }
-            }
-          >
-            <div>
-              <span
-                className="icon color_red icon-gen-iconfont-trash"
-                onClick={null}
-                style={
-                  Object {
-                    "marginRight": 8,
-                  }
-                }
-              />
-            </div>
+          <div>
             <span
-              className="text_BodyBigLink hover-underline"
+              className="icon color_white_90_on_white hover_color_white_40 icon-gen-iconfont-close"
               onClick={[Function]}
               style={
                 Object {
-                  "color": "#ff4d61",
                   "cursor": "pointer",
-                }
-              }
-            >
-              Delete channel
-            </span>
-          </div>
-          <div
-            style={
-              Object {
-                "alignItems": "center",
-                "display": "flex",
-                "flexDirection": "row",
-                "justifyContent": "center",
-                "minHeight": 64,
-                "width": "100%",
-              }
-            }
-          >
-            <div
-              onClick={[Function]}
-              onMouseDown={[Function]}
-              onMouseUp={[Function]}
-              style={
-                Object {
-                  "alignItems": "center",
-                  "alignSelf": "center",
-                  "backgroundColor": "#e6e6e6",
-                  "borderRadius": 4,
-                  "cursor": "pointer",
-                  "display": "inline-block",
-                  "flexDirection": "column",
-                  "height": 32,
-                  "justifyContent": "center",
-                  "lineHeight": "inherit",
-                  "minWidth": undefined,
-                  "paddingLeft": 24,
-                  "paddingRight": 24,
-                  "position": "relative",
-                  "textAlign": "left",
-                  "transform": "none",
-                  "transition": "none",
-                }
-              }
-            >
-              <div
-                style={
-                  Object {
-                    "alignItems": "center",
-                    "display": "flex",
-                    "flexDirection": "row",
-                    "height": "100%",
-                    "justifyContent": "center",
-                    "position": "relative",
-                  }
-                }
-              >
-                <span
-                  className="text_BodyBig"
-                  style={
-                    Object {
-                      "color": "rgba(0, 0, 0, 0.85)",
-                      "textAlign": "center",
-                      "whiteSpace": "pre",
-                    }
-                  }
-                >
-                  Cancel
-                </span>
-              </div>
-            </div>
-            <div
-              style={
-                Object {
-                  "flexShrink": 0,
-                  "height": 8,
-                  "width": 8,
+                  "padding": 8,
+                  "position": "absolute",
+                  "right": -32,
                 }
               }
             />
+          </div>
+          <div
+            onClick={[Function]}
+            style={
+              Object {
+                "backgroundColor": "#ffffff",
+                "borderRadius": 4,
+                "boxShadow": "0 2px 5px 0 rgba(0, 0, 0, 0.20)",
+                "display": "flex",
+                "flex": 1,
+                "flexDirection": "column",
+                "maxWidth": "100%",
+                "position": "relative",
+              }
+            }
+          >
             <div
-              onClick={null}
-              onMouseDown={[Function]}
-              onMouseUp={[Function]}
               style={
                 Object {
                   "alignItems": "center",
-                  "alignSelf": "center",
-                  "backgroundColor": "#4C8EFF",
-                  "borderRadius": 4,
-                  "display": "inline-block",
+                  "display": "flex",
                   "flexDirection": "column",
-                  "height": 32,
-                  "justifyContent": "center",
-                  "lineHeight": "inherit",
-                  "marginLeft": 8,
-                  "minWidth": undefined,
-                  "opacity": 0.3,
-                  "paddingLeft": 24,
-                  "paddingRight": 24,
-                  "position": "relative",
-                  "textAlign": "left",
-                  "transform": "none",
-                  "transition": "none",
+                  "paddingBottom": 24,
+                  "paddingLeft": 40,
+                  "paddingRight": 40,
+                  "paddingTop": 24,
                 }
               }
             >
               <div
+                className="avatar avatar-team-size-32"
+              >
+                <div
+                  className="avatar-background avatar-team-size-32"
+                />
+                <div
+                  className="avatar-user-image avatar-team-size-32"
+                  style={
+                    Object {
+                      "backgroundImage": "-webkit-image-set(url('icons/icon-team-placeholder-avatar-256.png') 1x, url('icons/icon-team-placeholder-avatar-256.png') 2x, url('icons/icon-team-placeholder-avatar-192.png') 3x)",
+                      "opacity": undefined,
+                    }
+                  }
+                />
+                <div
+                  className="avatar-border-team avatar-team-size-32"
+                  style={
+                    Object {
+                      "boxShadow": "0px 0px 0px 1px rgba(0, 0, 0, 0.10) inset",
+                    }
+                  }
+                />
+              </div>
+              <span
+                className="text_BodySmallSemibold"
                 style={
                   Object {
-                    "alignItems": "center",
-                    "display": "flex",
-                    "flexDirection": "row",
-                    "height": "100%",
-                    "justifyContent": "center",
+                    "marginTop": 4,
+                  }
+                }
+              >
+                stripe.usa
+              </span>
+              <span
+                className="text_Header"
+                style={
+                  Object {
+                    "marginBottom": 8,
+                    "marginTop": 8,
+                  }
+                }
+              >
+                Edit #takeover
+              </span>
+              <div
+                style={
+                  Object {
                     "position": "relative",
                   }
                 }
               >
-                <span
-                  className="text_BodyBig"
+                <div
                   style={
                     Object {
-                      "color": "#ffffff",
-                      "textAlign": "center",
-                      "whiteSpace": "pre",
+                      "alignItems": "center",
+                      "display": "flex",
+                      "flexDirection": "column",
+                      "marginBottom": 16,
+                      "marginTop": 16,
                     }
                   }
                 >
-                  Save
-                </span>
+                  <style>
+                    ::-webkit-input-placeholder { color: rgba(0,0,0,.4); }
+                  </style>
+                  <span
+                    className="text_BodySmallSemibold text_center"
+                    style={
+                      Object {
+                        "color": "#4C8EFF",
+                        "display": "block",
+                        "minHeight": "17px",
+                      }
+                    }
+                  >
+                    Channel name
+                  </span>
+                  <input
+                    onBlur={[Function]}
+                    onChange={[Function]}
+                    onCompositionEnd={[Function]}
+                    onCompositionStart={[Function]}
+                    onFocus={[Function]}
+                    onKeyDown={[Function]}
+                    onKeyUp={[Function]}
+                    placeholder="Channel name"
+                    style={
+                      Object {
+                        "WebkitFontSmoothing": "antialiased",
+                        "backgroundColor": "rgba(0, 0, 0, 0)",
+                        "border": "none",
+                        "borderBottom": "1px solid rgba(0, 0, 0, 0.10)",
+                        "color": "rgba(0, 0, 0, 0.85)",
+                        "flex": 1,
+                        "fontFamily": "Keybase",
+                        "fontSize": 18,
+                        "fontWeight": 700,
+                        "height": 28,
+                        "lineHeight": "22px",
+                        "maxWidth": 460,
+                        "minWidth": 333,
+                        "outlineWidth": 0,
+                        "textAlign": "center",
+                        "textRendering": "optimizeLegibility",
+                      }
+                    }
+                    type="text"
+                    value="takeover"
+                  />
+                </div>
+                <div
+                  style={
+                    Object {
+                      "alignItems": "center",
+                      "display": "flex",
+                      "flexDirection": "column",
+                      "marginBottom": 16,
+                      "marginTop": 16,
+                    }
+                  }
+                >
+                  <style>
+                    ::-webkit-input-placeholder { color: rgba(0,0,0,.4); }
+                  </style>
+                  <span
+                    className="text_BodySmallSemibold text_center"
+                    style={
+                      Object {
+                        "color": "#4C8EFF",
+                        "display": "block",
+                        "minHeight": "17px",
+                      }
+                    }
+                  />
+                  <input
+                    onBlur={[Function]}
+                    onChange={[Function]}
+                    onCompositionEnd={[Function]}
+                    onCompositionStart={[Function]}
+                    onFocus={[Function]}
+                    onKeyDown={[Function]}
+                    onKeyUp={[Function]}
+                    placeholder="Description or topic (optional)"
+                    style={
+                      Object {
+                        "WebkitFontSmoothing": "antialiased",
+                        "backgroundColor": "rgba(0, 0, 0, 0)",
+                        "border": "none",
+                        "borderBottom": "1px solid rgba(0, 0, 0, 0.10)",
+                        "color": "rgba(0, 0, 0, 0.85)",
+                        "flex": 1,
+                        "fontFamily": "Keybase",
+                        "fontSize": 18,
+                        "fontWeight": 700,
+                        "height": 28,
+                        "lineHeight": "22px",
+                        "maxWidth": 460,
+                        "minWidth": 333,
+                        "outlineWidth": 0,
+                        "textAlign": "center",
+                        "textRendering": "optimizeLegibility",
+                      }
+                    }
+                    type="text"
+                    value=""
+                  />
+                </div>
+              </div>
+              <div
+                style={
+                  Object {
+                    "alignItems": "flex-end",
+                    "alignSelf": "stretch",
+                    "display": "flex",
+                    "flex": 1,
+                    "flexDirection": "row",
+                    "justifyContent": "center",
+                    "minWidth": "500px",
+                    "position": "relative",
+                  }
+                }
+              >
+                <div
+                  style={
+                    Object {
+                      "display": "flex",
+                      "flexDirection": "row",
+                      "left": 0,
+                      "position": "absolute",
+                    }
+                  }
+                >
+                  <div>
+                    <span
+                      className="icon color_red icon-gen-iconfont-trash"
+                      onClick={null}
+                      style={
+                        Object {
+                          "marginRight": 8,
+                        }
+                      }
+                    />
+                  </div>
+                  <span
+                    className="text_BodyBigLink hover-underline"
+                    onClick={[Function]}
+                    style={
+                      Object {
+                        "color": "#ff4d61",
+                        "cursor": "pointer",
+                      }
+                    }
+                  >
+                    Delete channel
+                  </span>
+                </div>
+                <div
+                  style={
+                    Object {
+                      "alignItems": "center",
+                      "display": "flex",
+                      "flexDirection": "row",
+                      "justifyContent": "center",
+                      "minHeight": 64,
+                      "width": "100%",
+                    }
+                  }
+                >
+                  <div
+                    onClick={[Function]}
+                    onMouseDown={[Function]}
+                    onMouseUp={[Function]}
+                    style={
+                      Object {
+                        "alignItems": "center",
+                        "alignSelf": "center",
+                        "backgroundColor": "#e6e6e6",
+                        "borderRadius": 4,
+                        "cursor": "pointer",
+                        "display": "inline-block",
+                        "flexDirection": "column",
+                        "height": 32,
+                        "justifyContent": "center",
+                        "lineHeight": "inherit",
+                        "minWidth": undefined,
+                        "paddingLeft": 24,
+                        "paddingRight": 24,
+                        "position": "relative",
+                        "textAlign": "left",
+                        "transform": "none",
+                        "transition": "none",
+                      }
+                    }
+                  >
+                    <div
+                      style={
+                        Object {
+                          "alignItems": "center",
+                          "display": "flex",
+                          "flexDirection": "row",
+                          "height": "100%",
+                          "justifyContent": "center",
+                          "position": "relative",
+                        }
+                      }
+                    >
+                      <span
+                        className="text_BodyBig"
+                        style={
+                          Object {
+                            "color": "rgba(0, 0, 0, 0.85)",
+                            "textAlign": "center",
+                            "whiteSpace": "pre",
+                          }
+                        }
+                      >
+                        Cancel
+                      </span>
+                    </div>
+                  </div>
+                  <div
+                    style={
+                      Object {
+                        "flexShrink": 0,
+                        "height": 8,
+                        "width": 8,
+                      }
+                    }
+                  />
+                  <div
+                    onClick={null}
+                    onMouseDown={[Function]}
+                    onMouseUp={[Function]}
+                    style={
+                      Object {
+                        "alignItems": "center",
+                        "alignSelf": "center",
+                        "backgroundColor": "#4C8EFF",
+                        "borderRadius": 4,
+                        "display": "inline-block",
+                        "flexDirection": "column",
+                        "height": 32,
+                        "justifyContent": "center",
+                        "lineHeight": "inherit",
+                        "marginLeft": 8,
+                        "minWidth": undefined,
+                        "opacity": 0.3,
+                        "paddingLeft": 24,
+                        "paddingRight": 24,
+                        "position": "relative",
+                        "textAlign": "left",
+                        "transform": "none",
+                        "transition": "none",
+                      }
+                    }
+                  >
+                    <div
+                      style={
+                        Object {
+                          "alignItems": "center",
+                          "display": "flex",
+                          "flexDirection": "row",
+                          "height": "100%",
+                          "justifyContent": "center",
+                          "position": "relative",
+                        }
+                      }
+                    >
+                      <span
+                        className="text_BodyBig"
+                        style={
+                          Object {
+                            "color": "#ffffff",
+                            "textAlign": "center",
+                            "whiteSpace": "pre",
+                          }
+                        }
+                      >
+                        Save
+                      </span>
+                    </div>
+                  </div>
+                </div>
               </div>
             </div>
           </div>

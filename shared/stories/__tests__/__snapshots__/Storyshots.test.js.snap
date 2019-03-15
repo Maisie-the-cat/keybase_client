@@ -267072,63 +267072,6 @@ Array [
             }
           }
         />
-        <div
-          onClick={[Function]}
-          style={
-            Object {
-              "alignItems": "flex-start",
-              "display": "flex",
-              "flexDirection": "row",
-              "paddingBottom": 2,
-              "paddingTop": 16,
-            }
-          }
-        >
-          <div
-            style={
-              Object {
-                "backgroundColor": "inherit",
-                "border": "solid 1px rgba(0, 0, 0, 0.10)",
-                "borderRadius": 2,
-                "height": 13,
-                "marginRight": 8,
-                "marginTop": 2,
-                "opacity": 1,
-                "position": "relative",
-                "transition": "background 0.1s ease-out",
-                "width": 13,
-              }
-            }
-          >
-            <div>
-              <span
-                className="icon color_white_90_on_white icon-gen-iconfont-check"
-                onClick={null}
-                style={
-                  Object {
-                    "fontSize": 9,
-                    "left": 1,
-                    "opacity": 0,
-                    "position": "absolute",
-                    "top": 1,
-                    "transition": "opacity 0.1s ease-out",
-                  }
-                }
-              />
-            </div>
-          </div>
-          <span
-            className="text_Body"
-            style={
-              Object {
-                "color": "rgba(0, 0, 0, 0.85)",
-                "opacity": 0.3,
-              }
-            }
-          >
-            Remember my passphrase
-          </span>
-        </div>
       </div>
     </div>
     <div
@@ -267674,63 +267617,6 @@ Array [
             }
           }
         />
-        <div
-          onClick={[Function]}
-          style={
-            Object {
-              "alignItems": "flex-start",
-              "display": "flex",
-              "flexDirection": "row",
-              "paddingBottom": 2,
-              "paddingTop": 16,
-            }
-          }
-        >
-          <div
-            style={
-              Object {
-                "backgroundColor": "inherit",
-                "border": "solid 1px rgba(0, 0, 0, 0.10)",
-                "borderRadius": 2,
-                "height": 13,
-                "marginRight": 8,
-                "marginTop": 2,
-                "opacity": 1,
-                "position": "relative",
-                "transition": "background 0.1s ease-out",
-                "width": 13,
-              }
-            }
-          >
-            <div>
-              <span
-                className="icon color_white_90_on_white icon-gen-iconfont-check"
-                onClick={null}
-                style={
-                  Object {
-                    "fontSize": 9,
-                    "left": 1,
-                    "opacity": 0,
-                    "position": "absolute",
-                    "top": 1,
-                    "transition": "opacity 0.1s ease-out",
-                  }
-                }
-              />
-            </div>
-          </div>
-          <span
-            className="text_Body"
-            style={
-              Object {
-                "color": "rgba(0, 0, 0, 0.85)",
-                "opacity": 0.3,
-              }
-            }
-          >
-            Remember my passphrase
-          </span>
-        </div>
       </div>
     </div>
     <div
@@ -270508,45 +270394,7 @@ Array [
             "position": "relative",
           }
         }
-      >
-        <div
-          onClick={[Function]}
-          style={
-            Object {
-              "alignItems": "center",
-              "color": "rgba(0, 0, 0, 0.50)",
-              "cursor": "pointer",
-              "display": "flex",
-              "flexDirection": "row",
-              "position": "absolute",
-              "zIndex": 1,
-            }
-          }
-        >
-          <div>
-            <span
-              className="icon color_black_50 icon-gen-iconfont-arrow-left"
-              onClick={null}
-              style={
-                Object {
-                  "marginRight": 6,
-                }
-              }
-            />
-          </div>
-          <span
-            className="text_BodyPrimaryLink hover-underline"
-            onClick={[Function]}
-            style={
-              Object {
-                "cursor": "default",
-              }
-            }
-          >
-            Back
-          </span>
-        </div>
-      </div>
+      />
       <div
         style={
           Object {
@@ -270591,247 +270439,289 @@ Array [
                 "flex": 1,
                 "flexDirection": "column",
                 "justifyContent": "center",
-                "margin": 40,
+                "margin": 0,
                 "textAlign": "center",
               }
             }
           >
             <div
-              className="box2_vertical box2_centered box2_centeredChildren"
+              className=""
+              style={
+                Object {
+                  "overflow": "auto",
+                }
+              }
             >
               <div
                 style={
                   Object {
-                    "alignItems": "center",
-                    "display": "flex",
-                    "flexDirection": "column",
-                    "marginBottom": 16,
-                    "marginTop": 16,
-                  }
-                }
-              >
-                <style>
-                  ::-webkit-input-placeholder { color: rgba(0,0,0,.4); }
-                </style>
-                <span
-                  className="text_BodySmallSemibold text_center"
-                  style={
-                    Object {
-                      "color": "#4C8EFF",
-                      "display": "block",
-                      "minHeight": "17px",
-                    }
-                  }
-                />
-                <input
-                  onBlur={[Function]}
-                  onChange={[Function]}
-                  onCompositionEnd={[Function]}
-                  onCompositionStart={[Function]}
-                  onFocus={[Function]}
-                  onKeyDown={[Function]}
-                  onKeyUp={[Function]}
-                  placeholder="New passphrase"
-                  style={
-                    Object {
-                      "WebkitFontSmoothing": "antialiased",
-                      "backgroundColor": "rgba(0, 0, 0, 0)",
-                      "border": "none",
-                      "borderBottom": "1px solid rgba(0, 0, 0, 0.10)",
-                      "color": "rgba(0, 0, 0, 0.85)",
-                      "flex": 1,
-                      "fontFamily": "Keybase",
-                      "fontSize": 18,
-                      "fontWeight": 700,
-                      "height": 28,
-                      "lineHeight": "22px",
-                      "maxWidth": 460,
-                      "minWidth": 333,
-                      "outlineWidth": 0,
-                      "textAlign": "center",
-                      "textRendering": "optimizeLegibility",
-                    }
-                  }
-                  type="password"
-                  value=""
-                />
-              </div>
-              <div
-                style={
-                  Object {
-                    "alignItems": "center",
-                    "display": "flex",
-                    "flexDirection": "column",
-                    "marginBottom": 16,
-                    "marginTop": 16,
-                  }
-                }
-              >
-                <style>
-                  ::-webkit-input-placeholder { color: rgba(0,0,0,.4); }
-                </style>
-                <span
-                  className="text_BodySmallSemibold text_center"
-                  style={
-                    Object {
-                      "color": "#4C8EFF",
-                      "display": "block",
-                      "minHeight": "17px",
-                    }
-                  }
-                />
-                <input
-                  onBlur={[Function]}
-                  onChange={[Function]}
-                  onCompositionEnd={[Function]}
-                  onCompositionStart={[Function]}
-                  onFocus={[Function]}
-                  onKeyDown={[Function]}
-                  onKeyUp={[Function]}
-                  placeholder="Confirm new passphrase"
-                  style={
-                    Object {
-                      "WebkitFontSmoothing": "antialiased",
-                      "backgroundColor": "rgba(0, 0, 0, 0)",
-                      "border": "none",
-                      "borderBottom": "1px solid #ff4d61",
-                      "color": "rgba(0, 0, 0, 0.85)",
-                      "flex": 1,
-                      "fontFamily": "Keybase",
-                      "fontSize": 18,
-                      "fontWeight": 700,
-                      "height": 28,
-                      "lineHeight": "22px",
-                      "maxWidth": 460,
-                      "minWidth": 333,
-                      "outlineWidth": 0,
-                      "textAlign": "center",
-                      "textRendering": "optimizeLegibility",
-                    }
-                  }
-                  type="password"
-                  value=""
-                />
-                <span
-                  className="text_BodySmallError text_center"
-                  style={
-                    Object {
-                      "marginTop": 4,
-                      "width": "100%",
-                    }
-                  }
-                >
-                  Passphrase confirmation does not match.
-                </span>
-              </div>
-              <div
-                onClick={[Function]}
-                style={
-                  Object {
-                    "alignItems": "flex-start",
-                    "cursor": "pointer",
-                    "display": "flex",
-                    "flexDirection": "row",
-                    "marginBottom": 24,
-                    "paddingBottom": 2,
-                    "paddingTop": 2,
+                    "width": 560,
                   }
                 }
               >
                 <div
-                  style={
-                    Object {
-                      "backgroundColor": "inherit",
-                      "border": "solid 1px rgba(0, 0, 0, 0.20)",
-                      "borderRadius": 2,
-                      "height": 13,
-                      "marginRight": 8,
-                      "marginTop": 2,
-                      "opacity": 1,
-                      "position": "relative",
-                      "transition": "background 0.1s ease-out",
-                      "width": 13,
-                    }
-                  }
+                  className="box2_vertical box2_centered box2_centeredChildren"
                 >
-                  <div>
-                    <span
-                      className="icon color_white_90_on_white icon-gen-iconfont-check"
-                      onClick={null}
-                      style={
-                        Object {
-                          "fontSize": 9,
-                          "left": 1,
-                          "opacity": 0,
-                          "position": "absolute",
-                          "top": 1,
-                          "transition": "opacity 0.1s ease-out",
-                        }
-                      }
-                    />
-                  </div>
-                </div>
-                <span
-                  className="text_Body"
-                  style={
-                    Object {
-                      "color": "rgba(0, 0, 0, 0.85)",
-                    }
-                  }
-                >
-                  Show typing
-                </span>
-              </div>
-              <div
-                onClick={[Function]}
-                onMouseDown={[Function]}
-                onMouseUp={[Function]}
-                style={
-                  Object {
-                    "alignItems": "center",
-                    "alignSelf": "center",
-                    "backgroundColor": "#4C8EFF",
-                    "borderRadius": 4,
-                    "cursor": "pointer",
-                    "display": "inline-block",
-                    "flexDirection": "column",
-                    "height": 32,
-                    "justifyContent": "center",
-                    "lineHeight": "inherit",
-                    "minWidth": undefined,
-                    "paddingLeft": 24,
-                    "paddingRight": 24,
-                    "position": "relative",
-                    "textAlign": "left",
-                    "transform": "none",
-                    "transition": "none",
-                  }
-                }
-              >
-                <div
-                  style={
-                    Object {
-                      "alignItems": "center",
-                      "display": "flex",
-                      "flexDirection": "row",
-                      "height": "100%",
-                      "justifyContent": "center",
-                      "position": "relative",
-                    }
-                  }
-                >
-                  <span
-                    className="text_BodyBig"
+                  <div
                     style={
                       Object {
-                        "color": "#ffffff",
-                        "textAlign": "center",
-                        "whiteSpace": "pre",
+                        "alignItems": "center",
+                        "display": "flex",
+                        "flexDirection": "column",
+                        "marginBottom": 16,
+                        "marginTop": 16,
                       }
                     }
                   >
-                    Save
+                    <style>
+                      ::-webkit-input-placeholder { color: rgba(0,0,0,.4); }
+                    </style>
+                    <span
+                      className="text_BodySmallSemibold text_center"
+                      style={
+                        Object {
+                          "color": "#4C8EFF",
+                          "display": "block",
+                          "minHeight": "17px",
+                        }
+                      }
+                    />
+                    <input
+                      onBlur={[Function]}
+                      onChange={[Function]}
+                      onCompositionEnd={[Function]}
+                      onCompositionStart={[Function]}
+                      onFocus={[Function]}
+                      onKeyDown={[Function]}
+                      onKeyUp={[Function]}
+                      placeholder="New passphrase"
+                      style={
+                        Object {
+                          "WebkitFontSmoothing": "antialiased",
+                          "backgroundColor": "rgba(0, 0, 0, 0)",
+                          "border": "none",
+                          "borderBottom": "1px solid rgba(0, 0, 0, 0.10)",
+                          "color": "rgba(0, 0, 0, 0.85)",
+                          "flex": 1,
+                          "fontFamily": "Keybase",
+                          "fontSize": 18,
+                          "fontWeight": 700,
+                          "height": 28,
+                          "lineHeight": "22px",
+                          "maxWidth": 460,
+                          "minWidth": 333,
+                          "outlineWidth": 0,
+                          "textAlign": "center",
+                          "textRendering": "optimizeLegibility",
+                        }
+                      }
+                      type="password"
+                      value=""
+                    />
+                  </div>
+                  <div
+                    style={
+                      Object {
+                        "alignItems": "center",
+                        "display": "flex",
+                        "flexDirection": "column",
+                        "marginBottom": 16,
+                        "marginTop": 16,
+                      }
+                    }
+                  >
+                    <style>
+                      ::-webkit-input-placeholder { color: rgba(0,0,0,.4); }
+                    </style>
+                    <span
+                      className="text_BodySmallSemibold text_center"
+                      style={
+                        Object {
+                          "color": "#4C8EFF",
+                          "display": "block",
+                          "minHeight": "17px",
+                        }
+                      }
+                    />
+                    <input
+                      onBlur={[Function]}
+                      onChange={[Function]}
+                      onCompositionEnd={[Function]}
+                      onCompositionStart={[Function]}
+                      onFocus={[Function]}
+                      onKeyDown={[Function]}
+                      onKeyUp={[Function]}
+                      placeholder="Confirm new passphrase"
+                      style={
+                        Object {
+                          "WebkitFontSmoothing": "antialiased",
+                          "backgroundColor": "rgba(0, 0, 0, 0)",
+                          "border": "none",
+                          "borderBottom": "1px solid #ff4d61",
+                          "color": "rgba(0, 0, 0, 0.85)",
+                          "flex": 1,
+                          "fontFamily": "Keybase",
+                          "fontSize": 18,
+                          "fontWeight": 700,
+                          "height": 28,
+                          "lineHeight": "22px",
+                          "maxWidth": 460,
+                          "minWidth": 333,
+                          "outlineWidth": 0,
+                          "textAlign": "center",
+                          "textRendering": "optimizeLegibility",
+                        }
+                      }
+                      type="password"
+                      value=""
+                    />
+                    <span
+                      className="text_BodySmallError text_center"
+                      style={
+                        Object {
+                          "marginTop": 4,
+                          "width": "100%",
+                        }
+                      }
+                    >
+                      Passphrase confirmation does not match.
+                    </span>
+                  </div>
+                  <div
+                    onClick={[Function]}
+                    style={
+                      Object {
+                        "alignItems": "flex-start",
+                        "cursor": "pointer",
+                        "display": "flex",
+                        "flexDirection": "row",
+                        "paddingBottom": 2,
+                        "paddingTop": 2,
+                      }
+                    }
+                  >
+                    <div
+                      style={
+                        Object {
+                          "backgroundColor": "inherit",
+                          "border": "solid 1px rgba(0, 0, 0, 0.20)",
+                          "borderRadius": 2,
+                          "height": 13,
+                          "marginRight": 8,
+                          "marginTop": 2,
+                          "opacity": 1,
+                          "position": "relative",
+                          "transition": "background 0.1s ease-out",
+                          "width": 13,
+                        }
+                      }
+                    >
+                      <div>
+                        <span
+                          className="icon color_white_90_on_white icon-gen-iconfont-check"
+                          onClick={null}
+                          style={
+                            Object {
+                              "fontSize": 9,
+                              "left": 1,
+                              "opacity": 0,
+                              "position": "absolute",
+                              "top": 1,
+                              "transition": "opacity 0.1s ease-out",
+                            }
+                          }
+                        />
+                      </div>
+                    </div>
+                    <span
+                      className="text_Body"
+                      style={
+                        Object {
+                          "color": "rgba(0, 0, 0, 0.85)",
+                        }
+                      }
+                    >
+                      Show typing
+                    </span>
+                  </div>
+                  <span
+                    className="text_BodySmall"
+                    style={
+                      Object {
+                        "marginBottom": 24,
+                      }
+                    }
+                  >
+                    (Passphrase must be at least 8 characters.)
                   </span>
+                  <div
+                    style={
+                      Object {
+                        "alignItems": "stretch",
+                        "display": "flex",
+                        "flexDirection": "row",
+                        "justifyContent": "center",
+                        "minHeight": 64,
+                        "padding": 16,
+                        "width": "100%",
+                      }
+                    }
+                  >
+                    <div
+                      onClick={null}
+                      onMouseDown={[Function]}
+                      onMouseUp={[Function]}
+                      style={
+                        Object {
+                          "alignItems": "center",
+                          "alignSelf": undefined,
+                          "backgroundColor": "#4C8EFF",
+                          "borderRadius": 4,
+                          "display": "inline-block",
+                          "flexDirection": "column",
+                          "flexGrow": 1,
+                          "height": 40,
+                          "justifyContent": "center",
+                          "lineHeight": "inherit",
+                          "minWidth": undefined,
+                          "opacity": 0.3,
+                          "paddingLeft": 24,
+                          "paddingRight": 24,
+                          "position": "relative",
+                          "textAlign": "left",
+                          "transform": "none",
+                          "transition": "none",
+                          "width": undefined,
+                        }
+                      }
+                    >
+                      <div
+                        style={
+                          Object {
+                            "alignItems": "center",
+                            "display": "flex",
+                            "flexDirection": "row",
+                            "height": "100%",
+                            "justifyContent": "center",
+                            "position": "relative",
+                          }
+                        }
+                      >
+                        <span
+                          className="text_BodyBig"
+                          style={
+                            Object {
+                              "color": "#ffffff",
+                              "textAlign": "center",
+                              "whiteSpace": "pre",
+                            }
+                          }
+                        >
+                          Save
+                        </span>
+                      </div>
+                    </div>
+                  </div>
                 </div>
               </div>
             </div>
@@ -270888,45 +270778,7 @@ Array [
             "position": "relative",
           }
         }
-      >
-        <div
-          onClick={[Function]}
-          style={
-            Object {
-              "alignItems": "center",
-              "color": "rgba(0, 0, 0, 0.50)",
-              "cursor": "pointer",
-              "display": "flex",
-              "flexDirection": "row",
-              "position": "absolute",
-              "zIndex": 1,
-            }
-          }
-        >
-          <div>
-            <span
-              className="icon color_black_50 icon-gen-iconfont-arrow-left"
-              onClick={null}
-              style={
-                Object {
-                  "marginRight": 6,
-                }
-              }
-            />
-          </div>
-          <span
-            className="text_BodyPrimaryLink hover-underline"
-            onClick={[Function]}
-            style={
-              Object {
-                "cursor": "default",
-              }
-            }
-          >
-            Back
-          </span>
-        </div>
-      </div>
+      />
       <div
         style={
           Object {
@@ -270971,247 +270823,289 @@ Array [
                 "flex": 1,
                 "flexDirection": "column",
                 "justifyContent": "center",
-                "margin": 40,
+                "margin": 0,
                 "textAlign": "center",
               }
             }
           >
             <div
-              className="box2_vertical box2_centered box2_centeredChildren"
+              className=""
+              style={
+                Object {
+                  "overflow": "auto",
+                }
+              }
             >
               <div
                 style={
                   Object {
-                    "alignItems": "center",
-                    "display": "flex",
-                    "flexDirection": "column",
-                    "marginBottom": 16,
-                    "marginTop": 16,
-                  }
-                }
-              >
-                <style>
-                  ::-webkit-input-placeholder { color: rgba(0,0,0,.4); }
-                </style>
-                <span
-                  className="text_BodySmallSemibold text_center"
-                  style={
-                    Object {
-                      "color": "#4C8EFF",
-                      "display": "block",
-                      "minHeight": "17px",
-                    }
-                  }
-                />
-                <input
-                  onBlur={[Function]}
-                  onChange={[Function]}
-                  onCompositionEnd={[Function]}
-                  onCompositionStart={[Function]}
-                  onFocus={[Function]}
-                  onKeyDown={[Function]}
-                  onKeyUp={[Function]}
-                  placeholder="New passphrase"
-                  style={
-                    Object {
-                      "WebkitFontSmoothing": "antialiased",
-                      "backgroundColor": "rgba(0, 0, 0, 0)",
-                      "border": "none",
-                      "borderBottom": "1px solid #ff4d61",
-                      "color": "rgba(0, 0, 0, 0.85)",
-                      "flex": 1,
-                      "fontFamily": "Keybase",
-                      "fontSize": 18,
-                      "fontWeight": 700,
-                      "height": 28,
-                      "lineHeight": "22px",
-                      "maxWidth": 460,
-                      "minWidth": 333,
-                      "outlineWidth": 0,
-                      "textAlign": "center",
-                      "textRendering": "optimizeLegibility",
-                    }
-                  }
-                  type="password"
-                  value=""
-                />
-                <span
-                  className="text_BodySmallError text_center"
-                  style={
-                    Object {
-                      "marginTop": 4,
-                      "width": "100%",
-                    }
-                  }
-                >
-                  Your new passphrase must have minimum 12 characters.
-                </span>
-              </div>
-              <div
-                style={
-                  Object {
-                    "alignItems": "center",
-                    "display": "flex",
-                    "flexDirection": "column",
-                    "marginBottom": 16,
-                    "marginTop": 16,
-                  }
-                }
-              >
-                <style>
-                  ::-webkit-input-placeholder { color: rgba(0,0,0,.4); }
-                </style>
-                <span
-                  className="text_BodySmallSemibold text_center"
-                  style={
-                    Object {
-                      "color": "#4C8EFF",
-                      "display": "block",
-                      "minHeight": "17px",
-                    }
-                  }
-                />
-                <input
-                  onBlur={[Function]}
-                  onChange={[Function]}
-                  onCompositionEnd={[Function]}
-                  onCompositionStart={[Function]}
-                  onFocus={[Function]}
-                  onKeyDown={[Function]}
-                  onKeyUp={[Function]}
-                  placeholder="Confirm new passphrase"
-                  style={
-                    Object {
-                      "WebkitFontSmoothing": "antialiased",
-                      "backgroundColor": "rgba(0, 0, 0, 0)",
-                      "border": "none",
-                      "borderBottom": "1px solid rgba(0, 0, 0, 0.10)",
-                      "color": "rgba(0, 0, 0, 0.85)",
-                      "flex": 1,
-                      "fontFamily": "Keybase",
-                      "fontSize": 18,
-                      "fontWeight": 700,
-                      "height": 28,
-                      "lineHeight": "22px",
-                      "maxWidth": 460,
-                      "minWidth": 333,
-                      "outlineWidth": 0,
-                      "textAlign": "center",
-                      "textRendering": "optimizeLegibility",
-                    }
-                  }
-                  type="password"
-                  value=""
-                />
-              </div>
-              <div
-                onClick={[Function]}
-                style={
-                  Object {
-                    "alignItems": "flex-start",
-                    "cursor": "pointer",
-                    "display": "flex",
-                    "flexDirection": "row",
-                    "marginBottom": 24,
-                    "paddingBottom": 2,
-                    "paddingTop": 2,
+                    "width": 560,
                   }
                 }
               >
                 <div
-                  style={
-                    Object {
-                      "backgroundColor": "inherit",
-                      "border": "solid 1px rgba(0, 0, 0, 0.20)",
-                      "borderRadius": 2,
-                      "height": 13,
-                      "marginRight": 8,
-                      "marginTop": 2,
-                      "opacity": 1,
-                      "position": "relative",
-                      "transition": "background 0.1s ease-out",
-                      "width": 13,
-                    }
-                  }
+                  className="box2_vertical box2_centered box2_centeredChildren"
                 >
-                  <div>
-                    <span
-                      className="icon color_white_90_on_white icon-gen-iconfont-check"
-                      onClick={null}
-                      style={
-                        Object {
-                          "fontSize": 9,
-                          "left": 1,
-                          "opacity": 0,
-                          "position": "absolute",
-                          "top": 1,
-                          "transition": "opacity 0.1s ease-out",
-                        }
-                      }
-                    />
-                  </div>
-                </div>
-                <span
-                  className="text_Body"
-                  style={
-                    Object {
-                      "color": "rgba(0, 0, 0, 0.85)",
-                    }
-                  }
-                >
-                  Show typing
-                </span>
-              </div>
-              <div
-                onClick={[Function]}
-                onMouseDown={[Function]}
-                onMouseUp={[Function]}
-                style={
-                  Object {
-                    "alignItems": "center",
-                    "alignSelf": "center",
-                    "backgroundColor": "#4C8EFF",
-                    "borderRadius": 4,
-                    "cursor": "pointer",
-                    "display": "inline-block",
-                    "flexDirection": "column",
-                    "height": 32,
-                    "justifyContent": "center",
-                    "lineHeight": "inherit",
-                    "minWidth": undefined,
-                    "paddingLeft": 24,
-                    "paddingRight": 24,
-                    "position": "relative",
-                    "textAlign": "left",
-                    "transform": "none",
-                    "transition": "none",
-                  }
-                }
-              >
-                <div
-                  style={
-                    Object {
-                      "alignItems": "center",
-                      "display": "flex",
-                      "flexDirection": "row",
-                      "height": "100%",
-                      "justifyContent": "center",
-                      "position": "relative",
-                    }
-                  }
-                >
-                  <span
-                    className="text_BodyBig"
+                  <div
                     style={
                       Object {
-                        "color": "#ffffff",
-                        "textAlign": "center",
-                        "whiteSpace": "pre",
+                        "alignItems": "center",
+                        "display": "flex",
+                        "flexDirection": "column",
+                        "marginBottom": 16,
+                        "marginTop": 16,
                       }
                     }
                   >
-                    Save
+                    <style>
+                      ::-webkit-input-placeholder { color: rgba(0,0,0,.4); }
+                    </style>
+                    <span
+                      className="text_BodySmallSemibold text_center"
+                      style={
+                        Object {
+                          "color": "#4C8EFF",
+                          "display": "block",
+                          "minHeight": "17px",
+                        }
+                      }
+                    />
+                    <input
+                      onBlur={[Function]}
+                      onChange={[Function]}
+                      onCompositionEnd={[Function]}
+                      onCompositionStart={[Function]}
+                      onFocus={[Function]}
+                      onKeyDown={[Function]}
+                      onKeyUp={[Function]}
+                      placeholder="New passphrase"
+                      style={
+                        Object {
+                          "WebkitFontSmoothing": "antialiased",
+                          "backgroundColor": "rgba(0, 0, 0, 0)",
+                          "border": "none",
+                          "borderBottom": "1px solid #ff4d61",
+                          "color": "rgba(0, 0, 0, 0.85)",
+                          "flex": 1,
+                          "fontFamily": "Keybase",
+                          "fontSize": 18,
+                          "fontWeight": 700,
+                          "height": 28,
+                          "lineHeight": "22px",
+                          "maxWidth": 460,
+                          "minWidth": 333,
+                          "outlineWidth": 0,
+                          "textAlign": "center",
+                          "textRendering": "optimizeLegibility",
+                        }
+                      }
+                      type="password"
+                      value=""
+                    />
+                    <span
+                      className="text_BodySmallError text_center"
+                      style={
+                        Object {
+                          "marginTop": 4,
+                          "width": "100%",
+                        }
+                      }
+                    >
+                      Your new passphrase must have minimum 12 characters.
+                    </span>
+                  </div>
+                  <div
+                    style={
+                      Object {
+                        "alignItems": "center",
+                        "display": "flex",
+                        "flexDirection": "column",
+                        "marginBottom": 16,
+                        "marginTop": 16,
+                      }
+                    }
+                  >
+                    <style>
+                      ::-webkit-input-placeholder { color: rgba(0,0,0,.4); }
+                    </style>
+                    <span
+                      className="text_BodySmallSemibold text_center"
+                      style={
+                        Object {
+                          "color": "#4C8EFF",
+                          "display": "block",
+                          "minHeight": "17px",
+                        }
+                      }
+                    />
+                    <input
+                      onBlur={[Function]}
+                      onChange={[Function]}
+                      onCompositionEnd={[Function]}
+                      onCompositionStart={[Function]}
+                      onFocus={[Function]}
+                      onKeyDown={[Function]}
+                      onKeyUp={[Function]}
+                      placeholder="Confirm new passphrase"
+                      style={
+                        Object {
+                          "WebkitFontSmoothing": "antialiased",
+                          "backgroundColor": "rgba(0, 0, 0, 0)",
+                          "border": "none",
+                          "borderBottom": "1px solid rgba(0, 0, 0, 0.10)",
+                          "color": "rgba(0, 0, 0, 0.85)",
+                          "flex": 1,
+                          "fontFamily": "Keybase",
+                          "fontSize": 18,
+                          "fontWeight": 700,
+                          "height": 28,
+                          "lineHeight": "22px",
+                          "maxWidth": 460,
+                          "minWidth": 333,
+                          "outlineWidth": 0,
+                          "textAlign": "center",
+                          "textRendering": "optimizeLegibility",
+                        }
+                      }
+                      type="password"
+                      value=""
+                    />
+                  </div>
+                  <div
+                    onClick={[Function]}
+                    style={
+                      Object {
+                        "alignItems": "flex-start",
+                        "cursor": "pointer",
+                        "display": "flex",
+                        "flexDirection": "row",
+                        "paddingBottom": 2,
+                        "paddingTop": 2,
+                      }
+                    }
+                  >
+                    <div
+                      style={
+                        Object {
+                          "backgroundColor": "inherit",
+                          "border": "solid 1px rgba(0, 0, 0, 0.20)",
+                          "borderRadius": 2,
+                          "height": 13,
+                          "marginRight": 8,
+                          "marginTop": 2,
+                          "opacity": 1,
+                          "position": "relative",
+                          "transition": "background 0.1s ease-out",
+                          "width": 13,
+                        }
+                      }
+                    >
+                      <div>
+                        <span
+                          className="icon color_white_90_on_white icon-gen-iconfont-check"
+                          onClick={null}
+                          style={
+                            Object {
+                              "fontSize": 9,
+                              "left": 1,
+                              "opacity": 0,
+                              "position": "absolute",
+                              "top": 1,
+                              "transition": "opacity 0.1s ease-out",
+                            }
+                          }
+                        />
+                      </div>
+                    </div>
+                    <span
+                      className="text_Body"
+                      style={
+                        Object {
+                          "color": "rgba(0, 0, 0, 0.85)",
+                        }
+                      }
+                    >
+                      Show typing
+                    </span>
+                  </div>
+                  <span
+                    className="text_BodySmall"
+                    style={
+                      Object {
+                        "marginBottom": 24,
+                      }
+                    }
+                  >
+                    (Passphrase must be at least 8 characters.)
                   </span>
+                  <div
+                    style={
+                      Object {
+                        "alignItems": "stretch",
+                        "display": "flex",
+                        "flexDirection": "row",
+                        "justifyContent": "center",
+                        "minHeight": 64,
+                        "padding": 16,
+                        "width": "100%",
+                      }
+                    }
+                  >
+                    <div
+                      onClick={null}
+                      onMouseDown={[Function]}
+                      onMouseUp={[Function]}
+                      style={
+                        Object {
+                          "alignItems": "center",
+                          "alignSelf": undefined,
+                          "backgroundColor": "#4C8EFF",
+                          "borderRadius": 4,
+                          "display": "inline-block",
+                          "flexDirection": "column",
+                          "flexGrow": 1,
+                          "height": 40,
+                          "justifyContent": "center",
+                          "lineHeight": "inherit",
+                          "minWidth": undefined,
+                          "opacity": 0.3,
+                          "paddingLeft": 24,
+                          "paddingRight": 24,
+                          "position": "relative",
+                          "textAlign": "left",
+                          "transform": "none",
+                          "transition": "none",
+                          "width": undefined,
+                        }
+                      }
+                    >
+                      <div
+                        style={
+                          Object {
+                            "alignItems": "center",
+                            "display": "flex",
+                            "flexDirection": "row",
+                            "height": "100%",
+                            "justifyContent": "center",
+                            "position": "relative",
+                          }
+                        }
+                      >
+                        <span
+                          className="text_BodyBig"
+                          style={
+                            Object {
+                              "color": "#ffffff",
+                              "textAlign": "center",
+                              "whiteSpace": "pre",
+                            }
+                          }
+                        >
+                          Save
+                        </span>
+                      </div>
+                    </div>
+                  </div>
                 </div>
               </div>
             </div>
@@ -271268,45 +271162,7 @@ Array [
             "position": "relative",
           }
         }
-      >
-        <div
-          onClick={[Function]}
-          style={
-            Object {
-              "alignItems": "center",
-              "color": "rgba(0, 0, 0, 0.50)",
-              "cursor": "pointer",
-              "display": "flex",
-              "flexDirection": "row",
-              "position": "absolute",
-              "zIndex": 1,
-            }
-          }
-        >
-          <div>
-            <span
-              className="icon color_black_50 icon-gen-iconfont-arrow-left"
-              onClick={null}
-              style={
-                Object {
-                  "marginRight": 6,
-                }
-              }
-            />
-          </div>
-          <span
-            className="text_BodyPrimaryLink hover-underline"
-            onClick={[Function]}
-            style={
-              Object {
-                "cursor": "default",
-              }
-            }
-          >
-            Back
-          </span>
-        </div>
-      </div>
+      />
       <div
         style={
           Object {
@@ -271351,236 +271207,278 @@ Array [
                 "flex": 1,
                 "flexDirection": "column",
                 "justifyContent": "center",
-                "margin": 40,
+                "margin": 0,
                 "textAlign": "center",
               }
             }
           >
             <div
-              className="box2_vertical box2_centered box2_centeredChildren"
+              className=""
+              style={
+                Object {
+                  "overflow": "auto",
+                }
+              }
             >
               <div
                 style={
                   Object {
-                    "alignItems": "center",
-                    "display": "flex",
-                    "flexDirection": "column",
-                    "marginBottom": 16,
-                    "marginTop": 16,
-                  }
-                }
-              >
-                <style>
-                  ::-webkit-input-placeholder { color: rgba(0,0,0,.4); }
-                </style>
-                <span
-                  className="text_BodySmallSemibold text_center"
-                  style={
-                    Object {
-                      "color": "#4C8EFF",
-                      "display": "block",
-                      "minHeight": "17px",
-                    }
-                  }
-                />
-                <input
-                  onBlur={[Function]}
-                  onChange={[Function]}
-                  onCompositionEnd={[Function]}
-                  onCompositionStart={[Function]}
-                  onFocus={[Function]}
-                  onKeyDown={[Function]}
-                  onKeyUp={[Function]}
-                  placeholder="New passphrase"
-                  style={
-                    Object {
-                      "WebkitFontSmoothing": "antialiased",
-                      "backgroundColor": "rgba(0, 0, 0, 0)",
-                      "border": "none",
-                      "borderBottom": "1px solid rgba(0, 0, 0, 0.10)",
-                      "color": "rgba(0, 0, 0, 0.85)",
-                      "flex": 1,
-                      "fontFamily": "Keybase",
-                      "fontSize": 18,
-                      "fontWeight": 700,
-                      "height": 28,
-                      "lineHeight": "22px",
-                      "maxWidth": 460,
-                      "minWidth": 333,
-                      "outlineWidth": 0,
-                      "textAlign": "center",
-                      "textRendering": "optimizeLegibility",
-                    }
-                  }
-                  type="password"
-                  value=""
-                />
-              </div>
-              <div
-                style={
-                  Object {
-                    "alignItems": "center",
-                    "display": "flex",
-                    "flexDirection": "column",
-                    "marginBottom": 16,
-                    "marginTop": 16,
-                  }
-                }
-              >
-                <style>
-                  ::-webkit-input-placeholder { color: rgba(0,0,0,.4); }
-                </style>
-                <span
-                  className="text_BodySmallSemibold text_center"
-                  style={
-                    Object {
-                      "color": "#4C8EFF",
-                      "display": "block",
-                      "minHeight": "17px",
-                    }
-                  }
-                />
-                <input
-                  onBlur={[Function]}
-                  onChange={[Function]}
-                  onCompositionEnd={[Function]}
-                  onCompositionStart={[Function]}
-                  onFocus={[Function]}
-                  onKeyDown={[Function]}
-                  onKeyUp={[Function]}
-                  placeholder="Confirm new passphrase"
-                  style={
-                    Object {
-                      "WebkitFontSmoothing": "antialiased",
-                      "backgroundColor": "rgba(0, 0, 0, 0)",
-                      "border": "none",
-                      "borderBottom": "1px solid rgba(0, 0, 0, 0.10)",
-                      "color": "rgba(0, 0, 0, 0.85)",
-                      "flex": 1,
-                      "fontFamily": "Keybase",
-                      "fontSize": 18,
-                      "fontWeight": 700,
-                      "height": 28,
-                      "lineHeight": "22px",
-                      "maxWidth": 460,
-                      "minWidth": 333,
-                      "outlineWidth": 0,
-                      "textAlign": "center",
-                      "textRendering": "optimizeLegibility",
-                    }
-                  }
-                  type="password"
-                  value=""
-                />
-              </div>
-              <div
-                onClick={[Function]}
-                style={
-                  Object {
-                    "alignItems": "flex-start",
-                    "cursor": "pointer",
-                    "display": "flex",
-                    "flexDirection": "row",
-                    "marginBottom": 24,
-                    "paddingBottom": 2,
-                    "paddingTop": 2,
+                    "width": 560,
                   }
                 }
               >
                 <div
-                  style={
-                    Object {
-                      "backgroundColor": "inherit",
-                      "border": "solid 1px rgba(0, 0, 0, 0.20)",
-                      "borderRadius": 2,
-                      "height": 13,
-                      "marginRight": 8,
-                      "marginTop": 2,
-                      "opacity": 1,
-                      "position": "relative",
-                      "transition": "background 0.1s ease-out",
-                      "width": 13,
-                    }
-                  }
+                  className="box2_vertical box2_centered box2_centeredChildren"
                 >
-                  <div>
-                    <span
-                      className="icon color_white_90_on_white icon-gen-iconfont-check"
-                      onClick={null}
-                      style={
-                        Object {
-                          "fontSize": 9,
-                          "left": 1,
-                          "opacity": 0,
-                          "position": "absolute",
-                          "top": 1,
-                          "transition": "opacity 0.1s ease-out",
-                        }
-                      }
-                    />
-                  </div>
-                </div>
-                <span
-                  className="text_Body"
-                  style={
-                    Object {
-                      "color": "rgba(0, 0, 0, 0.85)",
-                    }
-                  }
-                >
-                  Show typing
-                </span>
-              </div>
-              <div
-                onClick={[Function]}
-                onMouseDown={[Function]}
-                onMouseUp={[Function]}
-                style={
-                  Object {
-                    "alignItems": "center",
-                    "alignSelf": "center",
-                    "backgroundColor": "#4C8EFF",
-                    "borderRadius": 4,
-                    "cursor": "pointer",
-                    "display": "inline-block",
-                    "flexDirection": "column",
-                    "height": 32,
-                    "justifyContent": "center",
-                    "lineHeight": "inherit",
-                    "minWidth": undefined,
-                    "paddingLeft": 24,
-                    "paddingRight": 24,
-                    "position": "relative",
-                    "textAlign": "left",
-                    "transform": "none",
-                    "transition": "none",
-                  }
-                }
-              >
-                <div
-                  style={
-                    Object {
-                      "alignItems": "center",
-                      "display": "flex",
-                      "flexDirection": "row",
-                      "height": "100%",
-                      "justifyContent": "center",
-                      "position": "relative",
-                    }
-                  }
-                >
-                  <span
-                    className="text_BodyBig"
+                  <div
                     style={
                       Object {
-                        "color": "#ffffff",
-                        "textAlign": "center",
-                        "whiteSpace": "pre",
+                        "alignItems": "center",
+                        "display": "flex",
+                        "flexDirection": "column",
+                        "marginBottom": 16,
+                        "marginTop": 16,
                       }
                     }
                   >
-                    Save
+                    <style>
+                      ::-webkit-input-placeholder { color: rgba(0,0,0,.4); }
+                    </style>
+                    <span
+                      className="text_BodySmallSemibold text_center"
+                      style={
+                        Object {
+                          "color": "#4C8EFF",
+                          "display": "block",
+                          "minHeight": "17px",
+                        }
+                      }
+                    />
+                    <input
+                      onBlur={[Function]}
+                      onChange={[Function]}
+                      onCompositionEnd={[Function]}
+                      onCompositionStart={[Function]}
+                      onFocus={[Function]}
+                      onKeyDown={[Function]}
+                      onKeyUp={[Function]}
+                      placeholder="New passphrase"
+                      style={
+                        Object {
+                          "WebkitFontSmoothing": "antialiased",
+                          "backgroundColor": "rgba(0, 0, 0, 0)",
+                          "border": "none",
+                          "borderBottom": "1px solid rgba(0, 0, 0, 0.10)",
+                          "color": "rgba(0, 0, 0, 0.85)",
+                          "flex": 1,
+                          "fontFamily": "Keybase",
+                          "fontSize": 18,
+                          "fontWeight": 700,
+                          "height": 28,
+                          "lineHeight": "22px",
+                          "maxWidth": 460,
+                          "minWidth": 333,
+                          "outlineWidth": 0,
+                          "textAlign": "center",
+                          "textRendering": "optimizeLegibility",
+                        }
+                      }
+                      type="password"
+                      value=""
+                    />
+                  </div>
+                  <div
+                    style={
+                      Object {
+                        "alignItems": "center",
+                        "display": "flex",
+                        "flexDirection": "column",
+                        "marginBottom": 16,
+                        "marginTop": 16,
+                      }
+                    }
+                  >
+                    <style>
+                      ::-webkit-input-placeholder { color: rgba(0,0,0,.4); }
+                    </style>
+                    <span
+                      className="text_BodySmallSemibold text_center"
+                      style={
+                        Object {
+                          "color": "#4C8EFF",
+                          "display": "block",
+                          "minHeight": "17px",
+                        }
+                      }
+                    />
+                    <input
+                      onBlur={[Function]}
+                      onChange={[Function]}
+                      onCompositionEnd={[Function]}
+                      onCompositionStart={[Function]}
+                      onFocus={[Function]}
+                      onKeyDown={[Function]}
+                      onKeyUp={[Function]}
+                      placeholder="Confirm new passphrase"
+                      style={
+                        Object {
+                          "WebkitFontSmoothing": "antialiased",
+                          "backgroundColor": "rgba(0, 0, 0, 0)",
+                          "border": "none",
+                          "borderBottom": "1px solid rgba(0, 0, 0, 0.10)",
+                          "color": "rgba(0, 0, 0, 0.85)",
+                          "flex": 1,
+                          "fontFamily": "Keybase",
+                          "fontSize": 18,
+                          "fontWeight": 700,
+                          "height": 28,
+                          "lineHeight": "22px",
+                          "maxWidth": 460,
+                          "minWidth": 333,
+                          "outlineWidth": 0,
+                          "textAlign": "center",
+                          "textRendering": "optimizeLegibility",
+                        }
+                      }
+                      type="password"
+                      value=""
+                    />
+                  </div>
+                  <div
+                    onClick={[Function]}
+                    style={
+                      Object {
+                        "alignItems": "flex-start",
+                        "cursor": "pointer",
+                        "display": "flex",
+                        "flexDirection": "row",
+                        "paddingBottom": 2,
+                        "paddingTop": 2,
+                      }
+                    }
+                  >
+                    <div
+                      style={
+                        Object {
+                          "backgroundColor": "inherit",
+                          "border": "solid 1px rgba(0, 0, 0, 0.20)",
+                          "borderRadius": 2,
+                          "height": 13,
+                          "marginRight": 8,
+                          "marginTop": 2,
+                          "opacity": 1,
+                          "position": "relative",
+                          "transition": "background 0.1s ease-out",
+                          "width": 13,
+                        }
+                      }
+                    >
+                      <div>
+                        <span
+                          className="icon color_white_90_on_white icon-gen-iconfont-check"
+                          onClick={null}
+                          style={
+                            Object {
+                              "fontSize": 9,
+                              "left": 1,
+                              "opacity": 0,
+                              "position": "absolute",
+                              "top": 1,
+                              "transition": "opacity 0.1s ease-out",
+                            }
+                          }
+                        />
+                      </div>
+                    </div>
+                    <span
+                      className="text_Body"
+                      style={
+                        Object {
+                          "color": "rgba(0, 0, 0, 0.85)",
+                        }
+                      }
+                    >
+                      Show typing
+                    </span>
+                  </div>
+                  <span
+                    className="text_BodySmall"
+                    style={
+                      Object {
+                        "marginBottom": 24,
+                      }
+                    }
+                  >
+                    (Passphrase must be at least 8 characters.)
                   </span>
+                  <div
+                    style={
+                      Object {
+                        "alignItems": "stretch",
+                        "display": "flex",
+                        "flexDirection": "row",
+                        "justifyContent": "center",
+                        "minHeight": 64,
+                        "padding": 16,
+                        "width": "100%",
+                      }
+                    }
+                  >
+                    <div
+                      onClick={null}
+                      onMouseDown={[Function]}
+                      onMouseUp={[Function]}
+                      style={
+                        Object {
+                          "alignItems": "center",
+                          "alignSelf": undefined,
+                          "backgroundColor": "#4C8EFF",
+                          "borderRadius": 4,
+                          "display": "inline-block",
+                          "flexDirection": "column",
+                          "flexGrow": 1,
+                          "height": 40,
+                          "justifyContent": "center",
+                          "lineHeight": "inherit",
+                          "minWidth": undefined,
+                          "opacity": 0.3,
+                          "paddingLeft": 24,
+                          "paddingRight": 24,
+                          "position": "relative",
+                          "textAlign": "left",
+                          "transform": "none",
+                          "transition": "none",
+                          "width": undefined,
+                        }
+                      }
+                    >
+                      <div
+                        style={
+                          Object {
+                            "alignItems": "center",
+                            "display": "flex",
+                            "flexDirection": "row",
+                            "height": "100%",
+                            "justifyContent": "center",
+                            "position": "relative",
+                          }
+                        }
+                      >
+                        <span
+                          className="text_BodyBig"
+                          style={
+                            Object {
+                              "color": "#ffffff",
+                              "textAlign": "center",
+                              "whiteSpace": "pre",
+                            }
+                          }
+                        >
+                          Save
+                        </span>
+                      </div>
+                    </div>
+                  </div>
                 </div>
               </div>
             </div>
@@ -271637,45 +271535,7 @@ Array [
             "position": "relative",
           }
         }
-      >
-        <div
-          onClick={[Function]}
-          style={
-            Object {
-              "alignItems": "center",
-              "color": "rgba(0, 0, 0, 0.50)",
-              "cursor": "pointer",
-              "display": "flex",
-              "flexDirection": "row",
-              "position": "absolute",
-              "zIndex": 1,
-            }
-          }
-        >
-          <div>
-            <span
-              className="icon color_black_50 icon-gen-iconfont-arrow-left"
-              onClick={null}
-              style={
-                Object {
-                  "marginRight": 6,
-                }
-              }
-            />
-          </div>
-          <span
-            className="text_BodyPrimaryLink hover-underline"
-            onClick={[Function]}
-            style={
-              Object {
-                "cursor": "default",
-              }
-            }
-          >
-            Back
-          </span>
-        </div>
-      </div>
+      />
       <div
         style={
           Object {
@@ -271720,236 +271580,278 @@ Array [
                 "flex": 1,
                 "flexDirection": "column",
                 "justifyContent": "center",
-                "margin": 40,
+                "margin": 0,
                 "textAlign": "center",
               }
             }
           >
             <div
-              className="box2_vertical box2_centered box2_centeredChildren"
+              className=""
+              style={
+                Object {
+                  "overflow": "auto",
+                }
+              }
             >
               <div
                 style={
                   Object {
-                    "alignItems": "center",
-                    "display": "flex",
-                    "flexDirection": "column",
-                    "marginBottom": 16,
-                    "marginTop": 16,
-                  }
-                }
-              >
-                <style>
-                  ::-webkit-input-placeholder { color: rgba(0,0,0,.4); }
-                </style>
-                <span
-                  className="text_BodySmallSemibold text_center"
-                  style={
-                    Object {
-                      "color": "#4C8EFF",
-                      "display": "block",
-                      "minHeight": "17px",
-                    }
-                  }
-                />
-                <input
-                  onBlur={[Function]}
-                  onChange={[Function]}
-                  onCompositionEnd={[Function]}
-                  onCompositionStart={[Function]}
-                  onFocus={[Function]}
-                  onKeyDown={[Function]}
-                  onKeyUp={[Function]}
-                  placeholder="New passphrase"
-                  style={
-                    Object {
-                      "WebkitFontSmoothing": "antialiased",
-                      "backgroundColor": "rgba(0, 0, 0, 0)",
-                      "border": "none",
-                      "borderBottom": "1px solid rgba(0, 0, 0, 0.10)",
-                      "color": "rgba(0, 0, 0, 0.85)",
-                      "flex": 1,
-                      "fontFamily": "Keybase",
-                      "fontSize": 18,
-                      "fontWeight": 700,
-                      "height": 28,
-                      "lineHeight": "22px",
-                      "maxWidth": 460,
-                      "minWidth": 333,
-                      "outlineWidth": 0,
-                      "textAlign": "center",
-                      "textRendering": "optimizeLegibility",
-                    }
-                  }
-                  type="password"
-                  value=""
-                />
-              </div>
-              <div
-                style={
-                  Object {
-                    "alignItems": "center",
-                    "display": "flex",
-                    "flexDirection": "column",
-                    "marginBottom": 16,
-                    "marginTop": 16,
-                  }
-                }
-              >
-                <style>
-                  ::-webkit-input-placeholder { color: rgba(0,0,0,.4); }
-                </style>
-                <span
-                  className="text_BodySmallSemibold text_center"
-                  style={
-                    Object {
-                      "color": "#4C8EFF",
-                      "display": "block",
-                      "minHeight": "17px",
-                    }
-                  }
-                />
-                <input
-                  onBlur={[Function]}
-                  onChange={[Function]}
-                  onCompositionEnd={[Function]}
-                  onCompositionStart={[Function]}
-                  onFocus={[Function]}
-                  onKeyDown={[Function]}
-                  onKeyUp={[Function]}
-                  placeholder="Confirm new passphrase"
-                  style={
-                    Object {
-                      "WebkitFontSmoothing": "antialiased",
-                      "backgroundColor": "rgba(0, 0, 0, 0)",
-                      "border": "none",
-                      "borderBottom": "1px solid rgba(0, 0, 0, 0.10)",
-                      "color": "rgba(0, 0, 0, 0.85)",
-                      "flex": 1,
-                      "fontFamily": "Keybase",
-                      "fontSize": 18,
-                      "fontWeight": 700,
-                      "height": 28,
-                      "lineHeight": "22px",
-                      "maxWidth": 460,
-                      "minWidth": 333,
-                      "outlineWidth": 0,
-                      "textAlign": "center",
-                      "textRendering": "optimizeLegibility",
-                    }
-                  }
-                  type="password"
-                  value=""
-                />
-              </div>
-              <div
-                onClick={[Function]}
-                style={
-                  Object {
-                    "alignItems": "flex-start",
-                    "cursor": "pointer",
-                    "display": "flex",
-                    "flexDirection": "row",
-                    "marginBottom": 24,
-                    "paddingBottom": 2,
-                    "paddingTop": 2,
+                    "width": 560,
                   }
                 }
               >
                 <div
-                  style={
-                    Object {
-                      "backgroundColor": "inherit",
-                      "border": "solid 1px rgba(0, 0, 0, 0.20)",
-                      "borderRadius": 2,
-                      "height": 13,
-                      "marginRight": 8,
-                      "marginTop": 2,
-                      "opacity": 1,
-                      "position": "relative",
-                      "transition": "background 0.1s ease-out",
-                      "width": 13,
-                    }
-                  }
+                  className="box2_vertical box2_centered box2_centeredChildren"
                 >
-                  <div>
-                    <span
-                      className="icon color_white_90_on_white icon-gen-iconfont-check"
-                      onClick={null}
-                      style={
-                        Object {
-                          "fontSize": 9,
-                          "left": 1,
-                          "opacity": 0,
-                          "position": "absolute",
-                          "top": 1,
-                          "transition": "opacity 0.1s ease-out",
-                        }
-                      }
-                    />
-                  </div>
-                </div>
-                <span
-                  className="text_Body"
-                  style={
-                    Object {
-                      "color": "rgba(0, 0, 0, 0.85)",
-                    }
-                  }
-                >
-                  Show typing
-                </span>
-              </div>
-              <div
-                onClick={[Function]}
-                onMouseDown={[Function]}
-                onMouseUp={[Function]}
-                style={
-                  Object {
-                    "alignItems": "center",
-                    "alignSelf": "center",
-                    "backgroundColor": "#4C8EFF",
-                    "borderRadius": 4,
-                    "cursor": "pointer",
-                    "display": "inline-block",
-                    "flexDirection": "column",
-                    "height": 32,
-                    "justifyContent": "center",
-                    "lineHeight": "inherit",
-                    "minWidth": undefined,
-                    "paddingLeft": 24,
-                    "paddingRight": 24,
-                    "position": "relative",
-                    "textAlign": "left",
-                    "transform": "none",
-                    "transition": "none",
-                  }
-                }
-              >
-                <div
-                  style={
-                    Object {
-                      "alignItems": "center",
-                      "display": "flex",
-                      "flexDirection": "row",
-                      "height": "100%",
-                      "justifyContent": "center",
-                      "position": "relative",
-                    }
-                  }
-                >
-                  <span
-                    className="text_BodyBig"
+                  <div
                     style={
                       Object {
-                        "color": "#ffffff",
-                        "textAlign": "center",
-                        "whiteSpace": "pre",
+                        "alignItems": "center",
+                        "display": "flex",
+                        "flexDirection": "column",
+                        "marginBottom": 16,
+                        "marginTop": 16,
                       }
                     }
                   >
-                    Save
+                    <style>
+                      ::-webkit-input-placeholder { color: rgba(0,0,0,.4); }
+                    </style>
+                    <span
+                      className="text_BodySmallSemibold text_center"
+                      style={
+                        Object {
+                          "color": "#4C8EFF",
+                          "display": "block",
+                          "minHeight": "17px",
+                        }
+                      }
+                    />
+                    <input
+                      onBlur={[Function]}
+                      onChange={[Function]}
+                      onCompositionEnd={[Function]}
+                      onCompositionStart={[Function]}
+                      onFocus={[Function]}
+                      onKeyDown={[Function]}
+                      onKeyUp={[Function]}
+                      placeholder="New passphrase"
+                      style={
+                        Object {
+                          "WebkitFontSmoothing": "antialiased",
+                          "backgroundColor": "rgba(0, 0, 0, 0)",
+                          "border": "none",
+                          "borderBottom": "1px solid rgba(0, 0, 0, 0.10)",
+                          "color": "rgba(0, 0, 0, 0.85)",
+                          "flex": 1,
+                          "fontFamily": "Keybase",
+                          "fontSize": 18,
+                          "fontWeight": 700,
+                          "height": 28,
+                          "lineHeight": "22px",
+                          "maxWidth": 460,
+                          "minWidth": 333,
+                          "outlineWidth": 0,
+                          "textAlign": "center",
+                          "textRendering": "optimizeLegibility",
+                        }
+                      }
+                      type="password"
+                      value=""
+                    />
+                  </div>
+                  <div
+                    style={
+                      Object {
+                        "alignItems": "center",
+                        "display": "flex",
+                        "flexDirection": "column",
+                        "marginBottom": 16,
+                        "marginTop": 16,
+                      }
+                    }
+                  >
+                    <style>
+                      ::-webkit-input-placeholder { color: rgba(0,0,0,.4); }
+                    </style>
+                    <span
+                      className="text_BodySmallSemibold text_center"
+                      style={
+                        Object {
+                          "color": "#4C8EFF",
+                          "display": "block",
+                          "minHeight": "17px",
+                        }
+                      }
+                    />
+                    <input
+                      onBlur={[Function]}
+                      onChange={[Function]}
+                      onCompositionEnd={[Function]}
+                      onCompositionStart={[Function]}
+                      onFocus={[Function]}
+                      onKeyDown={[Function]}
+                      onKeyUp={[Function]}
+                      placeholder="Confirm new passphrase"
+                      style={
+                        Object {
+                          "WebkitFontSmoothing": "antialiased",
+                          "backgroundColor": "rgba(0, 0, 0, 0)",
+                          "border": "none",
+                          "borderBottom": "1px solid rgba(0, 0, 0, 0.10)",
+                          "color": "rgba(0, 0, 0, 0.85)",
+                          "flex": 1,
+                          "fontFamily": "Keybase",
+                          "fontSize": 18,
+                          "fontWeight": 700,
+                          "height": 28,
+                          "lineHeight": "22px",
+                          "maxWidth": 460,
+                          "minWidth": 333,
+                          "outlineWidth": 0,
+                          "textAlign": "center",
+                          "textRendering": "optimizeLegibility",
+                        }
+                      }
+                      type="password"
+                      value=""
+                    />
+                  </div>
+                  <div
+                    onClick={[Function]}
+                    style={
+                      Object {
+                        "alignItems": "flex-start",
+                        "cursor": "pointer",
+                        "display": "flex",
+                        "flexDirection": "row",
+                        "paddingBottom": 2,
+                        "paddingTop": 2,
+                      }
+                    }
+                  >
+                    <div
+                      style={
+                        Object {
+                          "backgroundColor": "inherit",
+                          "border": "solid 1px rgba(0, 0, 0, 0.20)",
+                          "borderRadius": 2,
+                          "height": 13,
+                          "marginRight": 8,
+                          "marginTop": 2,
+                          "opacity": 1,
+                          "position": "relative",
+                          "transition": "background 0.1s ease-out",
+                          "width": 13,
+                        }
+                      }
+                    >
+                      <div>
+                        <span
+                          className="icon color_white_90_on_white icon-gen-iconfont-check"
+                          onClick={null}
+                          style={
+                            Object {
+                              "fontSize": 9,
+                              "left": 1,
+                              "opacity": 0,
+                              "position": "absolute",
+                              "top": 1,
+                              "transition": "opacity 0.1s ease-out",
+                            }
+                          }
+                        />
+                      </div>
+                    </div>
+                    <span
+                      className="text_Body"
+                      style={
+                        Object {
+                          "color": "rgba(0, 0, 0, 0.85)",
+                        }
+                      }
+                    >
+                      Show typing
+                    </span>
+                  </div>
+                  <span
+                    className="text_BodySmall"
+                    style={
+                      Object {
+                        "marginBottom": 24,
+                      }
+                    }
+                  >
+                    (Passphrase must be at least 8 characters.)
                   </span>
+                  <div
+                    style={
+                      Object {
+                        "alignItems": "stretch",
+                        "display": "flex",
+                        "flexDirection": "row",
+                        "justifyContent": "center",
+                        "minHeight": 64,
+                        "padding": 16,
+                        "width": "100%",
+                      }
+                    }
+                  >
+                    <div
+                      onClick={null}
+                      onMouseDown={[Function]}
+                      onMouseUp={[Function]}
+                      style={
+                        Object {
+                          "alignItems": "center",
+                          "alignSelf": undefined,
+                          "backgroundColor": "#4C8EFF",
+                          "borderRadius": 4,
+                          "display": "inline-block",
+                          "flexDirection": "column",
+                          "flexGrow": 1,
+                          "height": 40,
+                          "justifyContent": "center",
+                          "lineHeight": "inherit",
+                          "minWidth": undefined,
+                          "opacity": 0.3,
+                          "paddingLeft": 24,
+                          "paddingRight": 24,
+                          "position": "relative",
+                          "textAlign": "left",
+                          "transform": "none",
+                          "transition": "none",
+                          "width": undefined,
+                        }
+                      }
+                    >
+                      <div
+                        style={
+                          Object {
+                            "alignItems": "center",
+                            "display": "flex",
+                            "flexDirection": "row",
+                            "height": "100%",
+                            "justifyContent": "center",
+                            "position": "relative",
+                          }
+                        }
+                      >
+                        <span
+                          className="text_BodyBig"
+                          style={
+                            Object {
+                              "color": "#ffffff",
+                              "textAlign": "center",
+                              "whiteSpace": "pre",
+                            }
+                          }
+                        >
+                          Save
+                        </span>
+                      </div>
+                    </div>
+                  </div>
                 </div>
               </div>
             </div>
@@ -272006,45 +271908,7 @@ Array [
             "position": "relative",
           }
         }
-      >
-        <div
-          onClick={[Function]}
-          style={
-            Object {
-              "alignItems": "center",
-              "color": "rgba(0, 0, 0, 0.50)",
-              "cursor": "pointer",
-              "display": "flex",
-              "flexDirection": "row",
-              "position": "absolute",
-              "zIndex": 1,
-            }
-          }
-        >
-          <div>
-            <span
-              className="icon color_black_50 icon-gen-iconfont-arrow-left"
-              onClick={null}
-              style={
-                Object {
-                  "marginRight": 6,
-                }
-              }
-            />
-          </div>
-          <span
-            className="text_BodyPrimaryLink hover-underline"
-            onClick={[Function]}
-            style={
-              Object {
-                "cursor": "default",
-              }
-            }
-          >
-            Back
-          </span>
-        </div>
-      </div>
+      />
       <div
         style={
           Object {
@@ -272120,236 +271984,278 @@ Array [
                 "flex": 1,
                 "flexDirection": "column",
                 "justifyContent": "center",
-                "margin": 40,
+                "margin": 0,
                 "textAlign": "center",
               }
             }
           >
             <div
-              className="box2_vertical box2_centered box2_centeredChildren"
+              className=""
+              style={
+                Object {
+                  "overflow": "auto",
+                }
+              }
             >
               <div
                 style={
                   Object {
-                    "alignItems": "center",
-                    "display": "flex",
-                    "flexDirection": "column",
-                    "marginBottom": 16,
-                    "marginTop": 16,
-                  }
-                }
-              >
-                <style>
-                  ::-webkit-input-placeholder { color: rgba(0,0,0,.4); }
-                </style>
-                <span
-                  className="text_BodySmallSemibold text_center"
-                  style={
-                    Object {
-                      "color": "#4C8EFF",
-                      "display": "block",
-                      "minHeight": "17px",
-                    }
-                  }
-                />
-                <input
-                  onBlur={[Function]}
-                  onChange={[Function]}
-                  onCompositionEnd={[Function]}
-                  onCompositionStart={[Function]}
-                  onFocus={[Function]}
-                  onKeyDown={[Function]}
-                  onKeyUp={[Function]}
-                  placeholder="New passphrase"
-                  style={
-                    Object {
-                      "WebkitFontSmoothing": "antialiased",
-                      "backgroundColor": "rgba(0, 0, 0, 0)",
-                      "border": "none",
-                      "borderBottom": "1px solid rgba(0, 0, 0, 0.10)",
-                      "color": "rgba(0, 0, 0, 0.85)",
-                      "flex": 1,
-                      "fontFamily": "Keybase",
-                      "fontSize": 18,
-                      "fontWeight": 700,
-                      "height": 28,
-                      "lineHeight": "22px",
-                      "maxWidth": 460,
-                      "minWidth": 333,
-                      "outlineWidth": 0,
-                      "textAlign": "center",
-                      "textRendering": "optimizeLegibility",
-                    }
-                  }
-                  type="password"
-                  value=""
-                />
-              </div>
-              <div
-                style={
-                  Object {
-                    "alignItems": "center",
-                    "display": "flex",
-                    "flexDirection": "column",
-                    "marginBottom": 16,
-                    "marginTop": 16,
-                  }
-                }
-              >
-                <style>
-                  ::-webkit-input-placeholder { color: rgba(0,0,0,.4); }
-                </style>
-                <span
-                  className="text_BodySmallSemibold text_center"
-                  style={
-                    Object {
-                      "color": "#4C8EFF",
-                      "display": "block",
-                      "minHeight": "17px",
-                    }
-                  }
-                />
-                <input
-                  onBlur={[Function]}
-                  onChange={[Function]}
-                  onCompositionEnd={[Function]}
-                  onCompositionStart={[Function]}
-                  onFocus={[Function]}
-                  onKeyDown={[Function]}
-                  onKeyUp={[Function]}
-                  placeholder="Confirm new passphrase"
-                  style={
-                    Object {
-                      "WebkitFontSmoothing": "antialiased",
-                      "backgroundColor": "rgba(0, 0, 0, 0)",
-                      "border": "none",
-                      "borderBottom": "1px solid rgba(0, 0, 0, 0.10)",
-                      "color": "rgba(0, 0, 0, 0.85)",
-                      "flex": 1,
-                      "fontFamily": "Keybase",
-                      "fontSize": 18,
-                      "fontWeight": 700,
-                      "height": 28,
-                      "lineHeight": "22px",
-                      "maxWidth": 460,
-                      "minWidth": 333,
-                      "outlineWidth": 0,
-                      "textAlign": "center",
-                      "textRendering": "optimizeLegibility",
-                    }
-                  }
-                  type="password"
-                  value=""
-                />
-              </div>
-              <div
-                onClick={[Function]}
-                style={
-                  Object {
-                    "alignItems": "flex-start",
-                    "cursor": "pointer",
-                    "display": "flex",
-                    "flexDirection": "row",
-                    "marginBottom": 24,
-                    "paddingBottom": 2,
-                    "paddingTop": 2,
+                    "width": 560,
                   }
                 }
               >
                 <div
-                  style={
-                    Object {
-                      "backgroundColor": "inherit",
-                      "border": "solid 1px rgba(0, 0, 0, 0.20)",
-                      "borderRadius": 2,
-                      "height": 13,
-                      "marginRight": 8,
-                      "marginTop": 2,
-                      "opacity": 1,
-                      "position": "relative",
-                      "transition": "background 0.1s ease-out",
-                      "width": 13,
-                    }
-                  }
+                  className="box2_vertical box2_centered box2_centeredChildren"
                 >
-                  <div>
-                    <span
-                      className="icon color_white_90_on_white icon-gen-iconfont-check"
-                      onClick={null}
-                      style={
-                        Object {
-                          "fontSize": 9,
-                          "left": 1,
-                          "opacity": 0,
-                          "position": "absolute",
-                          "top": 1,
-                          "transition": "opacity 0.1s ease-out",
-                        }
-                      }
-                    />
-                  </div>
-                </div>
-                <span
-                  className="text_Body"
-                  style={
-                    Object {
-                      "color": "rgba(0, 0, 0, 0.85)",
-                    }
-                  }
-                >
-                  Show typing
-                </span>
-              </div>
-              <div
-                onClick={[Function]}
-                onMouseDown={[Function]}
-                onMouseUp={[Function]}
-                style={
-                  Object {
-                    "alignItems": "center",
-                    "alignSelf": "center",
-                    "backgroundColor": "#4C8EFF",
-                    "borderRadius": 4,
-                    "cursor": "pointer",
-                    "display": "inline-block",
-                    "flexDirection": "column",
-                    "height": 32,
-                    "justifyContent": "center",
-                    "lineHeight": "inherit",
-                    "minWidth": undefined,
-                    "paddingLeft": 24,
-                    "paddingRight": 24,
-                    "position": "relative",
-                    "textAlign": "left",
-                    "transform": "none",
-                    "transition": "none",
-                  }
-                }
-              >
-                <div
-                  style={
-                    Object {
-                      "alignItems": "center",
-                      "display": "flex",
-                      "flexDirection": "row",
-                      "height": "100%",
-                      "justifyContent": "center",
-                      "position": "relative",
-                    }
-                  }
-                >
-                  <span
-                    className="text_BodyBig"
+                  <div
                     style={
                       Object {
-                        "color": "#ffffff",
-                        "textAlign": "center",
-                        "whiteSpace": "pre",
+                        "alignItems": "center",
+                        "display": "flex",
+                        "flexDirection": "column",
+                        "marginBottom": 16,
+                        "marginTop": 16,
                       }
                     }
                   >
-                    Save
+                    <style>
+                      ::-webkit-input-placeholder { color: rgba(0,0,0,.4); }
+                    </style>
+                    <span
+                      className="text_BodySmallSemibold text_center"
+                      style={
+                        Object {
+                          "color": "#4C8EFF",
+                          "display": "block",
+                          "minHeight": "17px",
+                        }
+                      }
+                    />
+                    <input
+                      onBlur={[Function]}
+                      onChange={[Function]}
+                      onCompositionEnd={[Function]}
+                      onCompositionStart={[Function]}
+                      onFocus={[Function]}
+                      onKeyDown={[Function]}
+                      onKeyUp={[Function]}
+                      placeholder="New passphrase"
+                      style={
+                        Object {
+                          "WebkitFontSmoothing": "antialiased",
+                          "backgroundColor": "rgba(0, 0, 0, 0)",
+                          "border": "none",
+                          "borderBottom": "1px solid rgba(0, 0, 0, 0.10)",
+                          "color": "rgba(0, 0, 0, 0.85)",
+                          "flex": 1,
+                          "fontFamily": "Keybase",
+                          "fontSize": 18,
+                          "fontWeight": 700,
+                          "height": 28,
+                          "lineHeight": "22px",
+                          "maxWidth": 460,
+                          "minWidth": 333,
+                          "outlineWidth": 0,
+                          "textAlign": "center",
+                          "textRendering": "optimizeLegibility",
+                        }
+                      }
+                      type="password"
+                      value=""
+                    />
+                  </div>
+                  <div
+                    style={
+                      Object {
+                        "alignItems": "center",
+                        "display": "flex",
+                        "flexDirection": "column",
+                        "marginBottom": 16,
+                        "marginTop": 16,
+                      }
+                    }
+                  >
+                    <style>
+                      ::-webkit-input-placeholder { color: rgba(0,0,0,.4); }
+                    </style>
+                    <span
+                      className="text_BodySmallSemibold text_center"
+                      style={
+                        Object {
+                          "color": "#4C8EFF",
+                          "display": "block",
+                          "minHeight": "17px",
+                        }
+                      }
+                    />
+                    <input
+                      onBlur={[Function]}
+                      onChange={[Function]}
+                      onCompositionEnd={[Function]}
+                      onCompositionStart={[Function]}
+                      onFocus={[Function]}
+                      onKeyDown={[Function]}
+                      onKeyUp={[Function]}
+                      placeholder="Confirm new passphrase"
+                      style={
+                        Object {
+                          "WebkitFontSmoothing": "antialiased",
+                          "backgroundColor": "rgba(0, 0, 0, 0)",
+                          "border": "none",
+                          "borderBottom": "1px solid rgba(0, 0, 0, 0.10)",
+                          "color": "rgba(0, 0, 0, 0.85)",
+                          "flex": 1,
+                          "fontFamily": "Keybase",
+                          "fontSize": 18,
+                          "fontWeight": 700,
+                          "height": 28,
+                          "lineHeight": "22px",
+                          "maxWidth": 460,
+                          "minWidth": 333,
+                          "outlineWidth": 0,
+                          "textAlign": "center",
+                          "textRendering": "optimizeLegibility",
+                        }
+                      }
+                      type="password"
+                      value=""
+                    />
+                  </div>
+                  <div
+                    onClick={[Function]}
+                    style={
+                      Object {
+                        "alignItems": "flex-start",
+                        "cursor": "pointer",
+                        "display": "flex",
+                        "flexDirection": "row",
+                        "paddingBottom": 2,
+                        "paddingTop": 2,
+                      }
+                    }
+                  >
+                    <div
+                      style={
+                        Object {
+                          "backgroundColor": "inherit",
+                          "border": "solid 1px rgba(0, 0, 0, 0.20)",
+                          "borderRadius": 2,
+                          "height": 13,
+                          "marginRight": 8,
+                          "marginTop": 2,
+                          "opacity": 1,
+                          "position": "relative",
+                          "transition": "background 0.1s ease-out",
+                          "width": 13,
+                        }
+                      }
+                    >
+                      <div>
+                        <span
+                          className="icon color_white_90_on_white icon-gen-iconfont-check"
+                          onClick={null}
+                          style={
+                            Object {
+                              "fontSize": 9,
+                              "left": 1,
+                              "opacity": 0,
+                              "position": "absolute",
+                              "top": 1,
+                              "transition": "opacity 0.1s ease-out",
+                            }
+                          }
+                        />
+                      </div>
+                    </div>
+                    <span
+                      className="text_Body"
+                      style={
+                        Object {
+                          "color": "rgba(0, 0, 0, 0.85)",
+                        }
+                      }
+                    >
+                      Show typing
+                    </span>
+                  </div>
+                  <span
+                    className="text_BodySmall"
+                    style={
+                      Object {
+                        "marginBottom": 24,
+                      }
+                    }
+                  >
+                    (Passphrase must be at least 8 characters.)
                   </span>
+                  <div
+                    style={
+                      Object {
+                        "alignItems": "stretch",
+                        "display": "flex",
+                        "flexDirection": "row",
+                        "justifyContent": "center",
+                        "minHeight": 64,
+                        "padding": 16,
+                        "width": "100%",
+                      }
+                    }
+                  >
+                    <div
+                      onClick={null}
+                      onMouseDown={[Function]}
+                      onMouseUp={[Function]}
+                      style={
+                        Object {
+                          "alignItems": "center",
+                          "alignSelf": undefined,
+                          "backgroundColor": "#4C8EFF",
+                          "borderRadius": 4,
+                          "display": "inline-block",
+                          "flexDirection": "column",
+                          "flexGrow": 1,
+                          "height": 40,
+                          "justifyContent": "center",
+                          "lineHeight": "inherit",
+                          "minWidth": undefined,
+                          "opacity": 0.3,
+                          "paddingLeft": 24,
+                          "paddingRight": 24,
+                          "position": "relative",
+                          "textAlign": "left",
+                          "transform": "none",
+                          "transition": "none",
+                          "width": undefined,
+                        }
+                      }
+                    >
+                      <div
+                        style={
+                          Object {
+                            "alignItems": "center",
+                            "display": "flex",
+                            "flexDirection": "row",
+                            "height": "100%",
+                            "justifyContent": "center",
+                            "position": "relative",
+                          }
+                        }
+                      >
+                        <span
+                          className="text_BodyBig"
+                          style={
+                            Object {
+                              "color": "#ffffff",
+                              "textAlign": "center",
+                              "whiteSpace": "pre",
+                            }
+                          }
+                        >
+                          Save
+                        </span>
+                      </div>
+                    </div>
+                  </div>
                 </div>
               </div>
             </div>
@@ -272406,45 +272312,7 @@ Array [
             "position": "relative",
           }
         }
-      >
-        <div
-          onClick={[Function]}
-          style={
-            Object {
-              "alignItems": "center",
-              "color": "rgba(0, 0, 0, 0.50)",
-              "cursor": "pointer",
-              "display": "flex",
-              "flexDirection": "row",
-              "position": "absolute",
-              "zIndex": 1,
-            }
-          }
-        >
-          <div>
-            <span
-              className="icon color_black_50 icon-gen-iconfont-arrow-left"
-              onClick={null}
-              style={
-                Object {
-                  "marginRight": 6,
-                }
-              }
-            />
-          </div>
-          <span
-            className="text_BodyPrimaryLink hover-underline"
-            onClick={[Function]}
-            style={
-              Object {
-                "cursor": "default",
-              }
-            }
-          >
-            Back
-          </span>
-        </div>
-      </div>
+      />
       <div
         style={
           Object {
@@ -272489,235 +272357,277 @@ Array [
                 "flex": 1,
                 "flexDirection": "column",
                 "justifyContent": "center",
-                "margin": 40,
+                "margin": 0,
                 "textAlign": "center",
               }
             }
           >
             <div
-              className="box2_vertical box2_centered box2_centeredChildren"
+              className=""
+              style={
+                Object {
+                  "overflow": "auto",
+                }
+              }
             >
               <div
                 style={
                   Object {
-                    "alignItems": "center",
-                    "display": "flex",
-                    "flexDirection": "column",
-                    "marginBottom": 16,
-                    "marginTop": 16,
-                  }
-                }
-              >
-                <style>
-                  ::-webkit-input-placeholder { color: rgba(0,0,0,.4); }
-                </style>
-                <span
-                  className="text_BodySmallSemibold text_center"
-                  style={
-                    Object {
-                      "color": "#4C8EFF",
-                      "display": "block",
-                      "minHeight": "17px",
-                    }
-                  }
-                />
-                <input
-                  onBlur={[Function]}
-                  onChange={[Function]}
-                  onCompositionEnd={[Function]}
-                  onCompositionStart={[Function]}
-                  onFocus={[Function]}
-                  onKeyDown={[Function]}
-                  onKeyUp={[Function]}
-                  placeholder="New passphrase"
-                  style={
-                    Object {
-                      "WebkitFontSmoothing": "antialiased",
-                      "backgroundColor": "rgba(0, 0, 0, 0)",
-                      "border": "none",
-                      "borderBottom": "1px solid rgba(0, 0, 0, 0.10)",
-                      "color": "rgba(0, 0, 0, 0.85)",
-                      "flex": 1,
-                      "fontFamily": "Keybase",
-                      "fontSize": 18,
-                      "fontWeight": 700,
-                      "height": 28,
-                      "lineHeight": "22px",
-                      "maxWidth": 460,
-                      "minWidth": 333,
-                      "outlineWidth": 0,
-                      "textAlign": "center",
-                      "textRendering": "optimizeLegibility",
-                    }
-                  }
-                  type="text"
-                  value=""
-                />
-              </div>
-              <div
-                style={
-                  Object {
-                    "alignItems": "center",
-                    "display": "flex",
-                    "flexDirection": "column",
-                    "marginBottom": 16,
-                    "marginTop": 16,
-                  }
-                }
-              >
-                <style>
-                  ::-webkit-input-placeholder { color: rgba(0,0,0,.4); }
-                </style>
-                <span
-                  className="text_BodySmallSemibold text_center"
-                  style={
-                    Object {
-                      "color": "#4C8EFF",
-                      "display": "block",
-                      "minHeight": "17px",
-                    }
-                  }
-                />
-                <input
-                  onBlur={[Function]}
-                  onChange={[Function]}
-                  onCompositionEnd={[Function]}
-                  onCompositionStart={[Function]}
-                  onFocus={[Function]}
-                  onKeyDown={[Function]}
-                  onKeyUp={[Function]}
-                  placeholder="Confirm new passphrase"
-                  style={
-                    Object {
-                      "WebkitFontSmoothing": "antialiased",
-                      "backgroundColor": "rgba(0, 0, 0, 0)",
-                      "border": "none",
-                      "borderBottom": "1px solid rgba(0, 0, 0, 0.10)",
-                      "color": "rgba(0, 0, 0, 0.85)",
-                      "flex": 1,
-                      "fontFamily": "Keybase",
-                      "fontSize": 18,
-                      "fontWeight": 700,
-                      "height": 28,
-                      "lineHeight": "22px",
-                      "maxWidth": 460,
-                      "minWidth": 333,
-                      "outlineWidth": 0,
-                      "textAlign": "center",
-                      "textRendering": "optimizeLegibility",
-                    }
-                  }
-                  type="text"
-                  value=""
-                />
-              </div>
-              <div
-                onClick={[Function]}
-                style={
-                  Object {
-                    "alignItems": "flex-start",
-                    "cursor": "pointer",
-                    "display": "flex",
-                    "flexDirection": "row",
-                    "marginBottom": 24,
-                    "paddingBottom": 2,
-                    "paddingTop": 2,
+                    "width": 560,
                   }
                 }
               >
                 <div
-                  style={
-                    Object {
-                      "backgroundColor": "#4C8EFF",
-                      "border": "solid 1px #4C8EFF",
-                      "borderRadius": 2,
-                      "height": 13,
-                      "marginRight": 8,
-                      "marginTop": 2,
-                      "opacity": 1,
-                      "position": "relative",
-                      "transition": "background 0.1s ease-out",
-                      "width": 13,
-                    }
-                  }
+                  className="box2_vertical box2_centered box2_centeredChildren"
                 >
-                  <div>
-                    <span
-                      className="icon color_white_90_on_white icon-gen-iconfont-check"
-                      onClick={null}
-                      style={
-                        Object {
-                          "fontSize": 9,
-                          "left": 1,
-                          "position": "absolute",
-                          "top": 1,
-                          "transition": "opacity 0.1s ease-out",
-                        }
-                      }
-                    />
-                  </div>
-                </div>
-                <span
-                  className="text_Body"
-                  style={
-                    Object {
-                      "color": "rgba(0, 0, 0, 0.85)",
-                    }
-                  }
-                >
-                  Show typing
-                </span>
-              </div>
-              <div
-                onClick={[Function]}
-                onMouseDown={[Function]}
-                onMouseUp={[Function]}
-                style={
-                  Object {
-                    "alignItems": "center",
-                    "alignSelf": "center",
-                    "backgroundColor": "#4C8EFF",
-                    "borderRadius": 4,
-                    "cursor": "pointer",
-                    "display": "inline-block",
-                    "flexDirection": "column",
-                    "height": 32,
-                    "justifyContent": "center",
-                    "lineHeight": "inherit",
-                    "minWidth": undefined,
-                    "paddingLeft": 24,
-                    "paddingRight": 24,
-                    "position": "relative",
-                    "textAlign": "left",
-                    "transform": "none",
-                    "transition": "none",
-                  }
-                }
-              >
-                <div
-                  style={
-                    Object {
-                      "alignItems": "center",
-                      "display": "flex",
-                      "flexDirection": "row",
-                      "height": "100%",
-                      "justifyContent": "center",
-                      "position": "relative",
-                    }
-                  }
-                >
-                  <span
-                    className="text_BodyBig"
+                  <div
                     style={
                       Object {
-                        "color": "#ffffff",
-                        "textAlign": "center",
-                        "whiteSpace": "pre",
+                        "alignItems": "center",
+                        "display": "flex",
+                        "flexDirection": "column",
+                        "marginBottom": 16,
+                        "marginTop": 16,
                       }
                     }
                   >
-                    Save
+                    <style>
+                      ::-webkit-input-placeholder { color: rgba(0,0,0,.4); }
+                    </style>
+                    <span
+                      className="text_BodySmallSemibold text_center"
+                      style={
+                        Object {
+                          "color": "#4C8EFF",
+                          "display": "block",
+                          "minHeight": "17px",
+                        }
+                      }
+                    />
+                    <input
+                      onBlur={[Function]}
+                      onChange={[Function]}
+                      onCompositionEnd={[Function]}
+                      onCompositionStart={[Function]}
+                      onFocus={[Function]}
+                      onKeyDown={[Function]}
+                      onKeyUp={[Function]}
+                      placeholder="New passphrase"
+                      style={
+                        Object {
+                          "WebkitFontSmoothing": "antialiased",
+                          "backgroundColor": "rgba(0, 0, 0, 0)",
+                          "border": "none",
+                          "borderBottom": "1px solid rgba(0, 0, 0, 0.10)",
+                          "color": "rgba(0, 0, 0, 0.85)",
+                          "flex": 1,
+                          "fontFamily": "Keybase",
+                          "fontSize": 18,
+                          "fontWeight": 700,
+                          "height": 28,
+                          "lineHeight": "22px",
+                          "maxWidth": 460,
+                          "minWidth": 333,
+                          "outlineWidth": 0,
+                          "textAlign": "center",
+                          "textRendering": "optimizeLegibility",
+                        }
+                      }
+                      type="text"
+                      value=""
+                    />
+                  </div>
+                  <div
+                    style={
+                      Object {
+                        "alignItems": "center",
+                        "display": "flex",
+                        "flexDirection": "column",
+                        "marginBottom": 16,
+                        "marginTop": 16,
+                      }
+                    }
+                  >
+                    <style>
+                      ::-webkit-input-placeholder { color: rgba(0,0,0,.4); }
+                    </style>
+                    <span
+                      className="text_BodySmallSemibold text_center"
+                      style={
+                        Object {
+                          "color": "#4C8EFF",
+                          "display": "block",
+                          "minHeight": "17px",
+                        }
+                      }
+                    />
+                    <input
+                      onBlur={[Function]}
+                      onChange={[Function]}
+                      onCompositionEnd={[Function]}
+                      onCompositionStart={[Function]}
+                      onFocus={[Function]}
+                      onKeyDown={[Function]}
+                      onKeyUp={[Function]}
+                      placeholder="Confirm new passphrase"
+                      style={
+                        Object {
+                          "WebkitFontSmoothing": "antialiased",
+                          "backgroundColor": "rgba(0, 0, 0, 0)",
+                          "border": "none",
+                          "borderBottom": "1px solid rgba(0, 0, 0, 0.10)",
+                          "color": "rgba(0, 0, 0, 0.85)",
+                          "flex": 1,
+                          "fontFamily": "Keybase",
+                          "fontSize": 18,
+                          "fontWeight": 700,
+                          "height": 28,
+                          "lineHeight": "22px",
+                          "maxWidth": 460,
+                          "minWidth": 333,
+                          "outlineWidth": 0,
+                          "textAlign": "center",
+                          "textRendering": "optimizeLegibility",
+                        }
+                      }
+                      type="text"
+                      value=""
+                    />
+                  </div>
+                  <div
+                    onClick={[Function]}
+                    style={
+                      Object {
+                        "alignItems": "flex-start",
+                        "cursor": "pointer",
+                        "display": "flex",
+                        "flexDirection": "row",
+                        "paddingBottom": 2,
+                        "paddingTop": 2,
+                      }
+                    }
+                  >
+                    <div
+                      style={
+                        Object {
+                          "backgroundColor": "#4C8EFF",
+                          "border": "solid 1px #4C8EFF",
+                          "borderRadius": 2,
+                          "height": 13,
+                          "marginRight": 8,
+                          "marginTop": 2,
+                          "opacity": 1,
+                          "position": "relative",
+                          "transition": "background 0.1s ease-out",
+                          "width": 13,
+                        }
+                      }
+                    >
+                      <div>
+                        <span
+                          className="icon color_white_90_on_white icon-gen-iconfont-check"
+                          onClick={null}
+                          style={
+                            Object {
+                              "fontSize": 9,
+                              "left": 1,
+                              "position": "absolute",
+                              "top": 1,
+                              "transition": "opacity 0.1s ease-out",
+                            }
+                          }
+                        />
+                      </div>
+                    </div>
+                    <span
+                      className="text_Body"
+                      style={
+                        Object {
+                          "color": "rgba(0, 0, 0, 0.85)",
+                        }
+                      }
+                    >
+                      Show typing
+                    </span>
+                  </div>
+                  <span
+                    className="text_BodySmall"
+                    style={
+                      Object {
+                        "marginBottom": 24,
+                      }
+                    }
+                  >
+                    (Passphrase must be at least 8 characters.)
                   </span>
+                  <div
+                    style={
+                      Object {
+                        "alignItems": "stretch",
+                        "display": "flex",
+                        "flexDirection": "row",
+                        "justifyContent": "center",
+                        "minHeight": 64,
+                        "padding": 16,
+                        "width": "100%",
+                      }
+                    }
+                  >
+                    <div
+                      onClick={null}
+                      onMouseDown={[Function]}
+                      onMouseUp={[Function]}
+                      style={
+                        Object {
+                          "alignItems": "center",
+                          "alignSelf": undefined,
+                          "backgroundColor": "#4C8EFF",
+                          "borderRadius": 4,
+                          "display": "inline-block",
+                          "flexDirection": "column",
+                          "flexGrow": 1,
+                          "height": 40,
+                          "justifyContent": "center",
+                          "lineHeight": "inherit",
+                          "minWidth": undefined,
+                          "opacity": 0.3,
+                          "paddingLeft": 24,
+                          "paddingRight": 24,
+                          "position": "relative",
+                          "textAlign": "left",
+                          "transform": "none",
+                          "transition": "none",
+                          "width": undefined,
+                        }
+                      }
+                    >
+                      <div
+                        style={
+                          Object {
+                            "alignItems": "center",
+                            "display": "flex",
+                            "flexDirection": "row",
+                            "height": "100%",
+                            "justifyContent": "center",
+                            "position": "relative",
+                          }
+                        }
+                      >
+                        <span
+                          className="text_BodyBig"
+                          style={
+                            Object {
+                              "color": "#ffffff",
+                              "textAlign": "center",
+                              "whiteSpace": "pre",
+                            }
+                          }
+                        >
+                          Save
+                        </span>
+                      </div>
+                    </div>
+                  </div>
                 </div>
               </div>
             </div>
@@ -272774,45 +272684,7 @@ Array [
             "position": "relative",
           }
         }
-      >
-        <div
-          onClick={[Function]}
-          style={
-            Object {
-              "alignItems": "center",
-              "color": "rgba(0, 0, 0, 0.50)",
-              "cursor": "pointer",
-              "display": "flex",
-              "flexDirection": "row",
-              "position": "absolute",
-              "zIndex": 1,
-            }
-          }
-        >
-          <div>
-            <span
-              className="icon color_black_50 icon-gen-iconfont-arrow-left"
-              onClick={null}
-              style={
-                Object {
-                  "marginRight": 6,
-                }
-              }
-            />
-          </div>
-          <span
-            className="text_BodyPrimaryLink hover-underline"
-            onClick={[Function]}
-            style={
-              Object {
-                "cursor": "default",
-              }
-            }
-          >
-            Back
-          </span>
-        </div>
-      </div>
+      />
       <div
         style={
           Object {
@@ -272857,236 +272729,278 @@ Array [
                 "flex": 1,
                 "flexDirection": "column",
                 "justifyContent": "center",
-                "margin": 40,
+                "margin": 0,
                 "textAlign": "center",
               }
             }
           >
             <div
-              className="box2_vertical box2_centered box2_centeredChildren"
+              className=""
+              style={
+                Object {
+                  "overflow": "auto",
+                }
+              }
             >
               <div
                 style={
                   Object {
-                    "alignItems": "center",
-                    "display": "flex",
-                    "flexDirection": "column",
-                    "marginBottom": 16,
-                    "marginTop": 16,
-                  }
-                }
-              >
-                <style>
-                  ::-webkit-input-placeholder { color: rgba(0,0,0,.4); }
-                </style>
-                <span
-                  className="text_BodySmallSemibold text_center"
-                  style={
-                    Object {
-                      "color": "#4C8EFF",
-                      "display": "block",
-                      "minHeight": "17px",
-                    }
-                  }
-                />
-                <input
-                  onBlur={[Function]}
-                  onChange={[Function]}
-                  onCompositionEnd={[Function]}
-                  onCompositionStart={[Function]}
-                  onFocus={[Function]}
-                  onKeyDown={[Function]}
-                  onKeyUp={[Function]}
-                  placeholder="New passphrase"
-                  style={
-                    Object {
-                      "WebkitFontSmoothing": "antialiased",
-                      "backgroundColor": "rgba(0, 0, 0, 0)",
-                      "border": "none",
-                      "borderBottom": "1px solid rgba(0, 0, 0, 0.10)",
-                      "color": "rgba(0, 0, 0, 0.85)",
-                      "flex": 1,
-                      "fontFamily": "Keybase",
-                      "fontSize": 18,
-                      "fontWeight": 700,
-                      "height": 28,
-                      "lineHeight": "22px",
-                      "maxWidth": 460,
-                      "minWidth": 333,
-                      "outlineWidth": 0,
-                      "textAlign": "center",
-                      "textRendering": "optimizeLegibility",
-                    }
-                  }
-                  type="password"
-                  value=""
-                />
-              </div>
-              <div
-                style={
-                  Object {
-                    "alignItems": "center",
-                    "display": "flex",
-                    "flexDirection": "column",
-                    "marginBottom": 16,
-                    "marginTop": 16,
-                  }
-                }
-              >
-                <style>
-                  ::-webkit-input-placeholder { color: rgba(0,0,0,.4); }
-                </style>
-                <span
-                  className="text_BodySmallSemibold text_center"
-                  style={
-                    Object {
-                      "color": "#4C8EFF",
-                      "display": "block",
-                      "minHeight": "17px",
-                    }
-                  }
-                />
-                <input
-                  onBlur={[Function]}
-                  onChange={[Function]}
-                  onCompositionEnd={[Function]}
-                  onCompositionStart={[Function]}
-                  onFocus={[Function]}
-                  onKeyDown={[Function]}
-                  onKeyUp={[Function]}
-                  placeholder="Confirm new passphrase"
-                  style={
-                    Object {
-                      "WebkitFontSmoothing": "antialiased",
-                      "backgroundColor": "rgba(0, 0, 0, 0)",
-                      "border": "none",
-                      "borderBottom": "1px solid rgba(0, 0, 0, 0.10)",
-                      "color": "rgba(0, 0, 0, 0.85)",
-                      "flex": 1,
-                      "fontFamily": "Keybase",
-                      "fontSize": 18,
-                      "fontWeight": 700,
-                      "height": 28,
-                      "lineHeight": "22px",
-                      "maxWidth": 460,
-                      "minWidth": 333,
-                      "outlineWidth": 0,
-                      "textAlign": "center",
-                      "textRendering": "optimizeLegibility",
-                    }
-                  }
-                  type="password"
-                  value=""
-                />
-              </div>
-              <div
-                onClick={[Function]}
-                style={
-                  Object {
-                    "alignItems": "flex-start",
-                    "cursor": "pointer",
-                    "display": "flex",
-                    "flexDirection": "row",
-                    "marginBottom": 24,
-                    "paddingBottom": 2,
-                    "paddingTop": 2,
+                    "width": 560,
                   }
                 }
               >
                 <div
-                  style={
-                    Object {
-                      "backgroundColor": "inherit",
-                      "border": "solid 1px rgba(0, 0, 0, 0.20)",
-                      "borderRadius": 2,
-                      "height": 13,
-                      "marginRight": 8,
-                      "marginTop": 2,
-                      "opacity": 1,
-                      "position": "relative",
-                      "transition": "background 0.1s ease-out",
-                      "width": 13,
-                    }
-                  }
+                  className="box2_vertical box2_centered box2_centeredChildren"
                 >
-                  <div>
-                    <span
-                      className="icon color_white_90_on_white icon-gen-iconfont-check"
-                      onClick={null}
-                      style={
-                        Object {
-                          "fontSize": 9,
-                          "left": 1,
-                          "opacity": 0,
-                          "position": "absolute",
-                          "top": 1,
-                          "transition": "opacity 0.1s ease-out",
-                        }
-                      }
-                    />
-                  </div>
-                </div>
-                <span
-                  className="text_Body"
-                  style={
-                    Object {
-                      "color": "rgba(0, 0, 0, 0.85)",
-                    }
-                  }
-                >
-                  Show typing
-                </span>
-              </div>
-              <div
-                onClick={[Function]}
-                onMouseDown={[Function]}
-                onMouseUp={[Function]}
-                style={
-                  Object {
-                    "alignItems": "center",
-                    "alignSelf": "center",
-                    "backgroundColor": "#4C8EFF",
-                    "borderRadius": 4,
-                    "cursor": "pointer",
-                    "display": "inline-block",
-                    "flexDirection": "column",
-                    "height": 32,
-                    "justifyContent": "center",
-                    "lineHeight": "inherit",
-                    "minWidth": undefined,
-                    "paddingLeft": 24,
-                    "paddingRight": 24,
-                    "position": "relative",
-                    "textAlign": "left",
-                    "transform": "none",
-                    "transition": "none",
-                  }
-                }
-              >
-                <div
-                  style={
-                    Object {
-                      "alignItems": "center",
-                      "display": "flex",
-                      "flexDirection": "row",
-                      "height": "100%",
-                      "justifyContent": "center",
-                      "position": "relative",
-                    }
-                  }
-                >
-                  <span
-                    className="text_BodyBig"
+                  <div
                     style={
                       Object {
-                        "color": "#ffffff",
-                        "textAlign": "center",
-                        "whiteSpace": "pre",
+                        "alignItems": "center",
+                        "display": "flex",
+                        "flexDirection": "column",
+                        "marginBottom": 16,
+                        "marginTop": 16,
                       }
                     }
                   >
-                    Save
+                    <style>
+                      ::-webkit-input-placeholder { color: rgba(0,0,0,.4); }
+                    </style>
+                    <span
+                      className="text_BodySmallSemibold text_center"
+                      style={
+                        Object {
+                          "color": "#4C8EFF",
+                          "display": "block",
+                          "minHeight": "17px",
+                        }
+                      }
+                    />
+                    <input
+                      onBlur={[Function]}
+                      onChange={[Function]}
+                      onCompositionEnd={[Function]}
+                      onCompositionStart={[Function]}
+                      onFocus={[Function]}
+                      onKeyDown={[Function]}
+                      onKeyUp={[Function]}
+                      placeholder="New passphrase"
+                      style={
+                        Object {
+                          "WebkitFontSmoothing": "antialiased",
+                          "backgroundColor": "rgba(0, 0, 0, 0)",
+                          "border": "none",
+                          "borderBottom": "1px solid rgba(0, 0, 0, 0.10)",
+                          "color": "rgba(0, 0, 0, 0.85)",
+                          "flex": 1,
+                          "fontFamily": "Keybase",
+                          "fontSize": 18,
+                          "fontWeight": 700,
+                          "height": 28,
+                          "lineHeight": "22px",
+                          "maxWidth": 460,
+                          "minWidth": 333,
+                          "outlineWidth": 0,
+                          "textAlign": "center",
+                          "textRendering": "optimizeLegibility",
+                        }
+                      }
+                      type="password"
+                      value=""
+                    />
+                  </div>
+                  <div
+                    style={
+                      Object {
+                        "alignItems": "center",
+                        "display": "flex",
+                        "flexDirection": "column",
+                        "marginBottom": 16,
+                        "marginTop": 16,
+                      }
+                    }
+                  >
+                    <style>
+                      ::-webkit-input-placeholder { color: rgba(0,0,0,.4); }
+                    </style>
+                    <span
+                      className="text_BodySmallSemibold text_center"
+                      style={
+                        Object {
+                          "color": "#4C8EFF",
+                          "display": "block",
+                          "minHeight": "17px",
+                        }
+                      }
+                    />
+                    <input
+                      onBlur={[Function]}
+                      onChange={[Function]}
+                      onCompositionEnd={[Function]}
+                      onCompositionStart={[Function]}
+                      onFocus={[Function]}
+                      onKeyDown={[Function]}
+                      onKeyUp={[Function]}
+                      placeholder="Confirm new passphrase"
+                      style={
+                        Object {
+                          "WebkitFontSmoothing": "antialiased",
+                          "backgroundColor": "rgba(0, 0, 0, 0)",
+                          "border": "none",
+                          "borderBottom": "1px solid rgba(0, 0, 0, 0.10)",
+                          "color": "rgba(0, 0, 0, 0.85)",
+                          "flex": 1,
+                          "fontFamily": "Keybase",
+                          "fontSize": 18,
+                          "fontWeight": 700,
+                          "height": 28,
+                          "lineHeight": "22px",
+                          "maxWidth": 460,
+                          "minWidth": 333,
+                          "outlineWidth": 0,
+                          "textAlign": "center",
+                          "textRendering": "optimizeLegibility",
+                        }
+                      }
+                      type="password"
+                      value=""
+                    />
+                  </div>
+                  <div
+                    onClick={[Function]}
+                    style={
+                      Object {
+                        "alignItems": "flex-start",
+                        "cursor": "pointer",
+                        "display": "flex",
+                        "flexDirection": "row",
+                        "paddingBottom": 2,
+                        "paddingTop": 2,
+                      }
+                    }
+                  >
+                    <div
+                      style={
+                        Object {
+                          "backgroundColor": "inherit",
+                          "border": "solid 1px rgba(0, 0, 0, 0.20)",
+                          "borderRadius": 2,
+                          "height": 13,
+                          "marginRight": 8,
+                          "marginTop": 2,
+                          "opacity": 1,
+                          "position": "relative",
+                          "transition": "background 0.1s ease-out",
+                          "width": 13,
+                        }
+                      }
+                    >
+                      <div>
+                        <span
+                          className="icon color_white_90_on_white icon-gen-iconfont-check"
+                          onClick={null}
+                          style={
+                            Object {
+                              "fontSize": 9,
+                              "left": 1,
+                              "opacity": 0,
+                              "position": "absolute",
+                              "top": 1,
+                              "transition": "opacity 0.1s ease-out",
+                            }
+                          }
+                        />
+                      </div>
+                    </div>
+                    <span
+                      className="text_Body"
+                      style={
+                        Object {
+                          "color": "rgba(0, 0, 0, 0.85)",
+                        }
+                      }
+                    >
+                      Show typing
+                    </span>
+                  </div>
+                  <span
+                    className="text_BodySmall"
+                    style={
+                      Object {
+                        "marginBottom": 24,
+                      }
+                    }
+                  >
+                    (Passphrase must be at least 8 characters.)
                   </span>
+                  <div
+                    style={
+                      Object {
+                        "alignItems": "stretch",
+                        "display": "flex",
+                        "flexDirection": "row",
+                        "justifyContent": "center",
+                        "minHeight": 64,
+                        "padding": 16,
+                        "width": "100%",
+                      }
+                    }
+                  >
+                    <div
+                      onClick={null}
+                      onMouseDown={[Function]}
+                      onMouseUp={[Function]}
+                      style={
+                        Object {
+                          "alignItems": "center",
+                          "alignSelf": undefined,
+                          "backgroundColor": "#4C8EFF",
+                          "borderRadius": 4,
+                          "display": "inline-block",
+                          "flexDirection": "column",
+                          "flexGrow": 1,
+                          "height": 40,
+                          "justifyContent": "center",
+                          "lineHeight": "inherit",
+                          "minWidth": undefined,
+                          "opacity": 0.3,
+                          "paddingLeft": 24,
+                          "paddingRight": 24,
+                          "position": "relative",
+                          "textAlign": "left",
+                          "transform": "none",
+                          "transition": "none",
+                          "width": undefined,
+                        }
+                      }
+                    >
+                      <div
+                        style={
+                          Object {
+                            "alignItems": "center",
+                            "display": "flex",
+                            "flexDirection": "row",
+                            "height": "100%",
+                            "justifyContent": "center",
+                            "position": "relative",
+                          }
+                        }
+                      >
+                        <span
+                          className="text_BodyBig"
+                          style={
+                            Object {
+                              "color": "#ffffff",
+                              "textAlign": "center",
+                              "whiteSpace": "pre",
+                            }
+                          }
+                        >
+                          Save
+                        </span>
+                      </div>
+                    </div>
+                  </div>
                 </div>
               </div>
             </div>

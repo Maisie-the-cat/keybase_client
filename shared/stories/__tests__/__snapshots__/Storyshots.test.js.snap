@@ -241430,6 +241430,513 @@ Array [
 ]
 `;
 
+exports[`Storyshots Provision/ForgotUsername Error 1`] = `
+Array [
+  <div
+    style={
+      Object {
+        "height": "100%",
+        "width": "100%",
+      }
+    }
+  >
+    <div
+      style={
+        Object {
+          "alignItems": "flex-start",
+          "backgroundColor": "#ffffff",
+          "display": "flex",
+          "flex": 1,
+          "flexDirection": "column",
+          "justifyContent": "flex-start",
+          "padding": 64,
+        }
+      }
+    >
+      <div
+        onClick={[Function]}
+        style={
+          Object {
+            "alignItems": "center",
+            "cursor": "pointer",
+            "display": "flex",
+            "flexDirection": "row",
+            "position": "absolute",
+            "zIndex": 9999,
+          }
+        }
+      >
+        <div>
+          <span
+            className="icon color_black_50 icon-gen-iconfont-arrow-left"
+            onClick={null}
+            style={
+              Object {
+                "marginRight": 6,
+              }
+            }
+          />
+        </div>
+        <span
+          className="text_BodyPrimaryLink hover-underline"
+          onClick={[Function]}
+          style={
+            Object {
+              "cursor": "default",
+            }
+          }
+        >
+          Back
+        </span>
+      </div>
+      <div
+        style={
+          Object {
+            "alignItems": "center",
+            "alignSelf": "stretch",
+            "display": "flex",
+            "flex": 1,
+            "flexDirection": "column",
+            "height": "100%",
+            "justifyContent": "center",
+            "width": "100%",
+          }
+        }
+      >
+        <div
+          style={
+            Object {
+              "alignItems": "center",
+              "display": "flex",
+              "flexDirection": "column",
+              "height": 430,
+              "marginTop": 40,
+              "width": 410,
+            }
+          }
+        >
+          <div
+            className="avatar avatar-user-size-128"
+          >
+            <div
+              className="avatar-background avatar-user-size-128"
+            />
+            <div
+              className="avatar-user-image avatar-user-size-128"
+              style={
+                Object {
+                  "backgroundImage": "-webkit-image-set(url('icons/icon-placeholder-avatar-256.png') 1x, url('icons/icon-placeholder-avatar-256.png') 2x, url('icons/icon-placeholder-avatar-960.png') 3x)",
+                  "opacity": undefined,
+                }
+              }
+            />
+          </div>
+          <div
+            style={
+              Object {
+                "alignItems": "stretch",
+                "alignSelf": "stretch",
+                "backgroundColor": "#ffffff",
+                "borderRadius": 4,
+                "display": "flex",
+                "flexDirection": "column",
+                "marginTop": -64,
+                "padding": 30,
+                "paddingTop": 94,
+              }
+            }
+          >
+            <div
+              style={
+                Object {
+                  "alignItems": "center",
+                  "display": "flex",
+                  "flexDirection": "column",
+                  "marginBottom": 16,
+                  "marginTop": 16,
+                }
+              }
+            >
+              <style>
+                ::-webkit-input-placeholder { color: rgba(0,0,0,.4); }
+              </style>
+              <span
+                className="text_BodySmallSemibold text_center"
+                style={
+                  Object {
+                    "color": "#4C8EFF",
+                    "display": "block",
+                    "minHeight": "17px",
+                  }
+                }
+              />
+              <input
+                autoFocus={true}
+                onBlur={[Function]}
+                onChange={[Function]}
+                onCompositionEnd={[Function]}
+                onCompositionStart={[Function]}
+                onFocus={[Function]}
+                onKeyDown={[Function]}
+                onKeyUp={[Function]}
+                placeholder="Email"
+                style={
+                  Object {
+                    "WebkitFontSmoothing": "antialiased",
+                    "backgroundColor": "rgba(0, 0, 0, 0)",
+                    "border": "none",
+                    "borderBottom": "1px solid #ff4d61",
+                    "color": "rgba(0, 0, 0, 0.85)",
+                    "flex": 1,
+                    "fontFamily": "Keybase",
+                    "fontSize": 18,
+                    "fontWeight": 700,
+                    "height": 28,
+                    "lineHeight": "22px",
+                    "maxWidth": 460,
+                    "minWidth": 333,
+                    "outlineWidth": 0,
+                    "textAlign": "center",
+                    "textRendering": "optimizeLegibility",
+                  }
+                }
+                type="text"
+                value=""
+              />
+              <span
+                className="text_BodySmallError text_center"
+                style={
+                  Object {
+                    "marginTop": 4,
+                    "width": "100%",
+                  }
+                }
+              >
+                We couldn't find an account with that email address. Try again?
+              </span>
+            </div>
+            <div
+              onClick={null}
+              onMouseDown={[Function]}
+              onMouseUp={[Function]}
+              style={
+                Object {
+                  "alignItems": "center",
+                  "alignSelf": "center",
+                  "backgroundColor": "#4C8EFF",
+                  "borderRadius": 4,
+                  "display": "inline-block",
+                  "flexDirection": "column",
+                  "flexGrow": 1,
+                  "height": 40,
+                  "justifyContent": "center",
+                  "lineHeight": "inherit",
+                  "marginTop": 24,
+                  "minWidth": undefined,
+                  "opacity": 0.3,
+                  "paddingLeft": 24,
+                  "paddingRight": 24,
+                  "position": "relative",
+                  "textAlign": "left",
+                  "transform": "none",
+                  "transition": "none",
+                  "width": "100%",
+                }
+              }
+            >
+              <div
+                style={
+                  Object {
+                    "alignItems": "center",
+                    "display": "flex",
+                    "flexDirection": "row",
+                    "height": "100%",
+                    "justifyContent": "center",
+                    "position": "relative",
+                  }
+                }
+              >
+                <span
+                  className="text_BodyBig"
+                  style={
+                    Object {
+                      "color": "#ffffff",
+                      "textAlign": "center",
+                      "whiteSpace": "pre",
+                    }
+                  }
+                >
+                  Email a username reminder
+                </span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div
+      id="modal-root"
+    />
+  </div>,
+  <div
+    pointerEvents="box-none"
+    style={
+      Object {
+        "position": "absolute",
+      }
+    }
+  />,
+]
+`;
+
+exports[`Storyshots Provision/ForgotUsername Success 1`] = `
+Array [
+  <div
+    style={
+      Object {
+        "height": "100%",
+        "width": "100%",
+      }
+    }
+  >
+    <div
+      style={
+        Object {
+          "alignItems": "flex-start",
+          "backgroundColor": "#ffffff",
+          "display": "flex",
+          "flex": 1,
+          "flexDirection": "column",
+          "justifyContent": "flex-start",
+          "padding": 64,
+        }
+      }
+    >
+      <div
+        onClick={[Function]}
+        style={
+          Object {
+            "alignItems": "center",
+            "cursor": "pointer",
+            "display": "flex",
+            "flexDirection": "row",
+            "position": "absolute",
+            "zIndex": 9999,
+          }
+        }
+      >
+        <div>
+          <span
+            className="icon color_black_50 icon-gen-iconfont-arrow-left"
+            onClick={null}
+            style={
+              Object {
+                "marginRight": 6,
+              }
+            }
+          />
+        </div>
+        <span
+          className="text_BodyPrimaryLink hover-underline"
+          onClick={[Function]}
+          style={
+            Object {
+              "cursor": "default",
+            }
+          }
+        >
+          Back
+        </span>
+      </div>
+      <div
+        style={
+          Object {
+            "alignItems": "center",
+            "alignSelf": "stretch",
+            "display": "flex",
+            "flex": 1,
+            "flexDirection": "column",
+            "height": "100%",
+            "justifyContent": "center",
+            "width": "100%",
+          }
+        }
+      >
+        <div
+          style={
+            Object {
+              "alignItems": "center",
+              "display": "flex",
+              "flexDirection": "column",
+              "height": 430,
+              "marginTop": 40,
+              "width": 410,
+            }
+          }
+        >
+          <div
+            className="avatar avatar-user-size-128"
+          >
+            <div
+              className="avatar-background avatar-user-size-128"
+            />
+            <div
+              className="avatar-user-image avatar-user-size-128"
+              style={
+                Object {
+                  "backgroundImage": "-webkit-image-set(url('icons/icon-placeholder-avatar-256.png') 1x, url('icons/icon-placeholder-avatar-256.png') 2x, url('icons/icon-placeholder-avatar-960.png') 3x)",
+                  "opacity": undefined,
+                }
+              }
+            />
+          </div>
+          <div
+            style={
+              Object {
+                "alignItems": "stretch",
+                "alignSelf": "stretch",
+                "backgroundColor": "#ffffff",
+                "borderRadius": 4,
+                "display": "flex",
+                "flexDirection": "column",
+                "marginTop": -64,
+                "padding": 30,
+                "paddingTop": 94,
+              }
+            }
+          >
+            <div
+              style={
+                Object {
+                  "alignItems": "center",
+                  "display": "flex",
+                  "flexDirection": "column",
+                  "marginBottom": 16,
+                  "marginTop": 16,
+                }
+              }
+            >
+              <style>
+                ::-webkit-input-placeholder { color: rgba(0,0,0,.4); }
+              </style>
+              <span
+                className="text_BodySmallSemibold text_center"
+                style={
+                  Object {
+                    "color": "#4C8EFF",
+                    "display": "block",
+                    "minHeight": "17px",
+                  }
+                }
+              />
+              <input
+                autoFocus={true}
+                onBlur={[Function]}
+                onChange={[Function]}
+                onCompositionEnd={[Function]}
+                onCompositionStart={[Function]}
+                onFocus={[Function]}
+                onKeyDown={[Function]}
+                onKeyUp={[Function]}
+                placeholder="Email"
+                style={
+                  Object {
+                    "WebkitFontSmoothing": "antialiased",
+                    "backgroundColor": "rgba(0, 0, 0, 0)",
+                    "border": "none",
+                    "borderBottom": "1px solid rgba(0, 0, 0, 0.10)",
+                    "color": "rgba(0, 0, 0, 0.85)",
+                    "flex": 1,
+                    "fontFamily": "Keybase",
+                    "fontSize": 18,
+                    "fontWeight": 700,
+                    "height": 28,
+                    "lineHeight": "22px",
+                    "maxWidth": 460,
+                    "minWidth": 333,
+                    "outlineWidth": 0,
+                    "textAlign": "center",
+                    "textRendering": "optimizeLegibility",
+                  }
+                }
+                type="text"
+                value=""
+              />
+            </div>
+            <div
+              onClick={null}
+              onMouseDown={[Function]}
+              onMouseUp={[Function]}
+              style={
+                Object {
+                  "alignItems": "center",
+                  "alignSelf": "center",
+                  "backgroundColor": "#4C8EFF",
+                  "borderRadius": 4,
+                  "display": "inline-block",
+                  "flexDirection": "column",
+                  "flexGrow": 1,
+                  "height": 40,
+                  "justifyContent": "center",
+                  "lineHeight": "inherit",
+                  "marginTop": 24,
+                  "minWidth": undefined,
+                  "opacity": 0.3,
+                  "paddingLeft": 24,
+                  "paddingRight": 24,
+                  "position": "relative",
+                  "textAlign": "left",
+                  "transform": "none",
+                  "transition": "none",
+                  "width": "100%",
+                }
+              }
+            >
+              <div
+                style={
+                  Object {
+                    "alignItems": "center",
+                    "display": "flex",
+                    "flexDirection": "row",
+                    "height": "100%",
+                    "justifyContent": "center",
+                    "position": "relative",
+                  }
+                }
+              >
+                <span
+                  className="text_BodyBig"
+                  style={
+                    Object {
+                      "color": "#ffffff",
+                      "textAlign": "center",
+                      "whiteSpace": "pre",
+                    }
+                  }
+                >
+                  Username reminder emailed!
+                </span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div
+      id="modal-root"
+    />
+  </div>,
+  <div
+    pointerEvents="box-none"
+    style={
+      Object {
+        "position": "absolute",
+      }
+    }
+  />,
+]
+`;
+
 exports[`Storyshots Provision/GPGSign GPGSign 1`] = `
 Array [
   <div

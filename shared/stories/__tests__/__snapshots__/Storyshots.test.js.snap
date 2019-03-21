@@ -319824,6 +319824,7 @@ Array [
                               style={
                                 Object {
                                   "cursor": "pointer",
+                                  "opacity": 1,
                                 }
                               }
                             />
@@ -320048,16 +320049,21 @@ Array [
                           <div
                             className="box2_gap_horizontal_small"
                           />
-                          <div>
-                            <span
-                              className="icon color_black_50 hover_color_black icon-gen-iconfont-chat"
-                              onClick={[Function]}
-                              style={
-                                Object {
-                                  "cursor": "pointer",
+                          <div
+                            onMouseLeave={[Function]}
+                            onMouseOver={[Function]}
+                          >
+                            <div>
+                              <span
+                                className="icon color_black_50 icon-gen-iconfont-chat"
+                                onClick={null}
+                                style={
+                                  Object {
+                                    "opacity": 0.3,
+                                  }
                                 }
-                              }
-                            />
+                              />
+                            </div>
                           </div>
                           <div
                             className="box2_gap_horizontal_small"
@@ -320354,6 +320360,7 @@ Array [
                               style={
                                 Object {
                                   "cursor": "pointer",
+                                  "opacity": 1,
                                 }
                               }
                             />

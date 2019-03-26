@@ -28331,7 +28331,21 @@ Array [
 
 exports[`Storyshots Chat/Conversation/ThreadSearch Complete 1`] = `
 Array [
-  <div
+  .emotion-0::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.emotion-0::-webkit-input-placeholder {
+  color: rgba(0,0,0,0.50);
+}
+
+.emotion-0::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+<div
     style={
       Object {
         "height": "100%",
@@ -28348,57 +28362,49 @@ Array [
       }
     >
       <div
-        className="box2_horizontal box2_fullWidth"
-        style={
-          Object {
-            "backgroundColor": "#F7F9FC",
-            "padding": 8,
-          }
-        }
+        className="box2_vertical box2_fullWidth"
       >
         <div
           className="box2_horizontal box2_fullWidth"
           style={
             Object {
-              "backgroundColor": "#ffffff",
-              "borderColor": "rgba(0, 0, 0, 0.20)",
-              "borderRadius": 4,
-              "borderStyle": "solid",
-              "borderWidth": 1,
-              "justifyContent": "space-between",
-              "paddingBottom": 4,
-              "paddingLeft": 8,
-              "paddingRight": 8,
-              "paddingTop": 4,
+              "backgroundColor": "#F7F9FC",
+              "padding": 8,
             }
           }
         >
           <div
-            className="box2_horizontal box2_fullWidth box2_centeredChildren"
-          >
-            <div>
-              <span
-                className="icon color_black_50 icon-gen-iconfont-search"
-                onClick={null}
-              />
-            </div>
-            <div
-              className="box2_gap_horizontal_xtiny"
-            />
-            <div
-              style={
-                Object {
-                  "borderBottom": "1px solid rgba(0, 0, 0, 0)",
-                  "display": "flex",
-                  "flexDirection": "row",
-                  "width": "100%",
-                }
+            className="box2_horizontal box2_fullWidth"
+            style={
+              Object {
+                "backgroundColor": "#ffffff",
+                "borderColor": "rgba(0, 0, 0, 0.20)",
+                "borderRadius": 4,
+                "borderStyle": "solid",
+                "borderWidth": 1,
+                "justifyContent": "space-between",
+                "paddingBottom": 4,
+                "paddingLeft": 8,
+                "paddingRight": 8,
+                "paddingTop": 4,
               }
+            }
+          >
+            <div
+              className="box2_horizontal box2_fullWidth box2_centeredChildren"
             >
-              <style>
-                ::-webkit-input-placeholder { color: rgba(0,0,0,.4); }
-              </style>
+              <div>
+                <span
+                  className="icon color_black_50 icon-gen-iconfont-search"
+                  onClick={null}
+                />
+              </div>
+              <div
+                className="box2_gap_horizontal_xtiny"
+              />
               <input
+                autoFocus={true}
+                className="emotion-0"
                 onBlur={[Function]}
                 onChange={[Function]}
                 onCompositionEnd={[Function]}
@@ -28410,189 +28416,193 @@ Array [
                 style={
                   Object {
                     "WebkitFontSmoothing": "antialiased",
-                    "backgroundColor": "rgba(0, 0, 0, 0)",
-                    "border": "none",
+                    "borderWidth": 0,
                     "color": "rgba(0, 0, 0, 0.85)",
                     "flex": 1,
                     "fontFamily": "Keybase",
                     "fontSize": 14,
                     "fontWeight": 500,
-                    "height": 18,
-                    "lineHeight": "18px",
-                    "maxWidth": 460,
-                    "outlineWidth": 0,
-                    "textAlign": "left",
+                    "lineHeight": "unset",
+                    "minWidth": 0,
+                    "outline": "none",
                     "textRendering": "optimizeLegibility",
+                    "width": "100%",
                   }
                 }
-                type="text"
               />
+            </div>
+            <div
+              className="box2_horizontal box2_centered"
+              style={
+                Object {
+                  "flexShrink": 0,
+                }
+              }
+            >
+              <div
+                className="box2_horizontal box2_centered"
+              >
+                <span
+                  className="text_BodySmall"
+                  style={
+                    Object {
+                      "color": "rgba(0, 0, 0, 0.40)",
+                    }
+                  }
+                >
+                  1 of 3
+                </span>
+                <div
+                  className="box2_gap_horizontal_tiny"
+                />
+                <div>
+                  <span
+                    className="icon color_black_50 hover_color_black icon-gen-iconfont-arrow-up"
+                    onClick={[Function]}
+                    style={
+                      Object {
+                        "cursor": "pointer",
+                      }
+                    }
+                  />
+                </div>
+                <div
+                  className="box2_gap_horizontal_tiny"
+                />
+                <div>
+                  <span
+                    className="icon color_black_50 hover_color_black icon-gen-iconfont-arrow-down"
+                    onClick={[Function]}
+                    style={
+                      Object {
+                        "cursor": "pointer",
+                      }
+                    }
+                  />
+                </div>
+              </div>
             </div>
           </div>
           <div
-            className="box2_horizontal box2_centered"
+            className="box2_gap_horizontal_tiny"
+          />
+          <div
+            onClick={[Function]}
+            onMouseDown={[Function]}
+            onMouseUp={[Function]}
             style={
               Object {
-                "flexShrink": 0,
+                "alignItems": "center",
+                "alignSelf": "center",
+                "backgroundColor": "#4C8EFF",
+                "borderRadius": 4,
+                "cursor": "pointer",
+                "display": "inline-block",
+                "flexDirection": "column",
+                "height": 32,
+                "justifyContent": "center",
+                "lineHeight": "inherit",
+                "minWidth": undefined,
+                "paddingLeft": 24,
+                "paddingRight": 24,
+                "position": "relative",
+                "textAlign": "left",
+                "transform": "none",
+                "transition": "none",
               }
             }
           >
             <div
-              className="box2_horizontal box2_centered"
+              style={
+                Object {
+                  "alignItems": "center",
+                  "display": "flex",
+                  "flexDirection": "row",
+                  "height": "100%",
+                  "justifyContent": "center",
+                  "position": "relative",
+                }
+              }
             >
               <span
-                className="text_BodySmall"
+                className="text_BodyBig"
                 style={
                   Object {
-                    "color": "rgba(0, 0, 0, 0.40)",
+                    "color": "#ffffff",
+                    "textAlign": "center",
+                    "whiteSpace": "pre",
                   }
                 }
               >
-                3
-                 of 
-                8
+                Search
               </span>
-              <div
-                className="box2_gap_horizontal_tiny"
-              />
-              <div>
-                <span
-                  className="icon color_black_50 hover_color_black icon-gen-iconfont-arrow-up"
-                  onClick={[Function]}
-                  style={
-                    Object {
-                      "cursor": "pointer",
-                    }
+            </div>
+          </div>
+          <div
+            className="box2_gap_horizontal_tiny"
+          />
+          <div
+            onClick={[Function]}
+            onMouseDown={[Function]}
+            onMouseUp={[Function]}
+            style={
+              Object {
+                "alignItems": "center",
+                "alignSelf": "center",
+                "backgroundColor": "#e6e6e6",
+                "borderRadius": 4,
+                "cursor": "pointer",
+                "display": "inline-block",
+                "flexDirection": "column",
+                "height": 32,
+                "justifyContent": "center",
+                "lineHeight": "inherit",
+                "minWidth": undefined,
+                "paddingLeft": 24,
+                "paddingRight": 24,
+                "position": "relative",
+                "textAlign": "left",
+                "transform": "none",
+                "transition": "none",
+              }
+            }
+          >
+            <div
+              style={
+                Object {
+                  "alignItems": "center",
+                  "display": "flex",
+                  "flexDirection": "row",
+                  "height": "100%",
+                  "justifyContent": "center",
+                  "position": "relative",
+                }
+              }
+            >
+              <span
+                className="text_BodyBig"
+                style={
+                  Object {
+                    "color": "rgba(0, 0, 0, 0.85)",
+                    "textAlign": "center",
+                    "whiteSpace": "pre",
                   }
-                />
-              </div>
-              <div
-                className="box2_gap_horizontal_tiny"
-              />
-              <div>
-                <span
-                  className="icon color_black_50 hover_color_black icon-gen-iconfont-arrow-down"
-                  onClick={[Function]}
-                  style={
-                    Object {
-                      "cursor": "pointer",
-                    }
-                  }
-                />
-              </div>
+                }
+              >
+                Cancel
+              </span>
             </div>
           </div>
         </div>
         <div
-          className="box2_gap_horizontal_tiny"
-        />
-        <div
-          onClick={[Function]}
-          onMouseDown={[Function]}
-          onMouseUp={[Function]}
           style={
             Object {
-              "alignItems": "center",
-              "alignSelf": "center",
-              "backgroundColor": "#4C8EFF",
-              "borderRadius": 4,
-              "cursor": "pointer",
-              "display": "inline-block",
-              "flexDirection": "column",
-              "height": 32,
-              "justifyContent": "center",
-              "lineHeight": "inherit",
-              "minWidth": undefined,
-              "paddingLeft": 24,
-              "paddingRight": 24,
-              "position": "relative",
-              "textAlign": "left",
-              "transform": "none",
-              "transition": "none",
+              "height": 0,
+              "overflow": "visible",
+              "width": 0,
             }
           }
-        >
-          <div
-            style={
-              Object {
-                "alignItems": "center",
-                "display": "flex",
-                "flexDirection": "row",
-                "height": "100%",
-                "justifyContent": "center",
-                "position": "relative",
-              }
-            }
-          >
-            <span
-              className="text_BodyBig"
-              style={
-                Object {
-                  "color": "#ffffff",
-                  "textAlign": "center",
-                  "whiteSpace": "pre",
-                }
-              }
-            >
-              Search
-            </span>
-          </div>
-        </div>
-        <div
-          className="box2_gap_horizontal_tiny"
         />
-        <div
-          onClick={null}
-          onMouseDown={[Function]}
-          onMouseUp={[Function]}
-          style={
-            Object {
-              "alignItems": "center",
-              "alignSelf": "center",
-              "backgroundColor": "#e6e6e6",
-              "borderRadius": 4,
-              "display": "inline-block",
-              "flexDirection": "column",
-              "height": 32,
-              "justifyContent": "center",
-              "lineHeight": "inherit",
-              "minWidth": undefined,
-              "opacity": 0.3,
-              "paddingLeft": 24,
-              "paddingRight": 24,
-              "position": "relative",
-              "textAlign": "left",
-              "transform": "none",
-              "transition": "none",
-            }
-          }
-        >
-          <div
-            style={
-              Object {
-                "alignItems": "center",
-                "display": "flex",
-                "flexDirection": "row",
-                "height": "100%",
-                "justifyContent": "center",
-                "position": "relative",
-              }
-            }
-          >
-            <span
-              className="text_BodyBig"
-              style={
-                Object {
-                  "color": "rgba(0, 0, 0, 0.85)",
-                  "textAlign": "center",
-                  "whiteSpace": "pre",
-                }
-              }
-            >
-              Cancel
-            </span>
-          </div>
-        </div>
       </div>
     </div>
     <div
@@ -28612,7 +28622,21 @@ Array [
 
 exports[`Storyshots Chat/Conversation/ThreadSearch Initial 1`] = `
 Array [
-  <div
+  .emotion-0::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.emotion-0::-webkit-input-placeholder {
+  color: rgba(0,0,0,0.50);
+}
+
+.emotion-0::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+<div
     style={
       Object {
         "height": "100%",
@@ -28629,57 +28653,49 @@ Array [
       }
     >
       <div
-        className="box2_horizontal box2_fullWidth"
-        style={
-          Object {
-            "backgroundColor": "#F7F9FC",
-            "padding": 8,
-          }
-        }
+        className="box2_vertical box2_fullWidth"
       >
         <div
           className="box2_horizontal box2_fullWidth"
           style={
             Object {
-              "backgroundColor": "#ffffff",
-              "borderColor": "rgba(0, 0, 0, 0.20)",
-              "borderRadius": 4,
-              "borderStyle": "solid",
-              "borderWidth": 1,
-              "justifyContent": "space-between",
-              "paddingBottom": 4,
-              "paddingLeft": 8,
-              "paddingRight": 8,
-              "paddingTop": 4,
+              "backgroundColor": "#F7F9FC",
+              "padding": 8,
             }
           }
         >
           <div
-            className="box2_horizontal box2_fullWidth box2_centeredChildren"
-          >
-            <div>
-              <span
-                className="icon color_black_50 icon-gen-iconfont-search"
-                onClick={null}
-              />
-            </div>
-            <div
-              className="box2_gap_horizontal_xtiny"
-            />
-            <div
-              style={
-                Object {
-                  "borderBottom": "1px solid rgba(0, 0, 0, 0)",
-                  "display": "flex",
-                  "flexDirection": "row",
-                  "width": "100%",
-                }
+            className="box2_horizontal box2_fullWidth"
+            style={
+              Object {
+                "backgroundColor": "#ffffff",
+                "borderColor": "rgba(0, 0, 0, 0.20)",
+                "borderRadius": 4,
+                "borderStyle": "solid",
+                "borderWidth": 1,
+                "justifyContent": "space-between",
+                "paddingBottom": 4,
+                "paddingLeft": 8,
+                "paddingRight": 8,
+                "paddingTop": 4,
               }
+            }
+          >
+            <div
+              className="box2_horizontal box2_fullWidth box2_centeredChildren"
             >
-              <style>
-                ::-webkit-input-placeholder { color: rgba(0,0,0,.4); }
-              </style>
+              <div>
+                <span
+                  className="icon color_black_50 icon-gen-iconfont-search"
+                  onClick={null}
+                />
+              </div>
+              <div
+                className="box2_gap_horizontal_xtiny"
+              />
               <input
+                autoFocus={true}
+                className="emotion-0"
                 onBlur={[Function]}
                 onChange={[Function]}
                 onCompositionEnd={[Function]}
@@ -28691,142 +28707,421 @@ Array [
                 style={
                   Object {
                     "WebkitFontSmoothing": "antialiased",
-                    "backgroundColor": "rgba(0, 0, 0, 0)",
-                    "border": "none",
+                    "borderWidth": 0,
                     "color": "rgba(0, 0, 0, 0.85)",
                     "flex": 1,
                     "fontFamily": "Keybase",
                     "fontSize": 14,
                     "fontWeight": 500,
-                    "height": 18,
-                    "lineHeight": "18px",
-                    "maxWidth": 460,
-                    "outlineWidth": 0,
-                    "textAlign": "left",
+                    "lineHeight": "unset",
+                    "minWidth": 0,
+                    "outline": "none",
                     "textRendering": "optimizeLegibility",
+                    "width": "100%",
                   }
                 }
-                type="text"
               />
+            </div>
+            <div
+              className="box2_horizontal box2_centered"
+              style={
+                Object {
+                  "flexShrink": 0,
+                }
+              }
+            />
+          </div>
+          <div
+            className="box2_gap_horizontal_tiny"
+          />
+          <div
+            onClick={[Function]}
+            onMouseDown={[Function]}
+            onMouseUp={[Function]}
+            style={
+              Object {
+                "alignItems": "center",
+                "alignSelf": "center",
+                "backgroundColor": "#4C8EFF",
+                "borderRadius": 4,
+                "cursor": "pointer",
+                "display": "inline-block",
+                "flexDirection": "column",
+                "height": 32,
+                "justifyContent": "center",
+                "lineHeight": "inherit",
+                "minWidth": undefined,
+                "paddingLeft": 24,
+                "paddingRight": 24,
+                "position": "relative",
+                "textAlign": "left",
+                "transform": "none",
+                "transition": "none",
+              }
+            }
+          >
+            <div
+              style={
+                Object {
+                  "alignItems": "center",
+                  "display": "flex",
+                  "flexDirection": "row",
+                  "height": "100%",
+                  "justifyContent": "center",
+                  "position": "relative",
+                }
+              }
+            >
+              <span
+                className="text_BodyBig"
+                style={
+                  Object {
+                    "color": "#ffffff",
+                    "textAlign": "center",
+                    "whiteSpace": "pre",
+                  }
+                }
+              >
+                Search
+              </span>
             </div>
           </div>
           <div
-            className="box2_horizontal box2_centered"
-            style={
-              Object {
-                "flexShrink": 0,
-              }
-            }
+            className="box2_gap_horizontal_tiny"
           />
-        </div>
-        <div
-          className="box2_gap_horizontal_tiny"
-        />
-        <div
-          onClick={[Function]}
-          onMouseDown={[Function]}
-          onMouseUp={[Function]}
-          style={
-            Object {
-              "alignItems": "center",
-              "alignSelf": "center",
-              "backgroundColor": "#4C8EFF",
-              "borderRadius": 4,
-              "cursor": "pointer",
-              "display": "inline-block",
-              "flexDirection": "column",
-              "height": 32,
-              "justifyContent": "center",
-              "lineHeight": "inherit",
-              "minWidth": undefined,
-              "paddingLeft": 24,
-              "paddingRight": 24,
-              "position": "relative",
-              "textAlign": "left",
-              "transform": "none",
-              "transition": "none",
-            }
-          }
-        >
           <div
+            onClick={[Function]}
+            onMouseDown={[Function]}
+            onMouseUp={[Function]}
             style={
               Object {
                 "alignItems": "center",
-                "display": "flex",
-                "flexDirection": "row",
-                "height": "100%",
+                "alignSelf": "center",
+                "backgroundColor": "#e6e6e6",
+                "borderRadius": 4,
+                "cursor": "pointer",
+                "display": "inline-block",
+                "flexDirection": "column",
+                "height": 32,
                 "justifyContent": "center",
+                "lineHeight": "inherit",
+                "minWidth": undefined,
+                "paddingLeft": 24,
+                "paddingRight": 24,
                 "position": "relative",
+                "textAlign": "left",
+                "transform": "none",
+                "transition": "none",
               }
             }
           >
-            <span
-              className="text_BodyBig"
+            <div
               style={
                 Object {
-                  "color": "#ffffff",
-                  "textAlign": "center",
-                  "whiteSpace": "pre",
+                  "alignItems": "center",
+                  "display": "flex",
+                  "flexDirection": "row",
+                  "height": "100%",
+                  "justifyContent": "center",
+                  "position": "relative",
                 }
               }
             >
-              Search
-            </span>
+              <span
+                className="text_BodyBig"
+                style={
+                  Object {
+                    "color": "rgba(0, 0, 0, 0.85)",
+                    "textAlign": "center",
+                    "whiteSpace": "pre",
+                  }
+                }
+              >
+                Cancel
+              </span>
+            </div>
           </div>
         </div>
+      </div>
+    </div>
+    <div
+      id="modal-root"
+    />
+  </div>,
+  <div
+    pointerEvents="box-none"
+    style={
+      Object {
+        "position": "absolute",
+      }
+    }
+  />,
+]
+`;
+
+exports[`Storyshots Chat/Conversation/ThreadSearch No Results 1`] = `
+Array [
+  .emotion-0::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.emotion-0::-webkit-input-placeholder {
+  color: rgba(0,0,0,0.50);
+}
+
+.emotion-0::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+<div
+    style={
+      Object {
+        "height": "100%",
+        "width": "100%",
+      }
+    }
+  >
+    <div
+      style={
+        Object {
+          "maxWidth": 800,
+          "padding": 5,
+        }
+      }
+    >
+      <div
+        className="box2_vertical box2_fullWidth"
+      >
         <div
-          className="box2_gap_horizontal_tiny"
-        />
-        <div
-          onClick={null}
-          onMouseDown={[Function]}
-          onMouseUp={[Function]}
+          className="box2_horizontal box2_fullWidth"
           style={
             Object {
-              "alignItems": "center",
-              "alignSelf": "center",
-              "backgroundColor": "#e6e6e6",
-              "borderRadius": 4,
-              "display": "inline-block",
-              "flexDirection": "column",
-              "height": 32,
-              "justifyContent": "center",
-              "lineHeight": "inherit",
-              "minWidth": undefined,
-              "opacity": 0.3,
-              "paddingLeft": 24,
-              "paddingRight": 24,
-              "position": "relative",
-              "textAlign": "left",
-              "transform": "none",
-              "transition": "none",
+              "backgroundColor": "#F7F9FC",
+              "padding": 8,
             }
           }
         >
           <div
+            className="box2_horizontal box2_fullWidth"
             style={
               Object {
-                "alignItems": "center",
-                "display": "flex",
-                "flexDirection": "row",
-                "height": "100%",
-                "justifyContent": "center",
-                "position": "relative",
+                "backgroundColor": "#ffffff",
+                "borderColor": "rgba(0, 0, 0, 0.20)",
+                "borderRadius": 4,
+                "borderStyle": "solid",
+                "borderWidth": 1,
+                "justifyContent": "space-between",
+                "paddingBottom": 4,
+                "paddingLeft": 8,
+                "paddingRight": 8,
+                "paddingTop": 4,
               }
             }
           >
-            <span
-              className="text_BodyBig"
+            <div
+              className="box2_horizontal box2_fullWidth box2_centeredChildren"
+            >
+              <div>
+                <span
+                  className="icon color_black_50 icon-gen-iconfont-search"
+                  onClick={null}
+                />
+              </div>
+              <div
+                className="box2_gap_horizontal_xtiny"
+              />
+              <input
+                autoFocus={true}
+                className="emotion-0"
+                onBlur={[Function]}
+                onChange={[Function]}
+                onCompositionEnd={[Function]}
+                onCompositionStart={[Function]}
+                onFocus={[Function]}
+                onKeyDown={[Function]}
+                onKeyUp={[Function]}
+                placeholder="Search..."
+                style={
+                  Object {
+                    "WebkitFontSmoothing": "antialiased",
+                    "borderWidth": 0,
+                    "color": "rgba(0, 0, 0, 0.85)",
+                    "flex": 1,
+                    "fontFamily": "Keybase",
+                    "fontSize": 14,
+                    "fontWeight": 500,
+                    "lineHeight": "unset",
+                    "minWidth": 0,
+                    "outline": "none",
+                    "textRendering": "optimizeLegibility",
+                    "width": "100%",
+                  }
+                }
+              />
+            </div>
+            <div
+              className="box2_horizontal box2_centered"
               style={
                 Object {
-                  "color": "rgba(0, 0, 0, 0.85)",
-                  "textAlign": "center",
-                  "whiteSpace": "pre",
+                  "flexShrink": 0,
                 }
               }
             >
-              Cancel
-            </span>
+              <div
+                className="box2_horizontal box2_centered"
+              >
+                <span
+                  className="text_BodySmall"
+                  style={
+                    Object {
+                      "color": "rgba(0, 0, 0, 0.40)",
+                    }
+                  }
+                >
+                  No results
+                </span>
+                <div
+                  className="box2_gap_horizontal_tiny"
+                />
+                <div>
+                  <span
+                    className="icon color_black_50 hover_color_black icon-gen-iconfont-arrow-up"
+                    onClick={[Function]}
+                    style={
+                      Object {
+                        "cursor": "pointer",
+                      }
+                    }
+                  />
+                </div>
+                <div
+                  className="box2_gap_horizontal_tiny"
+                />
+                <div>
+                  <span
+                    className="icon color_black_50 hover_color_black icon-gen-iconfont-arrow-down"
+                    onClick={[Function]}
+                    style={
+                      Object {
+                        "cursor": "pointer",
+                      }
+                    }
+                  />
+                </div>
+              </div>
+            </div>
+          </div>
+          <div
+            className="box2_gap_horizontal_tiny"
+          />
+          <div
+            onClick={[Function]}
+            onMouseDown={[Function]}
+            onMouseUp={[Function]}
+            style={
+              Object {
+                "alignItems": "center",
+                "alignSelf": "center",
+                "backgroundColor": "#4C8EFF",
+                "borderRadius": 4,
+                "cursor": "pointer",
+                "display": "inline-block",
+                "flexDirection": "column",
+                "height": 32,
+                "justifyContent": "center",
+                "lineHeight": "inherit",
+                "minWidth": undefined,
+                "paddingLeft": 24,
+                "paddingRight": 24,
+                "position": "relative",
+                "textAlign": "left",
+                "transform": "none",
+                "transition": "none",
+              }
+            }
+          >
+            <div
+              style={
+                Object {
+                  "alignItems": "center",
+                  "display": "flex",
+                  "flexDirection": "row",
+                  "height": "100%",
+                  "justifyContent": "center",
+                  "position": "relative",
+                }
+              }
+            >
+              <span
+                className="text_BodyBig"
+                style={
+                  Object {
+                    "color": "#ffffff",
+                    "textAlign": "center",
+                    "whiteSpace": "pre",
+                  }
+                }
+              >
+                Search
+              </span>
+            </div>
+          </div>
+          <div
+            className="box2_gap_horizontal_tiny"
+          />
+          <div
+            onClick={[Function]}
+            onMouseDown={[Function]}
+            onMouseUp={[Function]}
+            style={
+              Object {
+                "alignItems": "center",
+                "alignSelf": "center",
+                "backgroundColor": "#e6e6e6",
+                "borderRadius": 4,
+                "cursor": "pointer",
+                "display": "inline-block",
+                "flexDirection": "column",
+                "height": 32,
+                "justifyContent": "center",
+                "lineHeight": "inherit",
+                "minWidth": undefined,
+                "paddingLeft": 24,
+                "paddingRight": 24,
+                "position": "relative",
+                "textAlign": "left",
+                "transform": "none",
+                "transition": "none",
+              }
+            }
+          >
+            <div
+              style={
+                Object {
+                  "alignItems": "center",
+                  "display": "flex",
+                  "flexDirection": "row",
+                  "height": "100%",
+                  "justifyContent": "center",
+                  "position": "relative",
+                }
+              }
+            >
+              <span
+                className="text_BodyBig"
+                style={
+                  Object {
+                    "color": "rgba(0, 0, 0, 0.85)",
+                    "textAlign": "center",
+                    "whiteSpace": "pre",
+                  }
+                }
+              >
+                Cancel
+              </span>
+            </div>
           </div>
         </div>
       </div>
@@ -28848,7 +29143,21 @@ Array [
 
 exports[`Storyshots Chat/Conversation/ThreadSearch Partial 1`] = `
 Array [
-  <div
+  .emotion-0::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.emotion-0::-webkit-input-placeholder {
+  color: rgba(0,0,0,0.50);
+}
+
+.emotion-0::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+<div
     style={
       Object {
         "height": "100%",
@@ -28865,57 +29174,49 @@ Array [
       }
     >
       <div
-        className="box2_horizontal box2_fullWidth"
-        style={
-          Object {
-            "backgroundColor": "#F7F9FC",
-            "padding": 8,
-          }
-        }
+        className="box2_vertical box2_fullWidth"
       >
         <div
           className="box2_horizontal box2_fullWidth"
           style={
             Object {
-              "backgroundColor": "#ffffff",
-              "borderColor": "rgba(0, 0, 0, 0.20)",
-              "borderRadius": 4,
-              "borderStyle": "solid",
-              "borderWidth": 1,
-              "justifyContent": "space-between",
-              "paddingBottom": 4,
-              "paddingLeft": 8,
-              "paddingRight": 8,
-              "paddingTop": 4,
+              "backgroundColor": "#F7F9FC",
+              "padding": 8,
             }
           }
         >
           <div
-            className="box2_horizontal box2_fullWidth box2_centeredChildren"
-          >
-            <div>
-              <span
-                className="icon color_black_50 icon-gen-iconfont-search"
-                onClick={null}
-              />
-            </div>
-            <div
-              className="box2_gap_horizontal_xtiny"
-            />
-            <div
-              style={
-                Object {
-                  "borderBottom": "1px solid rgba(0, 0, 0, 0)",
-                  "display": "flex",
-                  "flexDirection": "row",
-                  "width": "100%",
-                }
+            className="box2_horizontal box2_fullWidth"
+            style={
+              Object {
+                "backgroundColor": "#ffffff",
+                "borderColor": "rgba(0, 0, 0, 0.20)",
+                "borderRadius": 4,
+                "borderStyle": "solid",
+                "borderWidth": 1,
+                "justifyContent": "space-between",
+                "paddingBottom": 4,
+                "paddingLeft": 8,
+                "paddingRight": 8,
+                "paddingTop": 4,
               }
+            }
+          >
+            <div
+              className="box2_horizontal box2_fullWidth box2_centeredChildren"
             >
-              <style>
-                ::-webkit-input-placeholder { color: rgba(0,0,0,.4); }
-              </style>
+              <div>
+                <span
+                  className="icon color_black_50 icon-gen-iconfont-search"
+                  onClick={null}
+                />
+              </div>
+              <div
+                className="box2_gap_horizontal_xtiny"
+              />
               <input
+                autoFocus={true}
+                className="emotion-0"
                 onBlur={[Function]}
                 onChange={[Function]}
                 onCompositionEnd={[Function]}
@@ -28927,203 +29228,207 @@ Array [
                 style={
                   Object {
                     "WebkitFontSmoothing": "antialiased",
-                    "backgroundColor": "rgba(0, 0, 0, 0)",
-                    "border": "none",
+                    "borderWidth": 0,
                     "color": "rgba(0, 0, 0, 0.85)",
                     "flex": 1,
                     "fontFamily": "Keybase",
                     "fontSize": 14,
                     "fontWeight": 500,
-                    "height": 18,
-                    "lineHeight": "18px",
-                    "maxWidth": 460,
-                    "outlineWidth": 0,
-                    "textAlign": "left",
+                    "lineHeight": "unset",
+                    "minWidth": 0,
+                    "outline": "none",
                     "textRendering": "optimizeLegibility",
+                    "width": "100%",
                   }
                 }
-                type="text"
               />
+            </div>
+            <div
+              className="box2_horizontal box2_centered"
+              style={
+                Object {
+                  "flexShrink": 0,
+                }
+              }
+            >
+              <img
+                draggable="false"
+                onClick={null}
+                srcSet="icons/icon-progress-grey-static.png 1x, icons/icon-progress-grey-static@2x.png 2x"
+                style={
+                  Object {
+                    "height": 14,
+                    "userSelect": "none",
+                  }
+                }
+              />
+              <div
+                className="box2_gap_horizontal_tiny"
+              />
+              <div
+                className="box2_horizontal box2_centered"
+              >
+                <span
+                  className="text_BodySmall"
+                  style={
+                    Object {
+                      "color": "rgba(0, 0, 0, 0.40)",
+                    }
+                  }
+                >
+                  1 of 3
+                </span>
+                <div
+                  className="box2_gap_horizontal_tiny"
+                />
+                <div>
+                  <span
+                    className="icon color_black_50 hover_color_black icon-gen-iconfont-arrow-up"
+                    onClick={[Function]}
+                    style={
+                      Object {
+                        "cursor": "pointer",
+                      }
+                    }
+                  />
+                </div>
+                <div
+                  className="box2_gap_horizontal_tiny"
+                />
+                <div>
+                  <span
+                    className="icon color_black_50 hover_color_black icon-gen-iconfont-arrow-down"
+                    onClick={[Function]}
+                    style={
+                      Object {
+                        "cursor": "pointer",
+                      }
+                    }
+                  />
+                </div>
+              </div>
             </div>
           </div>
           <div
-            className="box2_horizontal box2_centered"
+            className="box2_gap_horizontal_tiny"
+          />
+          <div
+            onClick={null}
+            onMouseDown={[Function]}
+            onMouseUp={[Function]}
             style={
               Object {
-                "flexShrink": 0,
+                "alignItems": "center",
+                "alignSelf": "center",
+                "backgroundColor": "#4C8EFF",
+                "borderRadius": 4,
+                "display": "inline-block",
+                "flexDirection": "column",
+                "height": 32,
+                "justifyContent": "center",
+                "lineHeight": "inherit",
+                "minWidth": undefined,
+                "opacity": 0.3,
+                "paddingLeft": 24,
+                "paddingRight": 24,
+                "position": "relative",
+                "textAlign": "left",
+                "transform": "none",
+                "transition": "none",
               }
             }
           >
-            <img
-              draggable="false"
-              onClick={null}
-              srcSet="icons/icon-progress-grey-static.png 1x, icons/icon-progress-grey-static@2x.png 2x"
+            <div
               style={
                 Object {
-                  "height": 14,
-                  "userSelect": "none",
+                  "alignItems": "center",
+                  "display": "flex",
+                  "flexDirection": "row",
+                  "height": "100%",
+                  "justifyContent": "center",
+                  "position": "relative",
                 }
               }
-            />
-            <div
-              className="box2_gap_horizontal_tiny"
-            />
-            <div
-              className="box2_horizontal box2_centered"
             >
               <span
-                className="text_BodySmall"
+                className="text_BodyBig"
                 style={
                   Object {
-                    "color": "rgba(0, 0, 0, 0.40)",
+                    "color": "#ffffff",
+                    "textAlign": "center",
+                    "whiteSpace": "pre",
                   }
                 }
               >
-                4
-                 of 
-                8
+                Search
               </span>
-              <div
-                className="box2_gap_horizontal_tiny"
-              />
-              <div>
-                <span
-                  className="icon color_black_50 hover_color_black icon-gen-iconfont-arrow-up"
-                  onClick={[Function]}
-                  style={
-                    Object {
-                      "cursor": "pointer",
-                    }
+            </div>
+          </div>
+          <div
+            className="box2_gap_horizontal_tiny"
+          />
+          <div
+            onClick={[Function]}
+            onMouseDown={[Function]}
+            onMouseUp={[Function]}
+            style={
+              Object {
+                "alignItems": "center",
+                "alignSelf": "center",
+                "backgroundColor": "#e6e6e6",
+                "borderRadius": 4,
+                "cursor": "pointer",
+                "display": "inline-block",
+                "flexDirection": "column",
+                "height": 32,
+                "justifyContent": "center",
+                "lineHeight": "inherit",
+                "minWidth": undefined,
+                "paddingLeft": 24,
+                "paddingRight": 24,
+                "position": "relative",
+                "textAlign": "left",
+                "transform": "none",
+                "transition": "none",
+              }
+            }
+          >
+            <div
+              style={
+                Object {
+                  "alignItems": "center",
+                  "display": "flex",
+                  "flexDirection": "row",
+                  "height": "100%",
+                  "justifyContent": "center",
+                  "position": "relative",
+                }
+              }
+            >
+              <span
+                className="text_BodyBig"
+                style={
+                  Object {
+                    "color": "rgba(0, 0, 0, 0.85)",
+                    "textAlign": "center",
+                    "whiteSpace": "pre",
                   }
-                />
-              </div>
-              <div
-                className="box2_gap_horizontal_tiny"
-              />
-              <div>
-                <span
-                  className="icon color_black_50 hover_color_black icon-gen-iconfont-arrow-down"
-                  onClick={[Function]}
-                  style={
-                    Object {
-                      "cursor": "pointer",
-                    }
-                  }
-                />
-              </div>
+                }
+              >
+                Cancel
+              </span>
             </div>
           </div>
         </div>
         <div
-          className="box2_gap_horizontal_tiny"
-        />
-        <div
-          onClick={null}
-          onMouseDown={[Function]}
-          onMouseUp={[Function]}
           style={
             Object {
-              "alignItems": "center",
-              "alignSelf": "center",
-              "backgroundColor": "#4C8EFF",
-              "borderRadius": 4,
-              "display": "inline-block",
-              "flexDirection": "column",
-              "height": 32,
-              "justifyContent": "center",
-              "lineHeight": "inherit",
-              "minWidth": undefined,
-              "opacity": 0.3,
-              "paddingLeft": 24,
-              "paddingRight": 24,
-              "position": "relative",
-              "textAlign": "left",
-              "transform": "none",
-              "transition": "none",
+              "height": 0,
+              "overflow": "visible",
+              "width": 0,
             }
           }
-        >
-          <div
-            style={
-              Object {
-                "alignItems": "center",
-                "display": "flex",
-                "flexDirection": "row",
-                "height": "100%",
-                "justifyContent": "center",
-                "position": "relative",
-              }
-            }
-          >
-            <span
-              className="text_BodyBig"
-              style={
-                Object {
-                  "color": "#ffffff",
-                  "textAlign": "center",
-                  "whiteSpace": "pre",
-                }
-              }
-            >
-              Search
-            </span>
-          </div>
-        </div>
-        <div
-          className="box2_gap_horizontal_tiny"
         />
-        <div
-          onClick={[Function]}
-          onMouseDown={[Function]}
-          onMouseUp={[Function]}
-          style={
-            Object {
-              "alignItems": "center",
-              "alignSelf": "center",
-              "backgroundColor": "#e6e6e6",
-              "borderRadius": 4,
-              "cursor": "pointer",
-              "display": "inline-block",
-              "flexDirection": "column",
-              "height": 32,
-              "justifyContent": "center",
-              "lineHeight": "inherit",
-              "minWidth": undefined,
-              "paddingLeft": 24,
-              "paddingRight": 24,
-              "position": "relative",
-              "textAlign": "left",
-              "transform": "none",
-              "transition": "none",
-            }
-          }
-        >
-          <div
-            style={
-              Object {
-                "alignItems": "center",
-                "display": "flex",
-                "flexDirection": "row",
-                "height": "100%",
-                "justifyContent": "center",
-                "position": "relative",
-              }
-            }
-          >
-            <span
-              className="text_BodyBig"
-              style={
-                Object {
-                  "color": "rgba(0, 0, 0, 0.85)",
-                  "textAlign": "center",
-                  "whiteSpace": "pre",
-                }
-              }
-            >
-              Cancel
-            </span>
-          </div>
-        </div>
       </div>
     </div>
     <div
@@ -29143,7 +29448,21 @@ Array [
 
 exports[`Storyshots Chat/Conversation/ThreadSearch Started 1`] = `
 Array [
-  <div
+  .emotion-0::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.emotion-0::-webkit-input-placeholder {
+  color: rgba(0,0,0,0.50);
+}
+
+.emotion-0::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+<div
     style={
       Object {
         "height": "100%",
@@ -29160,57 +29479,49 @@ Array [
       }
     >
       <div
-        className="box2_horizontal box2_fullWidth"
-        style={
-          Object {
-            "backgroundColor": "#F7F9FC",
-            "padding": 8,
-          }
-        }
+        className="box2_vertical box2_fullWidth"
       >
         <div
           className="box2_horizontal box2_fullWidth"
           style={
             Object {
-              "backgroundColor": "#ffffff",
-              "borderColor": "rgba(0, 0, 0, 0.20)",
-              "borderRadius": 4,
-              "borderStyle": "solid",
-              "borderWidth": 1,
-              "justifyContent": "space-between",
-              "paddingBottom": 4,
-              "paddingLeft": 8,
-              "paddingRight": 8,
-              "paddingTop": 4,
+              "backgroundColor": "#F7F9FC",
+              "padding": 8,
             }
           }
         >
           <div
-            className="box2_horizontal box2_fullWidth box2_centeredChildren"
-          >
-            <div>
-              <span
-                className="icon color_black_50 icon-gen-iconfont-search"
-                onClick={null}
-              />
-            </div>
-            <div
-              className="box2_gap_horizontal_xtiny"
-            />
-            <div
-              style={
-                Object {
-                  "borderBottom": "1px solid rgba(0, 0, 0, 0)",
-                  "display": "flex",
-                  "flexDirection": "row",
-                  "width": "100%",
-                }
+            className="box2_horizontal box2_fullWidth"
+            style={
+              Object {
+                "backgroundColor": "#ffffff",
+                "borderColor": "rgba(0, 0, 0, 0.20)",
+                "borderRadius": 4,
+                "borderStyle": "solid",
+                "borderWidth": 1,
+                "justifyContent": "space-between",
+                "paddingBottom": 4,
+                "paddingLeft": 8,
+                "paddingRight": 8,
+                "paddingTop": 4,
               }
+            }
+          >
+            <div
+              className="box2_horizontal box2_fullWidth box2_centeredChildren"
             >
-              <style>
-                ::-webkit-input-placeholder { color: rgba(0,0,0,.4); }
-              </style>
+              <div>
+                <span
+                  className="icon color_black_50 icon-gen-iconfont-search"
+                  onClick={null}
+                />
+              </div>
+              <div
+                className="box2_gap_horizontal_xtiny"
+              />
               <input
+                autoFocus={true}
+                className="emotion-0"
                 onBlur={[Function]}
                 onChange={[Function]}
                 onCompositionEnd={[Function]}
@@ -29222,154 +29533,151 @@ Array [
                 style={
                   Object {
                     "WebkitFontSmoothing": "antialiased",
-                    "backgroundColor": "rgba(0, 0, 0, 0)",
-                    "border": "none",
+                    "borderWidth": 0,
                     "color": "rgba(0, 0, 0, 0.85)",
                     "flex": 1,
                     "fontFamily": "Keybase",
                     "fontSize": 14,
                     "fontWeight": 500,
-                    "height": 18,
-                    "lineHeight": "18px",
-                    "maxWidth": 460,
-                    "outlineWidth": 0,
-                    "textAlign": "left",
+                    "lineHeight": "unset",
+                    "minWidth": 0,
+                    "outline": "none",
                     "textRendering": "optimizeLegibility",
+                    "width": "100%",
                   }
                 }
-                type="text"
+              />
+            </div>
+            <div
+              className="box2_horizontal box2_centered"
+              style={
+                Object {
+                  "flexShrink": 0,
+                }
+              }
+            >
+              <img
+                draggable="false"
+                onClick={null}
+                srcSet="icons/icon-progress-grey-static.png 1x, icons/icon-progress-grey-static@2x.png 2x"
+                style={
+                  Object {
+                    "height": 14,
+                    "userSelect": "none",
+                  }
+                }
               />
             </div>
           </div>
           <div
-            className="box2_horizontal box2_centered"
-            style={
-              Object {
-                "flexShrink": 0,
-              }
-            }
-          >
-            <img
-              draggable="false"
-              onClick={null}
-              srcSet="icons/icon-progress-grey-static.png 1x, icons/icon-progress-grey-static@2x.png 2x"
-              style={
-                Object {
-                  "height": 14,
-                  "userSelect": "none",
-                }
-              }
-            />
-          </div>
-        </div>
-        <div
-          className="box2_gap_horizontal_tiny"
-        />
-        <div
-          onClick={null}
-          onMouseDown={[Function]}
-          onMouseUp={[Function]}
-          style={
-            Object {
-              "alignItems": "center",
-              "alignSelf": "center",
-              "backgroundColor": "#4C8EFF",
-              "borderRadius": 4,
-              "display": "inline-block",
-              "flexDirection": "column",
-              "height": 32,
-              "justifyContent": "center",
-              "lineHeight": "inherit",
-              "minWidth": undefined,
-              "opacity": 0.3,
-              "paddingLeft": 24,
-              "paddingRight": 24,
-              "position": "relative",
-              "textAlign": "left",
-              "transform": "none",
-              "transition": "none",
-            }
-          }
-        >
+            className="box2_gap_horizontal_tiny"
+          />
           <div
+            onClick={null}
+            onMouseDown={[Function]}
+            onMouseUp={[Function]}
             style={
               Object {
                 "alignItems": "center",
-                "display": "flex",
-                "flexDirection": "row",
-                "height": "100%",
+                "alignSelf": "center",
+                "backgroundColor": "#4C8EFF",
+                "borderRadius": 4,
+                "display": "inline-block",
+                "flexDirection": "column",
+                "height": 32,
                 "justifyContent": "center",
+                "lineHeight": "inherit",
+                "minWidth": undefined,
+                "opacity": 0.3,
+                "paddingLeft": 24,
+                "paddingRight": 24,
                 "position": "relative",
+                "textAlign": "left",
+                "transform": "none",
+                "transition": "none",
               }
             }
           >
-            <span
-              className="text_BodyBig"
+            <div
               style={
                 Object {
-                  "color": "#ffffff",
-                  "textAlign": "center",
-                  "whiteSpace": "pre",
+                  "alignItems": "center",
+                  "display": "flex",
+                  "flexDirection": "row",
+                  "height": "100%",
+                  "justifyContent": "center",
+                  "position": "relative",
                 }
               }
             >
-              Search
-            </span>
+              <span
+                className="text_BodyBig"
+                style={
+                  Object {
+                    "color": "#ffffff",
+                    "textAlign": "center",
+                    "whiteSpace": "pre",
+                  }
+                }
+              >
+                Search
+              </span>
+            </div>
           </div>
-        </div>
-        <div
-          className="box2_gap_horizontal_tiny"
-        />
-        <div
-          onClick={[Function]}
-          onMouseDown={[Function]}
-          onMouseUp={[Function]}
-          style={
-            Object {
-              "alignItems": "center",
-              "alignSelf": "center",
-              "backgroundColor": "#e6e6e6",
-              "borderRadius": 4,
-              "cursor": "pointer",
-              "display": "inline-block",
-              "flexDirection": "column",
-              "height": 32,
-              "justifyContent": "center",
-              "lineHeight": "inherit",
-              "minWidth": undefined,
-              "paddingLeft": 24,
-              "paddingRight": 24,
-              "position": "relative",
-              "textAlign": "left",
-              "transform": "none",
-              "transition": "none",
-            }
-          }
-        >
           <div
+            className="box2_gap_horizontal_tiny"
+          />
+          <div
+            onClick={[Function]}
+            onMouseDown={[Function]}
+            onMouseUp={[Function]}
             style={
               Object {
                 "alignItems": "center",
-                "display": "flex",
-                "flexDirection": "row",
-                "height": "100%",
+                "alignSelf": "center",
+                "backgroundColor": "#e6e6e6",
+                "borderRadius": 4,
+                "cursor": "pointer",
+                "display": "inline-block",
+                "flexDirection": "column",
+                "height": 32,
                 "justifyContent": "center",
+                "lineHeight": "inherit",
+                "minWidth": undefined,
+                "paddingLeft": 24,
+                "paddingRight": 24,
                 "position": "relative",
+                "textAlign": "left",
+                "transform": "none",
+                "transition": "none",
               }
             }
           >
-            <span
-              className="text_BodyBig"
+            <div
               style={
                 Object {
-                  "color": "rgba(0, 0, 0, 0.85)",
-                  "textAlign": "center",
-                  "whiteSpace": "pre",
+                  "alignItems": "center",
+                  "display": "flex",
+                  "flexDirection": "row",
+                  "height": "100%",
+                  "justifyContent": "center",
+                  "position": "relative",
                 }
               }
             >
-              Cancel
-            </span>
+              <span
+                className="text_BodyBig"
+                style={
+                  Object {
+                    "color": "rgba(0, 0, 0, 0.85)",
+                    "textAlign": "center",
+                    "whiteSpace": "pre",
+                  }
+                }
+              >
+                Cancel
+              </span>
+            </div>
           </div>
         </div>
       </div>
@@ -38580,6 +38888,17 @@ Array [
       </div>
       <div>
         <span
+          className="icon color_black_50 hover_color_black icon-gen-iconfont-search"
+          onClick={[Function]}
+          style={
+            Object {
+              "cursor": "pointer",
+            }
+          }
+        />
+      </div>
+      <div>
+        <span
           className="icon color_black_50 hover_color_black icon-gen-iconfont-folder-private"
           onClick={[Function]}
           style={
@@ -38665,6 +38984,17 @@ Array [
         >
           keybase
         </span>
+      </div>
+      <div>
+        <span
+          className="icon color_black_50 hover_color_black icon-gen-iconfont-search"
+          onClick={[Function]}
+          style={
+            Object {
+              "cursor": "pointer",
+            }
+          }
+        />
       </div>
       <div>
         <span
@@ -38776,6 +39106,18 @@ Array [
       </div>
       <div>
         <span
+          className="icon color_black_50 hover_color_black icon-gen-iconfont-search"
+          onClick={[Function]}
+          style={
+            Object {
+              "cursor": "pointer",
+              "marginLeft": 8,
+            }
+          }
+        />
+      </div>
+      <div>
+        <span
           className="icon color_black_50 hover_color_black icon-gen-iconfont-folder-private"
           onClick={[Function]}
           style={
@@ -38881,6 +39223,18 @@ Array [
             </span>
           </span>
         </span>
+      </div>
+      <div>
+        <span
+          className="icon color_black_50 hover_color_black icon-gen-iconfont-search"
+          onClick={[Function]}
+          style={
+            Object {
+              "cursor": "pointer",
+              "marginLeft": 8,
+            }
+          }
+        />
       </div>
       <div>
         <span
@@ -39003,6 +39357,18 @@ Array [
       </div>
       <div>
         <span
+          className="icon color_black_50 hover_color_black icon-gen-iconfont-search"
+          onClick={[Function]}
+          style={
+            Object {
+              "cursor": "pointer",
+              "marginLeft": 8,
+            }
+          }
+        />
+      </div>
+      <div>
+        <span
           className="icon color_black_50 hover_color_black icon-gen-iconfont-folder-private"
           onClick={[Function]}
           style={
@@ -39108,6 +39474,18 @@ Array [
             </span>
           </span>
         </span>
+      </div>
+      <div>
+        <span
+          className="icon color_black_50 hover_color_black icon-gen-iconfont-search"
+          onClick={[Function]}
+          style={
+            Object {
+              "cursor": "pointer",
+              "marginLeft": 8,
+            }
+          }
+        />
       </div>
       <div>
         <span

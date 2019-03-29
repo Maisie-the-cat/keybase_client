@@ -5,14 +5,13 @@ import * as Kb from '../../common-adapters'
 import * as Types from '../../constants/types/fs'
 import * as Flow from '../../util/flow'
 
-export type SortBarProps = {
-  folderIsPending: boolean,
+export type SortBarProps = {|
   sortByNameAsc?: ?() => void,
   sortByNameDesc?: ?() => void,
   sortByTimeAsc?: ?() => void,
   sortByTimeDesc?: ?() => void,
   sortSetting?: ?Types.SortSetting,
-}
+|}
 
 const getTextFromSortSetting = (sortSetting: Types.SortSetting) => {
   switch (sortSetting) {
@@ -76,41 +75,27 @@ const makeSortOptionItem = (sortSetting, onClick) => ({
   view: <SortOption mode="menu" sortSetting={sortSetting} />,
 })
 
-const SortBar = (props: SortBarProps & Kb.OverlayParentProps) => (
-  <Kb.Box2
-    direction="horizontal"
-    style={styles.sortBar}
-    gap="small"
-    gapStart={true}
-    gapEnd={true}
-    centerChildren={true}
-  >
-    {props.folderIsPending && <Kb.ProgressIndicator type="Small" />}
-    <Kb.Box style={styles.flex} />
-    {props.sortSetting && (
-      <>
-        <Kb.ClickableBox onClick={props.toggleShowingMenu} ref={props.setAttachmentRef}>
-          <SortOption mode="bar" sortSetting={props.sortSetting} />
-        </Kb.ClickableBox>
-        <Kb.FloatingMenu
-          attachTo={props.getAttachmentRef}
-          visible={props.showingMenu}
-          onHidden={props.toggleShowingMenu}
-          position="bottom right"
-          closeOnSelect={true}
-          items={[
-            ...(props.sortByNameAsc ? [makeSortOptionItem('name-asc', props.sortByNameAsc)] : []),
-            ...(props.sortByNameDesc ? [makeSortOptionItem('name-desc', props.sortByNameDesc)] : []),
-            ...(props.sortByTimeAsc ? [makeSortOptionItem('time-asc', props.sortByTimeAsc)] : []),
-            ...(props.sortByTimeDesc ? [makeSortOptionItem('time-desc', props.sortByTimeDesc)] : []),
-          ]}
-        />
-      </>
-    )}
-  </Kb.Box2>
-)
-
-export const height = Styles.isMobile ? 40 : 32
+const Sort = (props: SortBarProps & Kb.OverlayParentProps) =>
+  !!props.sortSetting && (
+    <>
+      <Kb.ClickableBox onClick={props.toggleShowingMenu} ref={props.setAttachmentRef}>
+        <SortOption mode="bar" sortSetting={props.sortSetting} />
+      </Kb.ClickableBox>
+      <Kb.FloatingMenu
+        attachTo={props.getAttachmentRef}
+        visible={props.showingMenu}
+        onHidden={props.toggleShowingMenu}
+        position="bottom right"
+        closeOnSelect={true}
+        items={[
+          ...(props.sortByNameAsc ? [makeSortOptionItem('name-asc', props.sortByNameAsc)] : []),
+          ...(props.sortByNameDesc ? [makeSortOptionItem('name-desc', props.sortByNameDesc)] : []),
+          ...(props.sortByTimeAsc ? [makeSortOptionItem('time-asc', props.sortByTimeAsc)] : []),
+          ...(props.sortByTimeDesc ? [makeSortOptionItem('time-desc', props.sortByTimeDesc)] : []),
+        ]}
+      />
+    </>
+  )
 
 const styles = Styles.styleSheetCreate({
   blueMobile: Styles.platformStyles({
@@ -118,11 +103,6 @@ const styles = Styles.styleSheetCreate({
       color: Styles.globalColors.blue,
     },
   }),
-  flex: {flex: 1},
-  sortBar: {
-    backgroundColor: Styles.globalColors.blue5,
-    height,
-  },
 })
 
-export default Kb.OverlayParentHOC(SortBar)
+export default Kb.OverlayParentHOC(Sort)

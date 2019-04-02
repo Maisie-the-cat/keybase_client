@@ -174950,7 +174950,21 @@ Array [
 
 exports[`Storyshots Files/Folder I am reset 1`] = `
 Array [
-  <div
+  .emotion-0::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.emotion-0::-webkit-input-placeholder {
+  color: rgba(0,0,0,0.50);
+}
+
+.emotion-0::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+<div
     style={
       Object {
         "height": "100%",
@@ -175202,91 +175216,125 @@ Array [
                     }
                   >
                     <div
-                      className="box2_horizontal box2_centered box2_centeredChildren"
+                      onClick={[Function]}
+                      onMouseDown={[Function]}
+                      onMouseUp={[Function]}
                       style={
                         Object {
-                          "backgroundColor": "rgba(0, 0, 0, 0.10)",
-                          "borderRadius": 4,
-                          "padding": 4,
+                          "alignItems": "stretch",
+                          "borderRadius": 0,
+                          "cursor": "pointer",
+                          "display": "flex",
+                          "flexDirection": "column",
+                          "height": undefined,
+                          "lineHeight": 0,
+                          "minWidth": undefined,
+                          "position": "relative",
+                          "textAlign": "left",
+                          "transform": "none",
+                          "transition": "none",
                         }
                       }
                     >
                       <div
-                        className="box2_gap_horizontal_tiny"
-                      />
-                      <div>
-                        <span
-                          className="icon color_black_35 icon-gen-iconfont-search"
-                          onClick={null}
-                        />
-                      </div>
-                      <div
-                        className="box2_gap_horizontal_tiny"
-                      />
-                      <div
-                        className="box2_gap_horizontal_tiny"
-                      />
-                      <div
+                        className="box2_horizontal box2_centered box2_centeredChildren"
                         style={
                           Object {
-                            "borderBottom": "1px solid rgba(0, 0, 0, 0)",
-                            "display": "flex",
-                            "flexDirection": "row",
-                            "width": "100%",
+                            "backgroundColor": "rgba(0, 0, 0, 0.10)",
+                            "borderRadius": 4,
+                            "marginLeft": 8,
+                            "marginRight": 8,
+                            "padding": 2,
                           }
                         }
                       >
-                        <style>
-                          ::-webkit-input-placeholder { color: rgba(0,0,0,.4); }
-                        </style>
-                        <input
-                          onBlur={[Function]}
-                          onChange={[Function]}
-                          onCompositionEnd={[Function]}
-                          onCompositionStart={[Function]}
-                          onFocus={[Function]}
-                          onKeyDown={[Function]}
-                          onKeyUp={[Function]}
-                          placeholder="Filter ..."
+                        <div
+                          className="box2_gap_horizontal_tiny"
+                        />
+                        <div
+                          className="box2_horizontal box2_centered"
                           style={
                             Object {
-                              "WebkitFontSmoothing": "antialiased",
-                              "backgroundColor": "rgba(0, 0, 0, 0)",
-                              "border": "none",
-                              "color": "rgba(0, 0, 0, 0.85)",
-                              "flex": 1,
-                              "fontFamily": "Keybase",
-                              "fontSize": 14,
-                              "fontWeight": 500,
-                              "height": 18,
-                              "lineHeight": "18px",
-                              "maxWidth": 460,
-                              "outlineWidth": 0,
-                              "textAlign": "left",
-                              "textRendering": "optimizeLegibility",
+                              "alignItems": "center",
+                              "backgroundColor": "#ffffff",
+                              "borderColor": "rgba(0, 0, 0, 0.10)",
+                              "borderRadius": 4,
+                              "borderStyle": "solid",
+                              "borderWidth": 0,
+                              "margin": 0,
+                              "padding": 4,
+                              "width": "100%",
                             }
                           }
-                          type="text"
-                          value=""
+                        >
+                          <div
+                            style={
+                              Object {
+                                "marginRight": 4,
+                              }
+                            }
+                          >
+                            <div>
+                              <span
+                                className="icon color_black_20 icon-gen-iconfont-search"
+                                onClick={null}
+                                style={
+                                  Object {
+                                    "display": "flex",
+                                    "fontSize": 14,
+                                  }
+                                }
+                              />
+                            </div>
+                          </div>
+                          <input
+                            className="emotion-0"
+                            onBlur={[Function]}
+                            onChange={[Function]}
+                            onCompositionEnd={[Function]}
+                            onCompositionStart={[Function]}
+                            onFocus={[Function]}
+                            onKeyDown={[Function]}
+                            onKeyUp={[Function]}
+                            placeholder="Filter ..."
+                            style={
+                              Object {
+                                "WebkitFontSmoothing": "antialiased",
+                                "backgroundColor": "rgba(0, 0, 0, 0)",
+                                "borderWidth": 0,
+                                "color": "rgba(0, 0, 0, 0.85)",
+                                "flex": 1,
+                                "fontFamily": "Keybase",
+                                "fontSize": 14,
+                                "fontWeight": 600,
+                                "lineHeight": "unset",
+                                "minWidth": 0,
+                                "outline": "none",
+                                "textRendering": "optimizeLegibility",
+                                "width": "100%",
+                              }
+                            }
+                            value=""
+                          />
+                        </div>
+                        <div
+                          className="box2_gap_horizontal_tiny"
+                        />
+                        <span
+                          className="text_BodySemibold"
+                          style={
+                            Object {
+                              "color": "rgba(0, 0, 0, 0.35)",
+                            }
+                          }
+                        >
+                          (
+                          F)
+                        </span>
+                        <div
+                          className="box2_gap_horizontal_tiny"
                         />
                       </div>
-                      <div
-                        className="box2_gap_horizontal_tiny"
-                      />
-                      <span
-                        className="text_BodySemibold"
-                        style={
-                          Object {
-                            "color": "rgba(0, 0, 0, 0.35)",
-                          }
-                        }
-                      >
-                        (
-                        F)
-                      </span>
-                      <div
-                        className="box2_gap_horizontal_tiny"
-                      />
                     </div>
                     <div
                       onMouseLeave={[Function]}
@@ -175942,7 +175990,21 @@ Array [
 
 exports[`Storyshots Files/Folder normal 1`] = `
 Array [
-  <div
+  .emotion-0::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.emotion-0::-webkit-input-placeholder {
+  color: rgba(0,0,0,0.50);
+}
+
+.emotion-0::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+<div
     style={
       Object {
         "height": "100%",
@@ -176194,91 +176256,125 @@ Array [
                     }
                   >
                     <div
-                      className="box2_horizontal box2_centered box2_centeredChildren"
+                      onClick={[Function]}
+                      onMouseDown={[Function]}
+                      onMouseUp={[Function]}
                       style={
                         Object {
-                          "backgroundColor": "rgba(0, 0, 0, 0.10)",
-                          "borderRadius": 4,
-                          "padding": 4,
+                          "alignItems": "stretch",
+                          "borderRadius": 0,
+                          "cursor": "pointer",
+                          "display": "flex",
+                          "flexDirection": "column",
+                          "height": undefined,
+                          "lineHeight": 0,
+                          "minWidth": undefined,
+                          "position": "relative",
+                          "textAlign": "left",
+                          "transform": "none",
+                          "transition": "none",
                         }
                       }
                     >
                       <div
-                        className="box2_gap_horizontal_tiny"
-                      />
-                      <div>
-                        <span
-                          className="icon color_black_35 icon-gen-iconfont-search"
-                          onClick={null}
-                        />
-                      </div>
-                      <div
-                        className="box2_gap_horizontal_tiny"
-                      />
-                      <div
-                        className="box2_gap_horizontal_tiny"
-                      />
-                      <div
+                        className="box2_horizontal box2_centered box2_centeredChildren"
                         style={
                           Object {
-                            "borderBottom": "1px solid rgba(0, 0, 0, 0)",
-                            "display": "flex",
-                            "flexDirection": "row",
-                            "width": "100%",
+                            "backgroundColor": "rgba(0, 0, 0, 0.10)",
+                            "borderRadius": 4,
+                            "marginLeft": 8,
+                            "marginRight": 8,
+                            "padding": 2,
                           }
                         }
                       >
-                        <style>
-                          ::-webkit-input-placeholder { color: rgba(0,0,0,.4); }
-                        </style>
-                        <input
-                          onBlur={[Function]}
-                          onChange={[Function]}
-                          onCompositionEnd={[Function]}
-                          onCompositionStart={[Function]}
-                          onFocus={[Function]}
-                          onKeyDown={[Function]}
-                          onKeyUp={[Function]}
-                          placeholder="Filter ..."
+                        <div
+                          className="box2_gap_horizontal_tiny"
+                        />
+                        <div
+                          className="box2_horizontal box2_centered"
                           style={
                             Object {
-                              "WebkitFontSmoothing": "antialiased",
-                              "backgroundColor": "rgba(0, 0, 0, 0)",
-                              "border": "none",
-                              "color": "rgba(0, 0, 0, 0.85)",
-                              "flex": 1,
-                              "fontFamily": "Keybase",
-                              "fontSize": 14,
-                              "fontWeight": 500,
-                              "height": 18,
-                              "lineHeight": "18px",
-                              "maxWidth": 460,
-                              "outlineWidth": 0,
-                              "textAlign": "left",
-                              "textRendering": "optimizeLegibility",
+                              "alignItems": "center",
+                              "backgroundColor": "#ffffff",
+                              "borderColor": "rgba(0, 0, 0, 0.10)",
+                              "borderRadius": 4,
+                              "borderStyle": "solid",
+                              "borderWidth": 0,
+                              "margin": 0,
+                              "padding": 4,
+                              "width": "100%",
                             }
                           }
-                          type="text"
-                          value=""
+                        >
+                          <div
+                            style={
+                              Object {
+                                "marginRight": 4,
+                              }
+                            }
+                          >
+                            <div>
+                              <span
+                                className="icon color_black_20 icon-gen-iconfont-search"
+                                onClick={null}
+                                style={
+                                  Object {
+                                    "display": "flex",
+                                    "fontSize": 14,
+                                  }
+                                }
+                              />
+                            </div>
+                          </div>
+                          <input
+                            className="emotion-0"
+                            onBlur={[Function]}
+                            onChange={[Function]}
+                            onCompositionEnd={[Function]}
+                            onCompositionStart={[Function]}
+                            onFocus={[Function]}
+                            onKeyDown={[Function]}
+                            onKeyUp={[Function]}
+                            placeholder="Filter ..."
+                            style={
+                              Object {
+                                "WebkitFontSmoothing": "antialiased",
+                                "backgroundColor": "rgba(0, 0, 0, 0)",
+                                "borderWidth": 0,
+                                "color": "rgba(0, 0, 0, 0.85)",
+                                "flex": 1,
+                                "fontFamily": "Keybase",
+                                "fontSize": 14,
+                                "fontWeight": 600,
+                                "lineHeight": "unset",
+                                "minWidth": 0,
+                                "outline": "none",
+                                "textRendering": "optimizeLegibility",
+                                "width": "100%",
+                              }
+                            }
+                            value=""
+                          />
+                        </div>
+                        <div
+                          className="box2_gap_horizontal_tiny"
+                        />
+                        <span
+                          className="text_BodySemibold"
+                          style={
+                            Object {
+                              "color": "rgba(0, 0, 0, 0.35)",
+                            }
+                          }
+                        >
+                          (
+                          F)
+                        </span>
+                        <div
+                          className="box2_gap_horizontal_tiny"
                         />
                       </div>
-                      <div
-                        className="box2_gap_horizontal_tiny"
-                      />
-                      <span
-                        className="text_BodySemibold"
-                        style={
-                          Object {
-                            "color": "rgba(0, 0, 0, 0.35)",
-                          }
-                        }
-                      >
-                        (
-                        F)
-                      </span>
-                      <div
-                        className="box2_gap_horizontal_tiny"
-                      />
                     </div>
                     <div
                       onMouseLeave={[Function]}
@@ -176918,7 +177014,21 @@ Array [
 
 exports[`Storyshots Files/Folder others reset 1`] = `
 Array [
-  <div
+  .emotion-0::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.emotion-0::-webkit-input-placeholder {
+  color: rgba(0,0,0,0.50);
+}
+
+.emotion-0::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+<div
     style={
       Object {
         "height": "100%",
@@ -177170,91 +177280,125 @@ Array [
                     }
                   >
                     <div
-                      className="box2_horizontal box2_centered box2_centeredChildren"
+                      onClick={[Function]}
+                      onMouseDown={[Function]}
+                      onMouseUp={[Function]}
                       style={
                         Object {
-                          "backgroundColor": "rgba(0, 0, 0, 0.10)",
-                          "borderRadius": 4,
-                          "padding": 4,
+                          "alignItems": "stretch",
+                          "borderRadius": 0,
+                          "cursor": "pointer",
+                          "display": "flex",
+                          "flexDirection": "column",
+                          "height": undefined,
+                          "lineHeight": 0,
+                          "minWidth": undefined,
+                          "position": "relative",
+                          "textAlign": "left",
+                          "transform": "none",
+                          "transition": "none",
                         }
                       }
                     >
                       <div
-                        className="box2_gap_horizontal_tiny"
-                      />
-                      <div>
-                        <span
-                          className="icon color_black_35 icon-gen-iconfont-search"
-                          onClick={null}
-                        />
-                      </div>
-                      <div
-                        className="box2_gap_horizontal_tiny"
-                      />
-                      <div
-                        className="box2_gap_horizontal_tiny"
-                      />
-                      <div
+                        className="box2_horizontal box2_centered box2_centeredChildren"
                         style={
                           Object {
-                            "borderBottom": "1px solid rgba(0, 0, 0, 0)",
-                            "display": "flex",
-                            "flexDirection": "row",
-                            "width": "100%",
+                            "backgroundColor": "rgba(0, 0, 0, 0.10)",
+                            "borderRadius": 4,
+                            "marginLeft": 8,
+                            "marginRight": 8,
+                            "padding": 2,
                           }
                         }
                       >
-                        <style>
-                          ::-webkit-input-placeholder { color: rgba(0,0,0,.4); }
-                        </style>
-                        <input
-                          onBlur={[Function]}
-                          onChange={[Function]}
-                          onCompositionEnd={[Function]}
-                          onCompositionStart={[Function]}
-                          onFocus={[Function]}
-                          onKeyDown={[Function]}
-                          onKeyUp={[Function]}
-                          placeholder="Filter ..."
+                        <div
+                          className="box2_gap_horizontal_tiny"
+                        />
+                        <div
+                          className="box2_horizontal box2_centered"
                           style={
                             Object {
-                              "WebkitFontSmoothing": "antialiased",
-                              "backgroundColor": "rgba(0, 0, 0, 0)",
-                              "border": "none",
-                              "color": "rgba(0, 0, 0, 0.85)",
-                              "flex": 1,
-                              "fontFamily": "Keybase",
-                              "fontSize": 14,
-                              "fontWeight": 500,
-                              "height": 18,
-                              "lineHeight": "18px",
-                              "maxWidth": 460,
-                              "outlineWidth": 0,
-                              "textAlign": "left",
-                              "textRendering": "optimizeLegibility",
+                              "alignItems": "center",
+                              "backgroundColor": "#ffffff",
+                              "borderColor": "rgba(0, 0, 0, 0.10)",
+                              "borderRadius": 4,
+                              "borderStyle": "solid",
+                              "borderWidth": 0,
+                              "margin": 0,
+                              "padding": 4,
+                              "width": "100%",
                             }
                           }
-                          type="text"
-                          value=""
+                        >
+                          <div
+                            style={
+                              Object {
+                                "marginRight": 4,
+                              }
+                            }
+                          >
+                            <div>
+                              <span
+                                className="icon color_black_20 icon-gen-iconfont-search"
+                                onClick={null}
+                                style={
+                                  Object {
+                                    "display": "flex",
+                                    "fontSize": 14,
+                                  }
+                                }
+                              />
+                            </div>
+                          </div>
+                          <input
+                            className="emotion-0"
+                            onBlur={[Function]}
+                            onChange={[Function]}
+                            onCompositionEnd={[Function]}
+                            onCompositionStart={[Function]}
+                            onFocus={[Function]}
+                            onKeyDown={[Function]}
+                            onKeyUp={[Function]}
+                            placeholder="Filter ..."
+                            style={
+                              Object {
+                                "WebkitFontSmoothing": "antialiased",
+                                "backgroundColor": "rgba(0, 0, 0, 0)",
+                                "borderWidth": 0,
+                                "color": "rgba(0, 0, 0, 0.85)",
+                                "flex": 1,
+                                "fontFamily": "Keybase",
+                                "fontSize": 14,
+                                "fontWeight": 600,
+                                "lineHeight": "unset",
+                                "minWidth": 0,
+                                "outline": "none",
+                                "textRendering": "optimizeLegibility",
+                                "width": "100%",
+                              }
+                            }
+                            value=""
+                          />
+                        </div>
+                        <div
+                          className="box2_gap_horizontal_tiny"
+                        />
+                        <span
+                          className="text_BodySemibold"
+                          style={
+                            Object {
+                              "color": "rgba(0, 0, 0, 0.35)",
+                            }
+                          }
+                        >
+                          (
+                          F)
+                        </span>
+                        <div
+                          className="box2_gap_horizontal_tiny"
                         />
                       </div>
-                      <div
-                        className="box2_gap_horizontal_tiny"
-                      />
-                      <span
-                        className="text_BodySemibold"
-                        style={
-                          Object {
-                            "color": "rgba(0, 0, 0, 0.35)",
-                          }
-                        }
-                      >
-                        (
-                        F)
-                      </span>
-                      <div
-                        className="box2_gap_horizontal_tiny"
-                      />
                     </div>
                     <div
                       onMouseLeave={[Function]}
@@ -177894,7 +178038,21 @@ Array [
 
 exports[`Storyshots Files/Folder with SystemFileManagerIntegrationBanner 1`] = `
 Array [
-  <div
+  .emotion-0::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.emotion-0::-webkit-input-placeholder {
+  color: rgba(0,0,0,0.50);
+}
+
+.emotion-0::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+<div
     style={
       Object {
         "height": "100%",
@@ -178146,91 +178304,125 @@ Array [
                     }
                   >
                     <div
-                      className="box2_horizontal box2_centered box2_centeredChildren"
+                      onClick={[Function]}
+                      onMouseDown={[Function]}
+                      onMouseUp={[Function]}
                       style={
                         Object {
-                          "backgroundColor": "rgba(0, 0, 0, 0.10)",
-                          "borderRadius": 4,
-                          "padding": 4,
+                          "alignItems": "stretch",
+                          "borderRadius": 0,
+                          "cursor": "pointer",
+                          "display": "flex",
+                          "flexDirection": "column",
+                          "height": undefined,
+                          "lineHeight": 0,
+                          "minWidth": undefined,
+                          "position": "relative",
+                          "textAlign": "left",
+                          "transform": "none",
+                          "transition": "none",
                         }
                       }
                     >
                       <div
-                        className="box2_gap_horizontal_tiny"
-                      />
-                      <div>
-                        <span
-                          className="icon color_black_35 icon-gen-iconfont-search"
-                          onClick={null}
-                        />
-                      </div>
-                      <div
-                        className="box2_gap_horizontal_tiny"
-                      />
-                      <div
-                        className="box2_gap_horizontal_tiny"
-                      />
-                      <div
+                        className="box2_horizontal box2_centered box2_centeredChildren"
                         style={
                           Object {
-                            "borderBottom": "1px solid rgba(0, 0, 0, 0)",
-                            "display": "flex",
-                            "flexDirection": "row",
-                            "width": "100%",
+                            "backgroundColor": "rgba(0, 0, 0, 0.10)",
+                            "borderRadius": 4,
+                            "marginLeft": 8,
+                            "marginRight": 8,
+                            "padding": 2,
                           }
                         }
                       >
-                        <style>
-                          ::-webkit-input-placeholder { color: rgba(0,0,0,.4); }
-                        </style>
-                        <input
-                          onBlur={[Function]}
-                          onChange={[Function]}
-                          onCompositionEnd={[Function]}
-                          onCompositionStart={[Function]}
-                          onFocus={[Function]}
-                          onKeyDown={[Function]}
-                          onKeyUp={[Function]}
-                          placeholder="Filter ..."
+                        <div
+                          className="box2_gap_horizontal_tiny"
+                        />
+                        <div
+                          className="box2_horizontal box2_centered"
                           style={
                             Object {
-                              "WebkitFontSmoothing": "antialiased",
-                              "backgroundColor": "rgba(0, 0, 0, 0)",
-                              "border": "none",
-                              "color": "rgba(0, 0, 0, 0.85)",
-                              "flex": 1,
-                              "fontFamily": "Keybase",
-                              "fontSize": 14,
-                              "fontWeight": 500,
-                              "height": 18,
-                              "lineHeight": "18px",
-                              "maxWidth": 460,
-                              "outlineWidth": 0,
-                              "textAlign": "left",
-                              "textRendering": "optimizeLegibility",
+                              "alignItems": "center",
+                              "backgroundColor": "#ffffff",
+                              "borderColor": "rgba(0, 0, 0, 0.10)",
+                              "borderRadius": 4,
+                              "borderStyle": "solid",
+                              "borderWidth": 0,
+                              "margin": 0,
+                              "padding": 4,
+                              "width": "100%",
                             }
                           }
-                          type="text"
-                          value=""
+                        >
+                          <div
+                            style={
+                              Object {
+                                "marginRight": 4,
+                              }
+                            }
+                          >
+                            <div>
+                              <span
+                                className="icon color_black_20 icon-gen-iconfont-search"
+                                onClick={null}
+                                style={
+                                  Object {
+                                    "display": "flex",
+                                    "fontSize": 14,
+                                  }
+                                }
+                              />
+                            </div>
+                          </div>
+                          <input
+                            className="emotion-0"
+                            onBlur={[Function]}
+                            onChange={[Function]}
+                            onCompositionEnd={[Function]}
+                            onCompositionStart={[Function]}
+                            onFocus={[Function]}
+                            onKeyDown={[Function]}
+                            onKeyUp={[Function]}
+                            placeholder="Filter ..."
+                            style={
+                              Object {
+                                "WebkitFontSmoothing": "antialiased",
+                                "backgroundColor": "rgba(0, 0, 0, 0)",
+                                "borderWidth": 0,
+                                "color": "rgba(0, 0, 0, 0.85)",
+                                "flex": 1,
+                                "fontFamily": "Keybase",
+                                "fontSize": 14,
+                                "fontWeight": 600,
+                                "lineHeight": "unset",
+                                "minWidth": 0,
+                                "outline": "none",
+                                "textRendering": "optimizeLegibility",
+                                "width": "100%",
+                              }
+                            }
+                            value=""
+                          />
+                        </div>
+                        <div
+                          className="box2_gap_horizontal_tiny"
+                        />
+                        <span
+                          className="text_BodySemibold"
+                          style={
+                            Object {
+                              "color": "rgba(0, 0, 0, 0.35)",
+                            }
+                          }
+                        >
+                          (
+                          F)
+                        </span>
+                        <div
+                          className="box2_gap_horizontal_tiny"
                         />
                       </div>
-                      <div
-                        className="box2_gap_horizontal_tiny"
-                      />
-                      <span
-                        className="text_BodySemibold"
-                        style={
-                          Object {
-                            "color": "rgba(0, 0, 0, 0.35)",
-                          }
-                        }
-                      >
-                        (
-                        F)
-                      </span>
-                      <div
-                        className="box2_gap_horizontal_tiny"
-                      />
                     </div>
                     <div
                       onMouseLeave={[Function]}
@@ -181269,7 +181461,21 @@ Array [
 
 exports[`Storyshots Files/Headers Header 1`] = `
 Array [
-  <div
+  .emotion-0::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.emotion-0::-webkit-input-placeholder {
+  color: rgba(0,0,0,0.50);
+}
+
+.emotion-0::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+<div
     style={
       Object {
         "height": "100%",
@@ -181467,91 +181673,125 @@ Array [
             }
           >
             <div
-              className="box2_horizontal box2_centered box2_centeredChildren"
+              onClick={[Function]}
+              onMouseDown={[Function]}
+              onMouseUp={[Function]}
               style={
                 Object {
-                  "backgroundColor": "rgba(0, 0, 0, 0.10)",
-                  "borderRadius": 4,
-                  "padding": 4,
+                  "alignItems": "stretch",
+                  "borderRadius": 0,
+                  "cursor": "pointer",
+                  "display": "flex",
+                  "flexDirection": "column",
+                  "height": undefined,
+                  "lineHeight": 0,
+                  "minWidth": undefined,
+                  "position": "relative",
+                  "textAlign": "left",
+                  "transform": "none",
+                  "transition": "none",
                 }
               }
             >
               <div
-                className="box2_gap_horizontal_tiny"
-              />
-              <div>
-                <span
-                  className="icon color_black_35 icon-gen-iconfont-search"
-                  onClick={null}
-                />
-              </div>
-              <div
-                className="box2_gap_horizontal_tiny"
-              />
-              <div
-                className="box2_gap_horizontal_tiny"
-              />
-              <div
+                className="box2_horizontal box2_centered box2_centeredChildren"
                 style={
                   Object {
-                    "borderBottom": "1px solid rgba(0, 0, 0, 0)",
-                    "display": "flex",
-                    "flexDirection": "row",
-                    "width": "100%",
+                    "backgroundColor": "rgba(0, 0, 0, 0.10)",
+                    "borderRadius": 4,
+                    "marginLeft": 8,
+                    "marginRight": 8,
+                    "padding": 2,
                   }
                 }
               >
-                <style>
-                  ::-webkit-input-placeholder { color: rgba(0,0,0,.4); }
-                </style>
-                <input
-                  onBlur={[Function]}
-                  onChange={[Function]}
-                  onCompositionEnd={[Function]}
-                  onCompositionStart={[Function]}
-                  onFocus={[Function]}
-                  onKeyDown={[Function]}
-                  onKeyUp={[Function]}
-                  placeholder="Filter ..."
+                <div
+                  className="box2_gap_horizontal_tiny"
+                />
+                <div
+                  className="box2_horizontal box2_centered"
                   style={
                     Object {
-                      "WebkitFontSmoothing": "antialiased",
-                      "backgroundColor": "rgba(0, 0, 0, 0)",
-                      "border": "none",
-                      "color": "rgba(0, 0, 0, 0.85)",
-                      "flex": 1,
-                      "fontFamily": "Keybase",
-                      "fontSize": 14,
-                      "fontWeight": 500,
-                      "height": 18,
-                      "lineHeight": "18px",
-                      "maxWidth": 460,
-                      "outlineWidth": 0,
-                      "textAlign": "left",
-                      "textRendering": "optimizeLegibility",
+                      "alignItems": "center",
+                      "backgroundColor": "#ffffff",
+                      "borderColor": "rgba(0, 0, 0, 0.10)",
+                      "borderRadius": 4,
+                      "borderStyle": "solid",
+                      "borderWidth": 0,
+                      "margin": 0,
+                      "padding": 4,
+                      "width": "100%",
                     }
                   }
-                  type="text"
-                  value=""
+                >
+                  <div
+                    style={
+                      Object {
+                        "marginRight": 4,
+                      }
+                    }
+                  >
+                    <div>
+                      <span
+                        className="icon color_black_20 icon-gen-iconfont-search"
+                        onClick={null}
+                        style={
+                          Object {
+                            "display": "flex",
+                            "fontSize": 14,
+                          }
+                        }
+                      />
+                    </div>
+                  </div>
+                  <input
+                    className="emotion-0"
+                    onBlur={[Function]}
+                    onChange={[Function]}
+                    onCompositionEnd={[Function]}
+                    onCompositionStart={[Function]}
+                    onFocus={[Function]}
+                    onKeyDown={[Function]}
+                    onKeyUp={[Function]}
+                    placeholder="Filter ..."
+                    style={
+                      Object {
+                        "WebkitFontSmoothing": "antialiased",
+                        "backgroundColor": "rgba(0, 0, 0, 0)",
+                        "borderWidth": 0,
+                        "color": "rgba(0, 0, 0, 0.85)",
+                        "flex": 1,
+                        "fontFamily": "Keybase",
+                        "fontSize": 14,
+                        "fontWeight": 600,
+                        "lineHeight": "unset",
+                        "minWidth": 0,
+                        "outline": "none",
+                        "textRendering": "optimizeLegibility",
+                        "width": "100%",
+                      }
+                    }
+                    value=""
+                  />
+                </div>
+                <div
+                  className="box2_gap_horizontal_tiny"
+                />
+                <span
+                  className="text_BodySemibold"
+                  style={
+                    Object {
+                      "color": "rgba(0, 0, 0, 0.35)",
+                    }
+                  }
+                >
+                  (
+                  F)
+                </span>
+                <div
+                  className="box2_gap_horizontal_tiny"
                 />
               </div>
-              <div
-                className="box2_gap_horizontal_tiny"
-              />
-              <span
-                className="text_BodySemibold"
-                style={
-                  Object {
-                    "color": "rgba(0, 0, 0, 0.35)",
-                  }
-                }
-              >
-                (
-                F)
-              </span>
-              <div
-                className="box2_gap_horizontal_tiny"
-              />
             </div>
             <div
               onMouseLeave={[Function]}
@@ -181817,7 +182057,21 @@ Array [
 
 exports[`Storyshots Files/NavHeaders /keybase/team 1`] = `
 Array [
-  <div
+  .emotion-0::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.emotion-0::-webkit-input-placeholder {
+  color: rgba(0,0,0,0.50);
+}
+
+.emotion-0::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+<div
     style={
       Object {
         "height": "100%",
@@ -181955,91 +182209,125 @@ Array [
               }
             >
               <div
-                className="box2_horizontal box2_centered box2_centeredChildren"
+                onClick={[Function]}
+                onMouseDown={[Function]}
+                onMouseUp={[Function]}
                 style={
                   Object {
-                    "backgroundColor": "rgba(0, 0, 0, 0.10)",
-                    "borderRadius": 4,
-                    "padding": 4,
+                    "alignItems": "stretch",
+                    "borderRadius": 0,
+                    "cursor": "pointer",
+                    "display": "flex",
+                    "flexDirection": "column",
+                    "height": undefined,
+                    "lineHeight": 0,
+                    "minWidth": undefined,
+                    "position": "relative",
+                    "textAlign": "left",
+                    "transform": "none",
+                    "transition": "none",
                   }
                 }
               >
                 <div
-                  className="box2_gap_horizontal_tiny"
-                />
-                <div>
-                  <span
-                    className="icon color_black_35 icon-gen-iconfont-search"
-                    onClick={null}
-                  />
-                </div>
-                <div
-                  className="box2_gap_horizontal_tiny"
-                />
-                <div
-                  className="box2_gap_horizontal_tiny"
-                />
-                <div
+                  className="box2_horizontal box2_centered box2_centeredChildren"
                   style={
                     Object {
-                      "borderBottom": "1px solid rgba(0, 0, 0, 0)",
-                      "display": "flex",
-                      "flexDirection": "row",
-                      "width": "100%",
+                      "backgroundColor": "rgba(0, 0, 0, 0.10)",
+                      "borderRadius": 4,
+                      "marginLeft": 8,
+                      "marginRight": 8,
+                      "padding": 2,
                     }
                   }
                 >
-                  <style>
-                    ::-webkit-input-placeholder { color: rgba(0,0,0,.4); }
-                  </style>
-                  <input
-                    onBlur={[Function]}
-                    onChange={[Function]}
-                    onCompositionEnd={[Function]}
-                    onCompositionStart={[Function]}
-                    onFocus={[Function]}
-                    onKeyDown={[Function]}
-                    onKeyUp={[Function]}
-                    placeholder="Filter ..."
+                  <div
+                    className="box2_gap_horizontal_tiny"
+                  />
+                  <div
+                    className="box2_horizontal box2_centered"
                     style={
                       Object {
-                        "WebkitFontSmoothing": "antialiased",
-                        "backgroundColor": "rgba(0, 0, 0, 0)",
-                        "border": "none",
-                        "color": "rgba(0, 0, 0, 0.85)",
-                        "flex": 1,
-                        "fontFamily": "Keybase",
-                        "fontSize": 14,
-                        "fontWeight": 500,
-                        "height": 18,
-                        "lineHeight": "18px",
-                        "maxWidth": 460,
-                        "outlineWidth": 0,
-                        "textAlign": "left",
-                        "textRendering": "optimizeLegibility",
+                        "alignItems": "center",
+                        "backgroundColor": "#ffffff",
+                        "borderColor": "rgba(0, 0, 0, 0.10)",
+                        "borderRadius": 4,
+                        "borderStyle": "solid",
+                        "borderWidth": 0,
+                        "margin": 0,
+                        "padding": 4,
+                        "width": "100%",
                       }
                     }
-                    type="text"
-                    value=""
+                  >
+                    <div
+                      style={
+                        Object {
+                          "marginRight": 4,
+                        }
+                      }
+                    >
+                      <div>
+                        <span
+                          className="icon color_black_20 icon-gen-iconfont-search"
+                          onClick={null}
+                          style={
+                            Object {
+                              "display": "flex",
+                              "fontSize": 14,
+                            }
+                          }
+                        />
+                      </div>
+                    </div>
+                    <input
+                      className="emotion-0"
+                      onBlur={[Function]}
+                      onChange={[Function]}
+                      onCompositionEnd={[Function]}
+                      onCompositionStart={[Function]}
+                      onFocus={[Function]}
+                      onKeyDown={[Function]}
+                      onKeyUp={[Function]}
+                      placeholder="Filter ..."
+                      style={
+                        Object {
+                          "WebkitFontSmoothing": "antialiased",
+                          "backgroundColor": "rgba(0, 0, 0, 0)",
+                          "borderWidth": 0,
+                          "color": "rgba(0, 0, 0, 0.85)",
+                          "flex": 1,
+                          "fontFamily": "Keybase",
+                          "fontSize": 14,
+                          "fontWeight": 600,
+                          "lineHeight": "unset",
+                          "minWidth": 0,
+                          "outline": "none",
+                          "textRendering": "optimizeLegibility",
+                          "width": "100%",
+                        }
+                      }
+                      value=""
+                    />
+                  </div>
+                  <div
+                    className="box2_gap_horizontal_tiny"
+                  />
+                  <span
+                    className="text_BodySemibold"
+                    style={
+                      Object {
+                        "color": "rgba(0, 0, 0, 0.35)",
+                      }
+                    }
+                  >
+                    (
+                    F)
+                  </span>
+                  <div
+                    className="box2_gap_horizontal_tiny"
                   />
                 </div>
-                <div
-                  className="box2_gap_horizontal_tiny"
-                />
-                <span
-                  className="text_BodySemibold"
-                  style={
-                    Object {
-                      "color": "rgba(0, 0, 0, 0.35)",
-                    }
-                  }
-                >
-                  (
-                  F)
-                </span>
-                <div
-                  className="box2_gap_horizontal_tiny"
-                />
               </div>
               <div
                 onMouseLeave={[Function]}
@@ -182117,7 +182405,21 @@ Array [
 
 exports[`Storyshots Files/NavHeaders /keybase/team/kbkbfstest 1`] = `
 Array [
-  <div
+  .emotion-0::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.emotion-0::-webkit-input-placeholder {
+  color: rgba(0,0,0,0.50);
+}
+
+.emotion-0::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+<div
     style={
       Object {
         "height": "100%",
@@ -182277,91 +182579,125 @@ Array [
               }
             >
               <div
-                className="box2_horizontal box2_centered box2_centeredChildren"
+                onClick={[Function]}
+                onMouseDown={[Function]}
+                onMouseUp={[Function]}
                 style={
                   Object {
-                    "backgroundColor": "rgba(0, 0, 0, 0.10)",
-                    "borderRadius": 4,
-                    "padding": 4,
+                    "alignItems": "stretch",
+                    "borderRadius": 0,
+                    "cursor": "pointer",
+                    "display": "flex",
+                    "flexDirection": "column",
+                    "height": undefined,
+                    "lineHeight": 0,
+                    "minWidth": undefined,
+                    "position": "relative",
+                    "textAlign": "left",
+                    "transform": "none",
+                    "transition": "none",
                   }
                 }
               >
                 <div
-                  className="box2_gap_horizontal_tiny"
-                />
-                <div>
-                  <span
-                    className="icon color_black_35 icon-gen-iconfont-search"
-                    onClick={null}
-                  />
-                </div>
-                <div
-                  className="box2_gap_horizontal_tiny"
-                />
-                <div
-                  className="box2_gap_horizontal_tiny"
-                />
-                <div
+                  className="box2_horizontal box2_centered box2_centeredChildren"
                   style={
                     Object {
-                      "borderBottom": "1px solid rgba(0, 0, 0, 0)",
-                      "display": "flex",
-                      "flexDirection": "row",
-                      "width": "100%",
+                      "backgroundColor": "rgba(0, 0, 0, 0.10)",
+                      "borderRadius": 4,
+                      "marginLeft": 8,
+                      "marginRight": 8,
+                      "padding": 2,
                     }
                   }
                 >
-                  <style>
-                    ::-webkit-input-placeholder { color: rgba(0,0,0,.4); }
-                  </style>
-                  <input
-                    onBlur={[Function]}
-                    onChange={[Function]}
-                    onCompositionEnd={[Function]}
-                    onCompositionStart={[Function]}
-                    onFocus={[Function]}
-                    onKeyDown={[Function]}
-                    onKeyUp={[Function]}
-                    placeholder="Filter ..."
+                  <div
+                    className="box2_gap_horizontal_tiny"
+                  />
+                  <div
+                    className="box2_horizontal box2_centered"
                     style={
                       Object {
-                        "WebkitFontSmoothing": "antialiased",
-                        "backgroundColor": "rgba(0, 0, 0, 0)",
-                        "border": "none",
-                        "color": "rgba(0, 0, 0, 0.85)",
-                        "flex": 1,
-                        "fontFamily": "Keybase",
-                        "fontSize": 14,
-                        "fontWeight": 500,
-                        "height": 18,
-                        "lineHeight": "18px",
-                        "maxWidth": 460,
-                        "outlineWidth": 0,
-                        "textAlign": "left",
-                        "textRendering": "optimizeLegibility",
+                        "alignItems": "center",
+                        "backgroundColor": "#ffffff",
+                        "borderColor": "rgba(0, 0, 0, 0.10)",
+                        "borderRadius": 4,
+                        "borderStyle": "solid",
+                        "borderWidth": 0,
+                        "margin": 0,
+                        "padding": 4,
+                        "width": "100%",
                       }
                     }
-                    type="text"
-                    value=""
+                  >
+                    <div
+                      style={
+                        Object {
+                          "marginRight": 4,
+                        }
+                      }
+                    >
+                      <div>
+                        <span
+                          className="icon color_black_20 icon-gen-iconfont-search"
+                          onClick={null}
+                          style={
+                            Object {
+                              "display": "flex",
+                              "fontSize": 14,
+                            }
+                          }
+                        />
+                      </div>
+                    </div>
+                    <input
+                      className="emotion-0"
+                      onBlur={[Function]}
+                      onChange={[Function]}
+                      onCompositionEnd={[Function]}
+                      onCompositionStart={[Function]}
+                      onFocus={[Function]}
+                      onKeyDown={[Function]}
+                      onKeyUp={[Function]}
+                      placeholder="Filter ..."
+                      style={
+                        Object {
+                          "WebkitFontSmoothing": "antialiased",
+                          "backgroundColor": "rgba(0, 0, 0, 0)",
+                          "borderWidth": 0,
+                          "color": "rgba(0, 0, 0, 0.85)",
+                          "flex": 1,
+                          "fontFamily": "Keybase",
+                          "fontSize": 14,
+                          "fontWeight": 600,
+                          "lineHeight": "unset",
+                          "minWidth": 0,
+                          "outline": "none",
+                          "textRendering": "optimizeLegibility",
+                          "width": "100%",
+                        }
+                      }
+                      value=""
+                    />
+                  </div>
+                  <div
+                    className="box2_gap_horizontal_tiny"
+                  />
+                  <span
+                    className="text_BodySemibold"
+                    style={
+                      Object {
+                        "color": "rgba(0, 0, 0, 0.35)",
+                      }
+                    }
+                  >
+                    (
+                    F)
+                  </span>
+                  <div
+                    className="box2_gap_horizontal_tiny"
                   />
                 </div>
-                <div
-                  className="box2_gap_horizontal_tiny"
-                />
-                <span
-                  className="text_BodySemibold"
-                  style={
-                    Object {
-                      "color": "rgba(0, 0, 0, 0.35)",
-                    }
-                  }
-                >
-                  (
-                  F)
-                </span>
-                <div
-                  className="box2_gap_horizontal_tiny"
-                />
               </div>
               <div
                 onClick={null}
@@ -182524,7 +182860,21 @@ Array [
 
 exports[`Storyshots Files/NavHeaders /keybase/team/kbkbfstest/folder 1`] = `
 Array [
-  <div
+  .emotion-0::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.emotion-0::-webkit-input-placeholder {
+  color: rgba(0,0,0,0.50);
+}
+
+.emotion-0::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+<div
     style={
       Object {
         "height": "100%",
@@ -182695,91 +183045,125 @@ Array [
               }
             >
               <div
-                className="box2_horizontal box2_centered box2_centeredChildren"
+                onClick={[Function]}
+                onMouseDown={[Function]}
+                onMouseUp={[Function]}
                 style={
                   Object {
-                    "backgroundColor": "rgba(0, 0, 0, 0.10)",
-                    "borderRadius": 4,
-                    "padding": 4,
+                    "alignItems": "stretch",
+                    "borderRadius": 0,
+                    "cursor": "pointer",
+                    "display": "flex",
+                    "flexDirection": "column",
+                    "height": undefined,
+                    "lineHeight": 0,
+                    "minWidth": undefined,
+                    "position": "relative",
+                    "textAlign": "left",
+                    "transform": "none",
+                    "transition": "none",
                   }
                 }
               >
                 <div
-                  className="box2_gap_horizontal_tiny"
-                />
-                <div>
-                  <span
-                    className="icon color_black_35 icon-gen-iconfont-search"
-                    onClick={null}
-                  />
-                </div>
-                <div
-                  className="box2_gap_horizontal_tiny"
-                />
-                <div
-                  className="box2_gap_horizontal_tiny"
-                />
-                <div
+                  className="box2_horizontal box2_centered box2_centeredChildren"
                   style={
                     Object {
-                      "borderBottom": "1px solid rgba(0, 0, 0, 0)",
-                      "display": "flex",
-                      "flexDirection": "row",
-                      "width": "100%",
+                      "backgroundColor": "rgba(0, 0, 0, 0.10)",
+                      "borderRadius": 4,
+                      "marginLeft": 8,
+                      "marginRight": 8,
+                      "padding": 2,
                     }
                   }
                 >
-                  <style>
-                    ::-webkit-input-placeholder { color: rgba(0,0,0,.4); }
-                  </style>
-                  <input
-                    onBlur={[Function]}
-                    onChange={[Function]}
-                    onCompositionEnd={[Function]}
-                    onCompositionStart={[Function]}
-                    onFocus={[Function]}
-                    onKeyDown={[Function]}
-                    onKeyUp={[Function]}
-                    placeholder="Filter ..."
+                  <div
+                    className="box2_gap_horizontal_tiny"
+                  />
+                  <div
+                    className="box2_horizontal box2_centered"
                     style={
                       Object {
-                        "WebkitFontSmoothing": "antialiased",
-                        "backgroundColor": "rgba(0, 0, 0, 0)",
-                        "border": "none",
-                        "color": "rgba(0, 0, 0, 0.85)",
-                        "flex": 1,
-                        "fontFamily": "Keybase",
-                        "fontSize": 14,
-                        "fontWeight": 500,
-                        "height": 18,
-                        "lineHeight": "18px",
-                        "maxWidth": 460,
-                        "outlineWidth": 0,
-                        "textAlign": "left",
-                        "textRendering": "optimizeLegibility",
+                        "alignItems": "center",
+                        "backgroundColor": "#ffffff",
+                        "borderColor": "rgba(0, 0, 0, 0.10)",
+                        "borderRadius": 4,
+                        "borderStyle": "solid",
+                        "borderWidth": 0,
+                        "margin": 0,
+                        "padding": 4,
+                        "width": "100%",
                       }
                     }
-                    type="text"
-                    value=""
+                  >
+                    <div
+                      style={
+                        Object {
+                          "marginRight": 4,
+                        }
+                      }
+                    >
+                      <div>
+                        <span
+                          className="icon color_black_20 icon-gen-iconfont-search"
+                          onClick={null}
+                          style={
+                            Object {
+                              "display": "flex",
+                              "fontSize": 14,
+                            }
+                          }
+                        />
+                      </div>
+                    </div>
+                    <input
+                      className="emotion-0"
+                      onBlur={[Function]}
+                      onChange={[Function]}
+                      onCompositionEnd={[Function]}
+                      onCompositionStart={[Function]}
+                      onFocus={[Function]}
+                      onKeyDown={[Function]}
+                      onKeyUp={[Function]}
+                      placeholder="Filter ..."
+                      style={
+                        Object {
+                          "WebkitFontSmoothing": "antialiased",
+                          "backgroundColor": "rgba(0, 0, 0, 0)",
+                          "borderWidth": 0,
+                          "color": "rgba(0, 0, 0, 0.85)",
+                          "flex": 1,
+                          "fontFamily": "Keybase",
+                          "fontSize": 14,
+                          "fontWeight": 600,
+                          "lineHeight": "unset",
+                          "minWidth": 0,
+                          "outline": "none",
+                          "textRendering": "optimizeLegibility",
+                          "width": "100%",
+                        }
+                      }
+                      value=""
+                    />
+                  </div>
+                  <div
+                    className="box2_gap_horizontal_tiny"
+                  />
+                  <span
+                    className="text_BodySemibold"
+                    style={
+                      Object {
+                        "color": "rgba(0, 0, 0, 0.35)",
+                      }
+                    }
+                  >
+                    (
+                    F)
+                  </span>
+                  <div
+                    className="box2_gap_horizontal_tiny"
                   />
                 </div>
-                <div
-                  className="box2_gap_horizontal_tiny"
-                />
-                <span
-                  className="text_BodySemibold"
-                  style={
-                    Object {
-                      "color": "rgba(0, 0, 0, 0.35)",
-                    }
-                  }
-                >
-                  (
-                  F)
-                </span>
-                <div
-                  className="box2_gap_horizontal_tiny"
-                />
               </div>
               <div
                 onClick={null}
@@ -182965,7 +183349,21 @@ Array [
 
 exports[`Storyshots Files/NavHeaders /keybase/team/kbkbfstest/folder/pic.jpg 1`] = `
 Array [
-  <div
+  .emotion-0::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.emotion-0::-webkit-input-placeholder {
+  color: rgba(0,0,0,0.50);
+}
+
+.emotion-0::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+<div
     style={
       Object {
         "height": "100%",
@@ -183136,91 +183534,125 @@ Array [
               }
             >
               <div
-                className="box2_horizontal box2_centered box2_centeredChildren"
+                onClick={[Function]}
+                onMouseDown={[Function]}
+                onMouseUp={[Function]}
                 style={
                   Object {
-                    "backgroundColor": "rgba(0, 0, 0, 0.10)",
-                    "borderRadius": 4,
-                    "padding": 4,
+                    "alignItems": "stretch",
+                    "borderRadius": 0,
+                    "cursor": "pointer",
+                    "display": "flex",
+                    "flexDirection": "column",
+                    "height": undefined,
+                    "lineHeight": 0,
+                    "minWidth": undefined,
+                    "position": "relative",
+                    "textAlign": "left",
+                    "transform": "none",
+                    "transition": "none",
                   }
                 }
               >
                 <div
-                  className="box2_gap_horizontal_tiny"
-                />
-                <div>
-                  <span
-                    className="icon color_black_35 icon-gen-iconfont-search"
-                    onClick={null}
-                  />
-                </div>
-                <div
-                  className="box2_gap_horizontal_tiny"
-                />
-                <div
-                  className="box2_gap_horizontal_tiny"
-                />
-                <div
+                  className="box2_horizontal box2_centered box2_centeredChildren"
                   style={
                     Object {
-                      "borderBottom": "1px solid rgba(0, 0, 0, 0)",
-                      "display": "flex",
-                      "flexDirection": "row",
-                      "width": "100%",
+                      "backgroundColor": "rgba(0, 0, 0, 0.10)",
+                      "borderRadius": 4,
+                      "marginLeft": 8,
+                      "marginRight": 8,
+                      "padding": 2,
                     }
                   }
                 >
-                  <style>
-                    ::-webkit-input-placeholder { color: rgba(0,0,0,.4); }
-                  </style>
-                  <input
-                    onBlur={[Function]}
-                    onChange={[Function]}
-                    onCompositionEnd={[Function]}
-                    onCompositionStart={[Function]}
-                    onFocus={[Function]}
-                    onKeyDown={[Function]}
-                    onKeyUp={[Function]}
-                    placeholder="Filter ..."
+                  <div
+                    className="box2_gap_horizontal_tiny"
+                  />
+                  <div
+                    className="box2_horizontal box2_centered"
                     style={
                       Object {
-                        "WebkitFontSmoothing": "antialiased",
-                        "backgroundColor": "rgba(0, 0, 0, 0)",
-                        "border": "none",
-                        "color": "rgba(0, 0, 0, 0.85)",
-                        "flex": 1,
-                        "fontFamily": "Keybase",
-                        "fontSize": 14,
-                        "fontWeight": 500,
-                        "height": 18,
-                        "lineHeight": "18px",
-                        "maxWidth": 460,
-                        "outlineWidth": 0,
-                        "textAlign": "left",
-                        "textRendering": "optimizeLegibility",
+                        "alignItems": "center",
+                        "backgroundColor": "#ffffff",
+                        "borderColor": "rgba(0, 0, 0, 0.10)",
+                        "borderRadius": 4,
+                        "borderStyle": "solid",
+                        "borderWidth": 0,
+                        "margin": 0,
+                        "padding": 4,
+                        "width": "100%",
                       }
                     }
-                    type="text"
-                    value=""
+                  >
+                    <div
+                      style={
+                        Object {
+                          "marginRight": 4,
+                        }
+                      }
+                    >
+                      <div>
+                        <span
+                          className="icon color_black_20 icon-gen-iconfont-search"
+                          onClick={null}
+                          style={
+                            Object {
+                              "display": "flex",
+                              "fontSize": 14,
+                            }
+                          }
+                        />
+                      </div>
+                    </div>
+                    <input
+                      className="emotion-0"
+                      onBlur={[Function]}
+                      onChange={[Function]}
+                      onCompositionEnd={[Function]}
+                      onCompositionStart={[Function]}
+                      onFocus={[Function]}
+                      onKeyDown={[Function]}
+                      onKeyUp={[Function]}
+                      placeholder="Filter ..."
+                      style={
+                        Object {
+                          "WebkitFontSmoothing": "antialiased",
+                          "backgroundColor": "rgba(0, 0, 0, 0)",
+                          "borderWidth": 0,
+                          "color": "rgba(0, 0, 0, 0.85)",
+                          "flex": 1,
+                          "fontFamily": "Keybase",
+                          "fontSize": 14,
+                          "fontWeight": 600,
+                          "lineHeight": "unset",
+                          "minWidth": 0,
+                          "outline": "none",
+                          "textRendering": "optimizeLegibility",
+                          "width": "100%",
+                        }
+                      }
+                      value=""
+                    />
+                  </div>
+                  <div
+                    className="box2_gap_horizontal_tiny"
+                  />
+                  <span
+                    className="text_BodySemibold"
+                    style={
+                      Object {
+                        "color": "rgba(0, 0, 0, 0.35)",
+                      }
+                    }
+                  >
+                    (
+                    F)
+                  </span>
+                  <div
+                    className="box2_gap_horizontal_tiny"
                   />
                 </div>
-                <div
-                  className="box2_gap_horizontal_tiny"
-                />
-                <span
-                  className="text_BodySemibold"
-                  style={
-                    Object {
-                      "color": "rgba(0, 0, 0, 0.35)",
-                    }
-                  }
-                >
-                  (
-                  F)
-                </span>
-                <div
-                  className="box2_gap_horizontal_tiny"
-                />
               </div>
               <div
                 onClick={null}

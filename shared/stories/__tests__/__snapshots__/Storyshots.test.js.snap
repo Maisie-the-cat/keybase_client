@@ -177508,7 +177508,7 @@ Array [
               }
             >
               <div
-                className="box2_horizontal box2_centered box2_centeredChildren"
+                className="box2_horizontal box2_fullWidth box2_alignItems_center"
                 style={
                   Object {
                     "backgroundColor": "#F7F9FC",
@@ -177516,6 +177516,16 @@ Array [
                   }
                 }
               >
+                <div
+                  className="box2_gap_horizontal_small"
+                />
+                <div
+                  style={
+                    Object {
+                      "flex": 1,
+                    }
+                  }
+                />
                 <div
                   className="box2_gap_horizontal_small"
                 />
@@ -177528,16 +177538,6 @@ Array [
                       "height": 24,
                       "userSelect": "none",
                       "width": 24,
-                    }
-                  }
-                />
-                <div
-                  className="box2_gap_horizontal_small"
-                />
-                <div
-                  style={
-                    Object {
-                      "flex": 1,
                     }
                   }
                 />
@@ -177630,7 +177630,7 @@ Array [
               }
             >
               <div
-                className="box2_horizontal box2_centered box2_centeredChildren"
+                className="box2_horizontal box2_fullWidth box2_alignItems_center"
                 style={
                   Object {
                     "backgroundColor": "#F7F9FC",
@@ -177638,6 +177638,16 @@ Array [
                   }
                 }
               >
+                <div
+                  className="box2_gap_horizontal_small"
+                />
+                <div
+                  style={
+                    Object {
+                      "flex": 1,
+                    }
+                  }
+                />
                 <div
                   className="box2_gap_horizontal_small"
                 />
@@ -177650,16 +177660,6 @@ Array [
                       "height": 24,
                       "userSelect": "none",
                       "width": 24,
-                    }
-                  }
-                />
-                <div
-                  className="box2_gap_horizontal_small"
-                />
-                <div
-                  style={
-                    Object {
-                      "flex": 1,
                     }
                   }
                 />
@@ -177752,7 +177752,7 @@ Array [
               }
             >
               <div
-                className="box2_horizontal box2_centered box2_centeredChildren"
+                className="box2_horizontal box2_fullWidth box2_alignItems_center"
                 style={
                   Object {
                     "backgroundColor": "#F7F9FC",
@@ -177760,6 +177760,85 @@ Array [
                   }
                 }
               >
+                <div
+                  className="box2_gap_horizontal_small"
+                />
+                <div
+                  onClick={[Function]}
+                  onMouseDown={[Function]}
+                  onMouseUp={[Function]}
+                  style={
+                    Object {
+                      "alignItems": "center",
+                      "borderRadius": 0,
+                      "cursor": "pointer",
+                      "display": "flex",
+                      "flexDirection": "row",
+                      "height": undefined,
+                      "lineHeight": 0,
+                      "minHeight": 24,
+                      "minWidth": undefined,
+                      "position": "relative",
+                      "textAlign": "left",
+                      "transform": "none",
+                      "transition": "none",
+                    }
+                  }
+                >
+                  <div
+                    style={
+                      Object {
+                        "alignItems": "center",
+                        "backgroundColor": "#37BD99",
+                        "borderRadius": 8,
+                        "display": "flex",
+                        "flexDirection": "row",
+                        "flexShrink": 0,
+                        "height": 16,
+                        "marginRight": 10,
+                        "paddingLeft": 10,
+                        "transition": "all 100ms ease-in-out",
+                        "width": 24,
+                      }
+                    }
+                  >
+                    <div
+                      style={
+                        Object {
+                          "backgroundColor": "#ffffff",
+                          "borderRadius": 6,
+                          "height": 12,
+                          "width": 12,
+                        }
+                      }
+                    />
+                  </div>
+                  <div
+                    className="box2_vertical box2_centered"
+                    style={
+                      Object {
+                        "flexShrink": 1,
+                      }
+                    }
+                  >
+                    <span
+                      className="text_BodySemibold"
+                      style={Object {}}
+                    >
+                      Sync on this device
+                    </span>
+                  </div>
+                </div>
+                <div
+                  className="box2_gap_horizontal_small"
+                />
+                <div
+                  style={
+                    Object {
+                      "flex": 1,
+                    }
+                  }
+                />
                 <div
                   className="box2_gap_horizontal_small"
                 />
@@ -177772,16 +177851,6 @@ Array [
                       "height": 24,
                       "userSelect": "none",
                       "width": 24,
-                    }
-                  }
-                />
-                <div
-                  className="box2_gap_horizontal_small"
-                />
-                <div
-                  style={
-                    Object {
-                      "flex": 1,
                     }
                   }
                 />
@@ -187296,6 +187365,7 @@ Array [
             Object {
               "alignItems": "center",
               "height": 40,
+              "justifyContent": "space-between",
               "padding": 12,
             }
           }
@@ -187312,6 +187382,79 @@ Array [
                 }
               }
             />
+          </div>
+          <div
+            className="box2_horizontal box2_centered box2_alignItems_center"
+          >
+            <div
+              style={
+                Object {
+                  "height": 12,
+                  "position": "relative",
+                  "width": 12,
+                }
+              }
+            >
+              <div
+                style={
+                  Object {
+                    "backgroundColor": "#ffffff",
+                    "height": 12,
+                    "left": 6,
+                    "position": "absolute",
+                    "width": 6,
+                  }
+                }
+              />
+              <div
+                style={
+                  Object {
+                    "height": 12,
+                    "left": 0,
+                    "position": "absolute",
+                    "transform": "rotate(241.20000000000002deg)",
+                    "width": 12,
+                  }
+                }
+              >
+                <div
+                  style={
+                    Object {
+                      "backgroundColor": "#4C8EFF",
+                      "borderBottomLeftRadius": 6,
+                      "borderTopLeftRadius": 6,
+                      "height": 12,
+                      "left": 0,
+                      "position": "absolute",
+                      "width": 6,
+                    }
+                  }
+                />
+              </div>
+              <div
+                style={
+                  Object {
+                    "backgroundColor": "#4C8EFF",
+                    "borderBottomRightRadius": 6,
+                    "borderTopRightRadius": 6,
+                    "height": 12,
+                    "left": 6,
+                    "position": "absolute",
+                    "width": 6,
+                  }
+                }
+              />
+            </div>
+            <span
+              className="text_BodyTiny"
+              style={
+                Object {
+                  "marginLeft": 5,
+                }
+              }
+            >
+              Syncing Folders...
+            </span>
           </div>
         </div>
         <div
@@ -187490,6 +187633,7 @@ Array [
             Object {
               "alignItems": "center",
               "height": 40,
+              "justifyContent": "space-between",
               "padding": 12,
             }
           }
@@ -187506,6 +187650,79 @@ Array [
                 }
               }
             />
+          </div>
+          <div
+            className="box2_horizontal box2_centered box2_alignItems_center"
+          >
+            <div
+              style={
+                Object {
+                  "height": 12,
+                  "position": "relative",
+                  "width": 12,
+                }
+              }
+            >
+              <div
+                style={
+                  Object {
+                    "backgroundColor": "#ffffff",
+                    "height": 12,
+                    "left": 6,
+                    "position": "absolute",
+                    "width": 6,
+                  }
+                }
+              />
+              <div
+                style={
+                  Object {
+                    "height": 12,
+                    "left": 0,
+                    "position": "absolute",
+                    "transform": "rotate(241.20000000000002deg)",
+                    "width": 12,
+                  }
+                }
+              >
+                <div
+                  style={
+                    Object {
+                      "backgroundColor": "#4C8EFF",
+                      "borderBottomLeftRadius": 6,
+                      "borderTopLeftRadius": 6,
+                      "height": 12,
+                      "left": 0,
+                      "position": "absolute",
+                      "width": 6,
+                    }
+                  }
+                />
+              </div>
+              <div
+                style={
+                  Object {
+                    "backgroundColor": "#4C8EFF",
+                    "borderBottomRightRadius": 6,
+                    "borderTopRightRadius": 6,
+                    "height": 12,
+                    "left": 6,
+                    "position": "absolute",
+                    "width": 6,
+                  }
+                }
+              />
+            </div>
+            <span
+              className="text_BodyTiny"
+              style={
+                Object {
+                  "marginLeft": 5,
+                }
+              }
+            >
+              Syncing Folders...
+            </span>
           </div>
         </div>
         <div
@@ -187875,6 +188092,7 @@ Array [
             Object {
               "alignItems": "center",
               "height": 40,
+              "justifyContent": "space-between",
               "padding": 12,
             }
           }
@@ -187891,6 +188109,79 @@ Array [
                 }
               }
             />
+          </div>
+          <div
+            className="box2_horizontal box2_centered box2_alignItems_center"
+          >
+            <div
+              style={
+                Object {
+                  "height": 12,
+                  "position": "relative",
+                  "width": 12,
+                }
+              }
+            >
+              <div
+                style={
+                  Object {
+                    "backgroundColor": "#ffffff",
+                    "height": 12,
+                    "left": 6,
+                    "position": "absolute",
+                    "width": 6,
+                  }
+                }
+              />
+              <div
+                style={
+                  Object {
+                    "height": 12,
+                    "left": 0,
+                    "position": "absolute",
+                    "transform": "rotate(241.20000000000002deg)",
+                    "width": 12,
+                  }
+                }
+              >
+                <div
+                  style={
+                    Object {
+                      "backgroundColor": "#4C8EFF",
+                      "borderBottomLeftRadius": 6,
+                      "borderTopLeftRadius": 6,
+                      "height": 12,
+                      "left": 0,
+                      "position": "absolute",
+                      "width": 6,
+                    }
+                  }
+                />
+              </div>
+              <div
+                style={
+                  Object {
+                    "backgroundColor": "#4C8EFF",
+                    "borderBottomRightRadius": 6,
+                    "borderTopRightRadius": 6,
+                    "height": 12,
+                    "left": 6,
+                    "position": "absolute",
+                    "width": 6,
+                  }
+                }
+              />
+            </div>
+            <span
+              className="text_BodyTiny"
+              style={
+                Object {
+                  "marginLeft": 5,
+                }
+              }
+            >
+              Syncing Folders...
+            </span>
           </div>
         </div>
         <div
@@ -188127,13 +188418,15 @@ Array [
                 </div>
               </div>
               <div
+                className=""
                 onClick={null}
                 onMouseDown={[Function]}
+                onMouseEnter={[Function]}
+                onMouseLeave={[Function]}
                 onMouseUp={[Function]}
                 style={
                   Object {
                     "alignItems": "center",
-                    "alignSelf": "center",
                     "backgroundColor": "#4C8EFF",
                     "borderRadius": 4,
                     "display": "inline-block",
@@ -188152,6 +188445,9 @@ Array [
                 }
               >
                 <div
+                  className="button__underlay button__underlay_black10"
+                />
+                <div
                   style={
                     Object {
                       "alignItems": "center",
@@ -188159,6 +188455,7 @@ Array [
                       "flexDirection": "row",
                       "height": "100%",
                       "justifyContent": "center",
+                      "pointerEvents": "none",
                       "position": "relative",
                     }
                   }
@@ -188367,6 +188664,7 @@ Array [
             Object {
               "alignItems": "center",
               "height": 40,
+              "justifyContent": "space-between",
               "padding": 12,
             }
           }
@@ -188383,6 +188681,79 @@ Array [
                 }
               }
             />
+          </div>
+          <div
+            className="box2_horizontal box2_centered box2_alignItems_center"
+          >
+            <div
+              style={
+                Object {
+                  "height": 12,
+                  "position": "relative",
+                  "width": 12,
+                }
+              }
+            >
+              <div
+                style={
+                  Object {
+                    "backgroundColor": "#ffffff",
+                    "height": 12,
+                    "left": 6,
+                    "position": "absolute",
+                    "width": 6,
+                  }
+                }
+              />
+              <div
+                style={
+                  Object {
+                    "height": 12,
+                    "left": 0,
+                    "position": "absolute",
+                    "transform": "rotate(241.20000000000002deg)",
+                    "width": 12,
+                  }
+                }
+              >
+                <div
+                  style={
+                    Object {
+                      "backgroundColor": "#4C8EFF",
+                      "borderBottomLeftRadius": 6,
+                      "borderTopLeftRadius": 6,
+                      "height": 12,
+                      "left": 0,
+                      "position": "absolute",
+                      "width": 6,
+                    }
+                  }
+                />
+              </div>
+              <div
+                style={
+                  Object {
+                    "backgroundColor": "#4C8EFF",
+                    "borderBottomRightRadius": 6,
+                    "borderTopRightRadius": 6,
+                    "height": 12,
+                    "left": 6,
+                    "position": "absolute",
+                    "width": 6,
+                  }
+                }
+              />
+            </div>
+            <span
+              className="text_BodyTiny"
+              style={
+                Object {
+                  "marginLeft": 5,
+                }
+              }
+            >
+              Syncing Folders...
+            </span>
           </div>
         </div>
         <div
@@ -188630,13 +189001,15 @@ Array [
                 </div>
               </div>
               <div
+                className=""
                 onClick={null}
                 onMouseDown={[Function]}
+                onMouseEnter={[Function]}
+                onMouseLeave={[Function]}
                 onMouseUp={[Function]}
                 style={
                   Object {
                     "alignItems": "center",
-                    "alignSelf": "center",
                     "backgroundColor": "#4C8EFF",
                     "borderRadius": 4,
                     "display": "inline-block",
@@ -188655,6 +189028,9 @@ Array [
                 }
               >
                 <div
+                  className="button__underlay button__underlay_black10"
+                />
+                <div
                   style={
                     Object {
                       "alignItems": "center",
@@ -188662,6 +189038,7 @@ Array [
                       "flexDirection": "row",
                       "height": "100%",
                       "justifyContent": "center",
+                      "pointerEvents": "none",
                       "position": "relative",
                     }
                   }
@@ -188892,6 +189269,7 @@ Array [
             Object {
               "alignItems": "center",
               "height": 40,
+              "justifyContent": "space-between",
               "padding": 12,
             }
           }
@@ -188908,6 +189286,79 @@ Array [
                 }
               }
             />
+          </div>
+          <div
+            className="box2_horizontal box2_centered box2_alignItems_center"
+          >
+            <div
+              style={
+                Object {
+                  "height": 12,
+                  "position": "relative",
+                  "width": 12,
+                }
+              }
+            >
+              <div
+                style={
+                  Object {
+                    "backgroundColor": "#ffffff",
+                    "height": 12,
+                    "left": 6,
+                    "position": "absolute",
+                    "width": 6,
+                  }
+                }
+              />
+              <div
+                style={
+                  Object {
+                    "height": 12,
+                    "left": 0,
+                    "position": "absolute",
+                    "transform": "rotate(241.20000000000002deg)",
+                    "width": 12,
+                  }
+                }
+              >
+                <div
+                  style={
+                    Object {
+                      "backgroundColor": "#4C8EFF",
+                      "borderBottomLeftRadius": 6,
+                      "borderTopLeftRadius": 6,
+                      "height": 12,
+                      "left": 0,
+                      "position": "absolute",
+                      "width": 6,
+                    }
+                  }
+                />
+              </div>
+              <div
+                style={
+                  Object {
+                    "backgroundColor": "#4C8EFF",
+                    "borderBottomRightRadius": 6,
+                    "borderTopRightRadius": 6,
+                    "height": 12,
+                    "left": 6,
+                    "position": "absolute",
+                    "width": 6,
+                  }
+                }
+              />
+            </div>
+            <span
+              className="text_BodyTiny"
+              style={
+                Object {
+                  "marginLeft": 5,
+                }
+              }
+            >
+              Syncing Folders...
+            </span>
           </div>
         </div>
         <div
@@ -189155,13 +189606,15 @@ Array [
                 </div>
               </div>
               <div
+                className=""
                 onClick={null}
                 onMouseDown={[Function]}
+                onMouseEnter={[Function]}
+                onMouseLeave={[Function]}
                 onMouseUp={[Function]}
                 style={
                   Object {
                     "alignItems": "center",
-                    "alignSelf": "center",
                     "backgroundColor": "#4C8EFF",
                     "borderRadius": 4,
                     "display": "inline-block",
@@ -189180,6 +189633,9 @@ Array [
                 }
               >
                 <div
+                  className="button__underlay button__underlay_black10"
+                />
+                <div
                   style={
                     Object {
                       "alignItems": "center",
@@ -189187,6 +189643,7 @@ Array [
                       "flexDirection": "row",
                       "height": "100%",
                       "justifyContent": "center",
+                      "pointerEvents": "none",
                       "position": "relative",
                     }
                   }

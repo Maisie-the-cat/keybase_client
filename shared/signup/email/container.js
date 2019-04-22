@@ -1,27 +1,56 @@
 // @flow
+import * as React from 'react'
 import * as ConfigGen from '../../actions/config-gen'
+import * as RouteTreeGen from '../../actions/route-tree-gen'
+import * as SettingsGen from '../../actions/settings-gen'
 import * as SignupGen from '../../actions/signup-gen'
-import DeviceName from '.'
+import Email, {type Props} from '.'
 import {compose, connect, withStateHandlers, withHandlers} from '../../util/container'
 
 type OwnProps = {||}
 
 const mapStateToProps = state => ({
-  email: state.signup.email,
+  _emails: state.settings.email.emails,
   error: state.signup.emailError,
 })
 
 const mapDispatchToProps = dispatch => ({
-  _onSubmit: (allowSearch: boolean, email: string) => dispatch(SignupGen.createCheckEmail({email})),
-  onBack: () => dispatch(SignupGen.createGoBackAndClearErrors()),
-  onSkip: () => dispatch(ConfigGen.createLoggedIn({causedByStartup: false})),
+  _onBack: () => dispatch(SignupGen.createGoBackAndClearErrors()),
+  _onNextScreen: () =>
+    dispatch(
+      RouteTreeGen.createNavigateAppend({
+        path: [{props: {}, selected: 'signupPhone'}],
+      })
+    ),
+  _onSkip: () => dispatch(ConfigGen.createLoggedIn({causedByStartup: false})),
+  _onSubmit: (searchable: boolean, email: string) =>
+    dispatch(SettingsGen.createAddEmail({email, searchable})),
 })
 
-export default compose(
+const mergeProps = (stateProps, dispatchProps, ownProps) => ({
+  emailAdded: stateProps._emails && stateProps._emails.count() > 0,
+  error: stateProps.error,
+  onBack: dispatchProps._onBack,
+  onNextScreen: dispatchProps._onNextScreen,
+  onSkip: dispatchProps._onSkip,
+})
+
+class EmailContainer extends React.Component<Props> {
+  componentDidUpdate(prevProps: Props) {
+    if (!prevProps.emailAdded && this.props.emailAdded) {
+      this.props.onNextScreen()
+    }
+  }
+  render() {
+    return <Email {...this.props} />
+  }
+}
+
+const Connected = compose(
   connect<OwnProps, _, _, _, _>(
     mapStateToProps,
     mapDispatchToProps,
-    (s, d, o) => ({...o, ...s, ...d})
+    mergeProps
   ),
   withStateHandlers(
     {allowSearch: false, email: ''},
@@ -32,4 +61,13 @@ export default compose(
       _onSubmit(allowSearch, email)
     },
   })
-)(DeviceName)
+)(EmailContainer)
+
+// $FlowIssue lets fix this
+Connected.navigationOptions = {
+  header: undefined,
+  headerHideBorder: true,
+  headerTransparent: true,
+}
+
+export default Connected

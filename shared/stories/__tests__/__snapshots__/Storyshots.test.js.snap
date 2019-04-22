@@ -388421,6 +388421,7 @@ Array [
                         style={
                           Object {
                             "alignItems": "center",
+                            "alignSelf": "center",
                             "backgroundColor": "#e6e6e6",
                             "borderRadius": 4,
                             "cursor": "pointer",
@@ -388909,6 +388910,7 @@ Array [
                         style={
                           Object {
                             "alignItems": "center",
+                            "alignSelf": "center",
                             "backgroundColor": "#e6e6e6",
                             "borderRadius": 4,
                             "cursor": "pointer",
@@ -407085,77 +407087,72 @@ Array [
             }
           >
             <div
+              className=""
+              onClick={null}
+              onMouseDown={[Function]}
+              onMouseEnter={[Function]}
               onMouseLeave={[Function]}
-              onMouseOver={[Function]}
+              onMouseUp={[Function]}
+              style={
+                Object {
+                  "alignItems": "center",
+                  "backgroundColor": "#845cdb",
+                  "borderRadius": 4,
+                  "display": "inline-block",
+                  "flex": 1,
+                  "flexDirection": "column",
+                  "flexGrow": 1,
+                  "height": 32,
+                  "justifyContent": "center",
+                  "lineHeight": "inherit",
+                  "minWidth": "100px",
+                  "opacity": 0.3,
+                  "paddingLeft": 24,
+                  "paddingRight": 24,
+                  "position": "relative",
+                  "textAlign": "left",
+                  "transform": "none",
+                  "transition": "none",
+                  "width": "100%",
+                }
+              }
             >
               <div
-                className=""
-                onClick={null}
-                onMouseDown={[Function]}
-                onMouseEnter={[Function]}
-                onMouseLeave={[Function]}
-                onMouseUp={[Function]}
                 style={
                   Object {
                     "alignItems": "center",
-                    "backgroundColor": "#845cdb",
-                    "borderRadius": 4,
-                    "display": "inline-block",
-                    "flex": 1,
-                    "flexDirection": "column",
-                    "flexGrow": 1,
-                    "height": 32,
+                    "display": "flex",
+                    "flexDirection": "row",
+                    "height": "100%",
                     "justifyContent": "center",
-                    "lineHeight": "inherit",
-                    "minWidth": "100px",
-                    "opacity": 0.3,
-                    "paddingLeft": 24,
-                    "paddingRight": 24,
+                    "pointerEvents": "none",
                     "position": "relative",
-                    "textAlign": "left",
-                    "transform": "none",
-                    "transition": "none",
-                    "width": "100%",
                   }
                 }
               >
-                <div
+                <div>
+                  <span
+                    className="icon color_white_90_on_white icon-gen-iconfont-stellar-send"
+                    onClick={null}
+                    style={
+                      Object {
+                        "marginRight": 8,
+                      }
+                    }
+                  />
+                </div>
+                <span
+                  className="text_BodySemibold"
                   style={
                     Object {
-                      "alignItems": "center",
-                      "display": "flex",
-                      "flexDirection": "row",
-                      "height": "100%",
-                      "justifyContent": "center",
-                      "pointerEvents": "none",
-                      "position": "relative",
+                      "color": "#ffffff",
+                      "textAlign": "center",
+                      "whiteSpace": "pre",
                     }
                   }
                 >
-                  <div>
-                    <span
-                      className="icon color_white_90_on_white icon-gen-iconfont-stellar-send"
-                      onClick={null}
-                      style={
-                        Object {
-                          "marginRight": 8,
-                        }
-                      }
-                    />
-                  </div>
-                  <span
-                    className="text_BodySemibold"
-                    style={
-                      Object {
-                        "color": "#ffffff",
-                        "textAlign": "center",
-                        "whiteSpace": "pre",
-                      }
-                    }
-                  >
-                    Send
-                  </span>
-                </div>
+                  Send
+                </span>
               </div>
             </div>
           </div>
@@ -407320,77 +407317,72 @@ Array [
               }
             />
             <div
+              className=""
+              onClick={null}
+              onMouseDown={[Function]}
+              onMouseEnter={[Function]}
               onMouseLeave={[Function]}
-              onMouseOver={[Function]}
+              onMouseUp={[Function]}
+              style={
+                Object {
+                  "alignItems": "center",
+                  "backgroundColor": "#845cdb",
+                  "borderRadius": 4,
+                  "display": "inline-block",
+                  "flex": 1,
+                  "flexDirection": "column",
+                  "flexGrow": 1,
+                  "height": 32,
+                  "justifyContent": "center",
+                  "lineHeight": "inherit",
+                  "minWidth": "100px",
+                  "opacity": 0.3,
+                  "paddingLeft": 24,
+                  "paddingRight": 24,
+                  "position": "relative",
+                  "textAlign": "left",
+                  "transform": "none",
+                  "transition": "none",
+                  "width": "100%",
+                }
+              }
             >
               <div
-                className=""
-                onClick={null}
-                onMouseDown={[Function]}
-                onMouseEnter={[Function]}
-                onMouseLeave={[Function]}
-                onMouseUp={[Function]}
                 style={
                   Object {
                     "alignItems": "center",
-                    "backgroundColor": "#845cdb",
-                    "borderRadius": 4,
-                    "display": "inline-block",
-                    "flex": 1,
-                    "flexDirection": "column",
-                    "flexGrow": 1,
-                    "height": 32,
+                    "display": "flex",
+                    "flexDirection": "row",
+                    "height": "100%",
                     "justifyContent": "center",
-                    "lineHeight": "inherit",
-                    "minWidth": "100px",
-                    "opacity": 0.3,
-                    "paddingLeft": 24,
-                    "paddingRight": 24,
+                    "pointerEvents": "none",
                     "position": "relative",
-                    "textAlign": "left",
-                    "transform": "none",
-                    "transition": "none",
-                    "width": "100%",
                   }
                 }
               >
-                <div
+                <div>
+                  <span
+                    className="icon color_white_90_on_white icon-gen-iconfont-stellar-send"
+                    onClick={null}
+                    style={
+                      Object {
+                        "marginRight": 8,
+                      }
+                    }
+                  />
+                </div>
+                <span
+                  className="text_BodySemibold"
                   style={
                     Object {
-                      "alignItems": "center",
-                      "display": "flex",
-                      "flexDirection": "row",
-                      "height": "100%",
-                      "justifyContent": "center",
-                      "pointerEvents": "none",
-                      "position": "relative",
+                      "color": "#ffffff",
+                      "textAlign": "center",
+                      "whiteSpace": "pre",
                     }
                   }
                 >
-                  <div>
-                    <span
-                      className="icon color_white_90_on_white icon-gen-iconfont-stellar-send"
-                      onClick={null}
-                      style={
-                        Object {
-                          "marginRight": 8,
-                        }
-                      }
-                    />
-                  </div>
-                  <span
-                    className="text_BodySemibold"
-                    style={
-                      Object {
-                        "color": "#ffffff",
-                        "textAlign": "center",
-                        "whiteSpace": "pre",
-                      }
-                    }
-                  >
-                    Send
-                  </span>
-                </div>
+                  Send
+                </span>
               </div>
             </div>
           </div>

@@ -61965,7 +61965,7 @@ Array [
                   className="text_BodySemibold"
                   style={
                     Object {
-                      "color": "rgba(0, 0, 0, 0.85)",
+                      "color": "rgba(0, 0, 0, 0.50)",
                       "textAlign": "center",
                       "whiteSpace": "pre",
                     }
@@ -63803,7 +63803,7 @@ Array [
                       className="text_BodySemibold"
                       style={
                         Object {
-                          "color": "rgba(0, 0, 0, 0.85)",
+                          "color": "rgba(0, 0, 0, 0.50)",
                           "textAlign": "center",
                           "whiteSpace": "pre",
                         }
@@ -63919,7 +63919,7 @@ Array [
                       className="text_BodySemibold"
                       style={
                         Object {
-                          "color": "rgba(0, 0, 0, 0.85)",
+                          "color": "rgba(0, 0, 0, 0.50)",
                           "textAlign": "center",
                           "whiteSpace": "pre",
                         }
@@ -64063,7 +64063,7 @@ Array [
                       className="text_BodySemibold"
                       style={
                         Object {
-                          "color": "rgba(0, 0, 0, 0.85)",
+                          "color": "rgba(0, 0, 0, 0.50)",
                           "opacity": 0,
                           "textAlign": "center",
                           "whiteSpace": "pre",
@@ -206666,7 +206666,7 @@ Array [
                         }
                       >
                         <div
-                          className=""
+                          className="button__border button__border_black"
                           onClick={[Function]}
                           onMouseDown={[Function]}
                           onMouseEnter={[Function]}
@@ -206675,7 +206675,7 @@ Array [
                           style={
                             Object {
                               "alignItems": "center",
-                              "backgroundColor": "#e6e6e6",
+                              "backgroundColor": "#ffffff",
                               "borderRadius": 4,
                               "cursor": "pointer",
                               "display": "inline-block",
@@ -206689,12 +206689,12 @@ Array [
                               "position": "relative",
                               "textAlign": "left",
                               "transform": "none",
-                              "transition": "none",
+                              "transition": "border 0.3s ease-out",
                             }
                           }
                         >
                           <div
-                            className="button__underlay button__underlay_black10"
+                            className="button__underlay button__underlay_black"
                           />
                           <div
                             style={
@@ -206715,6 +206715,7 @@ Array [
                                 onClick={null}
                                 style={
                                   Object {
+                                    "fontSize": 12,
                                     "marginRight": 4,
                                   }
                                 }
@@ -206724,7 +206725,7 @@ Array [
                               className="text_BodySemibold"
                               style={
                                 Object {
-                                  "color": "rgba(0, 0, 0, 0.85)",
+                                  "color": "rgba(0, 0, 0, 0.50)",
                                   "textAlign": "center",
                                   "whiteSpace": "pre",
                                 }
@@ -207725,7 +207726,7 @@ Array [
                         }
                       >
                         <div
-                          className=""
+                          className="button__border button__border_black"
                           onClick={[Function]}
                           onMouseDown={[Function]}
                           onMouseEnter={[Function]}
@@ -207734,7 +207735,7 @@ Array [
                           style={
                             Object {
                               "alignItems": "center",
-                              "backgroundColor": "#e6e6e6",
+                              "backgroundColor": "#ffffff",
                               "borderRadius": 4,
                               "cursor": "pointer",
                               "display": "inline-block",
@@ -207748,12 +207749,12 @@ Array [
                               "position": "relative",
                               "textAlign": "left",
                               "transform": "none",
-                              "transition": "none",
+                              "transition": "border 0.3s ease-out",
                             }
                           }
                         >
                           <div
-                            className="button__underlay button__underlay_black10"
+                            className="button__underlay button__underlay_black"
                           />
                           <div
                             style={
@@ -207774,6 +207775,7 @@ Array [
                                 onClick={null}
                                 style={
                                   Object {
+                                    "fontSize": 12,
                                     "marginRight": 4,
                                   }
                                 }
@@ -207783,7 +207785,7 @@ Array [
                               className="text_BodySemibold"
                               style={
                                 Object {
-                                  "color": "rgba(0, 0, 0, 0.85)",
+                                  "color": "rgba(0, 0, 0, 0.50)",
                                   "textAlign": "center",
                                   "whiteSpace": "pre",
                                 }
@@ -245077,7 +245079,7 @@ Array [
             className="box2_horizontal box2_fullWidth box2_centeredChildren"
           >
             <div
-              className=""
+              className="button__border button__border_blue"
               onClick={[Function]}
               onMouseDown={[Function]}
               onMouseEnter={[Function]}
@@ -245086,7 +245088,7 @@ Array [
               style={
                 Object {
                   "alignItems": "center",
-                  "backgroundColor": "#e6e6e6",
+                  "backgroundColor": "#ffffff",
                   "borderRadius": 4,
                   "cursor": "pointer",
                   "display": "inline-block",
@@ -245100,12 +245102,12 @@ Array [
                   "position": "relative",
                   "textAlign": "left",
                   "transform": "none",
-                  "transition": "none",
+                  "transition": "border 0.3s ease-out",
                 }
               }
             >
               <div
-                className="button__underlay button__underlay_black10"
+                className="button__underlay button__underlay_blue"
               />
               <div
                 style={
@@ -245124,7 +245126,7 @@ Array [
                   className="text_BodySemibold"
                   style={
                     Object {
-                      "color": "rgba(0, 0, 0, 0.85)",
+                      "color": "#4C8EFF",
                       "textAlign": "center",
                       "whiteSpace": "pre",
                     }
@@ -245256,15 +245258,19 @@ Array [
           className="box2_vertical box2_fullWidth"
         />
         <div
-          className="box2_horizontal box2_centered"
           style={
             Object {
+              "alignItems": "center",
+              "display": "flex",
+              "flexDirection": "row",
               "justifyContent": "center",
+              "minHeight": 64,
+              "width": "100%",
             }
           }
         >
           <div
-            className=""
+            className="button__border button__border_blue"
             onClick={[Function]}
             onMouseDown={[Function]}
             onMouseEnter={[Function]}
@@ -245273,11 +245279,12 @@ Array [
             style={
               Object {
                 "alignItems": "center",
-                "backgroundColor": "#e6e6e6",
+                "backgroundColor": "#ffffff",
                 "borderRadius": 4,
                 "cursor": "pointer",
                 "display": "inline-block",
                 "flexDirection": "column",
+                "flexGrow": 1,
                 "height": 32,
                 "justifyContent": "center",
                 "lineHeight": "inherit",
@@ -245289,12 +245296,13 @@ Array [
                 "position": "relative",
                 "textAlign": "left",
                 "transform": "none",
-                "transition": "none",
+                "transition": "border 0.3s ease-out",
+                "width": "100%",
               }
             }
           >
             <div
-              className="button__underlay button__underlay_black10"
+              className="button__underlay button__underlay_blue"
             />
             <div
               style={
@@ -245309,16 +245317,6 @@ Array [
                 }
               }
             >
-              <span
-                className="text_BodyBig"
-                style={
-                  Object {
-                    "color": "rgba(0, 0, 0, 0.85)",
-                  }
-                }
-              >
-                Add more identities
-              </span>
               <div
                 pointerEvents="none"
                 style={
@@ -245329,7 +245327,7 @@ Array [
                     "borderRadius": 2,
                     "display": "flex",
                     "flexDirection": "column",
-                    "marginLeft": 8,
+                    "marginRight": 8,
                     "paddingLeft": 3,
                     "paddingRight": 3,
                   }
@@ -245348,6 +245346,18 @@ Array [
                   NEW
                 </span>
               </div>
+              <span
+                className="text_BodySemibold"
+                style={
+                  Object {
+                    "color": "#4C8EFF",
+                    "textAlign": "center",
+                    "whiteSpace": "pre",
+                  }
+                }
+              >
+                Add more identities
+              </span>
             </div>
           </div>
         </div>
@@ -492269,7 +492279,7 @@ Array [
               className="box2_gap_horizontal_tiny"
             />
             <div
-              className=""
+              className="button__border button__border_purple"
               onClick={[Function]}
               onMouseDown={[Function]}
               onMouseEnter={[Function]}
@@ -492278,7 +492288,7 @@ Array [
               style={
                 Object {
                   "alignItems": "center",
-                  "backgroundColor": "#e6e6e6",
+                  "backgroundColor": "#ffffff",
                   "borderRadius": 4,
                   "cursor": "pointer",
                   "display": "inline-block",
@@ -492292,12 +492302,12 @@ Array [
                   "position": "relative",
                   "textAlign": "left",
                   "transform": "none",
-                  "transition": "none",
+                  "transition": "border 0.3s ease-out",
                 }
               }
             >
               <div
-                className="button__underlay button__underlay_black10"
+                className="button__underlay button__underlay_purple"
               />
               <div
                 style={
@@ -492316,7 +492326,7 @@ Array [
                   className="text_BodySemibold"
                   style={
                     Object {
-                      "color": "rgba(0, 0, 0, 0.85)",
+                      "color": "#704eba",
                       "textAlign": "center",
                       "whiteSpace": "pre",
                     }
@@ -492354,7 +492364,7 @@ Array [
                 className="box2_horizontal box2_fullWidth"
               >
                 <div
-                  className=""
+                  className="button__border button__border_purple"
                   onClick={null}
                   onMouseDown={[Function]}
                   onMouseEnter={[Function]}
@@ -492363,7 +492373,7 @@ Array [
                   style={
                     Object {
                       "alignItems": "center",
-                      "backgroundColor": "#e6e6e6",
+                      "backgroundColor": "#ffffff",
                       "borderRadius": 4,
                       "display": "inline-block",
                       "flexDirection": "column",
@@ -492376,12 +492386,12 @@ Array [
                       "position": "relative",
                       "textAlign": "left",
                       "transform": "none",
-                      "transition": "none",
+                      "transition": "border 0.3s ease-out",
                     }
                   }
                 >
                   <div
-                    className="button__underlay button__underlay_black10"
+                    className="button__underlay button__underlay_purple"
                   />
                   <div
                     style={
@@ -492398,7 +492408,7 @@ Array [
                   >
                     <div>
                       <span
-                        className="icon color_black icon-gen-iconfont-ellipsis"
+                        className="icon color_purple icon-gen-iconfont-ellipsis"
                         onClick={null}
                       />
                     </div>
@@ -493913,7 +493923,7 @@ Array [
             className="box2_gap_horizontal_tiny"
           />
           <div
-            className=""
+            className="button__border button__border_purple"
             onClick={[Function]}
             onMouseDown={[Function]}
             onMouseEnter={[Function]}
@@ -493922,7 +493932,7 @@ Array [
             style={
               Object {
                 "alignItems": "center",
-                "backgroundColor": "#e6e6e6",
+                "backgroundColor": "#ffffff",
                 "borderRadius": 4,
                 "cursor": "pointer",
                 "display": "inline-block",
@@ -493936,12 +493946,12 @@ Array [
                 "position": "relative",
                 "textAlign": "left",
                 "transform": "none",
-                "transition": "none",
+                "transition": "border 0.3s ease-out",
               }
             }
           >
             <div
-              className="button__underlay button__underlay_black10"
+              className="button__underlay button__underlay_purple"
             />
             <div
               style={
@@ -493960,7 +493970,7 @@ Array [
                 className="text_BodySemibold"
                 style={
                   Object {
-                    "color": "rgba(0, 0, 0, 0.85)",
+                    "color": "#704eba",
                     "textAlign": "center",
                     "whiteSpace": "pre",
                   }
@@ -493998,7 +494008,7 @@ Array [
               className="box2_horizontal box2_fullWidth"
             >
               <div
-                className=""
+                className="button__border button__border_purple"
                 onClick={null}
                 onMouseDown={[Function]}
                 onMouseEnter={[Function]}
@@ -494007,7 +494017,7 @@ Array [
                 style={
                   Object {
                     "alignItems": "center",
-                    "backgroundColor": "#e6e6e6",
+                    "backgroundColor": "#ffffff",
                     "borderRadius": 4,
                     "display": "inline-block",
                     "flexDirection": "column",
@@ -494020,12 +494030,12 @@ Array [
                     "position": "relative",
                     "textAlign": "left",
                     "transform": "none",
-                    "transition": "none",
+                    "transition": "border 0.3s ease-out",
                   }
                 }
               >
                 <div
-                  className="button__underlay button__underlay_black10"
+                  className="button__underlay button__underlay_purple"
                 />
                 <div
                   style={
@@ -494042,7 +494052,7 @@ Array [
                 >
                   <div>
                     <span
-                      className="icon color_black icon-gen-iconfont-ellipsis"
+                      className="icon color_purple icon-gen-iconfont-ellipsis"
                       onClick={null}
                     />
                   </div>
@@ -494275,7 +494285,7 @@ Array [
             className="box2_gap_horizontal_tiny"
           />
           <div
-            className=""
+            className="button__border button__border_purple"
             onClick={[Function]}
             onMouseDown={[Function]}
             onMouseEnter={[Function]}
@@ -494284,7 +494294,7 @@ Array [
             style={
               Object {
                 "alignItems": "center",
-                "backgroundColor": "#e6e6e6",
+                "backgroundColor": "#ffffff",
                 "borderRadius": 4,
                 "cursor": "pointer",
                 "display": "inline-block",
@@ -494298,12 +494308,12 @@ Array [
                 "position": "relative",
                 "textAlign": "left",
                 "transform": "none",
-                "transition": "none",
+                "transition": "border 0.3s ease-out",
               }
             }
           >
             <div
-              className="button__underlay button__underlay_black10"
+              className="button__underlay button__underlay_purple"
             />
             <div
               style={
@@ -494322,7 +494332,7 @@ Array [
                 className="text_BodySemibold"
                 style={
                   Object {
-                    "color": "rgba(0, 0, 0, 0.85)",
+                    "color": "#704eba",
                     "textAlign": "center",
                     "whiteSpace": "pre",
                   }
@@ -494360,7 +494370,7 @@ Array [
               className="box2_horizontal box2_fullWidth"
             >
               <div
-                className=""
+                className="button__border button__border_purple"
                 onClick={null}
                 onMouseDown={[Function]}
                 onMouseEnter={[Function]}
@@ -494369,7 +494379,7 @@ Array [
                 style={
                   Object {
                     "alignItems": "center",
-                    "backgroundColor": "#e6e6e6",
+                    "backgroundColor": "#ffffff",
                     "borderRadius": 4,
                     "display": "inline-block",
                     "flexDirection": "column",
@@ -494382,12 +494392,12 @@ Array [
                     "position": "relative",
                     "textAlign": "left",
                     "transform": "none",
-                    "transition": "none",
+                    "transition": "border 0.3s ease-out",
                   }
                 }
               >
                 <div
-                  className="button__underlay button__underlay_black10"
+                  className="button__underlay button__underlay_purple"
                 />
                 <div
                   style={
@@ -494404,7 +494414,7 @@ Array [
                 >
                   <div>
                     <span
-                      className="icon color_black icon-gen-iconfont-ellipsis"
+                      className="icon color_purple icon-gen-iconfont-ellipsis"
                       onClick={null}
                     />
                   </div>

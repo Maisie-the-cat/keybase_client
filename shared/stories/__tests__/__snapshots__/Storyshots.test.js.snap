@@ -493279,19 +493279,26 @@ Array [
             className="box2_horizontal box2_centered box2_centeredChildren"
           >
             <div
+              className=""
               onClick={[Function]}
               onMouseDown={[Function]}
+              onMouseEnter={[Function]}
+              onMouseLeave={[Function]}
               onMouseUp={[Function]}
               style={
                 Object {
-                  "alignItems": "stretch",
-                  "borderRadius": 0,
+                  "alignItems": "center",
+                  "backgroundColor": "#845cdb",
+                  "borderRadius": 4,
                   "cursor": "pointer",
-                  "display": "flex",
+                  "display": "inline-block",
                   "flexDirection": "column",
-                  "height": undefined,
-                  "lineHeight": 0,
-                  "minWidth": undefined,
+                  "height": 32,
+                  "justifyContent": "center",
+                  "lineHeight": "inherit",
+                  "minWidth": "100px",
+                  "paddingLeft": 24,
+                  "paddingRight": 24,
                   "position": "relative",
                   "textAlign": "left",
                   "transform": "none",
@@ -493300,65 +493307,33 @@ Array [
               }
             >
               <div
-                className="box2_horizontal box2_fullWidth"
+                className="button__underlay button__underlay_black10"
+              />
+              <div
+                style={
+                  Object {
+                    "alignItems": "center",
+                    "display": "flex",
+                    "flexDirection": "row",
+                    "height": "100%",
+                    "justifyContent": "center",
+                    "pointerEvents": "none",
+                    "position": "relative",
+                  }
+                }
               >
-                <div
-                  className=""
-                  onClick={null}
-                  onMouseDown={[Function]}
-                  onMouseEnter={[Function]}
-                  onMouseLeave={[Function]}
-                  onMouseUp={[Function]}
+                <span
+                  className="text_BodySemibold"
                   style={
                     Object {
-                      "alignItems": "center",
-                      "backgroundColor": "#845cdb",
-                      "borderRadius": 4,
-                      "display": "inline-block",
-                      "flexDirection": "column",
-                      "height": 32,
-                      "justifyContent": "center",
-                      "lineHeight": "inherit",
-                      "minWidth": "100px",
-                      "paddingLeft": 24,
-                      "paddingRight": 24,
-                      "position": "relative",
-                      "textAlign": "left",
-                      "transform": "none",
-                      "transition": "none",
+                      "color": "#ffffff",
+                      "textAlign": "center",
+                      "whiteSpace": "pre",
                     }
                   }
                 >
-                  <div
-                    className="button__underlay button__underlay_black10"
-                  />
-                  <div
-                    style={
-                      Object {
-                        "alignItems": "center",
-                        "display": "flex",
-                        "flexDirection": "row",
-                        "height": "100%",
-                        "justifyContent": "center",
-                        "pointerEvents": "none",
-                        "position": "relative",
-                      }
-                    }
-                  >
-                    <span
-                      className="text_BodySemibold"
-                      style={
-                        Object {
-                          "color": "#ffffff",
-                          "textAlign": "center",
-                          "whiteSpace": "pre",
-                        }
-                      }
-                    >
-                      Send
-                    </span>
-                  </div>
-                </div>
+                  Send
+                </span>
               </div>
             </div>
             <div
@@ -494923,19 +494898,26 @@ Array [
           className="box2_horizontal box2_centered box2_centeredChildren"
         >
           <div
+            className=""
             onClick={[Function]}
             onMouseDown={[Function]}
+            onMouseEnter={[Function]}
+            onMouseLeave={[Function]}
             onMouseUp={[Function]}
             style={
               Object {
-                "alignItems": "stretch",
-                "borderRadius": 0,
+                "alignItems": "center",
+                "backgroundColor": "#845cdb",
+                "borderRadius": 4,
                 "cursor": "pointer",
-                "display": "flex",
+                "display": "inline-block",
                 "flexDirection": "column",
-                "height": undefined,
-                "lineHeight": 0,
-                "minWidth": undefined,
+                "height": 32,
+                "justifyContent": "center",
+                "lineHeight": "inherit",
+                "minWidth": "100px",
+                "paddingLeft": 24,
+                "paddingRight": 24,
                 "position": "relative",
                 "textAlign": "left",
                 "transform": "none",
@@ -494944,65 +494926,33 @@ Array [
             }
           >
             <div
-              className="box2_horizontal box2_fullWidth"
+              className="button__underlay button__underlay_black10"
+            />
+            <div
+              style={
+                Object {
+                  "alignItems": "center",
+                  "display": "flex",
+                  "flexDirection": "row",
+                  "height": "100%",
+                  "justifyContent": "center",
+                  "pointerEvents": "none",
+                  "position": "relative",
+                }
+              }
             >
-              <div
-                className=""
-                onClick={null}
-                onMouseDown={[Function]}
-                onMouseEnter={[Function]}
-                onMouseLeave={[Function]}
-                onMouseUp={[Function]}
+              <span
+                className="text_BodySemibold"
                 style={
                   Object {
-                    "alignItems": "center",
-                    "backgroundColor": "#845cdb",
-                    "borderRadius": 4,
-                    "display": "inline-block",
-                    "flexDirection": "column",
-                    "height": 32,
-                    "justifyContent": "center",
-                    "lineHeight": "inherit",
-                    "minWidth": "100px",
-                    "paddingLeft": 24,
-                    "paddingRight": 24,
-                    "position": "relative",
-                    "textAlign": "left",
-                    "transform": "none",
-                    "transition": "none",
+                    "color": "#ffffff",
+                    "textAlign": "center",
+                    "whiteSpace": "pre",
                   }
                 }
               >
-                <div
-                  className="button__underlay button__underlay_black10"
-                />
-                <div
-                  style={
-                    Object {
-                      "alignItems": "center",
-                      "display": "flex",
-                      "flexDirection": "row",
-                      "height": "100%",
-                      "justifyContent": "center",
-                      "pointerEvents": "none",
-                      "position": "relative",
-                    }
-                  }
-                >
-                  <span
-                    className="text_BodySemibold"
-                    style={
-                      Object {
-                        "color": "#ffffff",
-                        "textAlign": "center",
-                        "whiteSpace": "pre",
-                      }
-                    }
-                  >
-                    Send
-                  </span>
-                </div>
-              </div>
+                Send
+              </span>
             </div>
           </div>
           <div
@@ -495151,6 +495101,14 @@ Array [
           className="box2_gap_vertical_tiny"
         />
       </div>
+      <div
+        pointerEvents="box-none"
+        style={
+          Object {
+            "position": "absolute",
+          }
+        }
+      />
     </div>
     <div
       id="modal-root"
@@ -495285,19 +495243,26 @@ Array [
           className="box2_horizontal box2_centered box2_centeredChildren"
         >
           <div
+            className=""
             onClick={[Function]}
             onMouseDown={[Function]}
+            onMouseEnter={[Function]}
+            onMouseLeave={[Function]}
             onMouseUp={[Function]}
             style={
               Object {
-                "alignItems": "stretch",
-                "borderRadius": 0,
+                "alignItems": "center",
+                "backgroundColor": "#845cdb",
+                "borderRadius": 4,
                 "cursor": "pointer",
-                "display": "flex",
+                "display": "inline-block",
                 "flexDirection": "column",
-                "height": undefined,
-                "lineHeight": 0,
-                "minWidth": undefined,
+                "height": 32,
+                "justifyContent": "center",
+                "lineHeight": "inherit",
+                "minWidth": "100px",
+                "paddingLeft": 24,
+                "paddingRight": 24,
                 "position": "relative",
                 "textAlign": "left",
                 "transform": "none",
@@ -495306,65 +495271,33 @@ Array [
             }
           >
             <div
-              className="box2_horizontal box2_fullWidth"
+              className="button__underlay button__underlay_black10"
+            />
+            <div
+              style={
+                Object {
+                  "alignItems": "center",
+                  "display": "flex",
+                  "flexDirection": "row",
+                  "height": "100%",
+                  "justifyContent": "center",
+                  "pointerEvents": "none",
+                  "position": "relative",
+                }
+              }
             >
-              <div
-                className=""
-                onClick={null}
-                onMouseDown={[Function]}
-                onMouseEnter={[Function]}
-                onMouseLeave={[Function]}
-                onMouseUp={[Function]}
+              <span
+                className="text_BodySemibold"
                 style={
                   Object {
-                    "alignItems": "center",
-                    "backgroundColor": "#845cdb",
-                    "borderRadius": 4,
-                    "display": "inline-block",
-                    "flexDirection": "column",
-                    "height": 32,
-                    "justifyContent": "center",
-                    "lineHeight": "inherit",
-                    "minWidth": "100px",
-                    "paddingLeft": 24,
-                    "paddingRight": 24,
-                    "position": "relative",
-                    "textAlign": "left",
-                    "transform": "none",
-                    "transition": "none",
+                    "color": "#ffffff",
+                    "textAlign": "center",
+                    "whiteSpace": "pre",
                   }
                 }
               >
-                <div
-                  className="button__underlay button__underlay_black10"
-                />
-                <div
-                  style={
-                    Object {
-                      "alignItems": "center",
-                      "display": "flex",
-                      "flexDirection": "row",
-                      "height": "100%",
-                      "justifyContent": "center",
-                      "pointerEvents": "none",
-                      "position": "relative",
-                    }
-                  }
-                >
-                  <span
-                    className="text_BodySemibold"
-                    style={
-                      Object {
-                        "color": "#ffffff",
-                        "textAlign": "center",
-                        "whiteSpace": "pre",
-                      }
-                    }
-                  >
-                    Send
-                  </span>
-                </div>
-              </div>
+                Send
+              </span>
             </div>
           </div>
           <div
@@ -495513,6 +495446,14 @@ Array [
           className="box2_gap_vertical_tiny"
         />
       </div>
+      <div
+        pointerEvents="box-none"
+        style={
+          Object {
+            "position": "absolute",
+          }
+        }
+      />
     </div>
     <div
       id="modal-root"

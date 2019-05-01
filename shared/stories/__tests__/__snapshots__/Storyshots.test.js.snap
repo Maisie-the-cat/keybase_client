@@ -84875,6 +84875,25 @@ Array [
               <div>
                 <span
                   alt="hint text"
+                  className="icon color_black_50 hover_color_black icon-gen-iconfont-hide"
+                  onClick={[Function]}
+                  onMouseEnter={[Function]}
+                  onMouseLeave={[Function]}
+                  style={
+                    Object {
+                      "borderColor": "rgba(0, 0, 0, 0.10)",
+                      "borderStyle": "solid",
+                      "borderWidth": 1,
+                      "cursor": "pointer",
+                      "display": "inline-block",
+                      "margin": 5,
+                    }
+                  }
+                />
+              </div>
+              <div>
+                <span
+                  alt="hint text"
                   className="icon color_black_50 hover_color_black icon-gen-iconfont-identity-bitcoin"
                   onClick={[Function]}
                   onMouseEnter={[Function]}
@@ -86845,6 +86864,25 @@ Array [
                 <span
                   alt="hint text"
                   className="icon color_black_50 hover_color_black icon-gen-iconfont-nav-2-git"
+                  onClick={[Function]}
+                  onMouseEnter={[Function]}
+                  onMouseLeave={[Function]}
+                  style={
+                    Object {
+                      "borderColor": "rgba(0, 0, 0, 0.10)",
+                      "borderStyle": "solid",
+                      "borderWidth": 1,
+                      "cursor": "pointer",
+                      "display": "inline-block",
+                      "margin": 5,
+                    }
+                  }
+                />
+              </div>
+              <div>
+                <span
+                  alt="hint text"
+                  className="icon color_black_50 hover_color_black icon-gen-iconfont-nav-2-hamburger"
                   onClick={[Function]}
                   onMouseEnter={[Function]}
                   onMouseLeave={[Function]}
@@ -239582,20 +239620,20 @@ body {
             style={
               Object {
                 "cursor": "pointer",
-                "marginLeft": 7,
-                "marginRight": 7,
                 "position": "relative",
               }
             }
           >
             <div>
               <span
-                className="icon color_darkBlue4 hover_color_white_90_on_white icon-gen-iconfont-nav-people"
+                className="icon color_darkBlue4 hover_color_white_90_on_white icon-gen-iconfont-nav-2-people"
                 onClick={[Function]}
                 style={
                   Object {
                     "cursor": "pointer",
-                    "fontSize": 20,
+                    "fontSize": 24,
+                    "paddingLeft": 4,
+                    "paddingRight": 4,
                   }
                 }
               />
@@ -239605,20 +239643,20 @@ body {
             style={
               Object {
                 "cursor": "pointer",
-                "marginLeft": 7,
-                "marginRight": 7,
                 "position": "relative",
               }
             }
           >
             <div>
               <span
-                className="icon color_darkBlue4 hover_color_white_90_on_white icon-gen-iconfont-nav-chat"
+                className="icon color_darkBlue4 hover_color_white_90_on_white icon-gen-iconfont-nav-2-chat"
                 onClick={[Function]}
                 style={
                   Object {
                     "cursor": "pointer",
-                    "fontSize": 20,
+                    "fontSize": 24,
+                    "paddingLeft": 4,
+                    "paddingRight": 4,
                   }
                 }
               />
@@ -239628,20 +239666,20 @@ body {
             style={
               Object {
                 "cursor": "pointer",
-                "marginLeft": 7,
-                "marginRight": 7,
                 "position": "relative",
               }
             }
           >
             <div>
               <span
-                className="icon color_darkBlue4 hover_color_white_90_on_white icon-gen-iconfont-nav-files"
+                className="icon color_darkBlue4 hover_color_white_90_on_white icon-gen-iconfont-nav-2-files"
                 onClick={[Function]}
                 style={
                   Object {
                     "cursor": "pointer",
-                    "fontSize": 20,
+                    "fontSize": 24,
+                    "paddingLeft": 4,
+                    "paddingRight": 4,
                   }
                 }
               />
@@ -239651,20 +239689,20 @@ body {
             style={
               Object {
                 "cursor": "pointer",
-                "marginLeft": 7,
-                "marginRight": 7,
                 "position": "relative",
               }
             }
           >
             <div>
               <span
-                className="icon color_darkBlue4 hover_color_white_90_on_white icon-gen-iconfont-nav-teams"
+                className="icon color_darkBlue4 hover_color_white_90_on_white icon-gen-iconfont-nav-2-teams"
                 onClick={[Function]}
                 style={
                   Object {
                     "cursor": "pointer",
-                    "fontSize": 20,
+                    "fontSize": 24,
+                    "paddingLeft": 4,
+                    "paddingRight": 4,
                   }
                 }
               />
@@ -239672,7 +239710,6 @@ body {
           </div>
         </div>
         <div
-          onClick={[Function]}
           style={
             Object {
               "cursor": "pointer",
@@ -239683,11 +239720,12 @@ body {
         >
           <div>
             <span
-              className="icon color_darkBlue4 icon-gen-iconfont-nav-more"
-              onClick={null}
+              className="icon color_darkBlue4 hover_color_white_90_on_white icon-gen-iconfont-nav-2-hamburger"
+              onClick={[Function]}
               style={
                 Object {
-                  "fontSize": 20,
+                  "cursor": "pointer",
+                  "fontSize": 24,
                 }
               }
             />
@@ -239925,12 +239963,13 @@ body {
       >
         <div>
           <span
-            className="icon color_black_50 hover_color_black_50 icon-gen-iconfont-nav-more"
+            className="icon color_darkBlue4 hover_color_white_90_on_white icon-gen-iconfont-nav-2-hamburger"
             onClick={[Function]}
             style={
               Object {
                 "cursor": "pointer",
                 "fontSize": 24,
+                "marginRight": 8,
               }
             }
           />
@@ -239969,7 +240008,7 @@ body {
             }
           }
         >
-          You're logged out of Keybase!
+          You are logged out of Keybase.
         </span>
         <div
           style={
@@ -240037,7 +240076,7 @@ body {
                   }
                 }
               >
-                Log In
+                Log in
               </span>
             </div>
           </div>
@@ -240318,12 +240357,13 @@ body {
       >
         <div>
           <span
-            className="icon color_black_50 hover_color_black_50 icon-gen-iconfont-nav-more"
+            className="icon color_darkBlue4 hover_color_white_90_on_white icon-gen-iconfont-nav-2-hamburger"
             onClick={[Function]}
             style={
               Object {
                 "cursor": "pointer",
                 "fontSize": 24,
+                "marginRight": 8,
               }
             }
           />
@@ -240354,7 +240394,7 @@ body {
           }
         />
         <span
-          className="text_Body"
+          className="text_BodySmall"
           style={
             Object {
               "alignSelf": "center",
@@ -240364,7 +240404,7 @@ body {
             }
           }
         >
-          Starting up Keybase
+          Starting up Keybase...
         </span>
       </div>
     </div>
@@ -240476,20 +240516,20 @@ body {
             style={
               Object {
                 "cursor": "pointer",
-                "marginLeft": 7,
-                "marginRight": 7,
                 "position": "relative",
               }
             }
           >
             <div>
               <span
-                className="icon color_darkBlue4 hover_color_white_90_on_white icon-gen-iconfont-nav-people"
+                className="icon color_darkBlue4 hover_color_white_90_on_white icon-gen-iconfont-nav-2-people"
                 onClick={[Function]}
                 style={
                   Object {
                     "cursor": "pointer",
-                    "fontSize": 20,
+                    "fontSize": 24,
+                    "paddingLeft": 4,
+                    "paddingRight": 4,
                   }
                 }
               />
@@ -240499,20 +240539,20 @@ body {
             style={
               Object {
                 "cursor": "pointer",
-                "marginLeft": 7,
-                "marginRight": 7,
                 "position": "relative",
               }
             }
           >
             <div>
               <span
-                className="icon color_darkBlue4 hover_color_white_90_on_white icon-gen-iconfont-nav-chat"
+                className="icon color_darkBlue4 hover_color_white_90_on_white icon-gen-iconfont-nav-2-chat"
                 onClick={[Function]}
                 style={
                   Object {
                     "cursor": "pointer",
-                    "fontSize": 20,
+                    "fontSize": 24,
+                    "paddingLeft": 4,
+                    "paddingRight": 4,
                   }
                 }
               />
@@ -240522,20 +240562,20 @@ body {
             style={
               Object {
                 "cursor": "pointer",
-                "marginLeft": 7,
-                "marginRight": 7,
                 "position": "relative",
               }
             }
           >
             <div>
               <span
-                className="icon color_darkBlue4 hover_color_white_90_on_white icon-gen-iconfont-nav-files"
+                className="icon color_darkBlue4 hover_color_white_90_on_white icon-gen-iconfont-nav-2-files"
                 onClick={[Function]}
                 style={
                   Object {
                     "cursor": "pointer",
-                    "fontSize": 20,
+                    "fontSize": 24,
+                    "paddingLeft": 4,
+                    "paddingRight": 4,
                   }
                 }
               />
@@ -240545,20 +240585,20 @@ body {
             style={
               Object {
                 "cursor": "pointer",
-                "marginLeft": 7,
-                "marginRight": 7,
                 "position": "relative",
               }
             }
           >
             <div>
               <span
-                className="icon color_darkBlue4 hover_color_white_90_on_white icon-gen-iconfont-nav-teams"
+                className="icon color_darkBlue4 hover_color_white_90_on_white icon-gen-iconfont-nav-2-teams"
                 onClick={[Function]}
                 style={
                   Object {
                     "cursor": "pointer",
-                    "fontSize": 20,
+                    "fontSize": 24,
+                    "paddingLeft": 4,
+                    "paddingRight": 4,
                   }
                 }
               />
@@ -240566,7 +240606,6 @@ body {
           </div>
         </div>
         <div
-          onClick={[Function]}
           style={
             Object {
               "cursor": "pointer",
@@ -240577,11 +240616,12 @@ body {
         >
           <div>
             <span
-              className="icon color_darkBlue4 icon-gen-iconfont-nav-more"
-              onClick={null}
+              className="icon color_darkBlue4 hover_color_white_90_on_white icon-gen-iconfont-nav-2-hamburger"
+              onClick={[Function]}
               style={
                 Object {
-                  "fontSize": 20,
+                  "cursor": "pointer",
+                  "fontSize": 24,
                 }
               }
             />
@@ -240885,12 +240925,13 @@ body {
       >
         <div>
           <span
-            className="icon color_black_50 hover_color_black_50 icon-gen-iconfont-nav-more"
+            className="icon color_darkBlue4 hover_color_white_90_on_white icon-gen-iconfont-nav-2-hamburger"
             onClick={[Function]}
             style={
               Object {
                 "cursor": "pointer",
                 "fontSize": 24,
+                "marginRight": 8,
               }
             }
           />
@@ -240921,7 +240962,7 @@ body {
           }
         />
         <span
-          className="text_Body"
+          className="text_BodySmall"
           style={
             Object {
               "alignSelf": "center",
@@ -240931,7 +240972,7 @@ body {
             }
           }
         >
-          Connecting UI services to crypto engine... This may take a few seconds
+          Connecting interface to crypto engine... This may take a few seconds.
         </span>
       </div>
     </div>
@@ -241043,20 +241084,20 @@ body {
             style={
               Object {
                 "cursor": "pointer",
-                "marginLeft": 7,
-                "marginRight": 7,
                 "position": "relative",
               }
             }
           >
             <div>
               <span
-                className="icon color_darkBlue4 hover_color_white_90_on_white icon-gen-iconfont-nav-people"
+                className="icon color_darkBlue4 hover_color_white_90_on_white icon-gen-iconfont-nav-2-people"
                 onClick={[Function]}
                 style={
                   Object {
                     "cursor": "pointer",
-                    "fontSize": 20,
+                    "fontSize": 24,
+                    "paddingLeft": 4,
+                    "paddingRight": 4,
                   }
                 }
               />
@@ -241066,20 +241107,20 @@ body {
             style={
               Object {
                 "cursor": "pointer",
-                "marginLeft": 7,
-                "marginRight": 7,
                 "position": "relative",
               }
             }
           >
             <div>
               <span
-                className="icon color_darkBlue4 hover_color_white_90_on_white icon-gen-iconfont-nav-chat"
+                className="icon color_darkBlue4 hover_color_white_90_on_white icon-gen-iconfont-nav-2-chat"
                 onClick={[Function]}
                 style={
                   Object {
                     "cursor": "pointer",
-                    "fontSize": 20,
+                    "fontSize": 24,
+                    "paddingLeft": 4,
+                    "paddingRight": 4,
                   }
                 }
               />
@@ -241122,20 +241163,20 @@ body {
             style={
               Object {
                 "cursor": "pointer",
-                "marginLeft": 7,
-                "marginRight": 7,
                 "position": "relative",
               }
             }
           >
             <div>
               <span
-                className="icon color_darkBlue4 hover_color_white_90_on_white icon-gen-iconfont-nav-files"
+                className="icon color_darkBlue4 hover_color_white_90_on_white icon-gen-iconfont-nav-2-files"
                 onClick={[Function]}
                 style={
                   Object {
                     "cursor": "pointer",
-                    "fontSize": 20,
+                    "fontSize": 24,
+                    "paddingLeft": 4,
+                    "paddingRight": 4,
                   }
                 }
               />
@@ -241145,20 +241186,20 @@ body {
             style={
               Object {
                 "cursor": "pointer",
-                "marginLeft": 7,
-                "marginRight": 7,
                 "position": "relative",
               }
             }
           >
             <div>
               <span
-                className="icon color_darkBlue4 hover_color_white_90_on_white icon-gen-iconfont-nav-teams"
+                className="icon color_darkBlue4 hover_color_white_90_on_white icon-gen-iconfont-nav-2-teams"
                 onClick={[Function]}
                 style={
                   Object {
                     "cursor": "pointer",
-                    "fontSize": 20,
+                    "fontSize": 24,
+                    "paddingLeft": 4,
+                    "paddingRight": 4,
                   }
                 }
               />
@@ -241166,7 +241207,6 @@ body {
           </div>
         </div>
         <div
-          onClick={[Function]}
           style={
             Object {
               "cursor": "pointer",
@@ -241177,11 +241217,12 @@ body {
         >
           <div>
             <span
-              className="icon color_darkBlue4 icon-gen-iconfont-nav-more"
-              onClick={null}
+              className="icon color_darkBlue4 hover_color_white_90_on_white icon-gen-iconfont-nav-2-hamburger"
+              onClick={[Function]}
               style={
                 Object {
-                  "fontSize": 20,
+                  "cursor": "pointer",
+                  "fontSize": 24,
                 }
               }
             />
@@ -241431,20 +241472,20 @@ body {
             style={
               Object {
                 "cursor": "pointer",
-                "marginLeft": 7,
-                "marginRight": 7,
                 "position": "relative",
               }
             }
           >
             <div>
               <span
-                className="icon color_darkBlue4 hover_color_white_90_on_white icon-gen-iconfont-nav-people"
+                className="icon color_darkBlue4 hover_color_white_90_on_white icon-gen-iconfont-nav-2-people"
                 onClick={[Function]}
                 style={
                   Object {
                     "cursor": "pointer",
-                    "fontSize": 20,
+                    "fontSize": 24,
+                    "paddingLeft": 4,
+                    "paddingRight": 4,
                   }
                 }
               />
@@ -241454,20 +241495,20 @@ body {
             style={
               Object {
                 "cursor": "pointer",
-                "marginLeft": 7,
-                "marginRight": 7,
                 "position": "relative",
               }
             }
           >
             <div>
               <span
-                className="icon color_darkBlue4 hover_color_white_90_on_white icon-gen-iconfont-nav-chat"
+                className="icon color_darkBlue4 hover_color_white_90_on_white icon-gen-iconfont-nav-2-chat"
                 onClick={[Function]}
                 style={
                   Object {
                     "cursor": "pointer",
-                    "fontSize": 20,
+                    "fontSize": 24,
+                    "paddingLeft": 4,
+                    "paddingRight": 4,
                   }
                 }
               />
@@ -241477,20 +241518,20 @@ body {
             style={
               Object {
                 "cursor": "pointer",
-                "marginLeft": 7,
-                "marginRight": 7,
                 "position": "relative",
               }
             }
           >
             <div>
               <span
-                className="icon color_darkBlue4 hover_color_white_90_on_white icon-gen-iconfont-nav-files"
+                className="icon color_darkBlue4 hover_color_white_90_on_white icon-gen-iconfont-nav-2-files"
                 onClick={[Function]}
                 style={
                   Object {
                     "cursor": "pointer",
-                    "fontSize": 20,
+                    "fontSize": 24,
+                    "paddingLeft": 4,
+                    "paddingRight": 4,
                   }
                 }
               />
@@ -241533,20 +241574,20 @@ body {
             style={
               Object {
                 "cursor": "pointer",
-                "marginLeft": 7,
-                "marginRight": 7,
                 "position": "relative",
               }
             }
           >
             <div>
               <span
-                className="icon color_darkBlue4 hover_color_white_90_on_white icon-gen-iconfont-nav-teams"
+                className="icon color_darkBlue4 hover_color_white_90_on_white icon-gen-iconfont-nav-2-teams"
                 onClick={[Function]}
                 style={
                   Object {
                     "cursor": "pointer",
-                    "fontSize": 20,
+                    "fontSize": 24,
+                    "paddingLeft": 4,
+                    "paddingRight": 4,
                   }
                 }
               />
@@ -241554,7 +241595,6 @@ body {
           </div>
         </div>
         <div
-          onClick={[Function]}
           style={
             Object {
               "cursor": "pointer",
@@ -241565,11 +241605,12 @@ body {
         >
           <div>
             <span
-              className="icon color_darkBlue4 icon-gen-iconfont-nav-more"
-              onClick={null}
+              className="icon color_darkBlue4 hover_color_white_90_on_white icon-gen-iconfont-nav-2-hamburger"
+              onClick={[Function]}
               style={
                 Object {
-                  "fontSize": 20,
+                  "cursor": "pointer",
+                  "fontSize": 24,
                 }
               }
             />
@@ -241819,20 +241860,20 @@ body {
             style={
               Object {
                 "cursor": "pointer",
-                "marginLeft": 7,
-                "marginRight": 7,
                 "position": "relative",
               }
             }
           >
             <div>
               <span
-                className="icon color_darkBlue4 hover_color_white_90_on_white icon-gen-iconfont-nav-people"
+                className="icon color_darkBlue4 hover_color_white_90_on_white icon-gen-iconfont-nav-2-people"
                 onClick={[Function]}
                 style={
                   Object {
                     "cursor": "pointer",
-                    "fontSize": 20,
+                    "fontSize": 24,
+                    "paddingLeft": 4,
+                    "paddingRight": 4,
                   }
                 }
               />
@@ -241875,20 +241916,20 @@ body {
             style={
               Object {
                 "cursor": "pointer",
-                "marginLeft": 7,
-                "marginRight": 7,
                 "position": "relative",
               }
             }
           >
             <div>
               <span
-                className="icon color_darkBlue4 hover_color_white_90_on_white icon-gen-iconfont-nav-chat"
+                className="icon color_darkBlue4 hover_color_white_90_on_white icon-gen-iconfont-nav-2-chat"
                 onClick={[Function]}
                 style={
                   Object {
                     "cursor": "pointer",
-                    "fontSize": 20,
+                    "fontSize": 24,
+                    "paddingLeft": 4,
+                    "paddingRight": 4,
                   }
                 }
               />
@@ -241898,20 +241939,20 @@ body {
             style={
               Object {
                 "cursor": "pointer",
-                "marginLeft": 7,
-                "marginRight": 7,
                 "position": "relative",
               }
             }
           >
             <div>
               <span
-                className="icon color_darkBlue4 hover_color_white_90_on_white icon-gen-iconfont-nav-files"
+                className="icon color_darkBlue4 hover_color_white_90_on_white icon-gen-iconfont-nav-2-files"
                 onClick={[Function]}
                 style={
                   Object {
                     "cursor": "pointer",
-                    "fontSize": 20,
+                    "fontSize": 24,
+                    "paddingLeft": 4,
+                    "paddingRight": 4,
                   }
                 }
               />
@@ -241921,20 +241962,20 @@ body {
             style={
               Object {
                 "cursor": "pointer",
-                "marginLeft": 7,
-                "marginRight": 7,
                 "position": "relative",
               }
             }
           >
             <div>
               <span
-                className="icon color_darkBlue4 hover_color_white_90_on_white icon-gen-iconfont-nav-teams"
+                className="icon color_darkBlue4 hover_color_white_90_on_white icon-gen-iconfont-nav-2-teams"
                 onClick={[Function]}
                 style={
                   Object {
                     "cursor": "pointer",
-                    "fontSize": 20,
+                    "fontSize": 24,
+                    "paddingLeft": 4,
+                    "paddingRight": 4,
                   }
                 }
               />
@@ -241942,7 +241983,6 @@ body {
           </div>
         </div>
         <div
-          onClick={[Function]}
           style={
             Object {
               "cursor": "pointer",
@@ -241953,11 +241993,12 @@ body {
         >
           <div>
             <span
-              className="icon color_darkBlue4 icon-gen-iconfont-nav-more"
-              onClick={null}
+              className="icon color_darkBlue4 hover_color_white_90_on_white icon-gen-iconfont-nav-2-hamburger"
+              onClick={[Function]}
               style={
                 Object {
-                  "fontSize": 20,
+                  "cursor": "pointer",
+                  "fontSize": 24,
                 }
               }
             />

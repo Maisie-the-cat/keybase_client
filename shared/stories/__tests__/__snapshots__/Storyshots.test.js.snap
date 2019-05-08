@@ -220325,210 +220325,59 @@ Array [
     }
   >
     <div
-      onClick={[Function]}
-      style={
-        Object {
-          "alignItems": "center",
-          "backgroundColor": "rgba(0, 0, 0, 0.50)",
-          "bottom": 0,
-          "display": "flex",
-          "flexDirection": "column",
-          "justifyContent": "center",
-          "left": 0,
-          "paddingBottom": 16,
-          "paddingLeft": 40,
-          "paddingRight": 40,
-          "paddingTop": 16,
-          "position": "absolute",
-          "right": 0,
-          "top": 0,
-        }
-      }
+      className="box2_horizontal box2_fullHeight box2_fullWidth"
     >
       <div
+        className="box2_vertical box2_fullWidth"
         style={
           Object {
-            "display": "flex",
-            "flexDirection": "row",
-            "maxHeight": "100%",
-            "maxWidth": "100%",
-            "position": "relative",
+            "backgroundColor": "#ffffff",
+            "flexGrow": 1,
           }
         }
       >
-        <div>
-          <span
-            className="icon color_white_90_on_white hover_color_white_40 icon-gen-iconfont-close"
-            onClick={[Function]}
-            style={
-              Object {
-                "cursor": "pointer",
-                "padding": 8,
-                "position": "absolute",
-                "right": -32,
-              }
-            }
-          />
-        </div>
         <div
-          onClick={[Function]}
+          className="box2_vertical box2_fullWidth box2_centeredChildren"
           style={
             Object {
-              "backgroundColor": "#ffffff",
-              "borderRadius": 4,
-              "boxShadow": "0 2px 5px 0 rgba(0, 0, 0, 0.20)",
-              "display": "flex",
-              "flex": 1,
-              "flexDirection": "column",
-              "maxWidth": "100%",
-              "position": "relative",
+              "flexGrow": 1,
             }
           }
         >
-          <div
-            className="box2_vertical box2_centered"
+          <img
+            draggable="false"
+            onClick={null}
+            srcSet="icons/icon-fancy-no-access-desktop-96-94.png 1x, icons/icon-fancy-no-access-desktop-96-94@2x.png 2x"
             style={
               Object {
-                "backgroundColor": "#ffffff",
-                "borderRadius": 3,
-                "height": 380,
-                "width": 560,
+                "userSelect": "none",
+              }
+            }
+          />
+          <span
+            className="text_Header"
+            style={
+              Object {
+                "marginTop": 24,
               }
             }
           >
-            <div
-              className="box2_horizontal box2_fullWidth box2_centeredChildren"
-              style={
-                Object {
-                  "backgroundColor": "#ff4d61",
-                  "borderTopLeftRadius": 4,
-                  "borderTopRightRadius": 4,
-                  "height": 40,
-                }
+            You don't have access to this folder or file.
+          </span>
+          <div
+            className="box2_horizontal box2_centered"
+            style={
+              Object {
+                "marginTop": 16,
               }
+            }
+          >
+            <span
+              className="text_Body text_center"
+              style={Object {}}
             >
-              <span
-                className="text_BodySemibold"
-                style={
-                  Object {
-                    "color": "#ffffff",
-                  }
-                }
-              >
-                Oops.
-              </span>
-            </div>
-            <div
-              className="box2_vertical box2_fullWidth box2_centeredChildren"
-              style={
-                Object {
-                  "flexGrow": 1,
-                }
-              }
-            >
-              <img
-                draggable="false"
-                onClick={null}
-                srcSet="icons/icon-fancy-no-access-desktop-96-94.png 1x, icons/icon-fancy-no-access-desktop-96-94@2x.png 2x"
-                style={
-                  Object {
-                    "userSelect": "none",
-                  }
-                }
-              />
-              <span
-                className="text_Header"
-                style={
-                  Object {
-                    "marginTop": 24,
-                  }
-                }
-              >
-                You don't have access to this folder or file.
-              </span>
-              <div
-                className="box2_horizontal box2_centered"
-                style={
-                  Object {
-                    "marginTop": 16,
-                  }
-                }
-              >
-                <span
-                  className="text_Body text_center"
-                  style={Object {}}
-                >
-                  Only people in the private folder can access this.
-                </span>
-              </div>
-            </div>
-            <div
-              className="box2_horizontal box2_fullWidth box2_centeredChildren"
-              style={
-                Object {
-                  "paddingBottom": 40,
-                }
-              }
-            >
-              <div
-                className=""
-                onClick={[Function]}
-                onMouseDown={[Function]}
-                onMouseEnter={[Function]}
-                onMouseLeave={[Function]}
-                onMouseUp={[Function]}
-                style={
-                  Object {
-                    "alignItems": "center",
-                    "backgroundColor": "#4C8EFF",
-                    "borderRadius": 4,
-                    "cursor": "pointer",
-                    "display": "inline-block",
-                    "flexDirection": "column",
-                    "height": 32,
-                    "justifyContent": "center",
-                    "lineHeight": "inherit",
-                    "minWidth": "100px",
-                    "paddingLeft": 24,
-                    "paddingRight": 24,
-                    "position": "relative",
-                    "textAlign": "left",
-                    "transform": "none",
-                    "transition": "none",
-                  }
-                }
-              >
-                <div
-                  className="button__underlay button__underlay_black10"
-                />
-                <div
-                  style={
-                    Object {
-                      "alignItems": "center",
-                      "display": "flex",
-                      "flexDirection": "row",
-                      "height": "100%",
-                      "justifyContent": "center",
-                      "pointerEvents": "none",
-                      "position": "relative",
-                    }
-                  }
-                >
-                  <span
-                    className="text_BodySemibold"
-                    style={
-                      Object {
-                        "color": "#ffffff",
-                        "textAlign": "center",
-                        "whiteSpace": "pre",
-                      }
-                    }
-                  >
-                    Got it
-                  </span>
-                </div>
-              </div>
-            </div>
+              Only people in the private folder can access this.
+            </span>
           </div>
         </div>
       </div>
@@ -220567,227 +220416,76 @@ Array [
     }
   >
     <div
-      onClick={[Function]}
-      style={
-        Object {
-          "alignItems": "center",
-          "backgroundColor": "rgba(0, 0, 0, 0.50)",
-          "bottom": 0,
-          "display": "flex",
-          "flexDirection": "column",
-          "justifyContent": "center",
-          "left": 0,
-          "paddingBottom": 16,
-          "paddingLeft": 40,
-          "paddingRight": 40,
-          "paddingTop": 16,
-          "position": "absolute",
-          "right": 0,
-          "top": 0,
-        }
-      }
+      className="box2_horizontal box2_fullHeight box2_fullWidth"
     >
       <div
+        className="box2_vertical box2_fullWidth"
         style={
           Object {
-            "display": "flex",
-            "flexDirection": "row",
-            "maxHeight": "100%",
-            "maxWidth": "100%",
-            "position": "relative",
+            "backgroundColor": "#ffffff",
+            "flexGrow": 1,
           }
         }
       >
-        <div>
-          <span
-            className="icon color_white_90_on_white hover_color_white_40 icon-gen-iconfont-close"
-            onClick={[Function]}
-            style={
-              Object {
-                "cursor": "pointer",
-                "padding": 8,
-                "position": "absolute",
-                "right": -32,
-              }
-            }
-          />
-        </div>
         <div
-          onClick={[Function]}
+          className="box2_vertical box2_fullWidth box2_centeredChildren"
           style={
             Object {
-              "backgroundColor": "#ffffff",
-              "borderRadius": 4,
-              "boxShadow": "0 2px 5px 0 rgba(0, 0, 0, 0.20)",
-              "display": "flex",
-              "flex": 1,
-              "flexDirection": "column",
-              "maxWidth": "100%",
-              "position": "relative",
+              "flexGrow": 1,
             }
           }
         >
-          <div
-            className="box2_vertical box2_centered"
+          <img
+            draggable="false"
+            onClick={null}
+            srcSet="icons/icon-fancy-no-access-desktop-96-94.png 1x, icons/icon-fancy-no-access-desktop-96-94@2x.png 2x"
             style={
               Object {
-                "backgroundColor": "#ffffff",
-                "borderRadius": 3,
-                "height": 380,
-                "width": 560,
+                "userSelect": "none",
+              }
+            }
+          />
+          <span
+            className="text_Header"
+            style={
+              Object {
+                "marginTop": 24,
               }
             }
           >
-            <div
-              className="box2_horizontal box2_fullWidth box2_centeredChildren"
+            You don't have access to this folder or file.
+          </span>
+          <div
+            className="box2_horizontal box2_centered"
+            style={
+              Object {
+                "marginTop": 16,
+              }
+            }
+          >
+            <span
+              className="text_Body text_center"
+              style={Object {}}
+            >
+              Only members of
+            </span>
+            <span
+              className="text_BodySemibold"
               style={
                 Object {
-                  "backgroundColor": "#ff4d61",
-                  "borderTopLeftRadius": 4,
-                  "borderTopRightRadius": 4,
-                  "height": 40,
+                  "marginLeft": 4,
+                  "marginRight": 4,
                 }
               }
             >
-              <span
-                className="text_BodySemibold"
-                style={
-                  Object {
-                    "color": "#ffffff",
-                  }
-                }
-              >
-                Oops.
-              </span>
-            </div>
-            <div
-              className="box2_vertical box2_fullWidth box2_centeredChildren"
-              style={
-                Object {
-                  "flexGrow": 1,
-                }
-              }
+              kbkbfstest
+            </span>
+            <span
+              className="text_Body text_center"
+              style={Object {}}
             >
-              <img
-                draggable="false"
-                onClick={null}
-                srcSet="icons/icon-fancy-no-access-desktop-96-94.png 1x, icons/icon-fancy-no-access-desktop-96-94@2x.png 2x"
-                style={
-                  Object {
-                    "userSelect": "none",
-                  }
-                }
-              />
-              <span
-                className="text_Header"
-                style={
-                  Object {
-                    "marginTop": 24,
-                  }
-                }
-              >
-                You don't have access to this folder or file.
-              </span>
-              <div
-                className="box2_horizontal box2_centered"
-                style={
-                  Object {
-                    "marginTop": 16,
-                  }
-                }
-              >
-                <span
-                  className="text_Body text_center"
-                  style={Object {}}
-                >
-                  Only members of
-                </span>
-                <span
-                  className="text_BodySemibold"
-                  style={
-                    Object {
-                      "marginLeft": 4,
-                      "marginRight": 4,
-                    }
-                  }
-                >
-                  kbkbfstest
-                </span>
-                <span
-                  className="text_Body text_center"
-                  style={Object {}}
-                >
-                  can access this.
-                </span>
-              </div>
-            </div>
-            <div
-              className="box2_horizontal box2_fullWidth box2_centeredChildren"
-              style={
-                Object {
-                  "paddingBottom": 40,
-                }
-              }
-            >
-              <div
-                className=""
-                onClick={[Function]}
-                onMouseDown={[Function]}
-                onMouseEnter={[Function]}
-                onMouseLeave={[Function]}
-                onMouseUp={[Function]}
-                style={
-                  Object {
-                    "alignItems": "center",
-                    "backgroundColor": "#4C8EFF",
-                    "borderRadius": 4,
-                    "cursor": "pointer",
-                    "display": "inline-block",
-                    "flexDirection": "column",
-                    "height": 32,
-                    "justifyContent": "center",
-                    "lineHeight": "inherit",
-                    "minWidth": "100px",
-                    "paddingLeft": 24,
-                    "paddingRight": 24,
-                    "position": "relative",
-                    "textAlign": "left",
-                    "transform": "none",
-                    "transition": "none",
-                  }
-                }
-              >
-                <div
-                  className="button__underlay button__underlay_black10"
-                />
-                <div
-                  style={
-                    Object {
-                      "alignItems": "center",
-                      "display": "flex",
-                      "flexDirection": "row",
-                      "height": "100%",
-                      "justifyContent": "center",
-                      "pointerEvents": "none",
-                      "position": "relative",
-                    }
-                  }
-                >
-                  <span
-                    className="text_BodySemibold"
-                    style={
-                      Object {
-                        "color": "#ffffff",
-                        "textAlign": "center",
-                        "whiteSpace": "pre",
-                      }
-                    }
-                  >
-                    Got it
-                  </span>
-                </div>
-              </div>
-            </div>
+              can access this.
+            </span>
           </div>
         </div>
       </div>
@@ -220826,210 +220524,59 @@ Array [
     }
   >
     <div
-      onClick={[Function]}
-      style={
-        Object {
-          "alignItems": "center",
-          "backgroundColor": "rgba(0, 0, 0, 0.50)",
-          "bottom": 0,
-          "display": "flex",
-          "flexDirection": "column",
-          "justifyContent": "center",
-          "left": 0,
-          "paddingBottom": 16,
-          "paddingLeft": 40,
-          "paddingRight": 40,
-          "paddingTop": 16,
-          "position": "absolute",
-          "right": 0,
-          "top": 0,
-        }
-      }
+      className="box2_horizontal box2_fullHeight box2_fullWidth"
     >
       <div
+        className="box2_vertical box2_fullWidth"
         style={
           Object {
-            "display": "flex",
-            "flexDirection": "row",
-            "maxHeight": "100%",
-            "maxWidth": "100%",
-            "position": "relative",
+            "backgroundColor": "#ffffff",
+            "flexGrow": 1,
           }
         }
       >
-        <div>
-          <span
-            className="icon color_white_90_on_white hover_color_white_40 icon-gen-iconfont-close"
-            onClick={[Function]}
-            style={
-              Object {
-                "cursor": "pointer",
-                "padding": 8,
-                "position": "absolute",
-                "right": -32,
-              }
-            }
-          />
-        </div>
         <div
-          onClick={[Function]}
+          className="box2_vertical box2_fullWidth box2_centeredChildren"
           style={
             Object {
-              "backgroundColor": "#ffffff",
-              "borderRadius": 4,
-              "boxShadow": "0 2px 5px 0 rgba(0, 0, 0, 0.20)",
-              "display": "flex",
-              "flex": 1,
-              "flexDirection": "column",
-              "maxWidth": "100%",
-              "position": "relative",
+              "flexGrow": 1,
             }
           }
         >
-          <div
-            className="box2_vertical box2_centered"
+          <img
+            draggable="false"
+            onClick={null}
+            srcSet="icons/icon-fancy-folder-file-inexistant-desktop-153-94.png 1x, icons/icon-fancy-folder-file-inexistant-desktop-153-94@2x.png 2x"
             style={
               Object {
-                "backgroundColor": "#ffffff",
-                "borderRadius": 3,
-                "height": 380,
-                "width": 560,
+                "userSelect": "none",
+              }
+            }
+          />
+          <span
+            className="text_Header"
+            style={
+              Object {
+                "marginTop": 24,
               }
             }
           >
-            <div
-              className="box2_horizontal box2_fullWidth box2_centeredChildren"
-              style={
-                Object {
-                  "backgroundColor": "#ff4d61",
-                  "borderTopLeftRadius": 4,
-                  "borderTopRightRadius": 4,
-                  "height": 40,
-                }
+            This file or folder doesn't exist.
+          </span>
+          <div
+            className="box2_horizontal box2_centered"
+            style={
+              Object {
+                "marginTop": 16,
               }
+            }
+          >
+            <span
+              className="text_Body text_center"
+              style={Object {}}
             >
-              <span
-                className="text_BodySemibold"
-                style={
-                  Object {
-                    "color": "#ffffff",
-                  }
-                }
-              >
-                Oops.
-              </span>
-            </div>
-            <div
-              className="box2_vertical box2_fullWidth box2_centeredChildren"
-              style={
-                Object {
-                  "flexGrow": 1,
-                }
-              }
-            >
-              <img
-                draggable="false"
-                onClick={null}
-                srcSet="icons/icon-fancy-folder-file-inexistant-desktop-153-94.png 1x, icons/icon-fancy-folder-file-inexistant-desktop-153-94@2x.png 2x"
-                style={
-                  Object {
-                    "userSelect": "none",
-                  }
-                }
-              />
-              <span
-                className="text_Header"
-                style={
-                  Object {
-                    "marginTop": 24,
-                  }
-                }
-              >
-                This file or folder doesn't exist.
-              </span>
-              <div
-                className="box2_horizontal box2_centered"
-                style={
-                  Object {
-                    "marginTop": 16,
-                  }
-                }
-              >
-                <span
-                  className="text_Body text_center"
-                  style={Object {}}
-                >
-                  Either it was deleted, or the path is incorrect.
-                </span>
-              </div>
-            </div>
-            <div
-              className="box2_horizontal box2_fullWidth box2_centeredChildren"
-              style={
-                Object {
-                  "paddingBottom": 40,
-                }
-              }
-            >
-              <div
-                className=""
-                onClick={[Function]}
-                onMouseDown={[Function]}
-                onMouseEnter={[Function]}
-                onMouseLeave={[Function]}
-                onMouseUp={[Function]}
-                style={
-                  Object {
-                    "alignItems": "center",
-                    "backgroundColor": "#4C8EFF",
-                    "borderRadius": 4,
-                    "cursor": "pointer",
-                    "display": "inline-block",
-                    "flexDirection": "column",
-                    "height": 32,
-                    "justifyContent": "center",
-                    "lineHeight": "inherit",
-                    "minWidth": "100px",
-                    "paddingLeft": 24,
-                    "paddingRight": 24,
-                    "position": "relative",
-                    "textAlign": "left",
-                    "transform": "none",
-                    "transition": "none",
-                  }
-                }
-              >
-                <div
-                  className="button__underlay button__underlay_black10"
-                />
-                <div
-                  style={
-                    Object {
-                      "alignItems": "center",
-                      "display": "flex",
-                      "flexDirection": "row",
-                      "height": "100%",
-                      "justifyContent": "center",
-                      "pointerEvents": "none",
-                      "position": "relative",
-                    }
-                  }
-                >
-                  <span
-                    className="text_BodySemibold"
-                    style={
-                      Object {
-                        "color": "#ffffff",
-                        "textAlign": "center",
-                        "whiteSpace": "pre",
-                      }
-                    }
-                  >
-                    Got it
-                  </span>
-                </div>
-              </div>
-            </div>
+              Either it was deleted, or the path is incorrect.
+            </span>
           </div>
         </div>
       </div>

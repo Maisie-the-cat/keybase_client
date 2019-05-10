@@ -526603,15 +526603,14 @@ Array [
                     Transactions will be tied to your Stellar public address only.
                   </span>
                   <span
-                    className="text_BodySmallPrimaryLink hover-underline"
-                    onClick={[Function]}
+                    className="text_BodySmall"
                     style={
                       Object {
-                        "cursor": "pointer",
+                        "paddingTop": 8,
                       }
                     }
                   >
-                    Set as default Keybase account
+                    This account can only be made default from a mobile device over 7 days old.
                   </span>
                 </div>
               </div>
@@ -527036,9 +527035,18 @@ Array [
                   }
                 }
               >
+                <span
+                  className="text_BodySmall"
+                  style={Object {}}
+                >
+                  This account can only be removed from a mobile device over 7 days old.
+                </span>
+                <div
+                  className="box2_gap_vertical_tiny"
+                />
                 <div
                   className=""
-                  onClick={[Function]}
+                  onClick={null}
                   onMouseDown={[Function]}
                   onMouseEnter={[Function]}
                   onMouseLeave={[Function]}
@@ -527048,7 +527056,6 @@ Array [
                       "alignItems": "center",
                       "backgroundColor": "#ff4d61",
                       "borderRadius": 4,
-                      "cursor": "pointer",
                       "display": "inline-block",
                       "flexDirection": "column",
                       "flexGrow": 1,
@@ -527057,6 +527064,7 @@ Array [
                       "lineHeight": "inherit",
                       "maxWidth": 460,
                       "minWidth": "100px",
+                      "opacity": 0.3,
                       "paddingLeft": 24,
                       "paddingRight": 24,
                       "position": "relative",
@@ -527067,9 +527075,6 @@ Array [
                     }
                   }
                 >
-                  <div
-                    className="button__underlay button__underlay_black10"
-                  />
                   <div
                     style={
                       Object {

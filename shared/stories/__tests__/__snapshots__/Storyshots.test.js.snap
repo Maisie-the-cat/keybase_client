@@ -202690,100 +202690,6 @@ Array [
     >
       <div>
         <div
-          className="box2_horizontal box2_fullWidth"
-          style={
-            Object {
-              "backgroundColor": "#ff4d61",
-              "minHeight": 40,
-            }
-          }
-        >
-          <div
-            className="box2_horizontal box2_centered box2_centeredChildren"
-            style={
-              Object {
-                "flex": 1,
-                "maxWidth": "100%",
-                "paddingBottom": 8,
-                "paddingLeft": 64,
-                "paddingRight": 64,
-                "paddingTop": 8,
-              }
-            }
-          >
-            <span
-              className="text_BodySmallSemibold"
-              style={
-                Object {
-                  "color": "#ffffff",
-                  "maxWidth": "100%",
-                  "overflowWrap": "break-word",
-                  "textAlign": "center",
-                }
-              }
-            >
-              Your changes to /keybase/private/alice,bob conflict with changes made to this folder on another device. We are trying to fix it automatically, but you may need to manually resolve the conflict. This is not supposed to happen!
-              <span
-                className="text_BodySmallSemibold"
-                style={Object {}}
-              >
-                 
-              </span>
-              <span
-                className="text_BodySmallSemibold"
-                onClick={[Function]}
-                style={
-                  Object {
-                    "color": "#ffffff",
-                    "cursor": "pointer",
-                    "textDecorationLine": "underline",
-                  }
-                }
-              >
-                Start resolving
-              </span>
-              <span
-                className="text_BodySmallSemibold"
-                style={Object {}}
-              >
-                 
-              </span>
-              <span
-                className="text_BodySmallSemibold"
-                onClick={[Function]}
-                style={
-                  Object {
-                    "color": "#ffffff",
-                    "cursor": "pointer",
-                    "textDecorationLine": "underline",
-                  }
-                }
-              >
-                Please let us know
-              </span>
-              <span
-                className="text_BodySmallSemibold"
-                style={Object {}}
-              >
-                 
-              </span>
-              <span
-                className="text_BodySmallSemibold"
-                onClick={[Function]}
-                style={
-                  Object {
-                    "color": "#ffffff",
-                    "cursor": "pointer",
-                    "textDecorationLine": "underline",
-                  }
-                }
-              >
-                What does this mean?
-              </span>
-            </span>
-          </div>
-        </div>
-        <div
           pointerEvents="box-none"
           style={
             Object {
@@ -206196,15 +206102,29 @@ Array [
 exports[`Storyshots Files/Browser in conflict 1`] = `
 Array [
   .emotion-0 .hidden-no-hover {
-  opacity: 0;
+  -webkit-box-pack: end;
+  -webkit-justify-content: flex-end;
+  -ms-flex-pack: end;
+  justify-content: flex-end;
+  max-width: 0;
+  overflow: hidden;
+}
+
+.emotion-0 .hidden-no-hover-animate {
+  -webkit-transition: max-width 0.1s ease-out;
+  transition: max-width 0.1s ease-out;
 }
 
 .emotion-0:hover {
   background-color: #EBF2FC;
 }
 
+.emotion-0:hover .avatar-border {
+  box-shadow: 0px 0px 0px 2px #EBF2FC !important;
+}
+
 .emotion-0:hover .hidden-no-hover {
-  opacity: 1;
+  max-width: 64px;
 }
 
 <div
@@ -206606,22 +206526,16 @@ Array [
                                         }
                                       }
                                     >
-                                      <div
-                                        className="avatar avatar-user-size-32"
-                                      >
-                                        <div
-                                          className="avatar-background avatar-user-size-32"
-                                        />
-                                        <div
-                                          className="avatar-user-image avatar-user-size-32"
-                                          style={
-                                            Object {
-                                              "backgroundImage": "-webkit-image-set(url('icons/icon-placeholder-avatar-256.png') 1x, url('icons/icon-placeholder-avatar-256.png') 2x, url('icons/icon-placeholder-avatar-192.png') 3x)",
-                                              "opacity": undefined,
-                                            }
+                                      <img
+                                        draggable={false}
+                                        onClick={null}
+                                        srcSet="icons/icon-folder-32.png 1x, icons/icon-folder-32@2x.png 2x"
+                                        style={
+                                          Object {
+                                            "userSelect": "none",
                                           }
-                                        />
-                                      </div>
+                                        }
+                                      />
                                     </div>
                                   </div>
                                   <div
@@ -206692,7 +206606,6 @@ Array [
                                                     Object {
                                                       "WebkitBoxOrient": "vertical",
                                                       "WebkitLineClamp": 1,
-                                                      "color": "rgba(0, 0, 0, 0.85)",
                                                       "display": "-webkit-box",
                                                       "overflow": "hidden",
                                                       "textOverflow": "ellipsis",
@@ -206715,7 +206628,7 @@ Array [
                                           "alignItems": "center",
                                           "flexGrow": 0,
                                           "flexShrink": 0,
-                                          "justifyContent": "flex-start",
+                                          "justifyContent": "flex-end",
                                           "marginRight": 8,
                                           "position": "relative",
                                         }
@@ -206894,22 +206807,16 @@ Array [
                                         }
                                       }
                                     >
-                                      <div
-                                        className="avatar avatar-user-size-32"
-                                      >
-                                        <div
-                                          className="avatar-background avatar-user-size-32"
-                                        />
-                                        <div
-                                          className="avatar-user-image avatar-user-size-32"
-                                          style={
-                                            Object {
-                                              "backgroundImage": "-webkit-image-set(url('icons/icon-placeholder-avatar-256.png') 1x, url('icons/icon-placeholder-avatar-256.png') 2x, url('icons/icon-placeholder-avatar-192.png') 3x)",
-                                              "opacity": undefined,
-                                            }
+                                      <img
+                                        draggable={false}
+                                        onClick={null}
+                                        srcSet="icons/icon-folder-32.png 1x, icons/icon-folder-32@2x.png 2x"
+                                        style={
+                                          Object {
+                                            "userSelect": "none",
                                           }
-                                        />
-                                      </div>
+                                        }
+                                      />
                                     </div>
                                   </div>
                                   <div
@@ -206980,7 +206887,6 @@ Array [
                                                     Object {
                                                       "WebkitBoxOrient": "vertical",
                                                       "WebkitLineClamp": 1,
-                                                      "color": "rgba(0, 0, 0, 0.85)",
                                                       "display": "-webkit-box",
                                                       "overflow": "hidden",
                                                       "textOverflow": "ellipsis",
@@ -207033,7 +206939,7 @@ Array [
                                           "alignItems": "center",
                                           "flexGrow": 0,
                                           "flexShrink": 0,
-                                          "justifyContent": "flex-start",
+                                          "justifyContent": "flex-end",
                                           "marginRight": 8,
                                           "position": "relative",
                                         }
@@ -207212,22 +207118,16 @@ Array [
                                         }
                                       }
                                     >
-                                      <div
-                                        className="avatar avatar-user-size-32"
-                                      >
-                                        <div
-                                          className="avatar-background avatar-user-size-32"
-                                        />
-                                        <div
-                                          className="avatar-user-image avatar-user-size-32"
-                                          style={
-                                            Object {
-                                              "backgroundImage": "-webkit-image-set(url('icons/icon-placeholder-avatar-256.png') 1x, url('icons/icon-placeholder-avatar-256.png') 2x, url('icons/icon-placeholder-avatar-192.png') 3x)",
-                                              "opacity": undefined,
-                                            }
+                                      <img
+                                        draggable={false}
+                                        onClick={null}
+                                        srcSet="icons/icon-folder-32.png 1x, icons/icon-folder-32@2x.png 2x"
+                                        style={
+                                          Object {
+                                            "userSelect": "none",
                                           }
-                                        />
-                                      </div>
+                                        }
+                                      />
                                     </div>
                                   </div>
                                   <div
@@ -207298,7 +207198,6 @@ Array [
                                                     Object {
                                                       "WebkitBoxOrient": "vertical",
                                                       "WebkitLineClamp": 1,
-                                                      "color": "rgba(0, 0, 0, 0.85)",
                                                       "display": "-webkit-box",
                                                       "overflow": "hidden",
                                                       "textOverflow": "ellipsis",
@@ -207321,7 +207220,7 @@ Array [
                                           "alignItems": "center",
                                           "flexGrow": 0,
                                           "flexShrink": 0,
-                                          "justifyContent": "flex-start",
+                                          "justifyContent": "flex-end",
                                           "marginRight": 8,
                                           "position": "relative",
                                         }
@@ -207500,22 +207399,16 @@ Array [
                                         }
                                       }
                                     >
-                                      <div
-                                        className="avatar avatar-user-size-32"
-                                      >
-                                        <div
-                                          className="avatar-background avatar-user-size-32"
-                                        />
-                                        <div
-                                          className="avatar-user-image avatar-user-size-32"
-                                          style={
-                                            Object {
-                                              "backgroundImage": "-webkit-image-set(url('icons/icon-placeholder-avatar-256.png') 1x, url('icons/icon-placeholder-avatar-256.png') 2x, url('icons/icon-placeholder-avatar-192.png') 3x)",
-                                              "opacity": undefined,
-                                            }
+                                      <img
+                                        draggable={false}
+                                        onClick={null}
+                                        srcSet="icons/icon-folder-32.png 1x, icons/icon-folder-32@2x.png 2x"
+                                        style={
+                                          Object {
+                                            "userSelect": "none",
                                           }
-                                        />
-                                      </div>
+                                        }
+                                      />
                                     </div>
                                   </div>
                                   <div
@@ -207586,7 +207479,6 @@ Array [
                                                     Object {
                                                       "WebkitBoxOrient": "vertical",
                                                       "WebkitLineClamp": 1,
-                                                      "color": "rgba(0, 0, 0, 0.85)",
                                                       "display": "-webkit-box",
                                                       "overflow": "hidden",
                                                       "textOverflow": "ellipsis",
@@ -207609,7 +207501,7 @@ Array [
                                           "alignItems": "center",
                                           "flexGrow": 0,
                                           "flexShrink": 0,
-                                          "justifyContent": "flex-start",
+                                          "justifyContent": "flex-end",
                                           "marginRight": 8,
                                           "position": "relative",
                                         }
@@ -207788,22 +207680,16 @@ Array [
                                         }
                                       }
                                     >
-                                      <div
-                                        className="avatar avatar-user-size-32"
-                                      >
-                                        <div
-                                          className="avatar-background avatar-user-size-32"
-                                        />
-                                        <div
-                                          className="avatar-user-image avatar-user-size-32"
-                                          style={
-                                            Object {
-                                              "backgroundImage": "-webkit-image-set(url('icons/icon-placeholder-avatar-256.png') 1x, url('icons/icon-placeholder-avatar-256.png') 2x, url('icons/icon-placeholder-avatar-192.png') 3x)",
-                                              "opacity": undefined,
-                                            }
+                                      <img
+                                        draggable={false}
+                                        onClick={null}
+                                        srcSet="icons/icon-folder-32.png 1x, icons/icon-folder-32@2x.png 2x"
+                                        style={
+                                          Object {
+                                            "userSelect": "none",
                                           }
-                                        />
-                                      </div>
+                                        }
+                                      />
                                     </div>
                                   </div>
                                   <div
@@ -207874,7 +207760,6 @@ Array [
                                                     Object {
                                                       "WebkitBoxOrient": "vertical",
                                                       "WebkitLineClamp": 1,
-                                                      "color": "rgba(0, 0, 0, 0.85)",
                                                       "display": "-webkit-box",
                                                       "overflow": "hidden",
                                                       "textOverflow": "ellipsis",
@@ -207897,7 +207782,7 @@ Array [
                                           "alignItems": "center",
                                           "flexGrow": 0,
                                           "flexShrink": 0,
-                                          "justifyContent": "flex-start",
+                                          "justifyContent": "flex-end",
                                           "marginRight": 8,
                                           "position": "relative",
                                         }
@@ -208076,22 +207961,16 @@ Array [
                                         }
                                       }
                                     >
-                                      <div
-                                        className="avatar avatar-user-size-32"
-                                      >
-                                        <div
-                                          className="avatar-background avatar-user-size-32"
-                                        />
-                                        <div
-                                          className="avatar-user-image avatar-user-size-32"
-                                          style={
-                                            Object {
-                                              "backgroundImage": "-webkit-image-set(url('icons/icon-placeholder-avatar-256.png') 1x, url('icons/icon-placeholder-avatar-256.png') 2x, url('icons/icon-placeholder-avatar-192.png') 3x)",
-                                              "opacity": undefined,
-                                            }
+                                      <img
+                                        draggable={false}
+                                        onClick={null}
+                                        srcSet="icons/icon-folder-32.png 1x, icons/icon-folder-32@2x.png 2x"
+                                        style={
+                                          Object {
+                                            "userSelect": "none",
                                           }
-                                        />
-                                      </div>
+                                        }
+                                      />
                                     </div>
                                   </div>
                                   <div
@@ -208162,7 +208041,6 @@ Array [
                                                     Object {
                                                       "WebkitBoxOrient": "vertical",
                                                       "WebkitLineClamp": 1,
-                                                      "color": "rgba(0, 0, 0, 0.85)",
                                                       "display": "-webkit-box",
                                                       "overflow": "hidden",
                                                       "textOverflow": "ellipsis",
@@ -208185,7 +208063,7 @@ Array [
                                           "alignItems": "center",
                                           "flexGrow": 0,
                                           "flexShrink": 0,
-                                          "justifyContent": "flex-start",
+                                          "justifyContent": "flex-end",
                                           "marginRight": 8,
                                           "position": "relative",
                                         }
@@ -208364,22 +208242,16 @@ Array [
                                         }
                                       }
                                     >
-                                      <div
-                                        className="avatar avatar-user-size-32"
-                                      >
-                                        <div
-                                          className="avatar-background avatar-user-size-32"
-                                        />
-                                        <div
-                                          className="avatar-user-image avatar-user-size-32"
-                                          style={
-                                            Object {
-                                              "backgroundImage": "-webkit-image-set(url('icons/icon-placeholder-avatar-256.png') 1x, url('icons/icon-placeholder-avatar-256.png') 2x, url('icons/icon-placeholder-avatar-192.png') 3x)",
-                                              "opacity": undefined,
-                                            }
+                                      <img
+                                        draggable={false}
+                                        onClick={null}
+                                        srcSet="icons/icon-folder-32.png 1x, icons/icon-folder-32@2x.png 2x"
+                                        style={
+                                          Object {
+                                            "userSelect": "none",
                                           }
-                                        />
-                                      </div>
+                                        }
+                                      />
                                     </div>
                                   </div>
                                   <div
@@ -208450,7 +208322,6 @@ Array [
                                                     Object {
                                                       "WebkitBoxOrient": "vertical",
                                                       "WebkitLineClamp": 1,
-                                                      "color": "rgba(0, 0, 0, 0.85)",
                                                       "display": "-webkit-box",
                                                       "overflow": "hidden",
                                                       "textOverflow": "ellipsis",
@@ -208473,7 +208344,7 @@ Array [
                                           "alignItems": "center",
                                           "flexGrow": 0,
                                           "flexShrink": 0,
-                                          "justifyContent": "flex-start",
+                                          "justifyContent": "flex-end",
                                           "marginRight": 8,
                                           "position": "relative",
                                         }
@@ -208652,22 +208523,16 @@ Array [
                                         }
                                       }
                                     >
-                                      <div
-                                        className="avatar avatar-user-size-32"
-                                      >
-                                        <div
-                                          className="avatar-background avatar-user-size-32"
-                                        />
-                                        <div
-                                          className="avatar-user-image avatar-user-size-32"
-                                          style={
-                                            Object {
-                                              "backgroundImage": "-webkit-image-set(url('icons/icon-placeholder-avatar-256.png') 1x, url('icons/icon-placeholder-avatar-256.png') 2x, url('icons/icon-placeholder-avatar-192.png') 3x)",
-                                              "opacity": undefined,
-                                            }
+                                      <img
+                                        draggable={false}
+                                        onClick={null}
+                                        srcSet="icons/icon-folder-32.png 1x, icons/icon-folder-32@2x.png 2x"
+                                        style={
+                                          Object {
+                                            "userSelect": "none",
                                           }
-                                        />
-                                      </div>
+                                        }
+                                      />
                                     </div>
                                   </div>
                                   <div
@@ -208738,7 +208603,6 @@ Array [
                                                     Object {
                                                       "WebkitBoxOrient": "vertical",
                                                       "WebkitLineClamp": 1,
-                                                      "color": "rgba(0, 0, 0, 0.85)",
                                                       "display": "-webkit-box",
                                                       "overflow": "hidden",
                                                       "textOverflow": "ellipsis",
@@ -208761,7 +208625,7 @@ Array [
                                           "alignItems": "center",
                                           "flexGrow": 0,
                                           "flexShrink": 0,
-                                          "justifyContent": "flex-start",
+                                          "justifyContent": "flex-end",
                                           "marginRight": 8,
                                           "position": "relative",
                                         }

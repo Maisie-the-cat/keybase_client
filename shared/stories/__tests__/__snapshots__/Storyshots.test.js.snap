@@ -5176,16 +5176,15 @@ Array [
 
 exports[`Storyshots Chat/Conversation/InfoPanel Add to channel 1`] = `
 Array [
-  .emotion-0 .hidden-no-hover {
-  -webkit-box-pack: end;
-  -webkit-justify-content: flex-end;
-  -ms-flex-pack: end;
-  justify-content: flex-end;
-  max-width: 0;
-  overflow: hidden;
+  .emotion-0 .fade {
+  opacity: 0;
+  -webkit-transition: opacity 0.1s ease-out;
+  transition: opacity 0.1s ease-out;
 }
 
-.emotion-0 .hidden-no-hover-animate {
+.emotion-0 .grow {
+  max-width: 0;
+  overflow: hidden;
   -webkit-transition: max-width 0.1s ease-out;
   transition: max-width 0.1s ease-out;
 }
@@ -5198,8 +5197,12 @@ Array [
   box-shadow: 0px 0px 0px 2px #EBF2FC !important;
 }
 
-.emotion-0:hover .hidden-no-hover {
-  max-width: 64px;
+.emotion-0:hover .fade {
+  opacity: 1;
+}
+
+.emotion-0:hover .grow {
+  max-width: unset;
 }
 
 <div
@@ -5528,7 +5531,7 @@ Array [
                                   </div>
                                 </div>
                                 <div
-                                  className="box2_horizontal box2_centered hidden-no-hover"
+                                  className="box2_horizontal box2_centered"
                                   style={
                                     Object {
                                       "alignItems": "center",
@@ -5786,7 +5789,7 @@ Array [
                                   </div>
                                 </div>
                                 <div
-                                  className="box2_horizontal box2_centered hidden-no-hover"
+                                  className="box2_horizontal box2_centered"
                                   style={
                                     Object {
                                       "alignItems": "center",
@@ -6044,7 +6047,7 @@ Array [
                                   </div>
                                 </div>
                                 <div
-                                  className="box2_horizontal box2_centered hidden-no-hover"
+                                  className="box2_horizontal box2_centered"
                                   style={
                                     Object {
                                       "alignItems": "center",
@@ -6302,7 +6305,7 @@ Array [
                                   </div>
                                 </div>
                                 <div
-                                  className="box2_horizontal box2_centered hidden-no-hover"
+                                  className="box2_horizontal box2_centered"
                                   style={
                                     Object {
                                       "alignItems": "center",
@@ -6560,7 +6563,7 @@ Array [
                                   </div>
                                 </div>
                                 <div
-                                  className="box2_horizontal box2_centered hidden-no-hover"
+                                  className="box2_horizontal box2_centered"
                                   style={
                                     Object {
                                       "alignItems": "center",
@@ -6818,7 +6821,7 @@ Array [
                                   </div>
                                 </div>
                                 <div
-                                  className="box2_horizontal box2_centered hidden-no-hover"
+                                  className="box2_horizontal box2_centered"
                                   style={
                                     Object {
                                       "alignItems": "center",
@@ -7075,7 +7078,7 @@ Array [
                                   </div>
                                 </div>
                                 <div
-                                  className="box2_horizontal box2_centered hidden-no-hover"
+                                  className="box2_horizontal box2_centered"
                                   style={
                                     Object {
                                       "alignItems": "center",
@@ -7331,7 +7334,7 @@ Array [
                                   </div>
                                 </div>
                                 <div
-                                  className="box2_horizontal box2_centered hidden-no-hover"
+                                  className="box2_horizontal box2_centered"
                                   style={
                                     Object {
                                       "alignItems": "center",
@@ -7587,7 +7590,7 @@ Array [
                                   </div>
                                 </div>
                                 <div
-                                  className="box2_horizontal box2_centered hidden-no-hover"
+                                  className="box2_horizontal box2_centered"
                                   style={
                                     Object {
                                       "alignItems": "center",
@@ -7835,16 +7838,15 @@ Array [
 
 exports[`Storyshots Chat/Conversation/InfoPanel Add to channel error 1`] = `
 Array [
-  .emotion-0 .hidden-no-hover {
-  -webkit-box-pack: end;
-  -webkit-justify-content: flex-end;
-  -ms-flex-pack: end;
-  justify-content: flex-end;
-  max-width: 0;
-  overflow: hidden;
+  .emotion-0 .fade {
+  opacity: 0;
+  -webkit-transition: opacity 0.1s ease-out;
+  transition: opacity 0.1s ease-out;
 }
 
-.emotion-0 .hidden-no-hover-animate {
+.emotion-0 .grow {
+  max-width: 0;
+  overflow: hidden;
   -webkit-transition: max-width 0.1s ease-out;
   transition: max-width 0.1s ease-out;
 }
@@ -7857,8 +7859,12 @@ Array [
   box-shadow: 0px 0px 0px 2px #EBF2FC !important;
 }
 
-.emotion-0:hover .hidden-no-hover {
-  max-width: 64px;
+.emotion-0:hover .fade {
+  opacity: 1;
+}
+
+.emotion-0:hover .grow {
+  max-width: unset;
 }
 
 <div
@@ -8187,7 +8193,7 @@ Array [
                                   </div>
                                 </div>
                                 <div
-                                  className="box2_horizontal box2_centered hidden-no-hover"
+                                  className="box2_horizontal box2_centered"
                                   style={
                                     Object {
                                       "alignItems": "center",
@@ -8445,7 +8451,7 @@ Array [
                                   </div>
                                 </div>
                                 <div
-                                  className="box2_horizontal box2_centered hidden-no-hover"
+                                  className="box2_horizontal box2_centered"
                                   style={
                                     Object {
                                       "alignItems": "center",
@@ -8703,7 +8709,7 @@ Array [
                                   </div>
                                 </div>
                                 <div
-                                  className="box2_horizontal box2_centered hidden-no-hover"
+                                  className="box2_horizontal box2_centered"
                                   style={
                                     Object {
                                       "alignItems": "center",
@@ -8961,7 +8967,7 @@ Array [
                                   </div>
                                 </div>
                                 <div
-                                  className="box2_horizontal box2_centered hidden-no-hover"
+                                  className="box2_horizontal box2_centered"
                                   style={
                                     Object {
                                       "alignItems": "center",
@@ -9219,7 +9225,7 @@ Array [
                                   </div>
                                 </div>
                                 <div
-                                  className="box2_horizontal box2_centered hidden-no-hover"
+                                  className="box2_horizontal box2_centered"
                                   style={
                                     Object {
                                       "alignItems": "center",
@@ -9477,7 +9483,7 @@ Array [
                                   </div>
                                 </div>
                                 <div
-                                  className="box2_horizontal box2_centered hidden-no-hover"
+                                  className="box2_horizontal box2_centered"
                                   style={
                                     Object {
                                       "alignItems": "center",
@@ -9734,7 +9740,7 @@ Array [
                                   </div>
                                 </div>
                                 <div
-                                  className="box2_horizontal box2_centered hidden-no-hover"
+                                  className="box2_horizontal box2_centered"
                                   style={
                                     Object {
                                       "alignItems": "center",
@@ -9990,7 +9996,7 @@ Array [
                                   </div>
                                 </div>
                                 <div
-                                  className="box2_horizontal box2_centered hidden-no-hover"
+                                  className="box2_horizontal box2_centered"
                                   style={
                                     Object {
                                       "alignItems": "center",
@@ -10246,7 +10252,7 @@ Array [
                                   </div>
                                 </div>
                                 <div
-                                  className="box2_horizontal box2_centered hidden-no-hover"
+                                  className="box2_horizontal box2_centered"
                                   style={
                                     Object {
                                       "alignItems": "center",
@@ -105723,16 +105729,15 @@ Array [
 
 exports[`Storyshots Common ListItem2 1`] = `
 Array [
-  .emotion-0 .hidden-no-hover {
-  -webkit-box-pack: end;
-  -webkit-justify-content: flex-end;
-  -ms-flex-pack: end;
-  justify-content: flex-end;
-  max-width: 0;
-  overflow: hidden;
+  .emotion-0 .fade {
+  opacity: 0;
+  -webkit-transition: opacity 0.1s ease-out;
+  transition: opacity 0.1s ease-out;
 }
 
-.emotion-0 .hidden-no-hover-animate {
+.emotion-0 .grow {
+  max-width: 0;
+  overflow: hidden;
   -webkit-transition: max-width 0.1s ease-out;
   transition: max-width 0.1s ease-out;
 }
@@ -105745,8 +105750,12 @@ Array [
   box-shadow: 0px 0px 0px 2px #EBF2FC !important;
 }
 
-.emotion-0:hover .hidden-no-hover {
-  max-width: 64px;
+.emotion-0:hover .fade {
+  opacity: 1;
+}
+
+.emotion-0:hover .grow {
+  max-width: unset;
 }
 
 <div
@@ -105902,7 +105911,7 @@ Array [
                   </div>
                 </div>
                 <div
-                  className="box2_horizontal box2_centered hidden-no-hover"
+                  className="box2_horizontal box2_centered"
                   style={
                     Object {
                       "alignItems": "center",
@@ -106069,7 +106078,7 @@ Array [
                   </div>
                 </div>
                 <div
-                  className="box2_horizontal box2_centered hidden-no-hover"
+                  className="box2_horizontal box2_centered"
                   style={
                     Object {
                       "alignItems": "center",
@@ -106208,7 +106217,7 @@ Array [
                   </div>
                 </div>
                 <div
-                  className="box2_horizontal box2_centered hidden-no-hover"
+                  className="box2_horizontal box2_centered"
                   style={
                     Object {
                       "alignItems": "center",
@@ -106359,7 +106368,7 @@ Array [
                   </div>
                 </div>
                 <div
-                  className="box2_horizontal box2_centered hidden-no-hover"
+                  className="box2_horizontal box2_centered"
                   style={
                     Object {
                       "alignItems": "center",
@@ -106504,7 +106513,7 @@ Array [
                   </div>
                 </div>
                 <div
-                  className="box2_horizontal box2_centered hidden-no-hover"
+                  className="box2_horizontal box2_centered"
                   style={
                     Object {
                       "alignItems": "center",
@@ -106649,7 +106658,7 @@ Array [
                   </div>
                 </div>
                 <div
-                  className="box2_horizontal box2_centered hidden-no-hover"
+                  className="box2_horizontal box2_centered"
                   style={
                     Object {
                       "alignItems": "center",
@@ -106788,7 +106797,7 @@ Array [
                   </div>
                 </div>
                 <div
-                  className="box2_horizontal box2_centered hidden-no-hover"
+                  className="box2_horizontal box2_centered"
                   style={
                     Object {
                       "alignItems": "center",
@@ -106933,7 +106942,7 @@ Array [
                   </div>
                 </div>
                 <div
-                  className="box2_horizontal box2_centered hidden-no-hover"
+                  className="box2_horizontal box2_centered"
                   style={
                     Object {
                       "alignItems": "center",
@@ -107078,7 +107087,7 @@ Array [
                   </div>
                 </div>
                 <div
-                  className="box2_horizontal box2_centered hidden-no-hover"
+                  className="box2_horizontal box2_centered"
                   style={
                     Object {
                       "alignItems": "center",
@@ -107282,7 +107291,7 @@ Array [
                   </div>
                 </div>
                 <div
-                  className="box2_horizontal box2_centered hidden-no-hover"
+                  className="box2_horizontal box2_centered"
                   style={
                     Object {
                       "alignItems": "center",
@@ -107450,7 +107459,7 @@ Array [
                   </div>
                 </div>
                 <div
-                  className="box2_horizontal box2_centered hidden-no-hover"
+                  className="box2_horizontal box2_centered"
                   style={
                     Object {
                       "alignItems": "center",
@@ -107654,7 +107663,7 @@ Array [
                   </div>
                 </div>
                 <div
-                  className="box2_horizontal box2_centered hidden-no-hover"
+                  className="box2_horizontal box2_centered"
                   style={
                     Object {
                       "alignItems": "center",
@@ -107858,7 +107867,7 @@ Array [
                   </div>
                 </div>
                 <div
-                  className="box2_horizontal box2_centered hidden-no-hover"
+                  className="box2_horizontal box2_centered"
                   style={
                     Object {
                       "alignItems": "center",
@@ -108062,7 +108071,7 @@ Array [
                   </div>
                 </div>
                 <div
-                  className="box2_horizontal box2_centered hidden-no-hover"
+                  className="box2_horizontal box2_centered"
                   style={
                     Object {
                       "alignItems": "center",
@@ -108266,7 +108275,7 @@ Array [
                   </div>
                 </div>
                 <div
-                  className="box2_horizontal box2_centered hidden-no-hover"
+                  className="box2_horizontal box2_centered"
                   style={
                     Object {
                       "alignItems": "center",
@@ -108470,7 +108479,7 @@ Array [
                   </div>
                 </div>
                 <div
-                  className="box2_horizontal box2_centered hidden-no-hover"
+                  className="box2_horizontal box2_centered"
                   style={
                     Object {
                       "alignItems": "center",
@@ -180162,16 +180171,15 @@ Array [
 
 exports[`Storyshots Devices/List Current computer 1`] = `
 Array [
-  .emotion-0 .hidden-no-hover {
-  -webkit-box-pack: end;
-  -webkit-justify-content: flex-end;
-  -ms-flex-pack: end;
-  justify-content: flex-end;
-  max-width: 0;
-  overflow: hidden;
+  .emotion-0 .fade {
+  opacity: 0;
+  -webkit-transition: opacity 0.1s ease-out;
+  transition: opacity 0.1s ease-out;
 }
 
-.emotion-0 .hidden-no-hover-animate {
+.emotion-0 .grow {
+  max-width: 0;
+  overflow: hidden;
   -webkit-transition: max-width 0.1s ease-out;
   transition: max-width 0.1s ease-out;
 }
@@ -180184,8 +180192,12 @@ Array [
   box-shadow: 0px 0px 0px 2px #EBF2FC !important;
 }
 
-.emotion-0:hover .hidden-no-hover {
-  max-width: 64px;
+.emotion-0:hover .fade {
+  opacity: 1;
+}
+
+.emotion-0:hover .grow {
+  max-width: unset;
 }
 
 <div
@@ -180358,7 +180370,7 @@ Array [
                       </div>
                     </div>
                     <div
-                      className="box2_horizontal box2_centered hidden-no-hover"
+                      className="box2_horizontal box2_centered"
                       style={
                         Object {
                           "alignItems": "center",
@@ -180504,7 +180516,7 @@ Array [
                       </div>
                     </div>
                     <div
-                      className="box2_horizontal box2_centered hidden-no-hover"
+                      className="box2_horizontal box2_centered"
                       style={
                         Object {
                           "alignItems": "center",
@@ -180650,7 +180662,7 @@ Array [
                       </div>
                     </div>
                     <div
-                      className="box2_horizontal box2_centered hidden-no-hover"
+                      className="box2_horizontal box2_centered"
                       style={
                         Object {
                           "alignItems": "center",
@@ -180752,16 +180764,15 @@ Array [
 
 exports[`Storyshots Devices/List Loading 1`] = `
 Array [
-  .emotion-0 .hidden-no-hover {
-  -webkit-box-pack: end;
-  -webkit-justify-content: flex-end;
-  -ms-flex-pack: end;
-  justify-content: flex-end;
-  max-width: 0;
-  overflow: hidden;
+  .emotion-0 .fade {
+  opacity: 0;
+  -webkit-transition: opacity 0.1s ease-out;
+  transition: opacity 0.1s ease-out;
 }
 
-.emotion-0 .hidden-no-hover-animate {
+.emotion-0 .grow {
+  max-width: 0;
+  overflow: hidden;
   -webkit-transition: max-width 0.1s ease-out;
   transition: max-width 0.1s ease-out;
 }
@@ -180774,8 +180785,12 @@ Array [
   box-shadow: 0px 0px 0px 2px #EBF2FC !important;
 }
 
-.emotion-0:hover .hidden-no-hover {
-  max-width: 64px;
+.emotion-0:hover .fade {
+  opacity: 1;
+}
+
+.emotion-0:hover .grow {
+  max-width: unset;
 }
 
 <div
@@ -180962,7 +180977,7 @@ Array [
                       </div>
                     </div>
                     <div
-                      className="box2_horizontal box2_centered hidden-no-hover"
+                      className="box2_horizontal box2_centered"
                       style={
                         Object {
                           "alignItems": "center",
@@ -181108,7 +181123,7 @@ Array [
                       </div>
                     </div>
                     <div
-                      className="box2_horizontal box2_centered hidden-no-hover"
+                      className="box2_horizontal box2_centered"
                       style={
                         Object {
                           "alignItems": "center",
@@ -181254,7 +181269,7 @@ Array [
                       </div>
                     </div>
                     <div
-                      className="box2_horizontal box2_centered hidden-no-hover"
+                      className="box2_horizontal box2_centered"
                       style={
                         Object {
                           "alignItems": "center",
@@ -181356,16 +181371,15 @@ Array [
 
 exports[`Storyshots Devices/List Newly added device 1`] = `
 Array [
-  .emotion-0 .hidden-no-hover {
-  -webkit-box-pack: end;
-  -webkit-justify-content: flex-end;
-  -ms-flex-pack: end;
-  justify-content: flex-end;
-  max-width: 0;
-  overflow: hidden;
+  .emotion-0 .fade {
+  opacity: 0;
+  -webkit-transition: opacity 0.1s ease-out;
+  transition: opacity 0.1s ease-out;
 }
 
-.emotion-0 .hidden-no-hover-animate {
+.emotion-0 .grow {
+  max-width: 0;
+  overflow: hidden;
   -webkit-transition: max-width 0.1s ease-out;
   transition: max-width 0.1s ease-out;
 }
@@ -181378,8 +181392,12 @@ Array [
   box-shadow: 0px 0px 0px 2px #EBF2FC !important;
 }
 
-.emotion-0:hover .hidden-no-hover {
-  max-width: 64px;
+.emotion-0:hover .fade {
+  opacity: 1;
+}
+
+.emotion-0:hover .grow {
+  max-width: unset;
 }
 
 <div
@@ -181552,7 +181570,7 @@ Array [
                       </div>
                     </div>
                     <div
-                      className="box2_horizontal box2_centered hidden-no-hover"
+                      className="box2_horizontal box2_centered"
                       style={
                         Object {
                           "alignItems": "center",
@@ -181698,7 +181716,7 @@ Array [
                       </div>
                     </div>
                     <div
-                      className="box2_horizontal box2_centered hidden-no-hover"
+                      className="box2_horizontal box2_centered"
                       style={
                         Object {
                           "alignItems": "center",
@@ -181844,7 +181862,7 @@ Array [
                       </div>
                     </div>
                     <div
-                      className="box2_horizontal box2_centered hidden-no-hover"
+                      className="box2_horizontal box2_centered"
                       style={
                         Object {
                           "alignItems": "center",
@@ -182018,7 +182036,7 @@ Array [
                       </div>
                     </div>
                     <div
-                      className="box2_horizontal box2_centered hidden-no-hover"
+                      className="box2_horizontal box2_centered"
                       style={
                         Object {
                           "alignItems": "center",
@@ -182120,16 +182138,15 @@ Array [
 
 exports[`Storyshots Devices/List Newly revoked device 1`] = `
 Array [
-  .emotion-0 .hidden-no-hover {
-  -webkit-box-pack: end;
-  -webkit-justify-content: flex-end;
-  -ms-flex-pack: end;
-  justify-content: flex-end;
-  max-width: 0;
-  overflow: hidden;
+  .emotion-0 .fade {
+  opacity: 0;
+  -webkit-transition: opacity 0.1s ease-out;
+  transition: opacity 0.1s ease-out;
 }
 
-.emotion-0 .hidden-no-hover-animate {
+.emotion-0 .grow {
+  max-width: 0;
+  overflow: hidden;
   -webkit-transition: max-width 0.1s ease-out;
   transition: max-width 0.1s ease-out;
 }
@@ -182142,8 +182159,12 @@ Array [
   box-shadow: 0px 0px 0px 2px #EBF2FC !important;
 }
 
-.emotion-0:hover .hidden-no-hover {
-  max-width: 64px;
+.emotion-0:hover .fade {
+  opacity: 1;
+}
+
+.emotion-0:hover .grow {
+  max-width: unset;
 }
 
 <div
@@ -182316,7 +182337,7 @@ Array [
                       </div>
                     </div>
                     <div
-                      className="box2_horizontal box2_centered hidden-no-hover"
+                      className="box2_horizontal box2_centered"
                       style={
                         Object {
                           "alignItems": "center",
@@ -182462,7 +182483,7 @@ Array [
                       </div>
                     </div>
                     <div
-                      className="box2_horizontal box2_centered hidden-no-hover"
+                      className="box2_horizontal box2_centered"
                       style={
                         Object {
                           "alignItems": "center",
@@ -182608,7 +182629,7 @@ Array [
                       </div>
                     </div>
                     <div
-                      className="box2_horizontal box2_centered hidden-no-hover"
+                      className="box2_horizontal box2_centered"
                       style={
                         Object {
                           "alignItems": "center",
@@ -182830,7 +182851,7 @@ Array [
                       </div>
                     </div>
                     <div
-                      className="box2_horizontal box2_centered hidden-no-hover"
+                      className="box2_horizontal box2_centered"
                       style={
                         Object {
                           "alignItems": "center",
@@ -182984,7 +183005,7 @@ Array [
                       </div>
                     </div>
                     <div
-                      className="box2_horizontal box2_centered hidden-no-hover"
+                      className="box2_horizontal box2_centered"
                       style={
                         Object {
                           "alignItems": "center",
@@ -183166,7 +183187,7 @@ Array [
                       </div>
                     </div>
                     <div
-                      className="box2_horizontal box2_centered hidden-no-hover"
+                      className="box2_horizontal box2_centered"
                       style={
                         Object {
                           "alignItems": "center",
@@ -183211,16 +183232,15 @@ Array [
 
 exports[`Storyshots Devices/List Revoked expanded 1`] = `
 Array [
-  .emotion-0 .hidden-no-hover {
-  -webkit-box-pack: end;
-  -webkit-justify-content: flex-end;
-  -ms-flex-pack: end;
-  justify-content: flex-end;
-  max-width: 0;
-  overflow: hidden;
+  .emotion-0 .fade {
+  opacity: 0;
+  -webkit-transition: opacity 0.1s ease-out;
+  transition: opacity 0.1s ease-out;
 }
 
-.emotion-0 .hidden-no-hover-animate {
+.emotion-0 .grow {
+  max-width: 0;
+  overflow: hidden;
   -webkit-transition: max-width 0.1s ease-out;
   transition: max-width 0.1s ease-out;
 }
@@ -183233,8 +183253,12 @@ Array [
   box-shadow: 0px 0px 0px 2px #EBF2FC !important;
 }
 
-.emotion-0:hover .hidden-no-hover {
-  max-width: 64px;
+.emotion-0:hover .fade {
+  opacity: 1;
+}
+
+.emotion-0:hover .grow {
+  max-width: unset;
 }
 
 <div
@@ -183407,7 +183431,7 @@ Array [
                       </div>
                     </div>
                     <div
-                      className="box2_horizontal box2_centered hidden-no-hover"
+                      className="box2_horizontal box2_centered"
                       style={
                         Object {
                           "alignItems": "center",
@@ -183553,7 +183577,7 @@ Array [
                       </div>
                     </div>
                     <div
-                      className="box2_horizontal box2_centered hidden-no-hover"
+                      className="box2_horizontal box2_centered"
                       style={
                         Object {
                           "alignItems": "center",
@@ -183699,7 +183723,7 @@ Array [
                       </div>
                     </div>
                     <div
-                      className="box2_horizontal box2_centered hidden-no-hover"
+                      className="box2_horizontal box2_centered"
                       style={
                         Object {
                           "alignItems": "center",
@@ -183921,7 +183945,7 @@ Array [
                       </div>
                     </div>
                     <div
-                      className="box2_horizontal box2_centered hidden-no-hover"
+                      className="box2_horizontal box2_centered"
                       style={
                         Object {
                           "alignItems": "center",
@@ -184075,7 +184099,7 @@ Array [
                       </div>
                     </div>
                     <div
-                      className="box2_horizontal box2_centered hidden-no-hover"
+                      className="box2_horizontal box2_centered"
                       style={
                         Object {
                           "alignItems": "center",
@@ -186700,16 +186724,15 @@ Array [
 
 exports[`Storyshots Files DestinationPicker 1`] = `
 Array [
-  .emotion-0 .hidden-no-hover {
-  -webkit-box-pack: end;
-  -webkit-justify-content: flex-end;
-  -ms-flex-pack: end;
-  justify-content: flex-end;
-  max-width: 0;
-  overflow: hidden;
+  .emotion-0 .fade {
+  opacity: 0;
+  -webkit-transition: opacity 0.1s ease-out;
+  transition: opacity 0.1s ease-out;
 }
 
-.emotion-0 .hidden-no-hover-animate {
+.emotion-0 .grow {
+  max-width: 0;
+  overflow: hidden;
   -webkit-transition: max-width 0.1s ease-out;
   transition: max-width 0.1s ease-out;
 }
@@ -186722,8 +186745,12 @@ Array [
   box-shadow: 0px 0px 0px 2px #EBF2FC !important;
 }
 
-.emotion-0:hover .hidden-no-hover {
-  max-width: 64px;
+.emotion-0:hover .fade {
+  opacity: 1;
+}
+
+.emotion-0:hover .grow {
+  max-width: unset;
 }
 
 <div
@@ -187548,13 +187575,13 @@ Array [
                                     </div>
                                   </div>
                                   <div
-                                    className="box2_horizontal box2_centered hidden-no-hover"
+                                    className="box2_horizontal box2_centered fade"
                                     style={
                                       Object {
                                         "alignItems": "center",
                                         "flexGrow": 0,
                                         "flexShrink": 0,
-                                        "justifyContent": "flex-end",
+                                        "justifyContent": "flex-start",
                                         "marginRight": 8,
                                         "position": "relative",
                                       }
@@ -187860,13 +187887,13 @@ Array [
                                     </div>
                                   </div>
                                   <div
-                                    className="box2_horizontal box2_centered hidden-no-hover"
+                                    className="box2_horizontal box2_centered fade"
                                     style={
                                       Object {
                                         "alignItems": "center",
                                         "flexGrow": 0,
                                         "flexShrink": 0,
-                                        "justifyContent": "flex-end",
+                                        "justifyContent": "flex-start",
                                         "marginRight": 8,
                                         "position": "relative",
                                       }
@@ -188142,13 +188169,13 @@ Array [
                                     </div>
                                   </div>
                                   <div
-                                    className="box2_horizontal box2_centered hidden-no-hover"
+                                    className="box2_horizontal box2_centered fade"
                                     style={
                                       Object {
                                         "alignItems": "center",
                                         "flexGrow": 0,
                                         "flexShrink": 0,
-                                        "justifyContent": "flex-end",
+                                        "justifyContent": "flex-start",
                                         "marginRight": 8,
                                         "position": "relative",
                                       }
@@ -188424,13 +188451,13 @@ Array [
                                     </div>
                                   </div>
                                   <div
-                                    className="box2_horizontal box2_centered hidden-no-hover"
+                                    className="box2_horizontal box2_centered fade"
                                     style={
                                       Object {
                                         "alignItems": "center",
                                         "flexGrow": 0,
                                         "flexShrink": 0,
-                                        "justifyContent": "flex-end",
+                                        "justifyContent": "flex-start",
                                         "marginRight": 8,
                                         "position": "relative",
                                       }
@@ -188706,13 +188733,13 @@ Array [
                                     </div>
                                   </div>
                                   <div
-                                    className="box2_horizontal box2_centered hidden-no-hover"
+                                    className="box2_horizontal box2_centered fade"
                                     style={
                                       Object {
                                         "alignItems": "center",
                                         "flexGrow": 0,
                                         "flexShrink": 0,
-                                        "justifyContent": "flex-end",
+                                        "justifyContent": "flex-start",
                                         "marginRight": 8,
                                         "position": "relative",
                                       }
@@ -188988,13 +189015,13 @@ Array [
                                     </div>
                                   </div>
                                   <div
-                                    className="box2_horizontal box2_centered hidden-no-hover"
+                                    className="box2_horizontal box2_centered fade"
                                     style={
                                       Object {
                                         "alignItems": "center",
                                         "flexGrow": 0,
                                         "flexShrink": 0,
-                                        "justifyContent": "flex-end",
+                                        "justifyContent": "flex-start",
                                         "marginRight": 8,
                                         "position": "relative",
                                       }
@@ -189270,13 +189297,13 @@ Array [
                                     </div>
                                   </div>
                                   <div
-                                    className="box2_horizontal box2_centered hidden-no-hover"
+                                    className="box2_horizontal box2_centered fade"
                                     style={
                                       Object {
                                         "alignItems": "center",
                                         "flexGrow": 0,
                                         "flexShrink": 0,
-                                        "justifyContent": "flex-end",
+                                        "justifyContent": "flex-start",
                                         "marginRight": 8,
                                         "position": "relative",
                                       }
@@ -189552,13 +189579,13 @@ Array [
                                     </div>
                                   </div>
                                   <div
-                                    className="box2_horizontal box2_centered hidden-no-hover"
+                                    className="box2_horizontal box2_centered fade"
                                     style={
                                       Object {
                                         "alignItems": "center",
                                         "flexGrow": 0,
                                         "flexShrink": 0,
-                                        "justifyContent": "flex-end",
+                                        "justifyContent": "flex-start",
                                         "marginRight": 8,
                                         "position": "relative",
                                       }
@@ -194937,16 +194964,15 @@ Array [
 
 exports[`Storyshots Files Rows 1`] = `
 Array [
-  .emotion-0 .hidden-no-hover {
-  -webkit-box-pack: end;
-  -webkit-justify-content: flex-end;
-  -ms-flex-pack: end;
-  justify-content: flex-end;
-  max-width: 0;
-  overflow: hidden;
+  .emotion-0 .fade {
+  opacity: 0;
+  -webkit-transition: opacity 0.1s ease-out;
+  transition: opacity 0.1s ease-out;
 }
 
-.emotion-0 .hidden-no-hover-animate {
+.emotion-0 .grow {
+  max-width: 0;
+  overflow: hidden;
   -webkit-transition: max-width 0.1s ease-out;
   transition: max-width 0.1s ease-out;
 }
@@ -194959,8 +194985,12 @@ Array [
   box-shadow: 0px 0px 0px 2px #EBF2FC !important;
 }
 
-.emotion-0:hover .hidden-no-hover {
-  max-width: 64px;
+.emotion-0:hover .fade {
+  opacity: 1;
+}
+
+.emotion-0:hover .grow {
+  max-width: unset;
 }
 
 <div
@@ -195175,13 +195205,13 @@ Array [
                     </div>
                   </div>
                   <div
-                    className="box2_horizontal box2_centered hidden-no-hover"
+                    className="box2_horizontal box2_centered fade"
                     style={
                       Object {
                         "alignItems": "center",
                         "flexGrow": 0,
                         "flexShrink": 0,
-                        "justifyContent": "flex-end",
+                        "justifyContent": "flex-start",
                         "marginRight": 8,
                         "position": "relative",
                       }
@@ -195430,7 +195460,7 @@ Array [
                     </div>
                   </div>
                   <div
-                    className="box2_horizontal box2_centered hidden-no-hover"
+                    className="box2_horizontal box2_centered"
                     style={
                       Object {
                         "alignItems": "center",
@@ -195719,7 +195749,7 @@ Array [
                     </div>
                   </div>
                   <div
-                    className="box2_horizontal box2_centered hidden-no-hover"
+                    className="box2_horizontal box2_centered"
                     style={
                       Object {
                         "alignItems": "center",
@@ -196008,7 +196038,7 @@ Array [
                     </div>
                   </div>
                   <div
-                    className="box2_horizontal box2_centered hidden-no-hover"
+                    className="box2_horizontal box2_centered"
                     style={
                       Object {
                         "alignItems": "center",
@@ -196322,7 +196352,7 @@ Array [
                     </div>
                   </div>
                   <div
-                    className="box2_horizontal box2_centered hidden-no-hover"
+                    className="box2_horizontal box2_centered"
                     style={
                       Object {
                         "alignItems": "center",
@@ -196649,7 +196679,7 @@ Array [
                     </div>
                   </div>
                   <div
-                    className="box2_horizontal box2_centered hidden-no-hover"
+                    className="box2_horizontal box2_centered"
                     style={
                       Object {
                         "alignItems": "center",
@@ -196885,7 +196915,7 @@ Array [
                     </div>
                   </div>
                   <div
-                    className="box2_horizontal box2_centered hidden-no-hover"
+                    className="box2_horizontal box2_centered"
                     style={
                       Object {
                         "alignItems": "center",
@@ -197121,7 +197151,7 @@ Array [
                     </div>
                   </div>
                   <div
-                    className="box2_horizontal box2_centered hidden-no-hover"
+                    className="box2_horizontal box2_centered"
                     style={
                       Object {
                         "alignItems": "center",
@@ -197368,7 +197398,7 @@ Array [
                     </div>
                   </div>
                   <div
-                    className="box2_horizontal box2_centered hidden-no-hover"
+                    className="box2_horizontal box2_centered"
                     style={
                       Object {
                         "alignItems": "center",
@@ -197604,7 +197634,7 @@ Array [
                     </div>
                   </div>
                   <div
-                    className="box2_horizontal box2_centered hidden-no-hover"
+                    className="box2_horizontal box2_centered"
                     style={
                       Object {
                         "alignItems": "center",
@@ -197835,7 +197865,7 @@ Array [
                     </div>
                   </div>
                   <div
-                    className="box2_horizontal box2_centered hidden-no-hover"
+                    className="box2_horizontal box2_centered"
                     style={
                       Object {
                         "alignItems": "center",
@@ -198083,13 +198113,13 @@ Array [
                     </div>
                   </div>
                   <div
-                    className="box2_horizontal box2_centered hidden-no-hover"
+                    className="box2_horizontal box2_centered fade"
                     style={
                       Object {
                         "alignItems": "center",
                         "flexGrow": 0,
                         "flexShrink": 0,
-                        "justifyContent": "flex-end",
+                        "justifyContent": "flex-start",
                         "marginRight": 8,
                         "position": "relative",
                       }
@@ -198382,13 +198412,13 @@ Array [
                     </div>
                   </div>
                   <div
-                    className="box2_horizontal box2_centered hidden-no-hover"
+                    className="box2_horizontal box2_centered fade"
                     style={
                       Object {
                         "alignItems": "center",
                         "flexGrow": 0,
                         "flexShrink": 0,
-                        "justifyContent": "flex-end",
+                        "justifyContent": "flex-start",
                         "marginRight": 8,
                         "position": "relative",
                       }
@@ -198681,13 +198711,13 @@ Array [
                     </div>
                   </div>
                   <div
-                    className="box2_horizontal box2_centered hidden-no-hover"
+                    className="box2_horizontal box2_centered fade"
                     style={
                       Object {
                         "alignItems": "center",
                         "flexGrow": 0,
                         "flexShrink": 0,
-                        "justifyContent": "flex-end",
+                        "justifyContent": "flex-start",
                         "marginRight": 8,
                         "position": "relative",
                       }
@@ -198895,7 +198925,7 @@ Array [
                     </div>
                   </div>
                   <div
-                    className="box2_horizontal box2_centered hidden-no-hover"
+                    className="box2_horizontal box2_centered"
                     style={
                       Object {
                         "alignItems": "center",
@@ -199058,7 +199088,7 @@ Array [
                     </div>
                   </div>
                   <div
-                    className="box2_horizontal box2_centered hidden-no-hover"
+                    className="box2_horizontal box2_centered"
                     style={
                       Object {
                         "alignItems": "center",
@@ -199307,13 +199337,13 @@ Array [
                     </div>
                   </div>
                   <div
-                    className="box2_horizontal box2_centered hidden-no-hover"
+                    className="box2_horizontal box2_centered fade"
                     style={
                       Object {
                         "alignItems": "center",
                         "flexGrow": 0,
                         "flexShrink": 0,
-                        "justifyContent": "flex-end",
+                        "justifyContent": "flex-start",
                         "marginRight": 8,
                         "position": "relative",
                       }
@@ -199624,13 +199654,13 @@ Array [
                     </div>
                   </div>
                   <div
-                    className="box2_horizontal box2_centered hidden-no-hover"
+                    className="box2_horizontal box2_centered fade"
                     style={
                       Object {
                         "alignItems": "center",
                         "flexGrow": 0,
                         "flexShrink": 0,
-                        "justifyContent": "flex-end",
+                        "justifyContent": "flex-start",
                         "marginRight": 8,
                         "position": "relative",
                       }
@@ -199845,13 +199875,13 @@ Array [
                     </div>
                   </div>
                   <div
-                    className="box2_horizontal box2_centered hidden-no-hover"
+                    className="box2_horizontal box2_centered fade"
                     style={
                       Object {
                         "alignItems": "center",
                         "flexGrow": 0,
                         "flexShrink": 0,
-                        "justifyContent": "flex-end",
+                        "justifyContent": "flex-start",
                         "marginRight": 8,
                         "position": "relative",
                       }
@@ -200058,13 +200088,13 @@ Array [
                     </div>
                   </div>
                   <div
-                    className="box2_horizontal box2_centered hidden-no-hover"
+                    className="box2_horizontal box2_centered fade"
                     style={
                       Object {
                         "alignItems": "center",
                         "flexGrow": 0,
                         "flexShrink": 0,
-                        "justifyContent": "flex-end",
+                        "justifyContent": "flex-start",
                         "marginRight": 8,
                         "position": "relative",
                       }
@@ -200485,13 +200515,13 @@ Array [
                     </div>
                   </div>
                   <div
-                    className="box2_horizontal box2_centered hidden-no-hover hidden-no-hover-animate"
+                    className="box2_horizontal box2_centered grow"
                     style={
                       Object {
                         "alignItems": "center",
                         "flexGrow": 0,
                         "flexShrink": 0,
-                        "justifyContent": "flex-end",
+                        "justifyContent": "flex-start",
                         "marginRight": 8,
                         "position": "relative",
                       }
@@ -200963,13 +200993,13 @@ Array [
                     </div>
                   </div>
                   <div
-                    className="box2_horizontal box2_centered hidden-no-hover hidden-no-hover-animate"
+                    className="box2_horizontal box2_centered grow"
                     style={
                       Object {
                         "alignItems": "center",
                         "flexGrow": 0,
                         "flexShrink": 0,
-                        "justifyContent": "flex-end",
+                        "justifyContent": "flex-start",
                         "marginRight": 8,
                         "position": "relative",
                       }
@@ -201525,13 +201555,13 @@ Array [
                     </div>
                   </div>
                   <div
-                    className="box2_horizontal box2_centered hidden-no-hover hidden-no-hover-animate"
+                    className="box2_horizontal box2_centered grow"
                     style={
                       Object {
                         "alignItems": "center",
                         "flexGrow": 0,
                         "flexShrink": 0,
-                        "justifyContent": "flex-end",
+                        "justifyContent": "flex-start",
                         "marginRight": 8,
                         "position": "relative",
                       }
@@ -206235,16 +206265,15 @@ Array [
 
 exports[`Storyshots Files/Browser in conflict 1`] = `
 Array [
-  .emotion-0 .hidden-no-hover {
-  -webkit-box-pack: end;
-  -webkit-justify-content: flex-end;
-  -ms-flex-pack: end;
-  justify-content: flex-end;
-  max-width: 0;
-  overflow: hidden;
+  .emotion-0 .fade {
+  opacity: 0;
+  -webkit-transition: opacity 0.1s ease-out;
+  transition: opacity 0.1s ease-out;
 }
 
-.emotion-0 .hidden-no-hover-animate {
+.emotion-0 .grow {
+  max-width: 0;
+  overflow: hidden;
   -webkit-transition: max-width 0.1s ease-out;
   transition: max-width 0.1s ease-out;
 }
@@ -206257,8 +206286,12 @@ Array [
   box-shadow: 0px 0px 0px 2px #EBF2FC !important;
 }
 
-.emotion-0:hover .hidden-no-hover {
-  max-width: 64px;
+.emotion-0:hover .fade {
+  opacity: 1;
+}
+
+.emotion-0:hover .grow {
+  max-width: unset;
 }
 
 <div
@@ -206757,13 +206790,13 @@ Array [
                                       </div>
                                     </div>
                                     <div
-                                      className="box2_horizontal box2_centered hidden-no-hover"
+                                      className="box2_horizontal box2_centered fade"
                                       style={
                                         Object {
                                           "alignItems": "center",
                                           "flexGrow": 0,
                                           "flexShrink": 0,
-                                          "justifyContent": "flex-end",
+                                          "justifyContent": "flex-start",
                                           "marginRight": 8,
                                           "position": "relative",
                                         }
@@ -207069,13 +207102,13 @@ Array [
                                       </div>
                                     </div>
                                     <div
-                                      className="box2_horizontal box2_centered hidden-no-hover"
+                                      className="box2_horizontal box2_centered fade"
                                       style={
                                         Object {
                                           "alignItems": "center",
                                           "flexGrow": 0,
                                           "flexShrink": 0,
-                                          "justifyContent": "flex-end",
+                                          "justifyContent": "flex-start",
                                           "marginRight": 8,
                                           "position": "relative",
                                         }
@@ -207351,13 +207384,13 @@ Array [
                                       </div>
                                     </div>
                                     <div
-                                      className="box2_horizontal box2_centered hidden-no-hover"
+                                      className="box2_horizontal box2_centered fade"
                                       style={
                                         Object {
                                           "alignItems": "center",
                                           "flexGrow": 0,
                                           "flexShrink": 0,
-                                          "justifyContent": "flex-end",
+                                          "justifyContent": "flex-start",
                                           "marginRight": 8,
                                           "position": "relative",
                                         }
@@ -207633,13 +207666,13 @@ Array [
                                       </div>
                                     </div>
                                     <div
-                                      className="box2_horizontal box2_centered hidden-no-hover"
+                                      className="box2_horizontal box2_centered fade"
                                       style={
                                         Object {
                                           "alignItems": "center",
                                           "flexGrow": 0,
                                           "flexShrink": 0,
-                                          "justifyContent": "flex-end",
+                                          "justifyContent": "flex-start",
                                           "marginRight": 8,
                                           "position": "relative",
                                         }
@@ -207915,13 +207948,13 @@ Array [
                                       </div>
                                     </div>
                                     <div
-                                      className="box2_horizontal box2_centered hidden-no-hover"
+                                      className="box2_horizontal box2_centered fade"
                                       style={
                                         Object {
                                           "alignItems": "center",
                                           "flexGrow": 0,
                                           "flexShrink": 0,
-                                          "justifyContent": "flex-end",
+                                          "justifyContent": "flex-start",
                                           "marginRight": 8,
                                           "position": "relative",
                                         }
@@ -208197,13 +208230,13 @@ Array [
                                       </div>
                                     </div>
                                     <div
-                                      className="box2_horizontal box2_centered hidden-no-hover"
+                                      className="box2_horizontal box2_centered fade"
                                       style={
                                         Object {
                                           "alignItems": "center",
                                           "flexGrow": 0,
                                           "flexShrink": 0,
-                                          "justifyContent": "flex-end",
+                                          "justifyContent": "flex-start",
                                           "marginRight": 8,
                                           "position": "relative",
                                         }
@@ -208479,13 +208512,13 @@ Array [
                                       </div>
                                     </div>
                                     <div
-                                      className="box2_horizontal box2_centered hidden-no-hover"
+                                      className="box2_horizontal box2_centered fade"
                                       style={
                                         Object {
                                           "alignItems": "center",
                                           "flexGrow": 0,
                                           "flexShrink": 0,
-                                          "justifyContent": "flex-end",
+                                          "justifyContent": "flex-start",
                                           "marginRight": 8,
                                           "position": "relative",
                                         }
@@ -208761,13 +208794,13 @@ Array [
                                       </div>
                                     </div>
                                     <div
-                                      className="box2_horizontal box2_centered hidden-no-hover"
+                                      className="box2_horizontal box2_centered fade"
                                       style={
                                         Object {
                                           "alignItems": "center",
                                           "flexGrow": 0,
                                           "flexShrink": 0,
-                                          "justifyContent": "flex-end",
+                                          "justifyContent": "flex-start",
                                           "marginRight": 8,
                                           "position": "relative",
                                         }
@@ -209336,16 +209369,15 @@ Array [
 
 exports[`Storyshots Files/Browser normal 1`] = `
 Array [
-  .emotion-0 .hidden-no-hover {
-  -webkit-box-pack: end;
-  -webkit-justify-content: flex-end;
-  -ms-flex-pack: end;
-  justify-content: flex-end;
-  max-width: 0;
-  overflow: hidden;
+  .emotion-0 .fade {
+  opacity: 0;
+  -webkit-transition: opacity 0.1s ease-out;
+  transition: opacity 0.1s ease-out;
 }
 
-.emotion-0 .hidden-no-hover-animate {
+.emotion-0 .grow {
+  max-width: 0;
+  overflow: hidden;
   -webkit-transition: max-width 0.1s ease-out;
   transition: max-width 0.1s ease-out;
 }
@@ -209358,8 +209390,12 @@ Array [
   box-shadow: 0px 0px 0px 2px #EBF2FC !important;
 }
 
-.emotion-0:hover .hidden-no-hover {
-  max-width: 64px;
+.emotion-0:hover .fade {
+  opacity: 1;
+}
+
+.emotion-0:hover .grow {
+  max-width: unset;
 }
 
 <div
@@ -209858,13 +209894,13 @@ Array [
                                       </div>
                                     </div>
                                     <div
-                                      className="box2_horizontal box2_centered hidden-no-hover"
+                                      className="box2_horizontal box2_centered fade"
                                       style={
                                         Object {
                                           "alignItems": "center",
                                           "flexGrow": 0,
                                           "flexShrink": 0,
-                                          "justifyContent": "flex-end",
+                                          "justifyContent": "flex-start",
                                           "marginRight": 8,
                                           "position": "relative",
                                         }
@@ -210170,13 +210206,13 @@ Array [
                                       </div>
                                     </div>
                                     <div
-                                      className="box2_horizontal box2_centered hidden-no-hover"
+                                      className="box2_horizontal box2_centered fade"
                                       style={
                                         Object {
                                           "alignItems": "center",
                                           "flexGrow": 0,
                                           "flexShrink": 0,
-                                          "justifyContent": "flex-end",
+                                          "justifyContent": "flex-start",
                                           "marginRight": 8,
                                           "position": "relative",
                                         }
@@ -210452,13 +210488,13 @@ Array [
                                       </div>
                                     </div>
                                     <div
-                                      className="box2_horizontal box2_centered hidden-no-hover"
+                                      className="box2_horizontal box2_centered fade"
                                       style={
                                         Object {
                                           "alignItems": "center",
                                           "flexGrow": 0,
                                           "flexShrink": 0,
-                                          "justifyContent": "flex-end",
+                                          "justifyContent": "flex-start",
                                           "marginRight": 8,
                                           "position": "relative",
                                         }
@@ -210734,13 +210770,13 @@ Array [
                                       </div>
                                     </div>
                                     <div
-                                      className="box2_horizontal box2_centered hidden-no-hover"
+                                      className="box2_horizontal box2_centered fade"
                                       style={
                                         Object {
                                           "alignItems": "center",
                                           "flexGrow": 0,
                                           "flexShrink": 0,
-                                          "justifyContent": "flex-end",
+                                          "justifyContent": "flex-start",
                                           "marginRight": 8,
                                           "position": "relative",
                                         }
@@ -211016,13 +211052,13 @@ Array [
                                       </div>
                                     </div>
                                     <div
-                                      className="box2_horizontal box2_centered hidden-no-hover"
+                                      className="box2_horizontal box2_centered fade"
                                       style={
                                         Object {
                                           "alignItems": "center",
                                           "flexGrow": 0,
                                           "flexShrink": 0,
-                                          "justifyContent": "flex-end",
+                                          "justifyContent": "flex-start",
                                           "marginRight": 8,
                                           "position": "relative",
                                         }
@@ -211298,13 +211334,13 @@ Array [
                                       </div>
                                     </div>
                                     <div
-                                      className="box2_horizontal box2_centered hidden-no-hover"
+                                      className="box2_horizontal box2_centered fade"
                                       style={
                                         Object {
                                           "alignItems": "center",
                                           "flexGrow": 0,
                                           "flexShrink": 0,
-                                          "justifyContent": "flex-end",
+                                          "justifyContent": "flex-start",
                                           "marginRight": 8,
                                           "position": "relative",
                                         }
@@ -211580,13 +211616,13 @@ Array [
                                       </div>
                                     </div>
                                     <div
-                                      className="box2_horizontal box2_centered hidden-no-hover"
+                                      className="box2_horizontal box2_centered fade"
                                       style={
                                         Object {
                                           "alignItems": "center",
                                           "flexGrow": 0,
                                           "flexShrink": 0,
-                                          "justifyContent": "flex-end",
+                                          "justifyContent": "flex-start",
                                           "marginRight": 8,
                                           "position": "relative",
                                         }
@@ -211862,13 +211898,13 @@ Array [
                                       </div>
                                     </div>
                                     <div
-                                      className="box2_horizontal box2_centered hidden-no-hover"
+                                      className="box2_horizontal box2_centered fade"
                                       style={
                                         Object {
                                           "alignItems": "center",
                                           "flexGrow": 0,
                                           "flexShrink": 0,
-                                          "justifyContent": "flex-end",
+                                          "justifyContent": "flex-start",
                                           "marginRight": 8,
                                           "position": "relative",
                                         }
@@ -213176,16 +213212,15 @@ Array [
 
 exports[`Storyshots Files/Browser others reset 1`] = `
 Array [
-  .emotion-0 .hidden-no-hover {
-  -webkit-box-pack: end;
-  -webkit-justify-content: flex-end;
-  -ms-flex-pack: end;
-  justify-content: flex-end;
-  max-width: 0;
-  overflow: hidden;
+  .emotion-0 .fade {
+  opacity: 0;
+  -webkit-transition: opacity 0.1s ease-out;
+  transition: opacity 0.1s ease-out;
 }
 
-.emotion-0 .hidden-no-hover-animate {
+.emotion-0 .grow {
+  max-width: 0;
+  overflow: hidden;
   -webkit-transition: max-width 0.1s ease-out;
   transition: max-width 0.1s ease-out;
 }
@@ -213198,8 +213233,12 @@ Array [
   box-shadow: 0px 0px 0px 2px #EBF2FC !important;
 }
 
-.emotion-0:hover .hidden-no-hover {
-  max-width: 64px;
+.emotion-0:hover .fade {
+  opacity: 1;
+}
+
+.emotion-0:hover .grow {
+  max-width: unset;
 }
 
 <div
@@ -214014,13 +214053,13 @@ Array [
                                       </div>
                                     </div>
                                     <div
-                                      className="box2_horizontal box2_centered hidden-no-hover"
+                                      className="box2_horizontal box2_centered fade"
                                       style={
                                         Object {
                                           "alignItems": "center",
                                           "flexGrow": 0,
                                           "flexShrink": 0,
-                                          "justifyContent": "flex-end",
+                                          "justifyContent": "flex-start",
                                           "marginRight": 8,
                                           "position": "relative",
                                         }
@@ -214589,16 +214628,15 @@ Array [
 
 exports[`Storyshots Files/Browser public 1`] = `
 Array [
-  .emotion-0 .hidden-no-hover {
-  -webkit-box-pack: end;
-  -webkit-justify-content: flex-end;
-  -ms-flex-pack: end;
-  justify-content: flex-end;
-  max-width: 0;
-  overflow: hidden;
+  .emotion-0 .fade {
+  opacity: 0;
+  -webkit-transition: opacity 0.1s ease-out;
+  transition: opacity 0.1s ease-out;
 }
 
-.emotion-0 .hidden-no-hover-animate {
+.emotion-0 .grow {
+  max-width: 0;
+  overflow: hidden;
   -webkit-transition: max-width 0.1s ease-out;
   transition: max-width 0.1s ease-out;
 }
@@ -214611,8 +214649,12 @@ Array [
   box-shadow: 0px 0px 0px 2px #EBF2FC !important;
 }
 
-.emotion-0:hover .hidden-no-hover {
-  max-width: 64px;
+.emotion-0:hover .fade {
+  opacity: 1;
+}
+
+.emotion-0:hover .grow {
+  max-width: unset;
 }
 
 <div
@@ -215111,13 +215153,13 @@ Array [
                                       </div>
                                     </div>
                                     <div
-                                      className="box2_horizontal box2_centered hidden-no-hover"
+                                      className="box2_horizontal box2_centered fade"
                                       style={
                                         Object {
                                           "alignItems": "center",
                                           "flexGrow": 0,
                                           "flexShrink": 0,
-                                          "justifyContent": "flex-end",
+                                          "justifyContent": "flex-start",
                                           "marginRight": 8,
                                           "position": "relative",
                                         }
@@ -215423,13 +215465,13 @@ Array [
                                       </div>
                                     </div>
                                     <div
-                                      className="box2_horizontal box2_centered hidden-no-hover"
+                                      className="box2_horizontal box2_centered fade"
                                       style={
                                         Object {
                                           "alignItems": "center",
                                           "flexGrow": 0,
                                           "flexShrink": 0,
-                                          "justifyContent": "flex-end",
+                                          "justifyContent": "flex-start",
                                           "marginRight": 8,
                                           "position": "relative",
                                         }
@@ -215705,13 +215747,13 @@ Array [
                                       </div>
                                     </div>
                                     <div
-                                      className="box2_horizontal box2_centered hidden-no-hover"
+                                      className="box2_horizontal box2_centered fade"
                                       style={
                                         Object {
                                           "alignItems": "center",
                                           "flexGrow": 0,
                                           "flexShrink": 0,
-                                          "justifyContent": "flex-end",
+                                          "justifyContent": "flex-start",
                                           "marginRight": 8,
                                           "position": "relative",
                                         }
@@ -215987,13 +216029,13 @@ Array [
                                       </div>
                                     </div>
                                     <div
-                                      className="box2_horizontal box2_centered hidden-no-hover"
+                                      className="box2_horizontal box2_centered fade"
                                       style={
                                         Object {
                                           "alignItems": "center",
                                           "flexGrow": 0,
                                           "flexShrink": 0,
-                                          "justifyContent": "flex-end",
+                                          "justifyContent": "flex-start",
                                           "marginRight": 8,
                                           "position": "relative",
                                         }
@@ -216269,13 +216311,13 @@ Array [
                                       </div>
                                     </div>
                                     <div
-                                      className="box2_horizontal box2_centered hidden-no-hover"
+                                      className="box2_horizontal box2_centered fade"
                                       style={
                                         Object {
                                           "alignItems": "center",
                                           "flexGrow": 0,
                                           "flexShrink": 0,
-                                          "justifyContent": "flex-end",
+                                          "justifyContent": "flex-start",
                                           "marginRight": 8,
                                           "position": "relative",
                                         }
@@ -216551,13 +216593,13 @@ Array [
                                       </div>
                                     </div>
                                     <div
-                                      className="box2_horizontal box2_centered hidden-no-hover"
+                                      className="box2_horizontal box2_centered fade"
                                       style={
                                         Object {
                                           "alignItems": "center",
                                           "flexGrow": 0,
                                           "flexShrink": 0,
-                                          "justifyContent": "flex-end",
+                                          "justifyContent": "flex-start",
                                           "marginRight": 8,
                                           "position": "relative",
                                         }
@@ -216833,13 +216875,13 @@ Array [
                                       </div>
                                     </div>
                                     <div
-                                      className="box2_horizontal box2_centered hidden-no-hover"
+                                      className="box2_horizontal box2_centered fade"
                                       style={
                                         Object {
                                           "alignItems": "center",
                                           "flexGrow": 0,
                                           "flexShrink": 0,
-                                          "justifyContent": "flex-end",
+                                          "justifyContent": "flex-start",
                                           "marginRight": 8,
                                           "position": "relative",
                                         }
@@ -217115,13 +217157,13 @@ Array [
                                       </div>
                                     </div>
                                     <div
-                                      className="box2_horizontal box2_centered hidden-no-hover"
+                                      className="box2_horizontal box2_centered fade"
                                       style={
                                         Object {
                                           "alignItems": "center",
                                           "flexGrow": 0,
                                           "flexShrink": 0,
-                                          "justifyContent": "flex-end",
+                                          "justifyContent": "flex-start",
                                           "marginRight": 8,
                                           "position": "relative",
                                         }
@@ -217690,16 +217732,15 @@ Array [
 
 exports[`Storyshots Files/Browser with SystemFileManagerIntegrationBanner 1`] = `
 Array [
-  .emotion-0 .hidden-no-hover {
-  -webkit-box-pack: end;
-  -webkit-justify-content: flex-end;
-  -ms-flex-pack: end;
-  justify-content: flex-end;
-  max-width: 0;
-  overflow: hidden;
+  .emotion-0 .fade {
+  opacity: 0;
+  -webkit-transition: opacity 0.1s ease-out;
+  transition: opacity 0.1s ease-out;
 }
 
-.emotion-0 .hidden-no-hover-animate {
+.emotion-0 .grow {
+  max-width: 0;
+  overflow: hidden;
   -webkit-transition: max-width 0.1s ease-out;
   transition: max-width 0.1s ease-out;
 }
@@ -217712,8 +217753,12 @@ Array [
   box-shadow: 0px 0px 0px 2px #EBF2FC !important;
 }
 
-.emotion-0:hover .hidden-no-hover {
-  max-width: 64px;
+.emotion-0:hover .fade {
+  opacity: 1;
+}
+
+.emotion-0:hover .grow {
+  max-width: unset;
 }
 
 <div
@@ -218212,13 +218257,13 @@ Array [
                                       </div>
                                     </div>
                                     <div
-                                      className="box2_horizontal box2_centered hidden-no-hover"
+                                      className="box2_horizontal box2_centered fade"
                                       style={
                                         Object {
                                           "alignItems": "center",
                                           "flexGrow": 0,
                                           "flexShrink": 0,
-                                          "justifyContent": "flex-end",
+                                          "justifyContent": "flex-start",
                                           "marginRight": 8,
                                           "position": "relative",
                                         }
@@ -218524,13 +218569,13 @@ Array [
                                       </div>
                                     </div>
                                     <div
-                                      className="box2_horizontal box2_centered hidden-no-hover"
+                                      className="box2_horizontal box2_centered fade"
                                       style={
                                         Object {
                                           "alignItems": "center",
                                           "flexGrow": 0,
                                           "flexShrink": 0,
-                                          "justifyContent": "flex-end",
+                                          "justifyContent": "flex-start",
                                           "marginRight": 8,
                                           "position": "relative",
                                         }
@@ -218806,13 +218851,13 @@ Array [
                                       </div>
                                     </div>
                                     <div
-                                      className="box2_horizontal box2_centered hidden-no-hover"
+                                      className="box2_horizontal box2_centered fade"
                                       style={
                                         Object {
                                           "alignItems": "center",
                                           "flexGrow": 0,
                                           "flexShrink": 0,
-                                          "justifyContent": "flex-end",
+                                          "justifyContent": "flex-start",
                                           "marginRight": 8,
                                           "position": "relative",
                                         }
@@ -219088,13 +219133,13 @@ Array [
                                       </div>
                                     </div>
                                     <div
-                                      className="box2_horizontal box2_centered hidden-no-hover"
+                                      className="box2_horizontal box2_centered fade"
                                       style={
                                         Object {
                                           "alignItems": "center",
                                           "flexGrow": 0,
                                           "flexShrink": 0,
-                                          "justifyContent": "flex-end",
+                                          "justifyContent": "flex-start",
                                           "marginRight": 8,
                                           "position": "relative",
                                         }
@@ -219370,13 +219415,13 @@ Array [
                                       </div>
                                     </div>
                                     <div
-                                      className="box2_horizontal box2_centered hidden-no-hover"
+                                      className="box2_horizontal box2_centered fade"
                                       style={
                                         Object {
                                           "alignItems": "center",
                                           "flexGrow": 0,
                                           "flexShrink": 0,
-                                          "justifyContent": "flex-end",
+                                          "justifyContent": "flex-start",
                                           "marginRight": 8,
                                           "position": "relative",
                                         }
@@ -219652,13 +219697,13 @@ Array [
                                       </div>
                                     </div>
                                     <div
-                                      className="box2_horizontal box2_centered hidden-no-hover"
+                                      className="box2_horizontal box2_centered fade"
                                       style={
                                         Object {
                                           "alignItems": "center",
                                           "flexGrow": 0,
                                           "flexShrink": 0,
-                                          "justifyContent": "flex-end",
+                                          "justifyContent": "flex-start",
                                           "marginRight": 8,
                                           "position": "relative",
                                         }
@@ -219934,13 +219979,13 @@ Array [
                                       </div>
                                     </div>
                                     <div
-                                      className="box2_horizontal box2_centered hidden-no-hover"
+                                      className="box2_horizontal box2_centered fade"
                                       style={
                                         Object {
                                           "alignItems": "center",
                                           "flexGrow": 0,
                                           "flexShrink": 0,
-                                          "justifyContent": "flex-end",
+                                          "justifyContent": "flex-start",
                                           "marginRight": 8,
                                           "position": "relative",
                                         }
@@ -220216,13 +220261,13 @@ Array [
                                       </div>
                                     </div>
                                     <div
-                                      className="box2_horizontal box2_centered hidden-no-hover"
+                                      className="box2_horizontal box2_centered fade"
                                       style={
                                         Object {
                                           "alignItems": "center",
                                           "flexGrow": 0,
                                           "flexShrink": 0,
-                                          "justifyContent": "flex-end",
+                                          "justifyContent": "flex-start",
                                           "marginRight": 8,
                                           "position": "relative",
                                         }
@@ -296355,16 +296400,15 @@ Array [
 
 exports[`Storyshots Provision/SelectOtherDevice Normal 1`] = `
 Array [
-  .emotion-0 .hidden-no-hover {
-  -webkit-box-pack: end;
-  -webkit-justify-content: flex-end;
-  -ms-flex-pack: end;
-  justify-content: flex-end;
-  max-width: 0;
-  overflow: hidden;
+  .emotion-0 .fade {
+  opacity: 0;
+  -webkit-transition: opacity 0.1s ease-out;
+  transition: opacity 0.1s ease-out;
 }
 
-.emotion-0 .hidden-no-hover-animate {
+.emotion-0 .grow {
+  max-width: 0;
+  overflow: hidden;
   -webkit-transition: max-width 0.1s ease-out;
   transition: max-width 0.1s ease-out;
 }
@@ -296377,8 +296421,12 @@ Array [
   box-shadow: 0px 0px 0px 2px #EBF2FC !important;
 }
 
-.emotion-0:hover .hidden-no-hover {
-  max-width: 64px;
+.emotion-0:hover .fade {
+  opacity: 1;
+}
+
+.emotion-0:hover .grow {
+  max-width: unset;
 }
 
 <div
@@ -296556,7 +296604,7 @@ Array [
                         </div>
                       </div>
                       <div
-                        className="box2_horizontal box2_centered hidden-no-hover"
+                        className="box2_horizontal box2_centered"
                         style={
                           Object {
                             "alignItems": "center",
@@ -296698,7 +296746,7 @@ Array [
                         </div>
                       </div>
                       <div
-                        className="box2_horizontal box2_centered hidden-no-hover"
+                        className="box2_horizontal box2_centered"
                         style={
                           Object {
                             "alignItems": "center",
@@ -296840,7 +296888,7 @@ Array [
                         </div>
                       </div>
                       <div
-                        className="box2_horizontal box2_centered hidden-no-hover"
+                        className="box2_horizontal box2_centered"
                         style={
                           Object {
                             "alignItems": "center",
@@ -296988,7 +297036,7 @@ Array [
                         </div>
                       </div>
                       <div
-                        className="box2_horizontal box2_centered hidden-no-hover"
+                        className="box2_horizontal box2_centered"
                         style={
                           Object {
                             "alignItems": "center",
@@ -297078,16 +297126,15 @@ Array [
 
 exports[`Storyshots Provision/SelectOtherDevice Tons 1`] = `
 Array [
-  .emotion-0 .hidden-no-hover {
-  -webkit-box-pack: end;
-  -webkit-justify-content: flex-end;
-  -ms-flex-pack: end;
-  justify-content: flex-end;
-  max-width: 0;
-  overflow: hidden;
+  .emotion-0 .fade {
+  opacity: 0;
+  -webkit-transition: opacity 0.1s ease-out;
+  transition: opacity 0.1s ease-out;
 }
 
-.emotion-0 .hidden-no-hover-animate {
+.emotion-0 .grow {
+  max-width: 0;
+  overflow: hidden;
   -webkit-transition: max-width 0.1s ease-out;
   transition: max-width 0.1s ease-out;
 }
@@ -297100,8 +297147,12 @@ Array [
   box-shadow: 0px 0px 0px 2px #EBF2FC !important;
 }
 
-.emotion-0:hover .hidden-no-hover {
-  max-width: 64px;
+.emotion-0:hover .fade {
+  opacity: 1;
+}
+
+.emotion-0:hover .grow {
+  max-width: unset;
 }
 
 <div
@@ -297279,7 +297330,7 @@ Array [
                         </div>
                       </div>
                       <div
-                        className="box2_horizontal box2_centered hidden-no-hover"
+                        className="box2_horizontal box2_centered"
                         style={
                           Object {
                             "alignItems": "center",
@@ -297421,7 +297472,7 @@ Array [
                         </div>
                       </div>
                       <div
-                        className="box2_horizontal box2_centered hidden-no-hover"
+                        className="box2_horizontal box2_centered"
                         style={
                           Object {
                             "alignItems": "center",
@@ -297569,7 +297620,7 @@ Array [
                         </div>
                       </div>
                       <div
-                        className="box2_horizontal box2_centered hidden-no-hover"
+                        className="box2_horizontal box2_centered"
                         style={
                           Object {
                             "alignItems": "center",
@@ -297711,7 +297762,7 @@ Array [
                         </div>
                       </div>
                       <div
-                        className="box2_horizontal box2_centered hidden-no-hover"
+                        className="box2_horizontal box2_centered"
                         style={
                           Object {
                             "alignItems": "center",
@@ -297853,7 +297904,7 @@ Array [
                         </div>
                       </div>
                       <div
-                        className="box2_horizontal box2_centered hidden-no-hover"
+                        className="box2_horizontal box2_centered"
                         style={
                           Object {
                             "alignItems": "center",
@@ -298001,7 +298052,7 @@ Array [
                         </div>
                       </div>
                       <div
-                        className="box2_horizontal box2_centered hidden-no-hover"
+                        className="box2_horizontal box2_centered"
                         style={
                           Object {
                             "alignItems": "center",
@@ -298143,7 +298194,7 @@ Array [
                         </div>
                       </div>
                       <div
-                        className="box2_horizontal box2_centered hidden-no-hover"
+                        className="box2_horizontal box2_centered"
                         style={
                           Object {
                             "alignItems": "center",
@@ -298285,7 +298336,7 @@ Array [
                         </div>
                       </div>
                       <div
-                        className="box2_horizontal box2_centered hidden-no-hover"
+                        className="box2_horizontal box2_centered"
                         style={
                           Object {
                             "alignItems": "center",
@@ -298433,7 +298484,7 @@ Array [
                         </div>
                       </div>
                       <div
-                        className="box2_horizontal box2_centered hidden-no-hover"
+                        className="box2_horizontal box2_centered"
                         style={
                           Object {
                             "alignItems": "center",
@@ -298575,7 +298626,7 @@ Array [
                         </div>
                       </div>
                       <div
-                        className="box2_horizontal box2_centered hidden-no-hover"
+                        className="box2_horizontal box2_centered"
                         style={
                           Object {
                             "alignItems": "center",
@@ -370594,16 +370645,15 @@ Array [
 
 exports[`Storyshots Teams/Main TeamList 1`] = `
 Array [
-  .emotion-0 .hidden-no-hover {
-  -webkit-box-pack: end;
-  -webkit-justify-content: flex-end;
-  -ms-flex-pack: end;
-  justify-content: flex-end;
-  max-width: 0;
-  overflow: hidden;
+  .emotion-0 .fade {
+  opacity: 0;
+  -webkit-transition: opacity 0.1s ease-out;
+  transition: opacity 0.1s ease-out;
 }
 
-.emotion-0 .hidden-no-hover-animate {
+.emotion-0 .grow {
+  max-width: 0;
+  overflow: hidden;
   -webkit-transition: max-width 0.1s ease-out;
   transition: max-width 0.1s ease-out;
 }
@@ -370616,8 +370666,12 @@ Array [
   box-shadow: 0px 0px 0px 2px #EBF2FC !important;
 }
 
-.emotion-0:hover .hidden-no-hover {
-  max-width: 64px;
+.emotion-0:hover .fade {
+  opacity: 1;
+}
+
+.emotion-0:hover .grow {
+  max-width: unset;
 }
 
 <div
@@ -370872,7 +370926,7 @@ Array [
                         </div>
                       </div>
                       <div
-                        className="box2_horizontal box2_centered hidden-no-hover"
+                        className="box2_horizontal box2_centered"
                         style={
                           Object {
                             "alignItems": "center",
@@ -371107,7 +371161,7 @@ Array [
                         </div>
                       </div>
                       <div
-                        className="box2_horizontal box2_centered hidden-no-hover"
+                        className="box2_horizontal box2_centered"
                         style={
                           Object {
                             "alignItems": "center",
@@ -371410,7 +371464,7 @@ Array [
                         </div>
                       </div>
                       <div
-                        className="box2_horizontal box2_centered hidden-no-hover"
+                        className="box2_horizontal box2_centered"
                         style={
                           Object {
                             "alignItems": "center",

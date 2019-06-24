@@ -562988,6 +562988,7 @@ Array [
               className="box2_horizontal box2_fullWidth box2_centeredChildren"
               style={
                 Object {
+                  "flexShrink": 0,
                   "height": 48,
                 }
               }
@@ -563011,6 +563012,7 @@ Array [
                 className="box2_horizontal box2_fullWidth"
                 style={
                   Object {
+                    "flexShrink": 0,
                     "padding": 8,
                   }
                 }
@@ -563086,7 +563088,7 @@ Array [
                       onFocus={[Function]}
                       onKeyDown={[Function]}
                       onKeyUp={[Function]}
-                      placeholder="Search 5 assets"
+                      placeholder="Search 5 assets (undefinedF)"
                       style={
                         Object {
                           "WebkitFontSmoothing": "antialiased",
@@ -563152,7 +563154,7 @@ Array [
                       }
                     }
                   >
-                    Stellar holds 0.5 XLM per trustline, and your Lumens balance is 0.32341567 XLM.
+                    Stellar holds 0.5 XLM per trustline, and your available Lumens balance is 0.2 XLM.
                   </span>
                 </div>
               </div>
@@ -563429,7 +563431,7 @@ Array [
                                               className="text_BodySemibold"
                                               style={
                                                 Object {
-                                                  "color": "#4C8EFF",
+                                                  "color": "#3663EA",
                                                   "textAlign": "center",
                                                   "whiteSpace": "pre",
                                                 }
@@ -563498,7 +563500,7 @@ Array [
                                               className="text_BodySemibold"
                                               style={
                                                 Object {
-                                                  "color": "#ff4d61",
+                                                  "color": "#D72236",
                                                   "textAlign": "center",
                                                   "whiteSpace": "pre",
                                                 }
@@ -563934,7 +563936,7 @@ Array [
                                           className="text_BodySmallItalic"
                                           style={
                                             Object {
-                                              "color": "#ff4d61",
+                                              "color": "#D72236",
                                             }
                                           }
                                         >
@@ -564267,7 +564269,7 @@ Array [
                                               className="text_BodySemibold"
                                               style={
                                                 Object {
-                                                  "color": "#4C8EFF",
+                                                  "color": "#3663EA",
                                                   "textAlign": "center",
                                                   "whiteSpace": "pre",
                                                 }
@@ -564715,6 +564717,231 @@ Array [
 ]
 `;
 
+exports[`Storyshots Wallets/Trustline Trustline - loading 1`] = `
+Array [
+  <div
+    style={
+      Object {
+        "height": "100%",
+        "width": "100%",
+      }
+    }
+  >
+    <div
+      onClick={[Function]}
+      style={
+        Object {
+          "alignItems": "center",
+          "backgroundColor": "rgba(0, 0, 0, 0.50)",
+          "bottom": 0,
+          "display": "flex",
+          "flexDirection": "column",
+          "justifyContent": "center",
+          "left": 0,
+          "paddingBottom": 16,
+          "paddingLeft": 40,
+          "paddingRight": 40,
+          "paddingTop": 40,
+          "position": "absolute",
+          "right": 0,
+          "top": 0,
+        }
+      }
+    >
+      <div
+        style={
+          Object {
+            "display": "flex",
+            "flexDirection": "row",
+            "maxHeight": "100%",
+            "maxWidth": "100%",
+            "position": "relative",
+          }
+        }
+      >
+        <div>
+          <span
+            className="icon color_white_90_on_white hover_color_white_40 icon-gen-iconfont-close"
+            onClick={[Function]}
+            style={
+              Object {
+                "cursor": "pointer",
+                "padding": 8,
+                "position": "absolute",
+                "right": -32,
+              }
+            }
+          />
+        </div>
+        <div
+          onClick={[Function]}
+          style={
+            Object {
+              "backgroundColor": "#ffffff",
+              "borderRadius": 4,
+              "boxShadow": "0 2px 5px 0 rgba(0, 0, 0, 0.20)",
+              "display": "flex",
+              "flex": 1,
+              "flexDirection": "column",
+              "maxWidth": "100%",
+              "position": "relative",
+            }
+          }
+        >
+          <div
+            className="box2_vertical box2_centered"
+            style={
+              Object {
+                "backgroundColor": "#ffffff",
+                "borderRadius": 4,
+                "height": 560,
+                "width": 400,
+              }
+            }
+          >
+            <div
+              className="box2_horizontal box2_fullWidth box2_centeredChildren"
+              style={
+                Object {
+                  "flexShrink": 0,
+                  "height": 48,
+                }
+              }
+            >
+              <span
+                className="text_Header"
+                style={Object {}}
+              >
+                Trustlines
+              </span>
+            </div>
+            <div
+              className="box2_vertical box2_fullWidth"
+              style={
+                Object {
+                  "flexGrow": 1,
+                }
+              }
+            >
+              <div
+                className="box2_horizontal box2_fullWidth box2_centeredChildren"
+                style={
+                  Object {
+                    "flexGrow": 1,
+                  }
+                }
+              >
+                <img
+                  draggable={false}
+                  onClick={null}
+                  srcSet="icons/icon-progress-grey-static.png 1x, icons/icon-progress-grey-static@2x.png 2x"
+                  style={
+                    Object {
+                      "userSelect": "none",
+                    }
+                  }
+                />
+              </div>
+            </div>
+            <div
+              style={
+                Object {
+                  "backgroundColor": "rgba(0, 0, 0, 0.10)",
+                  "flex": 1,
+                  "maxHeight": 1,
+                  "minHeight": 1,
+                }
+              }
+            />
+            <div
+              className=""
+              onClick={[Function]}
+              onMouseDown={[Function]}
+              onMouseEnter={[Function]}
+              onMouseLeave={[Function]}
+              onMouseUp={[Function]}
+              style={
+                Object {
+                  "alignItems": "center",
+                  "backgroundColor": "#4C8EFF",
+                  "borderRadius": 4,
+                  "cursor": "pointer",
+                  "display": "inline-block",
+                  "flexDirection": "column",
+                  "height": 32,
+                  "justifyContent": "center",
+                  "lineHeight": "inherit",
+                  "marginBottom": 12,
+                  "marginLeft": 16,
+                  "marginRight": 16,
+                  "marginTop": 12,
+                  "minWidth": "100px",
+                  "paddingLeft": 24,
+                  "paddingRight": 24,
+                  "position": "relative",
+                  "textAlign": "left",
+                  "transform": "none",
+                  "transition": "none",
+                }
+              }
+            >
+              <div
+                className="button__underlay button__underlay_black10"
+              />
+              <div
+                style={
+                  Object {
+                    "alignItems": "center",
+                    "display": "flex",
+                    "flexDirection": "row",
+                    "height": "100%",
+                    "justifyContent": "center",
+                    "pointerEvents": "none",
+                    "position": "relative",
+                  }
+                }
+              >
+                <span
+                  className="text_BodySemibold"
+                  style={
+                    Object {
+                      "color": "#ffffff",
+                      "textAlign": "center",
+                      "whiteSpace": "pre",
+                    }
+                  }
+                >
+                  Done
+                </span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div
+      pointerEvents="box-none"
+      style={
+        Object {
+          "position": "absolute",
+        }
+      }
+    />
+    <div
+      id="modal-root"
+    />
+  </div>,
+  <div
+    pointerEvents="box-none"
+    style={
+      Object {
+        "position": "absolute",
+      }
+    }
+  />,
+]
+`;
+
 exports[`Storyshots Wallets/Trustline Trustline - search 1`] = `
 Array [
   .emotion-1 .fade {
@@ -564844,6 +565071,7 @@ Array [
               className="box2_horizontal box2_fullWidth box2_centeredChildren"
               style={
                 Object {
+                  "flexShrink": 0,
                   "height": 48,
                 }
               }
@@ -564867,6 +565095,7 @@ Array [
                 className="box2_horizontal box2_fullWidth"
                 style={
                   Object {
+                    "flexShrink": 0,
                     "padding": 8,
                   }
                 }
@@ -564942,7 +565171,7 @@ Array [
                       onFocus={[Function]}
                       onKeyDown={[Function]}
                       onKeyUp={[Function]}
-                      placeholder="Search 5 assets"
+                      placeholder="Search 5 assets (undefinedF)"
                       style={
                         Object {
                           "WebkitFontSmoothing": "antialiased",
@@ -565385,7 +565614,7 @@ Array [
                                           className="text_BodySmallItalic"
                                           style={
                                             Object {
-                                              "color": "#ff4d61",
+                                              "color": "#D72236",
                                             }
                                           }
                                         >
@@ -565716,6 +565945,7 @@ Array [
               className="box2_horizontal box2_fullWidth box2_centeredChildren"
               style={
                 Object {
+                  "flexShrink": 0,
                   "height": 48,
                 }
               }
@@ -565739,6 +565969,7 @@ Array [
                 className="box2_horizontal box2_fullWidth"
                 style={
                   Object {
+                    "flexShrink": 0,
                     "padding": 8,
                   }
                 }
@@ -565814,7 +566045,7 @@ Array [
                       onFocus={[Function]}
                       onKeyDown={[Function]}
                       onKeyUp={[Function]}
-                      placeholder="Search 5 assets"
+                      placeholder="Search 5 assets (undefinedF)"
                       style={
                         Object {
                           "WebkitFontSmoothing": "antialiased",
@@ -566120,7 +566351,7 @@ Array [
                                               className="text_BodySemibold"
                                               style={
                                                 Object {
-                                                  "color": "#4C8EFF",
+                                                  "color": "#3663EA",
                                                   "textAlign": "center",
                                                   "whiteSpace": "pre",
                                                 }
@@ -566189,7 +566420,7 @@ Array [
                                               className="text_BodySemibold"
                                               style={
                                                 Object {
-                                                  "color": "#ff4d61",
+                                                  "color": "#D72236",
                                                   "textAlign": "center",
                                                   "whiteSpace": "pre",
                                                 }
@@ -566625,7 +566856,7 @@ Array [
                                           className="text_BodySmallItalic"
                                           style={
                                             Object {
-                                              "color": "#ff4d61",
+                                              "color": "#D72236",
                                             }
                                           }
                                         >
@@ -566958,7 +567189,7 @@ Array [
                                               className="text_BodySemibold"
                                               style={
                                                 Object {
-                                                  "color": "#4C8EFF",
+                                                  "color": "#3663EA",
                                                   "textAlign": "center",
                                                   "whiteSpace": "pre",
                                                 }

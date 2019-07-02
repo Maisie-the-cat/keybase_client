@@ -447797,6 +447797,8 @@ Array [
               style={
                 Object {
                   "backgroundColor": "#ffffff",
+                  "borderTopLeftRadius": 4,
+                  "borderTopRightRadius": 4,
                   "height": 560,
                   "width": 400,
                 }
@@ -447807,6 +447809,8 @@ Array [
                 style={
                   Object {
                     "backgroundColor": "#704eba",
+                    "borderTopLeftRadius": 4,
+                    "borderTopRightRadius": 4,
                     "flex": 1,
                     "minHeight": 160,
                   }
@@ -447898,45 +447902,6 @@ Array [
                     Keybase verified the request's signature.
                   </span>
                 </div>
-                <div
-                  onClick={[Function]}
-                  style={
-                    Object {
-                      "alignItems": "center",
-                      "cursor": "pointer",
-                      "display": "flex",
-                      "flexDirection": "row",
-                      "left": 16,
-                      "position": "absolute",
-                      "top": 16,
-                      "zIndex": 1,
-                    }
-                  }
-                >
-                  <div>
-                    <span
-                      className="icon color_white_90_on_white icon-gen-iconfont-arrow-left"
-                      onClick={null}
-                      style={
-                        Object {
-                          "marginRight": 6,
-                        }
-                      }
-                    />
-                  </div>
-                  <span
-                    className="text_BodyPrimaryLink hover-underline"
-                    onClick={[Function]}
-                    style={
-                      Object {
-                        "color": "#ffffff",
-                        "cursor": "default",
-                      }
-                    }
-                  >
-                    Back
-                  </span>
-                </div>
               </div>
               <div
                 className=""
@@ -448003,7 +447968,7 @@ Array [
                           className="box2_gap_vertical_xtiny"
                         />
                         <span
-                          className="text_BodyTinySemibold"
+                          className="text_BodySmallSemibold"
                           style={
                             Object {
                               "color": "rgba(0, 0, 0, 0.50)",
@@ -448019,7 +447984,7 @@ Array [
                           className="box2_gap_vertical_xtiny"
                         />
                         <span
-                          className="text_BodyTinySemibold"
+                          className="text_BodySmallSemibold"
                           style={
                             Object {
                               "color": "rgba(0, 0, 0, 0.50)",
@@ -448112,7 +448077,7 @@ Array [
                         Recipient
                       </span>
                       <div
-                        className="box2_horizontal box2_centered"
+                        className="box2_horizontal box2_centered box2_alignSelf_flex-start"
                       >
                         <div>
                           <span
@@ -448121,6 +448086,7 @@ Array [
                             style={
                               Object {
                                 "alignSelf": "flex-start",
+                                "color": "rgba(0, 0, 0, 0.85)",
                                 "marginRight": 2,
                               }
                             }
@@ -448137,6 +448103,8 @@ Array [
                               "WebkitLineClamp": 2,
                               "cursor": "text",
                               "display": "-webkit-box",
+                              "marginLeft": 8,
+                              "marginRight": 8,
                               "overflow": "hidden",
                               "textOverflow": "ellipsis",
                               "userSelect": "text",
@@ -448336,6 +448304,8 @@ Array [
               style={
                 Object {
                   "backgroundColor": "#ffffff",
+                  "borderTopLeftRadius": 4,
+                  "borderTopRightRadius": 4,
                   "height": 560,
                   "width": 400,
                 }
@@ -448346,6 +448316,8 @@ Array [
                 style={
                   Object {
                     "backgroundColor": "#704eba",
+                    "borderTopLeftRadius": 4,
+                    "borderTopRightRadius": 4,
                     "flex": 1,
                     "minHeight": 160,
                   }
@@ -448425,45 +448397,6 @@ Array [
                     }
                   >
                     Keybase verified the request's signature.
-                  </span>
-                </div>
-                <div
-                  onClick={[Function]}
-                  style={
-                    Object {
-                      "alignItems": "center",
-                      "cursor": "pointer",
-                      "display": "flex",
-                      "flexDirection": "row",
-                      "left": 16,
-                      "position": "absolute",
-                      "top": 16,
-                      "zIndex": 1,
-                    }
-                  }
-                >
-                  <div>
-                    <span
-                      className="icon color_white_90_on_white icon-gen-iconfont-arrow-left"
-                      onClick={null}
-                      style={
-                        Object {
-                          "marginRight": 6,
-                        }
-                      }
-                    />
-                  </div>
-                  <span
-                    className="text_BodyPrimaryLink hover-underline"
-                    onClick={[Function]}
-                    style={
-                      Object {
-                        "color": "#ffffff",
-                        "cursor": "default",
-                      }
-                    }
-                  >
-                    Back
                   </span>
                 </div>
               </div>
@@ -448653,7 +448586,7 @@ Array [
                         Source account
                       </span>
                       <div
-                        className="box2_horizontal box2_centered"
+                        className="box2_horizontal box2_centered box2_alignSelf_flex-start"
                       >
                         <div>
                           <span
@@ -448662,6 +448595,7 @@ Array [
                             style={
                               Object {
                                 "alignSelf": "flex-start",
+                                "color": "rgba(0, 0, 0, 0.85)",
                                 "marginRight": 2,
                               }
                             }
@@ -448678,6 +448612,8 @@ Array [
                               "WebkitLineClamp": 2,
                               "cursor": "text",
                               "display": "-webkit-box",
+                              "marginLeft": 8,
+                              "marginRight": 8,
                               "overflow": "hidden",
                               "textOverflow": "ellipsis",
                               "userSelect": "text",
@@ -448711,7 +448647,7 @@ Array [
               >
                 <div
                   className=""
-                  onClick={[Function]}
+                  onClick={null}
                   onMouseDown={[Function]}
                   onMouseEnter={[Function]}
                   onMouseLeave={[Function]}
@@ -448721,7 +448657,6 @@ Array [
                       "alignItems": "center",
                       "backgroundColor": "#37BD99",
                       "borderRadius": 4,
-                      "cursor": "pointer",
                       "display": "inline-block",
                       "flexDirection": "column",
                       "flexGrow": 1,
@@ -448732,6 +448667,7 @@ Array [
                       "marginTop": 16,
                       "maxWidth": 460,
                       "minWidth": "100px",
+                      "opacity": 0.3,
                       "paddingLeft": 24,
                       "paddingRight": 24,
                       "position": "relative",
@@ -448742,9 +448678,6 @@ Array [
                     }
                   }
                 >
-                  <div
-                    className="button__underlay button__underlay_black10"
-                  />
                   <div
                     style={
                       Object {

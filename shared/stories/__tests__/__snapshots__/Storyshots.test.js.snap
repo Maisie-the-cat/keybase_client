@@ -256078,7 +256078,7 @@ Array [
                 }
               >
                 <div
-                  className="box2_horizontal box2_centered box2_alignItems_center"
+                  className="box2_horizontal box2_centered"
                   style={
                     Object {
                       "backgroundColor": "#ffffff",
@@ -256092,145 +256092,172 @@ Array [
                   }
                 >
                   <div
-                    onClick={[Function]}
-                    onMouseDown={[Function]}
-                    onMouseUp={[Function]}
-                    style={
-                      Object {
-                        "alignItems": "stretch",
-                        "borderRadius": 0,
-                        "cursor": "pointer",
-                        "display": "flex",
-                        "flexDirection": "column",
-                        "height": "100%",
-                        "lineHeight": 0,
-                        "minWidth": undefined,
-                        "position": "relative",
-                        "textAlign": "left",
-                        "transform": "none",
-                        "transition": "none",
-                      }
-                    }
+                    className="box2_horizontal box2_centered box2_alignItems_center"
                   >
                     <div
-                      className="box2_horizontal box2_fullHeight box2_alignItems_center"
+                      onClick={[Function]}
+                      onMouseDown={[Function]}
+                      onMouseUp={[Function]}
                       style={
                         Object {
-                          "borderRightColor": "rgba(0, 0, 0, 0.10)",
-                          "borderRightWidth": 1,
-                          "borderStyle": "solid",
-                          "paddingBottom": 0,
-                          "paddingLeft": 12,
-                          "paddingRight": 12,
-                          "paddingTop": 0,
+                          "alignItems": "stretch",
+                          "borderRadius": 0,
+                          "cursor": "pointer",
+                          "display": "flex",
+                          "flexDirection": "column",
+                          "height": undefined,
+                          "lineHeight": 0,
+                          "minWidth": undefined,
+                          "position": "relative",
+                          "textAlign": "left",
+                          "transform": "none",
+                          "transition": "none",
+                          "width": "100%",
                         }
                       }
                     >
-                      <span
-                        className="text_Body"
-                        style={Object {}}
+                      <div
+                        className="box2_horizontal box2_centered box2_alignItems_center"
+                        style={
+                          Object {
+                            "borderRightColor": "rgba(0, 0, 0, 0.10)",
+                            "borderRightWidth": "1px",
+                            "borderStyle": "solid",
+                            "height": 36,
+                            "paddingBottom": 0,
+                            "paddingLeft": 12,
+                            "paddingRight": 12,
+                            "paddingTop": 0,
+                          }
+                        }
                       >
                         <span
-                          className="emoji-mart-emoji"
-                          onClick={[Function]}
-                          onMouseEnter={[Function]}
-                          onMouseLeave={[Function]}
-                          title="us"
+                          className="text_Body"
+                          style={
+                            Object {
+                              "marginRight": 4,
+                            }
+                          }
                         >
                           <span
-                            style={
-                              Object {
-                                "backgroundImage": "url([object Object])",
-                                "backgroundPosition": "9.80392156862745% 21.56862745098039%",
-                                "backgroundSize": "5200% 5200%",
-                                "display": "inline-block",
-                                "height": 16,
-                                "width": 16,
-                              }
-                            }
+                            className="emoji-mart-emoji"
+                            onClick={[Function]}
+                            onMouseEnter={[Function]}
+                            onMouseLeave={[Function]}
+                            title="us"
                           >
                             <span
-                              className="emoji-mart-emoji emoji-mart-emoji-native"
-                              onClick={[Function]}
-                              onMouseEnter={[Function]}
-                              onMouseLeave={[Function]}
-                              title={null}
+                              style={
+                                Object {
+                                  "backgroundImage": "url([object Object])",
+                                  "backgroundPosition": "9.80392156862745% 21.56862745098039%",
+                                  "backgroundSize": "5200% 5200%",
+                                  "display": "inline-block",
+                                  "height": 16,
+                                  "width": 16,
+                                }
+                              }
                             >
                               <span
-                                style={
-                                  Object {
-                                    "fontSize": 0,
-                                  }
-                                }
+                                className="emoji-mart-emoji emoji-mart-emoji-native"
+                                onClick={[Function]}
+                                onMouseEnter={[Function]}
+                                onMouseLeave={[Function]}
+                                title={null}
                               >
-                                🇺🇸
+                                <span
+                                  style={
+                                    Object {
+                                      "fontSize": 0,
+                                    }
+                                  }
+                                >
+                                  🇺🇸
+                                </span>
                               </span>
                             </span>
                           </span>
                         </span>
-                      </span>
-                      <div
-                        className="box2_gap_horizontal_xtiny"
-                      />
-                      <span
-                        className="text_BodySemibold"
-                        style={
-                          Object {
-                            "marginRight": 4,
-                          }
-                        }
-                      >
-                        +1
-                      </span>
-                      <div
-                        className="box2_gap_horizontal_xtiny"
-                      />
-                      <div>
                         <span
-                          className="icon color_black_50 icon-gen-iconfont-caret-down"
-                          onClick={null}
+                          className="text_BodySemibold"
                           style={
                             Object {
-                              "fontSize": 8,
+                              "marginRight": 4,
                             }
                           }
+                        >
+                          +1
+                        </span>
+                        <div
+                          className="box2_gap_horizontal_xtiny"
                         />
+                        <div>
+                          <span
+                            className="icon color_black_50 icon-gen-iconfont-caret-down"
+                            onClick={null}
+                            style={
+                              Object {
+                                "fontSize": 8,
+                              }
+                            }
+                          />
+                        </div>
                       </div>
                     </div>
                   </div>
-                  <input
-                    autoFocus={true}
-                    className="emotion-0"
-                    onBlur={[Function]}
-                    onChange={[Function]}
-                    onCompositionEnd={[Function]}
-                    onCompositionStart={[Function]}
-                    onFocus={[Function]}
-                    onKeyDown={[Function]}
-                    onKeyUp={[Function]}
-                    placeholder="Ex: (201) 555-0123"
+                  <div
+                    className="box2_horizontal box2_centered"
                     style={
                       Object {
-                        "WebkitFontSmoothing": "antialiased",
-                        "borderWidth": 0,
-                        "color": "rgba(0, 0, 0, 0.85)",
-                        "flex": 1,
-                        "fontFamily": "Keybase",
-                        "fontSize": 14,
-                        "fontWeight": 500,
-                        "lineHeight": "unset",
-                        "minWidth": 0,
-                        "outline": "none",
-                        "paddingBottom": 0,
-                        "paddingLeft": 12,
-                        "paddingRight": 12,
-                        "paddingTop": 0,
-                        "textRendering": "optimizeLegibility",
                         "width": "100%",
                       }
                     }
-                    value=""
-                  />
+                  >
+                    <div
+                      className="box2_horizontal box2_centered box2_alignItems_center"
+                      style={
+                        Object {
+                          "flexGrow": 1,
+                        }
+                      }
+                    >
+                      <input
+                        autoFocus={true}
+                        className="emotion-0"
+                        maxLength={17}
+                        onBlur={[Function]}
+                        onChange={[Function]}
+                        onCompositionEnd={[Function]}
+                        onCompositionStart={[Function]}
+                        onFocus={[Function]}
+                        onKeyDown={[Function]}
+                        onKeyUp={[Function]}
+                        placeholder="Ex: (201) 555-0123"
+                        style={
+                          Object {
+                            "WebkitFontSmoothing": "antialiased",
+                            "borderWidth": 0,
+                            "color": "rgba(0, 0, 0, 0.85)",
+                            "flex": 1,
+                            "fontFamily": "Keybase",
+                            "fontSize": 14,
+                            "fontWeight": 500,
+                            "height": 36,
+                            "lineHeight": "unset",
+                            "minWidth": 0,
+                            "outline": "none",
+                            "paddingBottom": 0,
+                            "paddingLeft": 12,
+                            "paddingRight": 12,
+                            "paddingTop": 0,
+                            "textRendering": "optimizeLegibility",
+                            "width": "100%",
+                          }
+                        }
+                        value=""
+                      />
+                    </div>
+                  </div>
                 </div>
                 <div
                   className="box2_gap_vertical_tiny"

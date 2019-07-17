@@ -238700,16 +238700,44 @@ Array [
             >
               <div
                 className="box2_vertical box2_fullHeight box2_fullWidth"
+                style={
+                  Object {
+                    "backgroundColor": "#F7F9FC",
+                    "overflow": "scroll",
+                    "padding": 24,
+                  }
+                }
               >
-                <webview
-                  src="http://localhost:6006/sb_dll/storybook_ui_dll.js&unused_field_ts=0"
+                <div
+                  className="box2_horizontal box2_centered box2_alignItems_flex-start"
                   style={
                     Object {
-                      "height": "100%",
-                      "width": "100%",
+                      "backgroundColor": "#ffffff",
+                      "color": "rgba(0, 0, 0, 0.85)",
+                      "flexGrow": 1,
+                      "maxWidth": "100%",
+                      "paddingBottom": 40,
+                      "paddingLeft": 64,
+                      "paddingRight": 64,
+                      "paddingTop": 40,
+                      "width": 680,
                     }
                   }
-                />
+                >
+                  <span
+                    className="text_Terminal"
+                    style={
+                      Object {
+                        "color": "rgb(38,38,38)",
+                        "cursor": "text",
+                        "userSelect": "text",
+                        "whiteSpace": "pre",
+                      }
+                    }
+                  >
+                    
+                  </span>
+                </div>
               </div>
             </div>
             <div

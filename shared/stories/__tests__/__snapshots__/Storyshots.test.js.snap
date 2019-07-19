@@ -437410,12 +437410,6 @@ Array [
         >
           <div
             className="box2_vertical box2_fullWidth"
-            style={
-              Object {
-                "flexBasis": "355px",
-                "flexShrink": 1,
-              }
-            }
           >
             <span
               className="text_Body"
@@ -437427,8 +437421,14 @@ Array [
               className="text_Body"
               style={
                 Object {
+                  "WebkitBoxOrient": "vertical",
+                  "WebkitLineClamp": 3,
                   "cursor": "text",
+                  "display": "-webkit-box",
+                  "overflow": "hidden",
+                  "textOverflow": "ellipsis",
                   "userSelect": "text",
+                  "wordBreak": "break-word",
                 }
               }
             >

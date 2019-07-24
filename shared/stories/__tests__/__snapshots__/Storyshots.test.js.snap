@@ -451157,133 +451157,61 @@ Array [
     }
   >
     <div
-      onClick={[Function]}
+      className="box2_vertical box2_fullWidth"
       style={
         Object {
-          "alignItems": "center",
-          "backgroundColor": "rgba(0, 0, 0, 0.50)",
-          "bottom": 0,
-          "display": "flex",
-          "flexDirection": "column",
-          "justifyContent": "center",
-          "left": 0,
-          "paddingBottom": 16,
-          "paddingLeft": 40,
-          "paddingRight": 40,
-          "paddingTop": 40,
-          "position": "absolute",
-          "right": 0,
-          "top": 0,
+          "backgroundColor": "#ffffff",
+          "height": 560,
+          "width": 400,
         }
       }
     >
       <div
+        className="box2_horizontal box2_fullWidth"
         style={
           Object {
-            "display": "flex",
-            "flexDirection": "row",
-            "maxHeight": "100%",
-            "maxWidth": "100%",
-            "position": "relative",
+            "backgroundColor": "#ff4d61",
+            "minHeight": 40,
           }
         }
       >
-        <div>
-          <span
-            className="icon color_white_90_on_white hover_color_white_40 icon-gen-iconfont-close"
-            onClick={[Function]}
-            style={
-              Object {
-                "cursor": "pointer",
-                "padding": 8,
-                "position": "absolute",
-                "right": -32,
-              }
-            }
-          />
-        </div>
         <div
-          onClick={[Function]}
+          className="box2_vertical box2_centered box2_centeredChildren"
           style={
             Object {
-              "backgroundColor": "#ffffff",
-              "borderRadius": 4,
-              "boxShadow": "0 2px 5px 0 rgba(0, 0, 0, 0.20)",
-              "display": "flex",
               "flex": 1,
-              "flexDirection": "column",
               "maxWidth": "100%",
-              "position": "relative",
+              "paddingBottom": 8,
+              "paddingLeft": 64,
+              "paddingRight": 64,
+              "paddingTop": 8,
             }
           }
         >
-          <div
-            className="box2_vertical box2_fullWidth"
+          <span
+            className="text_BodySmallSemibold"
             style={
               Object {
-                "backgroundColor": "#ffffff",
-                "height": 560,
-                "width": 400,
+                "maxWidth": "100%",
+                "overflowWrap": "break-word",
+                "textAlign": "center",
               }
             }
           >
-            <div
-              className="box2_horizontal box2_fullWidth"
+            <span
+              className="text_BodySmallSemibold"
               style={
                 Object {
-                  "backgroundColor": "#ff4d61",
-                  "minHeight": 40,
+                  "color": "#ffffff",
                 }
               }
             >
-              <div
-                className="box2_vertical box2_centered box2_centeredChildren"
-                style={
-                  Object {
-                    "flex": 1,
-                    "maxWidth": "100%",
-                    "paddingBottom": 8,
-                    "paddingLeft": 64,
-                    "paddingRight": 64,
-                    "paddingTop": 8,
-                  }
-                }
-              >
-                <span
-                  className="text_BodySmallSemibold"
-                  style={
-                    Object {
-                      "maxWidth": "100%",
-                      "overflowWrap": "break-word",
-                      "textAlign": "center",
-                    }
-                  }
-                >
-                  <span
-                    className="text_BodySmallSemibold"
-                    style={
-                      Object {
-                        "color": "#ffffff",
-                      }
-                    }
-                  >
-                    This Stellar link claims to be signed by keybaze.io, but the Keybase app cannot currently verify the signature came from keybaze.io, there's nothing you can do with this Stellar link.
-                  </span>
-                </span>
-              </div>
-            </div>
-          </div>
+              This Stellar link claims to be signed by keybaze.io, but the Keybase app cannot currently verify the signature came from keybaze.io. Sorry, there's nothing you can do with this Stellar link.
+            </span>
+          </span>
         </div>
       </div>
     </div>
-    <div
-      pointerEvents="box-none"
-      style={
-        Object {
-          "position": "absolute",
-        }
-      }
-    />
     <div
       id="modal-root"
     />

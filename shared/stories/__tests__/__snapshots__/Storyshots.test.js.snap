@@ -5496,53 +5496,67 @@ Array [
               Object {
                 "backgroundColor": "rgba(0, 0, 0, 0.10)",
                 "flex": 1,
+                "marginBottom": 8,
                 "marginLeft": 12,
                 "marginRight": 4,
+                "marginTop": 8,
                 "maxWidth": 1,
                 "minWidth": 1,
               }
             }
           />
           <div
-            className="box2_gap_horizontal_tiny"
-          />
-          <div
             onMouseLeave={[Function]}
             onMouseOver={[Function]}
           >
-            <div>
-              <span
-                className="icon color_black_50 hover_color_blue icon-gen-iconfont-reacji"
-                onClick={[Function]}
-                style={
-                  Object {
-                    "cursor": "pointer",
-                    "position": "relative",
-                    "top": 1,
-                  }
+            <div
+              className="hover_container"
+              onClick={[Function]}
+              style={
+                Object {
+                  "cursor": "pointer",
+                  "padding": 8,
                 }
-              />
+              }
+            >
+              <div>
+                <span
+                  className="icon color_black_50 icon-gen-iconfont-reacji hover_contained_color_blue"
+                  style={
+                    Object {
+                      "position": "relative",
+                      "top": 1,
+                    }
+                  }
+                />
+              </div>
             </div>
           </div>
           <div
-            className="box2_gap_horizontal_tiny"
-          />
-          <div
             onMouseLeave={[Function]}
             onMouseOver={[Function]}
           >
-            <div>
-              <span
-                className="icon color_black_50 hover_color_blue icon-gen-iconfont-reply"
-                onClick={[Function]}
-                style={
-                  Object {
-                    "cursor": "pointer",
-                    "position": "relative",
-                    "top": 1,
-                  }
+            <div
+              className="hover_container"
+              onClick={[Function]}
+              style={
+                Object {
+                  "cursor": "pointer",
+                  "padding": 8,
                 }
-              />
+              }
+            >
+              <div>
+                <span
+                  className="icon color_black_50 icon-gen-iconfont-reply hover_contained_color_blue"
+                  style={
+                    Object {
+                      "position": "relative",
+                      "top": 1,
+                    }
+                  }
+                />
+              </div>
             </div>
           </div>
         </div>
@@ -5850,53 +5864,67 @@ Array [
             Object {
               "backgroundColor": "rgba(0, 0, 0, 0.10)",
               "flex": 1,
+              "marginBottom": 8,
               "marginLeft": 12,
               "marginRight": 4,
+              "marginTop": 8,
               "maxWidth": 1,
               "minWidth": 1,
             }
           }
         />
         <div
-          className="box2_gap_horizontal_tiny"
-        />
-        <div
           onMouseLeave={[Function]}
           onMouseOver={[Function]}
         >
-          <div>
-            <span
-              className="icon color_black_50 hover_color_blue icon-gen-iconfont-reacji"
-              onClick={[Function]}
-              style={
-                Object {
-                  "cursor": "pointer",
-                  "position": "relative",
-                  "top": 1,
-                }
+          <div
+            className="hover_container"
+            onClick={[Function]}
+            style={
+              Object {
+                "cursor": "pointer",
+                "padding": 8,
               }
-            />
+            }
+          >
+            <div>
+              <span
+                className="icon color_black_50 icon-gen-iconfont-reacji hover_contained_color_blue"
+                style={
+                  Object {
+                    "position": "relative",
+                    "top": 1,
+                  }
+                }
+              />
+            </div>
           </div>
         </div>
         <div
-          className="box2_gap_horizontal_tiny"
-        />
-        <div
           onMouseLeave={[Function]}
           onMouseOver={[Function]}
         >
-          <div>
-            <span
-              className="icon color_black_50 hover_color_blue icon-gen-iconfont-reply"
-              onClick={[Function]}
-              style={
-                Object {
-                  "cursor": "pointer",
-                  "position": "relative",
-                  "top": 1,
-                }
+          <div
+            className="hover_container"
+            onClick={[Function]}
+            style={
+              Object {
+                "cursor": "pointer",
+                "padding": 8,
               }
-            />
+            }
+          >
+            <div>
+              <span
+                className="icon color_black_50 icon-gen-iconfont-reply hover_contained_color_blue"
+                style={
+                  Object {
+                    "position": "relative",
+                    "top": 1,
+                  }
+                }
+              />
+            </div>
           </div>
         </div>
       </div>
@@ -43656,6 +43684,83 @@ Array [
         </div>
       </div>
     </div>
+    <div
+      id="modal-root"
+    />
+  </div>,
+  <div
+    pointerEvents="box-none"
+    style={
+      Object {
+        "position": "absolute",
+      }
+    }
+  />,
+]
+`;
+
+exports[`Storyshots Chat/Conversation/Thread Error top bar 1`] = `
+Array [
+  <div
+    style={
+      Object {
+        "height": "100%",
+        "width": "100%",
+      }
+    }
+  >
+    <div>
+      <div
+        style={
+          Object {
+            "height": 16,
+          }
+        }
+      />
+      <div
+        style={
+          Object {
+            "alignItems": "center",
+            "display": "flex",
+            "flexDirection": "column",
+            "margin": 24,
+          }
+        }
+      >
+        <span
+          className="text_BodySmallSemibold"
+          style={Object {}}
+        >
+          (ノ ゜Д゜)ノ ︵ ┻━┻
+        </span>
+        <span
+          className="text_BodySmallSemibold"
+          style={Object {}}
+        >
+          Failed to create conversation:
+        </span>
+        <span
+          className="text_BodySmall"
+          style={
+            Object {
+              "cursor": "text",
+              "marginTop": 8,
+              "userSelect": "text",
+            }
+          }
+        >
+          I AM ERROR
+        </span>
+      </div>
+    </div>
+    <div
+      pointerEvents="box-none"
+      style={
+        Object {
+          "position": "absolute",
+        }
+      }
+    />
     <div
       id="modal-root"
     />
@@ -385082,13 +385187,18 @@ Array [
     .hoverRowinTeam:hover .actionButton { background-color: #ff4d61 !important;}
 
         </style>
-        <div>
-          <span
-            className="icon color_black_50 icon-gen-iconfont-keybase"
+        <div
+          className="avatar avatar-user-size-32"
+        >
+          <div
+            className="avatar-background avatar-user-size-32"
+          />
+          <div
+            className="avatar-user-image avatar-user-size-32"
             style={
               Object {
-                "color": "#4C8EFF",
-                "fontSize": 32,
+                "backgroundImage": "-webkit-image-set(url('icons/icon-placeholder-avatar-192.png') 1x, url('icons/icon-placeholder-avatar-192.png') 2x, url('icons/icon-placeholder-avatar-192.png') 3x)",
+                "opacity": undefined,
               }
             }
           />
@@ -385104,16 +385214,6 @@ Array [
         >
           <span
             className="text_BodySemibold"
-            style={
-              Object {
-                "color": "#189e7a",
-              }
-            }
-          >
-            
-          </span>
-          <span
-            className="text_BodySmall"
             style={Object {}}
           >
             Chris Coyne
@@ -385330,13 +385430,18 @@ Array [
     .hoverRow:hover .actionButton { background-color: #4C8EFF !important;}
 
         </style>
-        <div>
-          <span
-            className="icon color_black_50 icon-gen-iconfont-keybase"
+        <div
+          className="avatar avatar-user-size-32"
+        >
+          <div
+            className="avatar-background avatar-user-size-32"
+          />
+          <div
+            className="avatar-user-image avatar-user-size-32"
             style={
               Object {
-                "color": "#4C8EFF",
-                "fontSize": 32,
+                "backgroundImage": "-webkit-image-set(url('icons/icon-placeholder-avatar-192.png') 1x, url('icons/icon-placeholder-avatar-192.png') 2x, url('icons/icon-placeholder-avatar-192.png') 3x)",
+                "opacity": undefined,
               }
             }
           />
@@ -385352,16 +385457,6 @@ Array [
         >
           <span
             className="text_BodySemibold"
-            style={
-              Object {
-                "color": "#189e7a",
-              }
-            }
-          >
-            
-          </span>
-          <span
-            className="text_BodySmall"
             style={Object {}}
           >
             Chris Coyne
@@ -385580,13 +385675,18 @@ Array [
     .hoverRowinTeam:hover .actionButton { background-color: #ff4d61 !important;}
 
         </style>
-        <div>
-          <span
-            className="icon color_black_50 icon-gen-iconfont-keybase"
+        <div
+          className="avatar avatar-user-size-32"
+        >
+          <div
+            className="avatar-background avatar-user-size-32"
+          />
+          <div
+            className="avatar-user-image avatar-user-size-32"
             style={
               Object {
-                "color": "#4C8EFF",
-                "fontSize": 32,
+                "backgroundImage": "-webkit-image-set(url('icons/icon-placeholder-avatar-192.png') 1x, url('icons/icon-placeholder-avatar-192.png') 2x, url('icons/icon-placeholder-avatar-192.png') 3x)",
+                "opacity": undefined,
               }
             }
           />
@@ -385602,16 +385702,6 @@ Array [
         >
           <span
             className="text_BodySemibold"
-            style={
-              Object {
-                "color": "#189e7a",
-              }
-            }
-          >
-            
-          </span>
-          <span
-            className="text_BodySmall"
             style={Object {}}
           >
             Chris Coyne
@@ -436840,9 +436930,6 @@ Array [
                     style={
                       Object {
                         "alignItems": "center",
-                        "borderColor": "rgba(0, 0, 0, 0.10)",
-                        "borderStyle": "solid",
-                        "borderTopWidth": 1,
                         "height": 48,
                       }
                     }
@@ -437351,9 +437438,6 @@ Array [
                     style={
                       Object {
                         "alignItems": "center",
-                        "borderColor": "rgba(0, 0, 0, 0.10)",
-                        "borderStyle": "solid",
-                        "borderTopWidth": 1,
                         "height": 48,
                       }
                     }

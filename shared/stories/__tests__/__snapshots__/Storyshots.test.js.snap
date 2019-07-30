@@ -313388,11 +313388,58 @@ Array [
         className="box2_vertical box2_centered box2_centeredChildren"
         style={
           Object {
-            "maxWidth": 460,
             "width": "100%",
           }
         }
       >
+        <div
+          className="box2_horizontal box2_fullWidth"
+          style={
+            Object {
+              "backgroundColor": "#ff4d61",
+              "minHeight": 40,
+            }
+          }
+        >
+          <div
+            className="box2_vertical box2_centered box2_centeredChildren"
+            style={
+              Object {
+                "flex": 1,
+                "maxWidth": "100%",
+                "paddingBottom": 8,
+                "paddingLeft": 64,
+                "paddingRight": 64,
+                "paddingTop": 8,
+              }
+            }
+          >
+            <span
+              className="text_BodySmallSemibold"
+              style={
+                Object {
+                  "maxWidth": "100%",
+                  "overflowWrap": "break-word",
+                  "textAlign": "center",
+                }
+              }
+            >
+              <span
+                className="text_BodySmallSemibold"
+                style={
+                  Object {
+                    "color": "#ffffff",
+                  }
+                }
+              >
+                Name taken
+              </span>
+            </span>
+          </div>
+        </div>
+        <div
+          className="box2_gap_vertical_medium"
+        />
         <span
           className="text_Header"
           style={Object {}}
@@ -313455,7 +313502,7 @@ Array [
                 "WebkitFontSmoothing": "antialiased",
                 "backgroundColor": "rgba(0, 0, 0, 0)",
                 "border": "none",
-                "borderBottom": "1px solid #ff4d61",
+                "borderBottom": "1px solid rgba(0, 0, 0, 0.10)",
                 "color": "rgba(0, 0, 0, 0.85)",
                 "flex": 1,
                 "fontFamily": "Keybase",
@@ -313473,17 +313520,6 @@ Array [
             type="text"
             value=""
           />
-          <span
-            className="text_BodySmallError text_center"
-            style={
-              Object {
-                "marginTop": 4,
-                "width": "100%",
-              }
-            }
-          >
-            Name taken
-          </span>
         </div>
         <div
           className="box2_gap_vertical_medium"
@@ -313644,7 +313680,6 @@ Array [
         className="box2_vertical box2_centered box2_centeredChildren"
         style={
           Object {
-            "maxWidth": 460,
             "width": "100%",
           }
         }

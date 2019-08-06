@@ -346147,33 +346147,31 @@ Array [
       }
     >
       <div
-        style={
-          Object {
-            "display": "flex",
-            "flexDirection": "column",
-            "marginBottom": 24,
-          }
-        }
+        className="box2_vertical box2_centered"
       >
         <span
-          className="text_BodyBig"
+          className="text_Header"
+          style={Object {}}
+        >
+          Email notifications
+        </span>
+        <span
+          className="text_BodySmall"
           style={
             Object {
-              "marginTop": 24,
+              "marginBottom": 4,
+              "marginTop": 4,
             }
           }
         >
-          Email me:
+          All email notifications will be sent to your primary email address.
         </span>
         <div
-          style={
-            Object {
-              "display": "flex",
-              "flexDirection": "column",
-              "marginBottom": 16,
-            }
-          }
+          className="box2_vertical box2_centered box2_alignSelf_flex-start"
         >
+          <div
+            className="box2_gap_vertical_xtiny"
+          />
           <div
             onClick={[Function]}
             style={
@@ -346182,8 +346180,6 @@ Array [
                 "cursor": "pointer",
                 "display": "flex",
                 "flexDirection": "row",
-                "marginRight": 0,
-                "marginTop": 8,
                 "paddingBottom": 2,
                 "paddingTop": 2,
               }
@@ -346232,6 +346228,9 @@ Array [
             </span>
           </div>
           <div
+            className="box2_gap_vertical_xtiny"
+          />
+          <div
             onClick={[Function]}
             style={
               Object {
@@ -346239,8 +346238,6 @@ Array [
                 "cursor": "pointer",
                 "display": "flex",
                 "flexDirection": "row",
-                "marginRight": 0,
-                "marginTop": 8,
                 "paddingBottom": 2,
                 "paddingTop": 2,
               }
@@ -346289,6 +346286,9 @@ Array [
             </span>
           </div>
           <div
+            className="box2_gap_vertical_xtiny"
+          />
+          <div
             onClick={[Function]}
             style={
               Object {
@@ -346296,8 +346296,6 @@ Array [
                 "cursor": "pointer",
                 "display": "flex",
                 "flexDirection": "row",
-                "marginRight": 0,
-                "marginTop": 8,
                 "paddingBottom": 2,
                 "paddingTop": 2,
               }
@@ -346346,6 +346344,9 @@ Array [
             </span>
           </div>
           <div
+            className="box2_gap_vertical_xtiny"
+          />
+          <div
             onClick={[Function]}
             style={
               Object {
@@ -346353,8 +346354,6 @@ Array [
                 "cursor": "pointer",
                 "display": "flex",
                 "flexDirection": "row",
-                "marginRight": 0,
-                "marginTop": 8,
                 "paddingBottom": 2,
                 "paddingTop": 2,
               }
@@ -346402,20 +346401,18 @@ Array [
               Keybase news, once in a great while
             </span>
           </div>
+          <div
+            className="box2_gap_vertical_xtiny"
+          />
         </div>
         <div
-          style={
-            Object {
-              "display": "flex",
-              "flexDirection": "column",
-            }
-          }
+          className="box2_vertical box2_centered box2_alignSelf_flex-start"
         >
           <span
-            className="text_BodyBig"
+            className="text_BodySmall"
             style={Object {}}
           >
-            Or:
+            Or
           </span>
           <div
             onClick={[Function]}
@@ -346425,7 +346422,7 @@ Array [
                 "cursor": "pointer",
                 "display": "flex",
                 "flexDirection": "row",
-                "marginTop": 16,
+                "marginTop": 4,
                 "paddingBottom": 2,
                 "paddingTop": 2,
               }
@@ -346474,35 +346471,46 @@ Array [
             </span>
           </div>
         </div>
-      </div>
-      <div
-        style={
-          Object {
-            "display": "flex",
-            "flexDirection": "column",
-            "marginBottom": 24,
-          }
-        }
-      >
-        <span
-          className="text_BodyBig"
-          style={
-            Object {
-              "marginTop": 24,
-            }
-          }
-        >
-          Phone - push notifications:
-        </span>
         <div
           style={
             Object {
-              "display": "flex",
-              "flexDirection": "column",
+              "backgroundColor": "rgba(0, 0, 0, 0.10)",
+              "flex": 1,
               "marginBottom": 16,
+              "marginLeft": -16,
+              "marginTop": 16,
+              "maxHeight": 1,
+              "minHeight": 1,
+            }
+          }
+        />
+      </div>
+      <div
+        className="box2_vertical box2_centered"
+      >
+        <span
+          className="text_Header"
+          style={Object {}}
+        >
+          Phone notifications
+        </span>
+        <span
+          className="text_BodySmall"
+          style={
+            Object {
+              "marginBottom": 4,
+              "marginTop": 4,
             }
           }
         >
+          Notifications sent directly to your phone.
+        </span>
+        <div
+          className="box2_vertical box2_centered box2_alignSelf_flex-start"
+        >
+          <div
+            className="box2_gap_vertical_xtiny"
+          />
           <div
             onClick={[Function]}
             style={
@@ -346511,8 +346519,6 @@ Array [
                 "cursor": "pointer",
                 "display": "flex",
                 "flexDirection": "row",
-                "marginRight": 0,
-                "marginTop": 8,
                 "paddingBottom": 2,
                 "paddingTop": 2,
               }
@@ -346560,20 +346566,18 @@ Array [
               when someone follows me
             </span>
           </div>
+          <div
+            className="box2_gap_vertical_xtiny"
+          />
         </div>
         <div
-          style={
-            Object {
-              "display": "flex",
-              "flexDirection": "column",
-            }
-          }
+          className="box2_vertical box2_centered box2_alignSelf_flex-start"
         >
           <span
-            className="text_BodyBig"
+            className="text_BodySmall"
             style={Object {}}
           >
-            Or:
+            Or
           </span>
           <div
             onClick={[Function]}
@@ -346583,7 +346587,7 @@ Array [
                 "cursor": "pointer",
                 "display": "flex",
                 "flexDirection": "row",
-                "marginTop": 16,
+                "marginTop": 4,
                 "paddingBottom": 2,
                 "paddingTop": 2,
               }
@@ -346629,97 +346633,90 @@ Array [
                 }
               }
             >
-              Unsubscribe me from all push notifications
+              Unsubscribe me from all phone notifications
             </span>
           </div>
         </div>
-      </div>
-      <div
-        style={
-          Object {
-            "display": "flex",
-            "flexDirection": "column",
-            "marginBottom": 24,
-          }
-        }
-      >
-        <span
-          className="text_BodyBig"
+        <div
           style={
             Object {
-              "marginTop": 24,
+              "backgroundColor": "rgba(0, 0, 0, 0.10)",
+              "flex": 1,
+              "marginBottom": 16,
+              "marginLeft": -16,
+              "marginTop": 16,
+              "maxHeight": 1,
+              "minHeight": 1,
             }
           }
+        />
+      </div>
+      <div
+        className="box2_vertical box2_centered"
+      >
+        <span
+          className="text_Header"
+          style={Object {}}
         >
           Sound
         </span>
         <div
+          onClick={[Function]}
           style={
             Object {
+              "alignItems": "flex-start",
+              "cursor": "pointer",
               "display": "flex",
-              "flexDirection": "column",
-              "marginBottom": 16,
+              "flexDirection": "row",
+              "marginRight": 0,
+              "marginTop": 4,
+              "paddingBottom": 2,
+              "paddingTop": 2,
             }
           }
         >
           <div
-            onClick={[Function]}
             style={
               Object {
-                "alignItems": "flex-start",
-                "cursor": "pointer",
+                "backgroundColor": "#ffffff",
+                "borderColor": "rgba(0, 0, 0, 0.20)",
+                "borderRadius": 2,
+                "borderStyle": "solid",
+                "borderWidth": 1,
                 "display": "flex",
-                "flexDirection": "row",
-                "marginRight": 0,
-                "marginTop": 8,
-                "paddingBottom": 2,
-                "paddingTop": 2,
+                "flexDirection": "column",
+                "height": 13,
+                "justifyContent": "center",
+                "marginRight": 8,
+                "marginTop": 2,
+                "position": "relative",
+                "transition": "background 0.1s ease-out",
+                "width": 13,
               }
             }
           >
-            <div
-              style={
-                Object {
-                  "backgroundColor": "#ffffff",
-                  "borderColor": "rgba(0, 0, 0, 0.20)",
-                  "borderRadius": 2,
-                  "borderStyle": "solid",
-                  "borderWidth": 1,
-                  "display": "flex",
-                  "flexDirection": "column",
-                  "height": 13,
-                  "justifyContent": "center",
-                  "marginRight": 8,
-                  "marginTop": 2,
-                  "position": "relative",
-                  "transition": "background 0.1s ease-out",
-                  "width": 13,
-                }
-              }
-            >
-              <span
-                className="icon color_white_90_on_white icon-gen-iconfont-check"
-                style={
-                  Object {
-                    "alignSelf": "center",
-                    "fontSize": 9,
-                    "opacity": 0,
-                    "transition": "opacity 0.1s ease-out",
-                  }
-                }
-              />
-            </div>
             <span
-              className="text_Body"
+              className="icon color_white_90_on_white icon-gen-iconfont-check"
               style={
                 Object {
-                  "color": "rgba(0, 0, 0, 0.85)",
+                  "alignSelf": "center",
+                  "fontSize": 9,
+                  "opacity": 0,
+                  "transition": "opacity 0.1s ease-out",
                 }
               }
-            >
-              Desktop chat notification sound
-            </span>
+            />
           </div>
+          <span
+            className="text_Body"
+            style={
+              Object {
+                "color": "rgba(0, 0, 0, 0.85)",
+              }
+            }
+          >
+            Desktop chat notification sound
+          </span>
         </div>
       </div>
     </div>
@@ -346758,33 +346755,31 @@ Array [
       }
     >
       <div
-        style={
-          Object {
-            "display": "flex",
-            "flexDirection": "column",
-            "marginBottom": 24,
-          }
-        }
+        className="box2_vertical box2_centered"
       >
         <span
-          className="text_BodyBig"
+          className="text_Header"
+          style={Object {}}
+        >
+          Email notifications
+        </span>
+        <span
+          className="text_BodySmall"
           style={
             Object {
-              "marginTop": 24,
+              "marginBottom": 4,
+              "marginTop": 4,
             }
           }
         >
-          Email me:
+          All email notifications will be sent to your primary email address.
         </span>
         <div
-          style={
-            Object {
-              "display": "flex",
-              "flexDirection": "column",
-              "marginBottom": 16,
-            }
-          }
+          className="box2_vertical box2_centered box2_alignSelf_flex-start"
         >
+          <div
+            className="box2_gap_vertical_xtiny"
+          />
           <div
             onClick={[Function]}
             style={
@@ -346793,8 +346788,6 @@ Array [
                 "cursor": "pointer",
                 "display": "flex",
                 "flexDirection": "row",
-                "marginRight": 0,
-                "marginTop": 8,
                 "paddingBottom": 2,
                 "paddingTop": 2,
               }
@@ -346843,6 +346836,9 @@ Array [
             </span>
           </div>
           <div
+            className="box2_gap_vertical_xtiny"
+          />
+          <div
             onClick={[Function]}
             style={
               Object {
@@ -346850,8 +346846,6 @@ Array [
                 "cursor": "pointer",
                 "display": "flex",
                 "flexDirection": "row",
-                "marginRight": 0,
-                "marginTop": 8,
                 "paddingBottom": 2,
                 "paddingTop": 2,
               }
@@ -346900,6 +346894,9 @@ Array [
             </span>
           </div>
           <div
+            className="box2_gap_vertical_xtiny"
+          />
+          <div
             onClick={[Function]}
             style={
               Object {
@@ -346907,8 +346904,6 @@ Array [
                 "cursor": "pointer",
                 "display": "flex",
                 "flexDirection": "row",
-                "marginRight": 0,
-                "marginTop": 8,
                 "paddingBottom": 2,
                 "paddingTop": 2,
               }
@@ -346957,6 +346952,9 @@ Array [
             </span>
           </div>
           <div
+            className="box2_gap_vertical_xtiny"
+          />
+          <div
             onClick={[Function]}
             style={
               Object {
@@ -346964,8 +346962,6 @@ Array [
                 "cursor": "pointer",
                 "display": "flex",
                 "flexDirection": "row",
-                "marginRight": 0,
-                "marginTop": 8,
                 "paddingBottom": 2,
                 "paddingTop": 2,
               }
@@ -347013,20 +347009,18 @@ Array [
               Keybase news, once in a great while
             </span>
           </div>
+          <div
+            className="box2_gap_vertical_xtiny"
+          />
         </div>
         <div
-          style={
-            Object {
-              "display": "flex",
-              "flexDirection": "column",
-            }
-          }
+          className="box2_vertical box2_centered box2_alignSelf_flex-start"
         >
           <span
-            className="text_BodyBig"
+            className="text_BodySmall"
             style={Object {}}
           >
-            Or:
+            Or
           </span>
           <div
             onClick={[Function]}
@@ -347036,7 +347030,7 @@ Array [
                 "cursor": "pointer",
                 "display": "flex",
                 "flexDirection": "row",
-                "marginTop": 16,
+                "marginTop": 4,
                 "paddingBottom": 2,
                 "paddingTop": 2,
               }
@@ -347085,35 +347079,46 @@ Array [
             </span>
           </div>
         </div>
-      </div>
-      <div
-        style={
-          Object {
-            "display": "flex",
-            "flexDirection": "column",
-            "marginBottom": 24,
-          }
-        }
-      >
-        <span
-          className="text_BodyBig"
-          style={
-            Object {
-              "marginTop": 24,
-            }
-          }
-        >
-          Phone - push notifications:
-        </span>
         <div
           style={
             Object {
-              "display": "flex",
-              "flexDirection": "column",
+              "backgroundColor": "rgba(0, 0, 0, 0.10)",
+              "flex": 1,
               "marginBottom": 16,
+              "marginLeft": -16,
+              "marginTop": 16,
+              "maxHeight": 1,
+              "minHeight": 1,
+            }
+          }
+        />
+      </div>
+      <div
+        className="box2_vertical box2_centered"
+      >
+        <span
+          className="text_Header"
+          style={Object {}}
+        >
+          Phone notifications
+        </span>
+        <span
+          className="text_BodySmall"
+          style={
+            Object {
+              "marginBottom": 4,
+              "marginTop": 4,
             }
           }
         >
+          Notifications sent directly to your phone.
+        </span>
+        <div
+          className="box2_vertical box2_centered box2_alignSelf_flex-start"
+        >
+          <div
+            className="box2_gap_vertical_xtiny"
+          />
           <div
             onClick={[Function]}
             style={
@@ -347122,8 +347127,6 @@ Array [
                 "cursor": "pointer",
                 "display": "flex",
                 "flexDirection": "row",
-                "marginRight": 0,
-                "marginTop": 8,
                 "paddingBottom": 2,
                 "paddingTop": 2,
               }
@@ -347171,20 +347174,18 @@ Array [
               when someone follows me
             </span>
           </div>
+          <div
+            className="box2_gap_vertical_xtiny"
+          />
         </div>
         <div
-          style={
-            Object {
-              "display": "flex",
-              "flexDirection": "column",
-            }
-          }
+          className="box2_vertical box2_centered box2_alignSelf_flex-start"
         >
           <span
-            className="text_BodyBig"
+            className="text_BodySmall"
             style={Object {}}
           >
-            Or:
+            Or
           </span>
           <div
             onClick={[Function]}
@@ -347194,7 +347195,7 @@ Array [
                 "cursor": "pointer",
                 "display": "flex",
                 "flexDirection": "row",
-                "marginTop": 16,
+                "marginTop": 4,
                 "paddingBottom": 2,
                 "paddingTop": 2,
               }
@@ -347240,97 +347241,90 @@ Array [
                 }
               }
             >
-              Unsubscribe me from all push notifications
+              Unsubscribe me from all phone notifications
             </span>
           </div>
         </div>
-      </div>
-      <div
-        style={
-          Object {
-            "display": "flex",
-            "flexDirection": "column",
-            "marginBottom": 24,
-          }
-        }
-      >
-        <span
-          className="text_BodyBig"
+        <div
           style={
             Object {
-              "marginTop": 24,
+              "backgroundColor": "rgba(0, 0, 0, 0.10)",
+              "flex": 1,
+              "marginBottom": 16,
+              "marginLeft": -16,
+              "marginTop": 16,
+              "maxHeight": 1,
+              "minHeight": 1,
             }
           }
+        />
+      </div>
+      <div
+        className="box2_vertical box2_centered"
+      >
+        <span
+          className="text_Header"
+          style={Object {}}
         >
           Sound
         </span>
         <div
+          onClick={[Function]}
           style={
             Object {
+              "alignItems": "flex-start",
+              "cursor": "pointer",
               "display": "flex",
-              "flexDirection": "column",
-              "marginBottom": 16,
+              "flexDirection": "row",
+              "marginRight": 0,
+              "marginTop": 4,
+              "paddingBottom": 2,
+              "paddingTop": 2,
             }
           }
         >
           <div
-            onClick={[Function]}
             style={
               Object {
-                "alignItems": "flex-start",
-                "cursor": "pointer",
+                "backgroundColor": "#ffffff",
+                "borderColor": "rgba(0, 0, 0, 0.20)",
+                "borderRadius": 2,
+                "borderStyle": "solid",
+                "borderWidth": 1,
                 "display": "flex",
-                "flexDirection": "row",
-                "marginRight": 0,
-                "marginTop": 8,
-                "paddingBottom": 2,
-                "paddingTop": 2,
+                "flexDirection": "column",
+                "height": 13,
+                "justifyContent": "center",
+                "marginRight": 8,
+                "marginTop": 2,
+                "position": "relative",
+                "transition": "background 0.1s ease-out",
+                "width": 13,
               }
             }
           >
-            <div
-              style={
-                Object {
-                  "backgroundColor": "#ffffff",
-                  "borderColor": "rgba(0, 0, 0, 0.20)",
-                  "borderRadius": 2,
-                  "borderStyle": "solid",
-                  "borderWidth": 1,
-                  "display": "flex",
-                  "flexDirection": "column",
-                  "height": 13,
-                  "justifyContent": "center",
-                  "marginRight": 8,
-                  "marginTop": 2,
-                  "position": "relative",
-                  "transition": "background 0.1s ease-out",
-                  "width": 13,
-                }
-              }
-            >
-              <span
-                className="icon color_white_90_on_white icon-gen-iconfont-check"
-                style={
-                  Object {
-                    "alignSelf": "center",
-                    "fontSize": 9,
-                    "opacity": 0,
-                    "transition": "opacity 0.1s ease-out",
-                  }
-                }
-              />
-            </div>
             <span
-              className="text_Body"
+              className="icon color_white_90_on_white icon-gen-iconfont-check"
               style={
                 Object {
-                  "color": "rgba(0, 0, 0, 0.85)",
+                  "alignSelf": "center",
+                  "fontSize": 9,
+                  "opacity": 0,
+                  "transition": "opacity 0.1s ease-out",
                 }
               }
-            >
-              Desktop chat notification sound
-            </span>
+            />
           </div>
+          <span
+            className="text_Body"
+            style={
+              Object {
+                "color": "rgba(0, 0, 0, 0.85)",
+              }
+            }
+          >
+            Desktop chat notification sound
+          </span>
         </div>
       </div>
     </div>

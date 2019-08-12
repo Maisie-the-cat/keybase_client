@@ -124943,7 +124943,6 @@ Array [
                 "flexGrow": 1,
                 "flexShrink": 1,
                 "height": 28,
-                "justifyContent": "center",
                 "lineHeight": 0,
                 "maxWidth": 280,
                 "minWidth": 80,
@@ -125040,7 +125039,6 @@ Array [
                 "flexGrow": 1,
                 "flexShrink": 1,
                 "height": 28,
-                "justifyContent": "center",
                 "lineHeight": 0,
                 "maxWidth": 280,
                 "minWidth": 80,
@@ -125156,7 +125154,6 @@ Array [
                   "flexGrow": 1,
                   "flexShrink": 1,
                   "height": 28,
-                  "justifyContent": "center",
                   "lineHeight": 0,
                   "maxWidth": 280,
                   "minWidth": 80,
@@ -125261,7 +125258,6 @@ Array [
                   "flexGrow": 1,
                   "flexShrink": 1,
                   "height": 28,
-                  "justifyContent": "center",
                   "lineHeight": 0,
                   "maxWidth": 280,
                   "minWidth": 80,
@@ -125453,7 +125449,6 @@ Array [
                   "flexGrow": 1,
                   "flexShrink": 1,
                   "height": 28,
-                  "justifyContent": "center",
                   "lineHeight": 0,
                   "maxWidth": 280,
                   "minWidth": 80,
@@ -125575,7 +125570,6 @@ Array [
                   "flexGrow": 1,
                   "flexShrink": 1,
                   "height": 32,
-                  "justifyContent": "center",
                   "lineHeight": 0,
                   "minWidth": undefined,
                   "paddingLeft": 12,
@@ -125695,7 +125689,6 @@ Array [
                   "flexGrow": 1,
                   "flexShrink": 1,
                   "height": 32,
-                  "justifyContent": "center",
                   "lineHeight": 0,
                   "minWidth": undefined,
                   "paddingLeft": 12,
@@ -125803,7 +125796,6 @@ Array [
                 "flexGrow": 1,
                 "flexShrink": 1,
                 "height": 32,
-                "justifyContent": "center",
                 "lineHeight": 0,
                 "minWidth": undefined,
                 "paddingLeft": 12,
@@ -125906,7 +125898,6 @@ Array [
                   "flexGrow": 1,
                   "flexShrink": 1,
                   "height": 28,
-                  "justifyContent": "center",
                   "lineHeight": 0,
                   "maxWidth": 280,
                   "minWidth": 80,
@@ -361641,7 +361632,7 @@ Array [
 }
 
 .emotion-0::-webkit-input-placeholder {
-  color: rgba(0,0,0,0.35);
+  color: rgba(0,0,0,0.50);
 }
 
 .emotion-0::-webkit-outer-spin-button {
@@ -361658,62 +361649,107 @@ Array [
     }
   >
     <div
-      className="box2_horizontal box2_centered"
+      className="box2_vertical box2_fullWidth"
       style={
         Object {
-          "alignItems": "center",
-          "backgroundColor": "rgba(0, 0, 0, 0.05)",
-          "borderRadius": 4,
-          "flex": 1,
-          "margin": 8,
-          "marginLeft": 12,
-          "marginRight": 12,
-          "minHeight": 32,
           "paddingBottom": 8,
-          "paddingLeft": 4,
-          "paddingRight": 4,
+          "paddingLeft": 12,
+          "paddingRight": 12,
           "paddingTop": 8,
         }
       }
     >
-      <input
-        autoFocus={true}
-        className="emotion-0"
-        maxLength={50}
-        onBlur={[Function]}
-        onChange={[Function]}
-        onCompositionEnd={[Function]}
-        onCompositionStart={[Function]}
-        onFocus={[Function]}
-        onKeyDown={[Function]}
-        onKeyUp={[Function]}
-        placeholder="Type in some input inside"
-        style={
-          Object {
-            "WebkitFontSmoothing": "antialiased",
-            "backgroundColor": "rgba(0, 0, 0, 0)",
-            "borderWidth": 0,
-            "color": "rgba(0, 0, 0, 0.50)",
-            "fontFamily": "Keybase",
-            "fontSize": 13,
-            "fontWeight": 600,
-            "height": 14,
-            "lineHeight": "unset",
-            "marginLeft": 4,
-            "outline": "none",
-            "textRendering": "optimizeLegibility",
-          }
-        }
-        value=""
-      />
       <div
-        className="box2_vertical box2_centered"
+        onClick={[Function]}
+        onMouseDown={[Function]}
+        onMouseEnter={[Function]}
+        onMouseLeave={[Function]}
+        onMouseOver={[Function]}
+        onMouseUp={[Function]}
         style={
           Object {
-            "marginLeft": "auto",
+            "WebkitAppRegion": "no-drag",
+            "alignItems": "center",
+            "backgroundColor": "rgba(0, 0, 0, 0.10)",
+            "borderRadius": 4,
+            "cursor": "text",
+            "display": "flex",
+            "flexDirection": "row",
+            "flexGrow": 1,
+            "flexShrink": 1,
+            "height": 32,
+            "lineHeight": 0,
+            "minWidth": undefined,
+            "paddingLeft": 12,
+            "paddingRight": 12,
+            "position": "relative",
+            "textAlign": "left",
+            "transform": "none",
+            "transition": "none",
           }
         }
-      />
+      >
+        <div>
+          <span
+            className="icon color_black_50 icon-gen-iconfont-search"
+            style={
+              Object {
+                "marginRight": 8,
+              }
+            }
+          />
+        </div>
+        <div
+          className="box2_horizontal box2_centered"
+          style={
+            Object {
+              "alignItems": "center",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "borderColor": "rgba(0, 0, 0, 0.10)",
+              "borderRadius": 4,
+              "borderStyle": "solid",
+              "borderWidth": 0,
+              "flexGrow": 1,
+              "flexShrink": 1,
+              "margin": 0,
+              "padding": 4,
+              "paddingLeft": 0,
+              "paddingRight": 0,
+              "width": undefined,
+            }
+          }
+        >
+          <input
+            className="emotion-0"
+            onBlur={[Function]}
+            onChange={[Function]}
+            onCompositionEnd={[Function]}
+            onCompositionStart={[Function]}
+            onFocus={[Function]}
+            onKeyDown={[Function]}
+            onKeyUp={[Function]}
+            placeholder="Type in some input inside"
+            style={
+              Object {
+                "WebkitFontSmoothing": "antialiased",
+                "backgroundColor": "rgba(0, 0, 0, 0)",
+                "borderWidth": 0,
+                "color": "rgba(0, 0, 0, 0.85)",
+                "flex": 1,
+                "fontFamily": "Keybase",
+                "fontSize": 14,
+                "fontWeight": 600,
+                "lineHeight": "unset",
+                "minWidth": 0,
+                "outline": "none",
+                "textRendering": "optimizeLegibility",
+                "width": "100%",
+              }
+            }
+            value=""
+          />
+        </div>
+      </div>
     </div>
     <div
       pointerEvents="box-none"
@@ -361740,7 +361776,21 @@ Array [
 
 exports[`Storyshots Team-Building Team Building - Lotsa users 1`] = `
 Array [
-  .emotion-0 {
+  .emotion-6::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.emotion-6::-webkit-input-placeholder {
+  color: rgba(0,0,0,0.50);
+}
+
+.emotion-6::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.emotion-0 {
   color: #4C8EFF;
 }
 
@@ -361786,20 +361836,6 @@ Array [
 
 .emotion-5:hover {
   color: #FF6600;
-}
-
-.emotion-6::-webkit-inner-spin-button {
-  -webkit-appearance: none;
-  margin: 0;
-}
-
-.emotion-6::-webkit-input-placeholder {
-  color: rgba(0,0,0,0.35);
-}
-
-.emotion-6::-webkit-outer-spin-button {
-  -webkit-appearance: none;
-  margin: 0;
 }
 
 <div
@@ -377797,75 +377833,123 @@ Array [
           className="box2_horizontal box2_fullWidth"
         >
           <div
-            className="box2_horizontal box2_centered"
+            className="box2_vertical box2_fullWidth"
             style={
               Object {
-                "alignItems": "center",
-                "backgroundColor": "rgba(0, 0, 0, 0.05)",
-                "borderRadius": 4,
-                "flex": 1,
-                "margin": 8,
-                "marginLeft": 12,
-                "marginRight": 12,
-                "minHeight": 32,
                 "paddingBottom": 8,
-                "paddingLeft": 4,
-                "paddingRight": 4,
+                "paddingLeft": 12,
+                "paddingRight": 12,
                 "paddingTop": 8,
               }
             }
           >
-            <input
-              autoFocus={true}
-              className="emotion-6"
-              maxLength={50}
-              onBlur={[Function]}
-              onChange={[Function]}
-              onCompositionEnd={[Function]}
-              onCompositionStart={[Function]}
-              onFocus={[Function]}
-              onKeyDown={[Function]}
-              onKeyUp={[Function]}
-              placeholder="Search"
-              style={
-                Object {
-                  "WebkitFontSmoothing": "antialiased",
-                  "backgroundColor": "rgba(0, 0, 0, 0)",
-                  "borderWidth": 0,
-                  "color": "rgba(0, 0, 0, 0.50)",
-                  "fontFamily": "Keybase",
-                  "fontSize": 13,
-                  "fontWeight": 600,
-                  "height": 14,
-                  "lineHeight": "unset",
-                  "marginLeft": 4,
-                  "outline": "none",
-                  "textRendering": "optimizeLegibility",
-                }
-              }
-              value="chris"
-            />
             <div
-              className="box2_vertical box2_centered"
+              onClick={[Function]}
+              onMouseDown={[Function]}
+              onMouseEnter={[Function]}
+              onMouseLeave={[Function]}
+              onMouseOver={[Function]}
+              onMouseUp={[Function]}
               style={
                 Object {
-                  "marginLeft": "auto",
+                  "WebkitAppRegion": "no-drag",
+                  "alignItems": "center",
+                  "backgroundColor": "rgba(0, 0, 0, 0.10)",
+                  "borderRadius": 4,
+                  "cursor": "text",
+                  "display": "flex",
+                  "flexDirection": "row",
+                  "flexGrow": 1,
+                  "flexShrink": 1,
+                  "height": 32,
+                  "lineHeight": 0,
+                  "minWidth": undefined,
+                  "paddingLeft": 12,
+                  "paddingRight": 12,
+                  "position": "relative",
+                  "textAlign": "left",
+                  "transform": "none",
+                  "transition": "none",
                 }
               }
             >
-              <div>
-                <span
-                  className="icon color_black_50 hover_color_black icon-gen-iconfont-remove"
-                  onClick={[Function]}
+              <div
+                className="box2_horizontal box2_centered"
+                style={
+                  Object {
+                    "alignItems": "center",
+                    "backgroundColor": "rgba(0, 0, 0, 0)",
+                    "borderColor": "rgba(0, 0, 0, 0.10)",
+                    "borderRadius": 4,
+                    "borderStyle": "solid",
+                    "borderWidth": 0,
+                    "flexGrow": 1,
+                    "flexShrink": 1,
+                    "margin": 0,
+                    "padding": 4,
+                    "paddingLeft": 0,
+                    "paddingRight": 0,
+                    "width": undefined,
+                  }
+                }
+              >
+                <input
+                  className="emotion-6"
+                  onBlur={[Function]}
+                  onChange={[Function]}
+                  onCompositionEnd={[Function]}
+                  onCompositionStart={[Function]}
+                  onFocus={[Function]}
+                  onKeyDown={[Function]}
+                  onKeyUp={[Function]}
+                  placeholder="Search"
                   style={
                     Object {
-                      "cursor": "pointer",
+                      "WebkitFontSmoothing": "antialiased",
+                      "backgroundColor": "rgba(0, 0, 0, 0)",
+                      "borderWidth": 0,
+                      "color": "rgba(0, 0, 0, 0.85)",
+                      "flex": 1,
+                      "fontFamily": "Keybase",
                       "fontSize": 14,
-                      "marginLeft": 8,
-                      "marginRight": 8,
+                      "fontWeight": 600,
+                      "lineHeight": "unset",
+                      "minWidth": 0,
+                      "outline": "none",
+                      "textRendering": "optimizeLegibility",
+                      "width": "100%",
                     }
                   }
+                  value="chris"
                 />
+              </div>
+              <div
+                onClick={[Function]}
+                onMouseDown={[Function]}
+                onMouseUp={[Function]}
+                style={
+                  Object {
+                    "alignItems": "stretch",
+                    "borderRadius": 0,
+                    "cursor": "pointer",
+                    "display": "flex",
+                    "flexDirection": "column",
+                    "height": undefined,
+                    "lineHeight": 0,
+                    "marginLeft": 12,
+                    "minWidth": undefined,
+                    "position": "relative",
+                    "textAlign": "left",
+                    "transform": "none",
+                    "transition": "none",
+                  }
+                }
+              >
+                <div>
+                  <span
+                    className="icon color_black_50 icon-gen-iconfont-remove"
+                  />
+                </div>
               </div>
             </div>
           </div>
@@ -377933,7 +378017,21 @@ Array [
 
 exports[`Storyshots Team-Building Team Building - No search string 1`] = `
 Array [
-  .emotion-0 {
+  .emotion-6::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.emotion-6::-webkit-input-placeholder {
+  color: rgba(0,0,0,0.50);
+}
+
+.emotion-6::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.emotion-0 {
   color: #4C8EFF;
 }
 
@@ -377979,20 +378077,6 @@ Array [
 
 .emotion-5:hover {
   color: #FF6600;
-}
-
-.emotion-6::-webkit-inner-spin-button {
-  -webkit-appearance: none;
-  margin: 0;
-}
-
-.emotion-6::-webkit-input-placeholder {
-  color: rgba(0,0,0,0.35);
-}
-
-.emotion-6::-webkit-outer-spin-button {
-  -webkit-appearance: none;
-  margin: 0;
 }
 
 <div
@@ -379019,62 +379103,107 @@ Array [
           className="box2_horizontal box2_fullWidth"
         >
           <div
-            className="box2_horizontal box2_centered"
+            className="box2_vertical box2_fullWidth"
             style={
               Object {
-                "alignItems": "center",
-                "backgroundColor": "rgba(0, 0, 0, 0.05)",
-                "borderRadius": 4,
-                "flex": 1,
-                "margin": 8,
-                "marginLeft": 12,
-                "marginRight": 12,
-                "minHeight": 32,
                 "paddingBottom": 8,
-                "paddingLeft": 4,
-                "paddingRight": 4,
+                "paddingLeft": 12,
+                "paddingRight": 12,
                 "paddingTop": 8,
               }
             }
           >
-            <input
-              autoFocus={true}
-              className="emotion-6"
-              maxLength={50}
-              onBlur={[Function]}
-              onChange={[Function]}
-              onCompositionEnd={[Function]}
-              onCompositionStart={[Function]}
-              onFocus={[Function]}
-              onKeyDown={[Function]}
-              onKeyUp={[Function]}
-              placeholder="Search"
-              style={
-                Object {
-                  "WebkitFontSmoothing": "antialiased",
-                  "backgroundColor": "rgba(0, 0, 0, 0)",
-                  "borderWidth": 0,
-                  "color": "rgba(0, 0, 0, 0.50)",
-                  "fontFamily": "Keybase",
-                  "fontSize": 13,
-                  "fontWeight": 600,
-                  "height": 14,
-                  "lineHeight": "unset",
-                  "marginLeft": 4,
-                  "outline": "none",
-                  "textRendering": "optimizeLegibility",
-                }
-              }
-              value=""
-            />
             <div
-              className="box2_vertical box2_centered"
+              onClick={[Function]}
+              onMouseDown={[Function]}
+              onMouseEnter={[Function]}
+              onMouseLeave={[Function]}
+              onMouseOver={[Function]}
+              onMouseUp={[Function]}
               style={
                 Object {
-                  "marginLeft": "auto",
+                  "WebkitAppRegion": "no-drag",
+                  "alignItems": "center",
+                  "backgroundColor": "rgba(0, 0, 0, 0.10)",
+                  "borderRadius": 4,
+                  "cursor": "text",
+                  "display": "flex",
+                  "flexDirection": "row",
+                  "flexGrow": 1,
+                  "flexShrink": 1,
+                  "height": 32,
+                  "lineHeight": 0,
+                  "minWidth": undefined,
+                  "paddingLeft": 12,
+                  "paddingRight": 12,
+                  "position": "relative",
+                  "textAlign": "left",
+                  "transform": "none",
+                  "transition": "none",
                 }
               }
-            />
+            >
+              <div>
+                <span
+                  className="icon color_black_50 icon-gen-iconfont-search"
+                  style={
+                    Object {
+                      "marginRight": 8,
+                    }
+                  }
+                />
+              </div>
+              <div
+                className="box2_horizontal box2_centered"
+                style={
+                  Object {
+                    "alignItems": "center",
+                    "backgroundColor": "rgba(0, 0, 0, 0)",
+                    "borderColor": "rgba(0, 0, 0, 0.10)",
+                    "borderRadius": 4,
+                    "borderStyle": "solid",
+                    "borderWidth": 0,
+                    "flexGrow": 1,
+                    "flexShrink": 1,
+                    "margin": 0,
+                    "padding": 4,
+                    "paddingLeft": 0,
+                    "paddingRight": 0,
+                    "width": undefined,
+                  }
+                }
+              >
+                <input
+                  className="emotion-6"
+                  onBlur={[Function]}
+                  onChange={[Function]}
+                  onCompositionEnd={[Function]}
+                  onCompositionStart={[Function]}
+                  onFocus={[Function]}
+                  onKeyDown={[Function]}
+                  onKeyUp={[Function]}
+                  placeholder="Search"
+                  style={
+                    Object {
+                      "WebkitFontSmoothing": "antialiased",
+                      "backgroundColor": "rgba(0, 0, 0, 0)",
+                      "borderWidth": 0,
+                      "color": "rgba(0, 0, 0, 0.85)",
+                      "flex": 1,
+                      "fontFamily": "Keybase",
+                      "fontSize": 14,
+                      "fontWeight": 600,
+                      "lineHeight": "unset",
+                      "minWidth": 0,
+                      "outline": "none",
+                      "textRendering": "optimizeLegibility",
+                      "width": "100%",
+                    }
+                  }
+                  value=""
+                />
+              </div>
+            </div>
           </div>
         </div>
         <div
@@ -379140,7 +379269,21 @@ Array [
 
 exports[`Storyshots Team-Building Team Building - No search string or results 1`] = `
 Array [
-  .emotion-0 {
+  .emotion-6::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.emotion-6::-webkit-input-placeholder {
+  color: rgba(0,0,0,0.50);
+}
+
+.emotion-6::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.emotion-0 {
   color: #4C8EFF;
 }
 
@@ -379186,20 +379329,6 @@ Array [
 
 .emotion-5:hover {
   color: #FF6600;
-}
-
-.emotion-6::-webkit-inner-spin-button {
-  -webkit-appearance: none;
-  margin: 0;
-}
-
-.emotion-6::-webkit-input-placeholder {
-  color: rgba(0,0,0,0.35);
-}
-
-.emotion-6::-webkit-outer-spin-button {
-  -webkit-appearance: none;
-  margin: 0;
 }
 
 <div
@@ -379636,62 +379765,107 @@ Array [
           className="box2_horizontal box2_fullWidth"
         >
           <div
-            className="box2_horizontal box2_centered"
+            className="box2_vertical box2_fullWidth"
             style={
               Object {
-                "alignItems": "center",
-                "backgroundColor": "rgba(0, 0, 0, 0.05)",
-                "borderRadius": 4,
-                "flex": 1,
-                "margin": 8,
-                "marginLeft": 12,
-                "marginRight": 12,
-                "minHeight": 32,
                 "paddingBottom": 8,
-                "paddingLeft": 4,
-                "paddingRight": 4,
+                "paddingLeft": 12,
+                "paddingRight": 12,
                 "paddingTop": 8,
               }
             }
           >
-            <input
-              autoFocus={true}
-              className="emotion-6"
-              maxLength={50}
-              onBlur={[Function]}
-              onChange={[Function]}
-              onCompositionEnd={[Function]}
-              onCompositionStart={[Function]}
-              onFocus={[Function]}
-              onKeyDown={[Function]}
-              onKeyUp={[Function]}
-              placeholder="Search"
-              style={
-                Object {
-                  "WebkitFontSmoothing": "antialiased",
-                  "backgroundColor": "rgba(0, 0, 0, 0)",
-                  "borderWidth": 0,
-                  "color": "rgba(0, 0, 0, 0.50)",
-                  "fontFamily": "Keybase",
-                  "fontSize": 13,
-                  "fontWeight": 600,
-                  "height": 14,
-                  "lineHeight": "unset",
-                  "marginLeft": 4,
-                  "outline": "none",
-                  "textRendering": "optimizeLegibility",
-                }
-              }
-              value=""
-            />
             <div
-              className="box2_vertical box2_centered"
+              onClick={[Function]}
+              onMouseDown={[Function]}
+              onMouseEnter={[Function]}
+              onMouseLeave={[Function]}
+              onMouseOver={[Function]}
+              onMouseUp={[Function]}
               style={
                 Object {
-                  "marginLeft": "auto",
+                  "WebkitAppRegion": "no-drag",
+                  "alignItems": "center",
+                  "backgroundColor": "rgba(0, 0, 0, 0.10)",
+                  "borderRadius": 4,
+                  "cursor": "text",
+                  "display": "flex",
+                  "flexDirection": "row",
+                  "flexGrow": 1,
+                  "flexShrink": 1,
+                  "height": 32,
+                  "lineHeight": 0,
+                  "minWidth": undefined,
+                  "paddingLeft": 12,
+                  "paddingRight": 12,
+                  "position": "relative",
+                  "textAlign": "left",
+                  "transform": "none",
+                  "transition": "none",
                 }
               }
-            />
+            >
+              <div>
+                <span
+                  className="icon color_black_50 icon-gen-iconfont-search"
+                  style={
+                    Object {
+                      "marginRight": 8,
+                    }
+                  }
+                />
+              </div>
+              <div
+                className="box2_horizontal box2_centered"
+                style={
+                  Object {
+                    "alignItems": "center",
+                    "backgroundColor": "rgba(0, 0, 0, 0)",
+                    "borderColor": "rgba(0, 0, 0, 0.10)",
+                    "borderRadius": 4,
+                    "borderStyle": "solid",
+                    "borderWidth": 0,
+                    "flexGrow": 1,
+                    "flexShrink": 1,
+                    "margin": 0,
+                    "padding": 4,
+                    "paddingLeft": 0,
+                    "paddingRight": 0,
+                    "width": undefined,
+                  }
+                }
+              >
+                <input
+                  className="emotion-6"
+                  onBlur={[Function]}
+                  onChange={[Function]}
+                  onCompositionEnd={[Function]}
+                  onCompositionStart={[Function]}
+                  onFocus={[Function]}
+                  onKeyDown={[Function]}
+                  onKeyUp={[Function]}
+                  placeholder="Search"
+                  style={
+                    Object {
+                      "WebkitFontSmoothing": "antialiased",
+                      "backgroundColor": "rgba(0, 0, 0, 0)",
+                      "borderWidth": 0,
+                      "color": "rgba(0, 0, 0, 0.85)",
+                      "flex": 1,
+                      "fontFamily": "Keybase",
+                      "fontSize": 14,
+                      "fontWeight": 600,
+                      "lineHeight": "unset",
+                      "minWidth": 0,
+                      "outline": "none",
+                      "textRendering": "optimizeLegibility",
+                      "width": "100%",
+                    }
+                  }
+                  value=""
+                />
+              </div>
+            </div>
           </div>
         </div>
         <div
@@ -379757,7 +379931,21 @@ Array [
 
 exports[`Storyshots Team-Building Team Building - One line of users + 1 1`] = `
 Array [
-  .emotion-0 {
+  .emotion-6::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.emotion-6::-webkit-input-placeholder {
+  color: rgba(0,0,0,0.50);
+}
+
+.emotion-6::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.emotion-0 {
   color: #4C8EFF;
 }
 
@@ -379803,20 +379991,6 @@ Array [
 
 .emotion-5:hover {
   color: #FF6600;
-}
-
-.emotion-6::-webkit-inner-spin-button {
-  -webkit-appearance: none;
-  margin: 0;
-}
-
-.emotion-6::-webkit-input-placeholder {
-  color: rgba(0,0,0,0.35);
-}
-
-.emotion-6::-webkit-outer-spin-button {
-  -webkit-appearance: none;
-  margin: 0;
 }
 
 <div
@@ -381924,75 +382098,123 @@ Array [
           className="box2_horizontal box2_fullWidth"
         >
           <div
-            className="box2_horizontal box2_centered"
+            className="box2_vertical box2_fullWidth"
             style={
               Object {
-                "alignItems": "center",
-                "backgroundColor": "rgba(0, 0, 0, 0.05)",
-                "borderRadius": 4,
-                "flex": 1,
-                "margin": 8,
-                "marginLeft": 12,
-                "marginRight": 12,
-                "minHeight": 32,
                 "paddingBottom": 8,
-                "paddingLeft": 4,
-                "paddingRight": 4,
+                "paddingLeft": 12,
+                "paddingRight": 12,
                 "paddingTop": 8,
               }
             }
           >
-            <input
-              autoFocus={true}
-              className="emotion-6"
-              maxLength={50}
-              onBlur={[Function]}
-              onChange={[Function]}
-              onCompositionEnd={[Function]}
-              onCompositionStart={[Function]}
-              onFocus={[Function]}
-              onKeyDown={[Function]}
-              onKeyUp={[Function]}
-              placeholder="Search"
-              style={
-                Object {
-                  "WebkitFontSmoothing": "antialiased",
-                  "backgroundColor": "rgba(0, 0, 0, 0)",
-                  "borderWidth": 0,
-                  "color": "rgba(0, 0, 0, 0.50)",
-                  "fontFamily": "Keybase",
-                  "fontSize": 13,
-                  "fontWeight": 600,
-                  "height": 14,
-                  "lineHeight": "unset",
-                  "marginLeft": 4,
-                  "outline": "none",
-                  "textRendering": "optimizeLegibility",
-                }
-              }
-              value="chris"
-            />
             <div
-              className="box2_vertical box2_centered"
+              onClick={[Function]}
+              onMouseDown={[Function]}
+              onMouseEnter={[Function]}
+              onMouseLeave={[Function]}
+              onMouseOver={[Function]}
+              onMouseUp={[Function]}
               style={
                 Object {
-                  "marginLeft": "auto",
+                  "WebkitAppRegion": "no-drag",
+                  "alignItems": "center",
+                  "backgroundColor": "rgba(0, 0, 0, 0.10)",
+                  "borderRadius": 4,
+                  "cursor": "text",
+                  "display": "flex",
+                  "flexDirection": "row",
+                  "flexGrow": 1,
+                  "flexShrink": 1,
+                  "height": 32,
+                  "lineHeight": 0,
+                  "minWidth": undefined,
+                  "paddingLeft": 12,
+                  "paddingRight": 12,
+                  "position": "relative",
+                  "textAlign": "left",
+                  "transform": "none",
+                  "transition": "none",
                 }
               }
             >
-              <div>
-                <span
-                  className="icon color_black_50 hover_color_black icon-gen-iconfont-remove"
-                  onClick={[Function]}
+              <div
+                className="box2_horizontal box2_centered"
+                style={
+                  Object {
+                    "alignItems": "center",
+                    "backgroundColor": "rgba(0, 0, 0, 0)",
+                    "borderColor": "rgba(0, 0, 0, 0.10)",
+                    "borderRadius": 4,
+                    "borderStyle": "solid",
+                    "borderWidth": 0,
+                    "flexGrow": 1,
+                    "flexShrink": 1,
+                    "margin": 0,
+                    "padding": 4,
+                    "paddingLeft": 0,
+                    "paddingRight": 0,
+                    "width": undefined,
+                  }
+                }
+              >
+                <input
+                  className="emotion-6"
+                  onBlur={[Function]}
+                  onChange={[Function]}
+                  onCompositionEnd={[Function]}
+                  onCompositionStart={[Function]}
+                  onFocus={[Function]}
+                  onKeyDown={[Function]}
+                  onKeyUp={[Function]}
+                  placeholder="Search"
                   style={
                     Object {
-                      "cursor": "pointer",
+                      "WebkitFontSmoothing": "antialiased",
+                      "backgroundColor": "rgba(0, 0, 0, 0)",
+                      "borderWidth": 0,
+                      "color": "rgba(0, 0, 0, 0.85)",
+                      "flex": 1,
+                      "fontFamily": "Keybase",
                       "fontSize": 14,
-                      "marginLeft": 8,
-                      "marginRight": 8,
+                      "fontWeight": 600,
+                      "lineHeight": "unset",
+                      "minWidth": 0,
+                      "outline": "none",
+                      "textRendering": "optimizeLegibility",
+                      "width": "100%",
                     }
                   }
+                  value="chris"
                 />
+              </div>
+              <div
+                onClick={[Function]}
+                onMouseDown={[Function]}
+                onMouseUp={[Function]}
+                style={
+                  Object {
+                    "alignItems": "stretch",
+                    "borderRadius": 0,
+                    "cursor": "pointer",
+                    "display": "flex",
+                    "flexDirection": "column",
+                    "height": undefined,
+                    "lineHeight": 0,
+                    "marginLeft": 12,
+                    "minWidth": undefined,
+                    "position": "relative",
+                    "textAlign": "left",
+                    "transform": "none",
+                    "transition": "none",
+                  }
+                }
+              >
+                <div>
+                  <span
+                    className="icon color_black_50 icon-gen-iconfont-remove"
+                  />
+                </div>
               </div>
             </div>
           </div>
@@ -382060,7 +382282,21 @@ Array [
 
 exports[`Storyshots Team-Building Team Building - One line of users 1`] = `
 Array [
-  .emotion-0 {
+  .emotion-6::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.emotion-6::-webkit-input-placeholder {
+  color: rgba(0,0,0,0.50);
+}
+
+.emotion-6::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.emotion-0 {
   color: #4C8EFF;
 }
 
@@ -382106,20 +382342,6 @@ Array [
 
 .emotion-5:hover {
   color: #FF6600;
-}
-
-.emotion-6::-webkit-inner-spin-button {
-  -webkit-appearance: none;
-  margin: 0;
-}
-
-.emotion-6::-webkit-input-placeholder {
-  color: rgba(0,0,0,0.35);
-}
-
-.emotion-6::-webkit-outer-spin-button {
-  -webkit-appearance: none;
-  margin: 0;
 }
 
 <div
@@ -384074,75 +384296,123 @@ Array [
           className="box2_horizontal box2_fullWidth"
         >
           <div
-            className="box2_horizontal box2_centered"
+            className="box2_vertical box2_fullWidth"
             style={
               Object {
-                "alignItems": "center",
-                "backgroundColor": "rgba(0, 0, 0, 0.05)",
-                "borderRadius": 4,
-                "flex": 1,
-                "margin": 8,
-                "marginLeft": 12,
-                "marginRight": 12,
-                "minHeight": 32,
                 "paddingBottom": 8,
-                "paddingLeft": 4,
-                "paddingRight": 4,
+                "paddingLeft": 12,
+                "paddingRight": 12,
                 "paddingTop": 8,
               }
             }
           >
-            <input
-              autoFocus={true}
-              className="emotion-6"
-              maxLength={50}
-              onBlur={[Function]}
-              onChange={[Function]}
-              onCompositionEnd={[Function]}
-              onCompositionStart={[Function]}
-              onFocus={[Function]}
-              onKeyDown={[Function]}
-              onKeyUp={[Function]}
-              placeholder="Search"
-              style={
-                Object {
-                  "WebkitFontSmoothing": "antialiased",
-                  "backgroundColor": "rgba(0, 0, 0, 0)",
-                  "borderWidth": 0,
-                  "color": "rgba(0, 0, 0, 0.50)",
-                  "fontFamily": "Keybase",
-                  "fontSize": 13,
-                  "fontWeight": 600,
-                  "height": 14,
-                  "lineHeight": "unset",
-                  "marginLeft": 4,
-                  "outline": "none",
-                  "textRendering": "optimizeLegibility",
-                }
-              }
-              value="chris"
-            />
             <div
-              className="box2_vertical box2_centered"
+              onClick={[Function]}
+              onMouseDown={[Function]}
+              onMouseEnter={[Function]}
+              onMouseLeave={[Function]}
+              onMouseOver={[Function]}
+              onMouseUp={[Function]}
               style={
                 Object {
-                  "marginLeft": "auto",
+                  "WebkitAppRegion": "no-drag",
+                  "alignItems": "center",
+                  "backgroundColor": "rgba(0, 0, 0, 0.10)",
+                  "borderRadius": 4,
+                  "cursor": "text",
+                  "display": "flex",
+                  "flexDirection": "row",
+                  "flexGrow": 1,
+                  "flexShrink": 1,
+                  "height": 32,
+                  "lineHeight": 0,
+                  "minWidth": undefined,
+                  "paddingLeft": 12,
+                  "paddingRight": 12,
+                  "position": "relative",
+                  "textAlign": "left",
+                  "transform": "none",
+                  "transition": "none",
                 }
               }
             >
-              <div>
-                <span
-                  className="icon color_black_50 hover_color_black icon-gen-iconfont-remove"
-                  onClick={[Function]}
+              <div
+                className="box2_horizontal box2_centered"
+                style={
+                  Object {
+                    "alignItems": "center",
+                    "backgroundColor": "rgba(0, 0, 0, 0)",
+                    "borderColor": "rgba(0, 0, 0, 0.10)",
+                    "borderRadius": 4,
+                    "borderStyle": "solid",
+                    "borderWidth": 0,
+                    "flexGrow": 1,
+                    "flexShrink": 1,
+                    "margin": 0,
+                    "padding": 4,
+                    "paddingLeft": 0,
+                    "paddingRight": 0,
+                    "width": undefined,
+                  }
+                }
+              >
+                <input
+                  className="emotion-6"
+                  onBlur={[Function]}
+                  onChange={[Function]}
+                  onCompositionEnd={[Function]}
+                  onCompositionStart={[Function]}
+                  onFocus={[Function]}
+                  onKeyDown={[Function]}
+                  onKeyUp={[Function]}
+                  placeholder="Search"
                   style={
                     Object {
-                      "cursor": "pointer",
+                      "WebkitFontSmoothing": "antialiased",
+                      "backgroundColor": "rgba(0, 0, 0, 0)",
+                      "borderWidth": 0,
+                      "color": "rgba(0, 0, 0, 0.85)",
+                      "flex": 1,
+                      "fontFamily": "Keybase",
                       "fontSize": 14,
-                      "marginLeft": 8,
-                      "marginRight": 8,
+                      "fontWeight": 600,
+                      "lineHeight": "unset",
+                      "minWidth": 0,
+                      "outline": "none",
+                      "textRendering": "optimizeLegibility",
+                      "width": "100%",
                     }
                   }
+                  value="chris"
                 />
+              </div>
+              <div
+                onClick={[Function]}
+                onMouseDown={[Function]}
+                onMouseUp={[Function]}
+                style={
+                  Object {
+                    "alignItems": "stretch",
+                    "borderRadius": 0,
+                    "cursor": "pointer",
+                    "display": "flex",
+                    "flexDirection": "column",
+                    "height": undefined,
+                    "lineHeight": 0,
+                    "marginLeft": 12,
+                    "minWidth": undefined,
+                    "position": "relative",
+                    "textAlign": "left",
+                    "transform": "none",
+                    "transition": "none",
+                  }
+                }
+              >
+                <div>
+                  <span
+                    className="icon color_black_50 icon-gen-iconfont-remove"
+                  />
+                </div>
               </div>
             </div>
           </div>
@@ -384244,6 +384514,20 @@ Array [
   border: solid 1px #4C8EFF;
 }
 
+.emotion-10::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.emotion-10::-webkit-input-placeholder {
+  color: rgba(0,0,0,0.50);
+}
+
+.emotion-10::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
 .emotion-4 {
   color: #4C8EFF;
 }
@@ -384290,20 +384574,6 @@ Array [
 
 .emotion-9:hover {
   color: #FF6600;
-}
-
-.emotion-10::-webkit-inner-spin-button {
-  -webkit-appearance: none;
-  margin: 0;
-}
-
-.emotion-10::-webkit-input-placeholder {
-  color: rgba(0,0,0,0.35);
-}
-
-.emotion-10::-webkit-outer-spin-button {
-  -webkit-appearance: none;
-  margin: 0;
 }
 
 <div
@@ -385917,62 +386187,107 @@ Array [
           className="box2_horizontal box2_fullWidth"
         >
           <div
-            className="box2_horizontal box2_centered"
+            className="box2_vertical box2_fullWidth"
             style={
               Object {
-                "alignItems": "center",
-                "backgroundColor": "rgba(0, 0, 0, 0.05)",
-                "borderRadius": 4,
-                "flex": 1,
-                "margin": 8,
-                "marginLeft": 12,
-                "marginRight": 12,
-                "minHeight": 32,
                 "paddingBottom": 8,
-                "paddingLeft": 4,
-                "paddingRight": 4,
+                "paddingLeft": 12,
+                "paddingRight": 12,
                 "paddingTop": 8,
               }
             }
           >
-            <input
-              autoFocus={true}
-              className="emotion-10"
-              maxLength={50}
-              onBlur={[Function]}
-              onChange={[Function]}
-              onCompositionEnd={[Function]}
-              onCompositionStart={[Function]}
-              onFocus={[Function]}
-              onKeyDown={[Function]}
-              onKeyUp={[Function]}
-              placeholder="Search"
-              style={
-                Object {
-                  "WebkitFontSmoothing": "antialiased",
-                  "backgroundColor": "rgba(0, 0, 0, 0)",
-                  "borderWidth": 0,
-                  "color": "rgba(0, 0, 0, 0.50)",
-                  "fontFamily": "Keybase",
-                  "fontSize": 13,
-                  "fontWeight": 600,
-                  "height": 14,
-                  "lineHeight": "unset",
-                  "marginLeft": 4,
-                  "outline": "none",
-                  "textRendering": "optimizeLegibility",
-                }
-              }
-              value=""
-            />
             <div
-              className="box2_vertical box2_centered"
+              onClick={[Function]}
+              onMouseDown={[Function]}
+              onMouseEnter={[Function]}
+              onMouseLeave={[Function]}
+              onMouseOver={[Function]}
+              onMouseUp={[Function]}
               style={
                 Object {
-                  "marginLeft": "auto",
+                  "WebkitAppRegion": "no-drag",
+                  "alignItems": "center",
+                  "backgroundColor": "rgba(0, 0, 0, 0.10)",
+                  "borderRadius": 4,
+                  "cursor": "text",
+                  "display": "flex",
+                  "flexDirection": "row",
+                  "flexGrow": 1,
+                  "flexShrink": 1,
+                  "height": 32,
+                  "lineHeight": 0,
+                  "minWidth": undefined,
+                  "paddingLeft": 12,
+                  "paddingRight": 12,
+                  "position": "relative",
+                  "textAlign": "left",
+                  "transform": "none",
+                  "transition": "none",
                 }
               }
-            />
+            >
+              <div>
+                <span
+                  className="icon color_black_50 icon-gen-iconfont-search"
+                  style={
+                    Object {
+                      "marginRight": 8,
+                    }
+                  }
+                />
+              </div>
+              <div
+                className="box2_horizontal box2_centered"
+                style={
+                  Object {
+                    "alignItems": "center",
+                    "backgroundColor": "rgba(0, 0, 0, 0)",
+                    "borderColor": "rgba(0, 0, 0, 0.10)",
+                    "borderRadius": 4,
+                    "borderStyle": "solid",
+                    "borderWidth": 0,
+                    "flexGrow": 1,
+                    "flexShrink": 1,
+                    "margin": 0,
+                    "padding": 4,
+                    "paddingLeft": 0,
+                    "paddingRight": 0,
+                    "width": undefined,
+                  }
+                }
+              >
+                <input
+                  className="emotion-10"
+                  onBlur={[Function]}
+                  onChange={[Function]}
+                  onCompositionEnd={[Function]}
+                  onCompositionStart={[Function]}
+                  onFocus={[Function]}
+                  onKeyDown={[Function]}
+                  onKeyUp={[Function]}
+                  placeholder="Search"
+                  style={
+                    Object {
+                      "WebkitFontSmoothing": "antialiased",
+                      "backgroundColor": "rgba(0, 0, 0, 0)",
+                      "borderWidth": 0,
+                      "color": "rgba(0, 0, 0, 0.85)",
+                      "flex": 1,
+                      "fontFamily": "Keybase",
+                      "fontSize": 14,
+                      "fontWeight": 600,
+                      "lineHeight": "unset",
+                      "minWidth": 0,
+                      "outline": "none",
+                      "textRendering": "optimizeLegibility",
+                      "width": "100%",
+                    }
+                  }
+                  value=""
+                />
+              </div>
+            </div>
           </div>
         </div>
         <div
@@ -386038,7 +386353,21 @@ Array [
 
 exports[`Storyshots Team-Building Team Building 1`] = `
 Array [
-  .emotion-0 {
+  .emotion-6::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.emotion-6::-webkit-input-placeholder {
+  color: rgba(0,0,0,0.50);
+}
+
+.emotion-6::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.emotion-0 {
   color: #4C8EFF;
 }
 
@@ -386084,20 +386413,6 @@ Array [
 
 .emotion-5:hover {
   color: #FF6600;
-}
-
-.emotion-6::-webkit-inner-spin-button {
-  -webkit-appearance: none;
-  margin: 0;
-}
-
-.emotion-6::-webkit-input-placeholder {
-  color: rgba(0,0,0,0.35);
-}
-
-.emotion-6::-webkit-outer-spin-button {
-  -webkit-appearance: none;
-  margin: 0;
 }
 
 <div
@@ -387124,75 +387439,123 @@ Array [
           className="box2_horizontal box2_fullWidth"
         >
           <div
-            className="box2_horizontal box2_centered"
+            className="box2_vertical box2_fullWidth"
             style={
               Object {
-                "alignItems": "center",
-                "backgroundColor": "rgba(0, 0, 0, 0.05)",
-                "borderRadius": 4,
-                "flex": 1,
-                "margin": 8,
-                "marginLeft": 12,
-                "marginRight": 12,
-                "minHeight": 32,
                 "paddingBottom": 8,
-                "paddingLeft": 4,
-                "paddingRight": 4,
+                "paddingLeft": 12,
+                "paddingRight": 12,
                 "paddingTop": 8,
               }
             }
           >
-            <input
-              autoFocus={true}
-              className="emotion-6"
-              maxLength={50}
-              onBlur={[Function]}
-              onChange={[Function]}
-              onCompositionEnd={[Function]}
-              onCompositionStart={[Function]}
-              onFocus={[Function]}
-              onKeyDown={[Function]}
-              onKeyUp={[Function]}
-              placeholder="Search"
-              style={
-                Object {
-                  "WebkitFontSmoothing": "antialiased",
-                  "backgroundColor": "rgba(0, 0, 0, 0)",
-                  "borderWidth": 0,
-                  "color": "rgba(0, 0, 0, 0.50)",
-                  "fontFamily": "Keybase",
-                  "fontSize": 13,
-                  "fontWeight": 600,
-                  "height": 14,
-                  "lineHeight": "unset",
-                  "marginLeft": 4,
-                  "outline": "none",
-                  "textRendering": "optimizeLegibility",
-                }
-              }
-              value="chris"
-            />
             <div
-              className="box2_vertical box2_centered"
+              onClick={[Function]}
+              onMouseDown={[Function]}
+              onMouseEnter={[Function]}
+              onMouseLeave={[Function]}
+              onMouseOver={[Function]}
+              onMouseUp={[Function]}
               style={
                 Object {
-                  "marginLeft": "auto",
+                  "WebkitAppRegion": "no-drag",
+                  "alignItems": "center",
+                  "backgroundColor": "rgba(0, 0, 0, 0.10)",
+                  "borderRadius": 4,
+                  "cursor": "text",
+                  "display": "flex",
+                  "flexDirection": "row",
+                  "flexGrow": 1,
+                  "flexShrink": 1,
+                  "height": 32,
+                  "lineHeight": 0,
+                  "minWidth": undefined,
+                  "paddingLeft": 12,
+                  "paddingRight": 12,
+                  "position": "relative",
+                  "textAlign": "left",
+                  "transform": "none",
+                  "transition": "none",
                 }
               }
             >
-              <div>
-                <span
-                  className="icon color_black_50 hover_color_black icon-gen-iconfont-remove"
-                  onClick={[Function]}
+              <div
+                className="box2_horizontal box2_centered"
+                style={
+                  Object {
+                    "alignItems": "center",
+                    "backgroundColor": "rgba(0, 0, 0, 0)",
+                    "borderColor": "rgba(0, 0, 0, 0.10)",
+                    "borderRadius": 4,
+                    "borderStyle": "solid",
+                    "borderWidth": 0,
+                    "flexGrow": 1,
+                    "flexShrink": 1,
+                    "margin": 0,
+                    "padding": 4,
+                    "paddingLeft": 0,
+                    "paddingRight": 0,
+                    "width": undefined,
+                  }
+                }
+              >
+                <input
+                  className="emotion-6"
+                  onBlur={[Function]}
+                  onChange={[Function]}
+                  onCompositionEnd={[Function]}
+                  onCompositionStart={[Function]}
+                  onFocus={[Function]}
+                  onKeyDown={[Function]}
+                  onKeyUp={[Function]}
+                  placeholder="Search"
                   style={
                     Object {
-                      "cursor": "pointer",
+                      "WebkitFontSmoothing": "antialiased",
+                      "backgroundColor": "rgba(0, 0, 0, 0)",
+                      "borderWidth": 0,
+                      "color": "rgba(0, 0, 0, 0.85)",
+                      "flex": 1,
+                      "fontFamily": "Keybase",
                       "fontSize": 14,
-                      "marginLeft": 8,
-                      "marginRight": 8,
+                      "fontWeight": 600,
+                      "lineHeight": "unset",
+                      "minWidth": 0,
+                      "outline": "none",
+                      "textRendering": "optimizeLegibility",
+                      "width": "100%",
                     }
                   }
+                  value="chris"
                 />
+              </div>
+              <div
+                onClick={[Function]}
+                onMouseDown={[Function]}
+                onMouseUp={[Function]}
+                style={
+                  Object {
+                    "alignItems": "stretch",
+                    "borderRadius": 0,
+                    "cursor": "pointer",
+                    "display": "flex",
+                    "flexDirection": "column",
+                    "height": undefined,
+                    "lineHeight": 0,
+                    "marginLeft": 12,
+                    "minWidth": undefined,
+                    "position": "relative",
+                    "textAlign": "left",
+                    "transform": "none",
+                    "transition": "none",
+                  }
+                }
+              >
+                <div>
+                  <span
+                    className="icon color_black_50 icon-gen-iconfont-remove"
+                  />
+                </div>
               </div>
             </div>
           </div>

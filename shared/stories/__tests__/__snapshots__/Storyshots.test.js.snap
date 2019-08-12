@@ -318419,6 +318419,11 @@ Array [
                 }
               }
             >
+              <span
+                className="text_Header text_center"
+              >
+                For security reasons, you need to authorize with an existing device. Which of your existing devices would you like to use?
+              </span>
               <div
                 className="ReactListMock"
               >
@@ -319171,6 +319176,11 @@ Array [
                 }
               }
             >
+              <span
+                className="text_Header text_center"
+              >
+                For security reasons, you need to authorize with an existing device. Which of your existing devices would you like to use?
+              </span>
               <div
                 className="ReactListMock"
               >
@@ -361529,67 +361539,73 @@ Array [
       style={
         Object {
           "alignItems": "stretch",
-          "backgroundColor": "#4C8EFF",
+          "backgroundColor": "#37BD99",
           "borderRadius": 3,
           "cursor": "pointer",
           "display": "flex",
           "flexDirection": "column",
-          "height": 40,
+          "height": undefined,
           "lineHeight": 0,
+          "marginBottom": 8,
           "marginLeft": 8,
+          "marginTop": 8,
           "minWidth": undefined,
           "position": "relative",
           "textAlign": "left",
           "transform": "none",
           "transition": "none",
-          "width": 40,
+          "width": 62,
         }
       }
     >
       <div
-        className="box2_vertical box2_centered hoverContainer"
+        className="box2_vertical box2_fullHeight box2_centeredChildren"
       >
-        <style>
-          
+        <div
+          className="box2_vertical box2_centered hoverContainer"
+        >
+          <style>
+            
     .hoverContainer { position: relative; }
     .hoverContainer .hoverComponent { visibility: hidden; position: absolute; top: 0; }
     .hoverContainer:hover .defaultComponent { visibility: hidden; }
     .hoverContainer:hover .hoverComponent { visibility: visible; }
   
-        </style>
-        <div
-          className="box2_horizontal box2_centered defaultComponent"
-        >
-          <span
-            className="text_BodyBig"
-            style={
-              Object {
-                "color": "#FFFFFF",
-                "lineHeight": "40px",
-              }
-            }
+          </style>
+          <div
+            className="box2_horizontal box2_centered defaultComponent"
           >
-            Go!
-          </span>
-        </div>
-        <div
-          className="box2_horizontal box2_centered hoverComponent"
-          style={
-            Object {
-              "justifyContent": "center",
-              "width": "100%",
-            }
-          }
-        >
-          <div>
             <span
-              className="icon color_white_90_on_white icon-gen-iconfont-return"
+              className="text_BodyBig"
               style={
                 Object {
+                  "color": "#FFFFFF",
                   "lineHeight": "40px",
                 }
               }
-            />
+            >
+              Start
+            </span>
+          </div>
+          <div
+            className="box2_horizontal box2_centered hoverComponent"
+            style={
+              Object {
+                "justifyContent": "center",
+                "width": "100%",
+              }
+            }
+          >
+            <div>
+              <span
+                className="icon color_white_90_on_white icon-gen-iconfont-return"
+                style={
+                  Object {
+                    "lineHeight": "40px",
+                  }
+                }
+              />
+            </div>
           </div>
         </div>
       </div>
@@ -361625,7 +361641,7 @@ Array [
 }
 
 .emotion-0::-webkit-input-placeholder {
-  color: rgba(0,0,0,0.50);
+  color: rgba(0,0,0,0.35);
 }
 
 .emotion-0::-webkit-outer-spin-button {
@@ -361645,9 +361661,18 @@ Array [
       className="box2_horizontal box2_centered"
       style={
         Object {
+          "alignItems": "center",
+          "backgroundColor": "rgba(0, 0, 0, 0.05)",
+          "borderRadius": 4,
           "flex": 1,
+          "margin": 8,
           "marginLeft": 12,
+          "marginRight": 12,
           "minHeight": 32,
+          "paddingBottom": 8,
+          "paddingLeft": 4,
+          "paddingRight": 4,
+          "paddingTop": 8,
         }
       }
     >
@@ -361666,18 +361691,28 @@ Array [
         style={
           Object {
             "WebkitFontSmoothing": "antialiased",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
             "borderWidth": 0,
-            "color": "rgba(0, 0, 0, 0.85)",
-            "flex": 1,
+            "color": "rgba(0, 0, 0, 0.50)",
             "fontFamily": "Keybase",
-            "fontSize": 14,
-            "fontWeight": 500,
+            "fontSize": 13,
+            "fontWeight": 600,
+            "height": 14,
             "lineHeight": "unset",
+            "marginLeft": 4,
             "outline": "none",
             "textRendering": "optimizeLegibility",
           }
         }
         value=""
+      />
+      <div
+        className="box2_vertical box2_centered"
+        style={
+          Object {
+            "marginLeft": "auto",
+          }
+        }
       />
     </div>
     <div
@@ -361705,26 +361740,20 @@ Array [
 
 exports[`Storyshots Team-Building Team Building - Lotsa users 1`] = `
 Array [
-  .emotion-0::-webkit-inner-spin-button {
-  -webkit-appearance: none;
-  margin: 0;
+  .emotion-0 {
+  color: #4C8EFF;
 }
 
-.emotion-0::-webkit-input-placeholder {
-  color: rgba(0,0,0,0.50);
-}
-
-.emotion-0::-webkit-outer-spin-button {
-  -webkit-appearance: none;
-  margin: 0;
+.emotion-0:hover {
+  color: #4C8EFF;
 }
 
 .emotion-1 {
-  color: #4C8EFF;
+  color: rgba(0,0,0,0.50);
 }
 
 .emotion-1:hover {
-  color: #4C8EFF;
+  color: #1DA1F2;
 }
 
 .emotion-2 {
@@ -361732,7 +361761,7 @@ Array [
 }
 
 .emotion-2:hover {
-  color: #1DA1F2;
+  color: #3B5998;
 }
 
 .emotion-3 {
@@ -361740,7 +361769,7 @@ Array [
 }
 
 .emotion-3:hover {
-  color: #3B5998;
+  color: #333;
 }
 
 .emotion-4 {
@@ -361748,7 +361777,7 @@ Array [
 }
 
 .emotion-4:hover {
-  color: #333;
+  color: #ff4500;
 }
 
 .emotion-5 {
@@ -361756,15 +361785,21 @@ Array [
 }
 
 .emotion-5:hover {
-  color: #ff4500;
-}
-
-.emotion-6 {
-  color: rgba(0,0,0,0.50);
-}
-
-.emotion-6:hover {
   color: #FF6600;
+}
+
+.emotion-6::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.emotion-6::-webkit-input-placeholder {
+  color: rgba(0,0,0,0.35);
+}
+
+.emotion-6::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
 }
 
 <div
@@ -361790,152 +361825,31 @@ Array [
       }
     >
       <div
-        className="box2_vertical box2_fullWidth"
+        className="box2_horizontal box2_centered box2_alignItems_center"
+      >
+        <span
+          className="text_Header"
+          style={
+            Object {
+              "margin": 12,
+            }
+          }
+        >
+          The Title
+        </span>
+      </div>
+      <div
+        className="box2_horizontal box2_fullWidth"
         style={
           Object {
             "backgroundColor": "#F2F4F7",
-            "flexWrap": "wrap",
-            "paddingLeft": 16,
-            "paddingRight": 16,
-            "paddingTop": 16,
+            "paddingLeft": 12,
+            "paddingRight": 12,
           }
         }
       >
         <div
-          className="box2_horizontal box2_fullWidth"
-        >
-          <div
-            className="box2_horizontal box2_centered"
-            style={
-              Object {
-                "backgroundColor": "#FFFFFF",
-                "borderColor": "rgba(0, 0, 0, 0.20)",
-                "borderRadius": 3,
-                "borderStyle": "solid",
-                "borderWidth": 1,
-                "flex": 1,
-                "flexWrap": "wrap",
-                "maxHeight": 170,
-                "minHeight": 40,
-                "overflowY": "scroll",
-              }
-            }
-          >
-            <div
-              className="box2_horizontal box2_centered"
-              style={
-                Object {
-                  "flex": 1,
-                  "marginLeft": 12,
-                  "minHeight": 32,
-                }
-              }
-            >
-              <input
-                autoFocus={true}
-                className="emotion-0"
-                maxLength={50}
-                onBlur={[Function]}
-                onChange={[Function]}
-                onCompositionEnd={[Function]}
-                onCompositionStart={[Function]}
-                onFocus={[Function]}
-                onKeyDown={[Function]}
-                onKeyUp={[Function]}
-                placeholder="Add another username or enter to chat"
-                style={
-                  Object {
-                    "WebkitFontSmoothing": "antialiased",
-                    "borderWidth": 0,
-                    "color": "rgba(0, 0, 0, 0.85)",
-                    "flex": 1,
-                    "fontFamily": "Keybase",
-                    "fontSize": 14,
-                    "fontWeight": 500,
-                    "lineHeight": "unset",
-                    "outline": "none",
-                    "textRendering": "optimizeLegibility",
-                  }
-                }
-                value="chris"
-              />
-            </div>
-          </div>
-          <div
-            onClick={[Function]}
-            onMouseDown={[Function]}
-            onMouseUp={[Function]}
-            style={
-              Object {
-                "alignItems": "stretch",
-                "backgroundColor": "#4C8EFF",
-                "borderRadius": 3,
-                "cursor": "pointer",
-                "display": "flex",
-                "flexDirection": "column",
-                "height": 40,
-                "lineHeight": 0,
-                "marginLeft": 8,
-                "minWidth": undefined,
-                "position": "relative",
-                "textAlign": "left",
-                "transform": "none",
-                "transition": "none",
-                "width": 40,
-              }
-            }
-          >
-            <div
-              className="box2_vertical box2_centered hoverContainer"
-            >
-              <style>
-                
-    .hoverContainer { position: relative; }
-    .hoverContainer .hoverComponent { visibility: hidden; position: absolute; top: 0; }
-    .hoverContainer:hover .defaultComponent { visibility: hidden; }
-    .hoverContainer:hover .hoverComponent { visibility: visible; }
-  
-              </style>
-              <div
-                className="box2_horizontal box2_centered defaultComponent"
-              >
-                <span
-                  className="text_BodyBig"
-                  style={
-                    Object {
-                      "color": "#FFFFFF",
-                      "lineHeight": "40px",
-                    }
-                  }
-                >
-                  Go!
-                </span>
-              </div>
-              <div
-                className="box2_horizontal box2_centered hoverComponent"
-                style={
-                  Object {
-                    "justifyContent": "center",
-                    "width": "100%",
-                  }
-                }
-              >
-                <div>
-                  <span
-                    className="icon color_white_90_on_white icon-gen-iconfont-return"
-                    style={
-                      Object {
-                        "lineHeight": "40px",
-                      }
-                    }
-                  />
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-        <div
-          className="box2_horizontal box2_fullWidth"
+          className="box2_horizontal box2_centered"
           style={
             Object {
               "overflow": "hidden",
@@ -377397,6 +377311,93 @@ Array [
             </div>
           </div>
         </div>
+        <div
+          className="box2_horizontal box2_fullHeight"
+          style={
+            Object {
+              "marginLeft": "auto",
+            }
+          }
+        >
+          <div
+            onClick={[Function]}
+            onMouseDown={[Function]}
+            onMouseUp={[Function]}
+            style={
+              Object {
+                "alignItems": "stretch",
+                "backgroundColor": "#37BD99",
+                "borderRadius": 3,
+                "cursor": "pointer",
+                "display": "flex",
+                "flexDirection": "column",
+                "height": undefined,
+                "lineHeight": 0,
+                "marginBottom": 8,
+                "marginLeft": 8,
+                "marginTop": 8,
+                "minWidth": undefined,
+                "position": "relative",
+                "textAlign": "left",
+                "transform": "none",
+                "transition": "none",
+                "width": 62,
+              }
+            }
+          >
+            <div
+              className="box2_vertical box2_fullHeight box2_centeredChildren"
+            >
+              <div
+                className="box2_vertical box2_centered hoverContainer"
+              >
+                <style>
+                  
+    .hoverContainer { position: relative; }
+    .hoverContainer .hoverComponent { visibility: hidden; position: absolute; top: 0; }
+    .hoverContainer:hover .defaultComponent { visibility: hidden; }
+    .hoverContainer:hover .hoverComponent { visibility: visible; }
+  
+                </style>
+                <div
+                  className="box2_horizontal box2_centered defaultComponent"
+                >
+                  <span
+                    className="text_BodyBig"
+                    style={
+                      Object {
+                        "color": "#FFFFFF",
+                        "lineHeight": "40px",
+                      }
+                    }
+                  >
+                    Start
+                  </span>
+                </div>
+                <div
+                  className="box2_horizontal box2_centered hoverComponent"
+                  style={
+                    Object {
+                      "justifyContent": "center",
+                      "width": "100%",
+                    }
+                  }
+                >
+                  <div>
+                    <span
+                      className="icon color_white_90_on_white icon-gen-iconfont-return"
+                      style={
+                        Object {
+                          "lineHeight": "40px",
+                        }
+                      }
+                    />
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
       </div>
       <div
         className="box2_horizontal box2_fullWidth"
@@ -377450,7 +377451,7 @@ Array [
             >
               <div>
                 <span
-                  className="icon color_black_50 icon-gen-iconfont-contact-book emotion-1"
+                  className="icon color_black_50 icon-gen-iconfont-contact-book emotion-0"
                   style={
                     Object {
                       "fontSize": 18,
@@ -377512,7 +377513,7 @@ Array [
             >
               <div>
                 <span
-                  className="icon color_black_50 icon-gen-iconfont-identity-twitter emotion-2"
+                  className="icon color_black_50 icon-gen-iconfont-identity-twitter emotion-1"
                   style={
                     Object {
                       "fontSize": 18,
@@ -377574,7 +377575,7 @@ Array [
             >
               <div>
                 <span
-                  className="icon color_black_50 icon-gen-iconfont-identity-facebook emotion-3"
+                  className="icon color_black_50 icon-gen-iconfont-identity-facebook emotion-2"
                   style={
                     Object {
                       "fontSize": 18,
@@ -377636,7 +377637,7 @@ Array [
             >
               <div>
                 <span
-                  className="icon color_black_50 icon-gen-iconfont-identity-github emotion-4"
+                  className="icon color_black_50 icon-gen-iconfont-identity-github emotion-3"
                   style={
                     Object {
                       "fontSize": 18,
@@ -377698,7 +377699,7 @@ Array [
             >
               <div>
                 <span
-                  className="icon color_black_50 icon-gen-iconfont-identity-reddit emotion-5"
+                  className="icon color_black_50 icon-gen-iconfont-identity-reddit emotion-4"
                   style={
                     Object {
                       "fontSize": 18,
@@ -377760,7 +377761,7 @@ Array [
             >
               <div>
                 <span
-                  className="icon color_black_50 icon-gen-iconfont-identity-hn emotion-6"
+                  className="icon color_black_50 icon-gen-iconfont-identity-hn emotion-5"
                   style={
                     Object {
                       "fontSize": 18,
@@ -377792,6 +377793,86 @@ Array [
           }
         }
       >
+        <div
+          className="box2_horizontal box2_fullWidth"
+        >
+          <div
+            className="box2_horizontal box2_centered"
+            style={
+              Object {
+                "alignItems": "center",
+                "backgroundColor": "rgba(0, 0, 0, 0.05)",
+                "borderRadius": 4,
+                "flex": 1,
+                "margin": 8,
+                "marginLeft": 12,
+                "marginRight": 12,
+                "minHeight": 32,
+                "paddingBottom": 8,
+                "paddingLeft": 4,
+                "paddingRight": 4,
+                "paddingTop": 8,
+              }
+            }
+          >
+            <input
+              autoFocus={true}
+              className="emotion-6"
+              maxLength={50}
+              onBlur={[Function]}
+              onChange={[Function]}
+              onCompositionEnd={[Function]}
+              onCompositionStart={[Function]}
+              onFocus={[Function]}
+              onKeyDown={[Function]}
+              onKeyUp={[Function]}
+              placeholder="Search"
+              style={
+                Object {
+                  "WebkitFontSmoothing": "antialiased",
+                  "backgroundColor": "rgba(0, 0, 0, 0)",
+                  "borderWidth": 0,
+                  "color": "rgba(0, 0, 0, 0.50)",
+                  "fontFamily": "Keybase",
+                  "fontSize": 13,
+                  "fontWeight": 600,
+                  "height": 14,
+                  "lineHeight": "unset",
+                  "marginLeft": 4,
+                  "outline": "none",
+                  "textRendering": "optimizeLegibility",
+                }
+              }
+              value="chris"
+            />
+            <div
+              className="box2_vertical box2_centered"
+              style={
+                Object {
+                  "marginLeft": "auto",
+                }
+              }
+            >
+              <div>
+                <span
+                  className="icon color_black_50 hover_color_black icon-gen-iconfont-remove"
+                  onClick={[Function]}
+                  style={
+                    Object {
+                      "cursor": "pointer",
+                      "fontSize": 14,
+                      "marginLeft": 8,
+                      "marginRight": 8,
+                    }
+                  }
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+        <div
+          className="box2_gap_vertical_tiny"
+        />
         <div>
           <span
             className="icon color_black_50 icon-gen-iconfont-contact-book"
@@ -377852,26 +377933,20 @@ Array [
 
 exports[`Storyshots Team-Building Team Building - No search string 1`] = `
 Array [
-  .emotion-0::-webkit-inner-spin-button {
-  -webkit-appearance: none;
-  margin: 0;
+  .emotion-0 {
+  color: #4C8EFF;
 }
 
-.emotion-0::-webkit-input-placeholder {
-  color: rgba(0,0,0,0.50);
-}
-
-.emotion-0::-webkit-outer-spin-button {
-  -webkit-appearance: none;
-  margin: 0;
+.emotion-0:hover {
+  color: #4C8EFF;
 }
 
 .emotion-1 {
-  color: #4C8EFF;
+  color: rgba(0,0,0,0.50);
 }
 
 .emotion-1:hover {
-  color: #4C8EFF;
+  color: #1DA1F2;
 }
 
 .emotion-2 {
@@ -377879,7 +377954,7 @@ Array [
 }
 
 .emotion-2:hover {
-  color: #1DA1F2;
+  color: #3B5998;
 }
 
 .emotion-3 {
@@ -377887,7 +377962,7 @@ Array [
 }
 
 .emotion-3:hover {
-  color: #3B5998;
+  color: #333;
 }
 
 .emotion-4 {
@@ -377895,7 +377970,7 @@ Array [
 }
 
 .emotion-4:hover {
-  color: #333;
+  color: #ff4500;
 }
 
 .emotion-5 {
@@ -377903,15 +377978,21 @@ Array [
 }
 
 .emotion-5:hover {
-  color: #ff4500;
-}
-
-.emotion-6 {
-  color: rgba(0,0,0,0.50);
-}
-
-.emotion-6:hover {
   color: #FF6600;
+}
+
+.emotion-6::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.emotion-6::-webkit-input-placeholder {
+  color: rgba(0,0,0,0.35);
+}
+
+.emotion-6::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
 }
 
 <div
@@ -377937,152 +378018,31 @@ Array [
       }
     >
       <div
-        className="box2_vertical box2_fullWidth"
+        className="box2_horizontal box2_centered box2_alignItems_center"
+      >
+        <span
+          className="text_Header"
+          style={
+            Object {
+              "margin": 12,
+            }
+          }
+        >
+          The Title
+        </span>
+      </div>
+      <div
+        className="box2_horizontal box2_fullWidth"
         style={
           Object {
             "backgroundColor": "#F2F4F7",
-            "flexWrap": "wrap",
-            "paddingLeft": 16,
-            "paddingRight": 16,
-            "paddingTop": 16,
+            "paddingLeft": 12,
+            "paddingRight": 12,
           }
         }
       >
         <div
-          className="box2_horizontal box2_fullWidth"
-        >
-          <div
-            className="box2_horizontal box2_centered"
-            style={
-              Object {
-                "backgroundColor": "#FFFFFF",
-                "borderColor": "rgba(0, 0, 0, 0.20)",
-                "borderRadius": 3,
-                "borderStyle": "solid",
-                "borderWidth": 1,
-                "flex": 1,
-                "flexWrap": "wrap",
-                "maxHeight": 170,
-                "minHeight": 40,
-                "overflowY": "scroll",
-              }
-            }
-          >
-            <div
-              className="box2_horizontal box2_centered"
-              style={
-                Object {
-                  "flex": 1,
-                  "marginLeft": 12,
-                  "minHeight": 32,
-                }
-              }
-            >
-              <input
-                autoFocus={true}
-                className="emotion-0"
-                maxLength={50}
-                onBlur={[Function]}
-                onChange={[Function]}
-                onCompositionEnd={[Function]}
-                onCompositionStart={[Function]}
-                onFocus={[Function]}
-                onKeyDown={[Function]}
-                onKeyUp={[Function]}
-                placeholder="Add another username or enter to chat"
-                style={
-                  Object {
-                    "WebkitFontSmoothing": "antialiased",
-                    "borderWidth": 0,
-                    "color": "rgba(0, 0, 0, 0.85)",
-                    "flex": 1,
-                    "fontFamily": "Keybase",
-                    "fontSize": 14,
-                    "fontWeight": 500,
-                    "lineHeight": "unset",
-                    "outline": "none",
-                    "textRendering": "optimizeLegibility",
-                  }
-                }
-                value=""
-              />
-            </div>
-          </div>
-          <div
-            onClick={[Function]}
-            onMouseDown={[Function]}
-            onMouseUp={[Function]}
-            style={
-              Object {
-                "alignItems": "stretch",
-                "backgroundColor": "#4C8EFF",
-                "borderRadius": 3,
-                "cursor": "pointer",
-                "display": "flex",
-                "flexDirection": "column",
-                "height": 40,
-                "lineHeight": 0,
-                "marginLeft": 8,
-                "minWidth": undefined,
-                "position": "relative",
-                "textAlign": "left",
-                "transform": "none",
-                "transition": "none",
-                "width": 40,
-              }
-            }
-          >
-            <div
-              className="box2_vertical box2_centered hoverContainer"
-            >
-              <style>
-                
-    .hoverContainer { position: relative; }
-    .hoverContainer .hoverComponent { visibility: hidden; position: absolute; top: 0; }
-    .hoverContainer:hover .defaultComponent { visibility: hidden; }
-    .hoverContainer:hover .hoverComponent { visibility: visible; }
-  
-              </style>
-              <div
-                className="box2_horizontal box2_centered defaultComponent"
-              >
-                <span
-                  className="text_BodyBig"
-                  style={
-                    Object {
-                      "color": "#FFFFFF",
-                      "lineHeight": "40px",
-                    }
-                  }
-                >
-                  Go!
-                </span>
-              </div>
-              <div
-                className="box2_horizontal box2_centered hoverComponent"
-                style={
-                  Object {
-                    "justifyContent": "center",
-                    "width": "100%",
-                  }
-                }
-              >
-                <div>
-                  <span
-                    className="icon color_white_90_on_white icon-gen-iconfont-return"
-                    style={
-                      Object {
-                        "lineHeight": "40px",
-                      }
-                    }
-                  />
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-        <div
-          className="box2_horizontal box2_fullWidth"
+          className="box2_horizontal box2_centered"
           style={
             Object {
               "overflow": "hidden",
@@ -378573,6 +378533,93 @@ Array [
             </div>
           </div>
         </div>
+        <div
+          className="box2_horizontal box2_fullHeight"
+          style={
+            Object {
+              "marginLeft": "auto",
+            }
+          }
+        >
+          <div
+            onClick={[Function]}
+            onMouseDown={[Function]}
+            onMouseUp={[Function]}
+            style={
+              Object {
+                "alignItems": "stretch",
+                "backgroundColor": "#37BD99",
+                "borderRadius": 3,
+                "cursor": "pointer",
+                "display": "flex",
+                "flexDirection": "column",
+                "height": undefined,
+                "lineHeight": 0,
+                "marginBottom": 8,
+                "marginLeft": 8,
+                "marginTop": 8,
+                "minWidth": undefined,
+                "position": "relative",
+                "textAlign": "left",
+                "transform": "none",
+                "transition": "none",
+                "width": 62,
+              }
+            }
+          >
+            <div
+              className="box2_vertical box2_fullHeight box2_centeredChildren"
+            >
+              <div
+                className="box2_vertical box2_centered hoverContainer"
+              >
+                <style>
+                  
+    .hoverContainer { position: relative; }
+    .hoverContainer .hoverComponent { visibility: hidden; position: absolute; top: 0; }
+    .hoverContainer:hover .defaultComponent { visibility: hidden; }
+    .hoverContainer:hover .hoverComponent { visibility: visible; }
+  
+                </style>
+                <div
+                  className="box2_horizontal box2_centered defaultComponent"
+                >
+                  <span
+                    className="text_BodyBig"
+                    style={
+                      Object {
+                        "color": "#FFFFFF",
+                        "lineHeight": "40px",
+                      }
+                    }
+                  >
+                    Start
+                  </span>
+                </div>
+                <div
+                  className="box2_horizontal box2_centered hoverComponent"
+                  style={
+                    Object {
+                      "justifyContent": "center",
+                      "width": "100%",
+                    }
+                  }
+                >
+                  <div>
+                    <span
+                      className="icon color_white_90_on_white icon-gen-iconfont-return"
+                      style={
+                        Object {
+                          "lineHeight": "40px",
+                        }
+                      }
+                    />
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
       </div>
       <div
         className="box2_horizontal box2_fullWidth"
@@ -378626,7 +378673,7 @@ Array [
             >
               <div>
                 <span
-                  className="icon color_black_50 icon-gen-iconfont-contact-book emotion-1"
+                  className="icon color_black_50 icon-gen-iconfont-contact-book emotion-0"
                   style={
                     Object {
                       "fontSize": 18,
@@ -378688,7 +378735,7 @@ Array [
             >
               <div>
                 <span
-                  className="icon color_black_50 icon-gen-iconfont-identity-twitter emotion-2"
+                  className="icon color_black_50 icon-gen-iconfont-identity-twitter emotion-1"
                   style={
                     Object {
                       "fontSize": 18,
@@ -378750,7 +378797,7 @@ Array [
             >
               <div>
                 <span
-                  className="icon color_black_50 icon-gen-iconfont-identity-facebook emotion-3"
+                  className="icon color_black_50 icon-gen-iconfont-identity-facebook emotion-2"
                   style={
                     Object {
                       "fontSize": 18,
@@ -378812,7 +378859,7 @@ Array [
             >
               <div>
                 <span
-                  className="icon color_black_50 icon-gen-iconfont-identity-github emotion-4"
+                  className="icon color_black_50 icon-gen-iconfont-identity-github emotion-3"
                   style={
                     Object {
                       "fontSize": 18,
@@ -378874,7 +378921,7 @@ Array [
             >
               <div>
                 <span
-                  className="icon color_black_50 icon-gen-iconfont-identity-reddit emotion-5"
+                  className="icon color_black_50 icon-gen-iconfont-identity-reddit emotion-4"
                   style={
                     Object {
                       "fontSize": 18,
@@ -378936,7 +378983,7 @@ Array [
             >
               <div>
                 <span
-                  className="icon color_black_50 icon-gen-iconfont-identity-hn emotion-6"
+                  className="icon color_black_50 icon-gen-iconfont-identity-hn emotion-5"
                   style={
                     Object {
                       "fontSize": 18,
@@ -378968,6 +379015,71 @@ Array [
           }
         }
       >
+        <div
+          className="box2_horizontal box2_fullWidth"
+        >
+          <div
+            className="box2_horizontal box2_centered"
+            style={
+              Object {
+                "alignItems": "center",
+                "backgroundColor": "rgba(0, 0, 0, 0.05)",
+                "borderRadius": 4,
+                "flex": 1,
+                "margin": 8,
+                "marginLeft": 12,
+                "marginRight": 12,
+                "minHeight": 32,
+                "paddingBottom": 8,
+                "paddingLeft": 4,
+                "paddingRight": 4,
+                "paddingTop": 8,
+              }
+            }
+          >
+            <input
+              autoFocus={true}
+              className="emotion-6"
+              maxLength={50}
+              onBlur={[Function]}
+              onChange={[Function]}
+              onCompositionEnd={[Function]}
+              onCompositionStart={[Function]}
+              onFocus={[Function]}
+              onKeyDown={[Function]}
+              onKeyUp={[Function]}
+              placeholder="Search"
+              style={
+                Object {
+                  "WebkitFontSmoothing": "antialiased",
+                  "backgroundColor": "rgba(0, 0, 0, 0)",
+                  "borderWidth": 0,
+                  "color": "rgba(0, 0, 0, 0.50)",
+                  "fontFamily": "Keybase",
+                  "fontSize": 13,
+                  "fontWeight": 600,
+                  "height": 14,
+                  "lineHeight": "unset",
+                  "marginLeft": 4,
+                  "outline": "none",
+                  "textRendering": "optimizeLegibility",
+                }
+              }
+              value=""
+            />
+            <div
+              className="box2_vertical box2_centered"
+              style={
+                Object {
+                  "marginLeft": "auto",
+                }
+              }
+            />
+          </div>
+        </div>
+        <div
+          className="box2_gap_vertical_tiny"
+        />
         <div>
           <span
             className="icon color_black_50 icon-gen-iconfont-contact-book"
@@ -379028,26 +379140,20 @@ Array [
 
 exports[`Storyshots Team-Building Team Building - No search string or results 1`] = `
 Array [
-  .emotion-0::-webkit-inner-spin-button {
-  -webkit-appearance: none;
-  margin: 0;
+  .emotion-0 {
+  color: #4C8EFF;
 }
 
-.emotion-0::-webkit-input-placeholder {
-  color: rgba(0,0,0,0.50);
-}
-
-.emotion-0::-webkit-outer-spin-button {
-  -webkit-appearance: none;
-  margin: 0;
+.emotion-0:hover {
+  color: #4C8EFF;
 }
 
 .emotion-1 {
-  color: #4C8EFF;
+  color: rgba(0,0,0,0.50);
 }
 
 .emotion-1:hover {
-  color: #4C8EFF;
+  color: #1DA1F2;
 }
 
 .emotion-2 {
@@ -379055,7 +379161,7 @@ Array [
 }
 
 .emotion-2:hover {
-  color: #1DA1F2;
+  color: #3B5998;
 }
 
 .emotion-3 {
@@ -379063,7 +379169,7 @@ Array [
 }
 
 .emotion-3:hover {
-  color: #3B5998;
+  color: #333;
 }
 
 .emotion-4 {
@@ -379071,7 +379177,7 @@ Array [
 }
 
 .emotion-4:hover {
-  color: #333;
+  color: #ff4500;
 }
 
 .emotion-5 {
@@ -379079,15 +379185,21 @@ Array [
 }
 
 .emotion-5:hover {
-  color: #ff4500;
-}
-
-.emotion-6 {
-  color: rgba(0,0,0,0.50);
-}
-
-.emotion-6:hover {
   color: #FF6600;
+}
+
+.emotion-6::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.emotion-6::-webkit-input-placeholder {
+  color: rgba(0,0,0,0.35);
+}
+
+.emotion-6::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
 }
 
 <div
@@ -379113,108 +379225,18 @@ Array [
       }
     >
       <div
-        className="box2_vertical box2_fullWidth"
-        style={
-          Object {
-            "backgroundColor": "#F2F4F7",
-            "flexWrap": "wrap",
-            "paddingLeft": 16,
-            "paddingRight": 16,
-            "paddingTop": 16,
-          }
-        }
+        className="box2_horizontal box2_centered box2_alignItems_center"
       >
-        <div
-          className="box2_horizontal box2_fullWidth"
-        >
-          <div
-            className="box2_horizontal box2_centered"
-            style={
-              Object {
-                "backgroundColor": "#FFFFFF",
-                "borderColor": "rgba(0, 0, 0, 0.20)",
-                "borderRadius": 3,
-                "borderStyle": "solid",
-                "borderWidth": 1,
-                "flex": 1,
-                "flexWrap": "wrap",
-                "maxHeight": 170,
-                "minHeight": 40,
-                "overflowY": "scroll",
-              }
-            }
-          >
-            <div
-              className="box2_horizontal box2_centered"
-              style={
-                Object {
-                  "flex": 1,
-                  "marginLeft": 12,
-                  "minHeight": 32,
-                }
-              }
-            >
-              <input
-                autoFocus={true}
-                className="emotion-0"
-                maxLength={50}
-                onBlur={[Function]}
-                onChange={[Function]}
-                onCompositionEnd={[Function]}
-                onCompositionStart={[Function]}
-                onFocus={[Function]}
-                onKeyDown={[Function]}
-                onKeyUp={[Function]}
-                placeholder="Enter a username, phone, or email"
-                style={
-                  Object {
-                    "WebkitFontSmoothing": "antialiased",
-                    "borderWidth": 0,
-                    "color": "rgba(0, 0, 0, 0.85)",
-                    "flex": 1,
-                    "fontFamily": "Keybase",
-                    "fontSize": 14,
-                    "fontWeight": 500,
-                    "lineHeight": "unset",
-                    "outline": "none",
-                    "textRendering": "optimizeLegibility",
-                  }
-                }
-                value=""
-              />
-            </div>
-          </div>
-        </div>
-        <div
-          className="box2_horizontal box2_fullWidth"
+        <span
+          className="text_Header"
           style={
             Object {
-              "overflow": "hidden",
-              "paddingBottom": 12,
-              "paddingTop": 12,
+              "margin": 12,
             }
           }
         >
-          <div
-            className=""
-            style={
-              Object {
-                "overflow": "auto",
-              }
-            }
-          >
-            <div>
-              <div
-                className="box2_horizontal box2_fullHeight"
-                style={
-                  Object {
-                    "justifyContent": "flex-end",
-                  }
-                }
-              />
-            </div>
-          </div>
-        </div>
+          The Title
+        </span>
       </div>
       <div
         className="box2_horizontal box2_fullWidth"
@@ -379268,7 +379290,7 @@ Array [
             >
               <div>
                 <span
-                  className="icon color_black_50 icon-gen-iconfont-contact-book emotion-1"
+                  className="icon color_black_50 icon-gen-iconfont-contact-book emotion-0"
                   style={
                     Object {
                       "fontSize": 18,
@@ -379330,7 +379352,7 @@ Array [
             >
               <div>
                 <span
-                  className="icon color_black_50 icon-gen-iconfont-identity-twitter emotion-2"
+                  className="icon color_black_50 icon-gen-iconfont-identity-twitter emotion-1"
                   style={
                     Object {
                       "fontSize": 18,
@@ -379392,7 +379414,7 @@ Array [
             >
               <div>
                 <span
-                  className="icon color_black_50 icon-gen-iconfont-identity-facebook emotion-3"
+                  className="icon color_black_50 icon-gen-iconfont-identity-facebook emotion-2"
                   style={
                     Object {
                       "fontSize": 18,
@@ -379454,7 +379476,7 @@ Array [
             >
               <div>
                 <span
-                  className="icon color_black_50 icon-gen-iconfont-identity-github emotion-4"
+                  className="icon color_black_50 icon-gen-iconfont-identity-github emotion-3"
                   style={
                     Object {
                       "fontSize": 18,
@@ -379516,7 +379538,7 @@ Array [
             >
               <div>
                 <span
-                  className="icon color_black_50 icon-gen-iconfont-identity-reddit emotion-5"
+                  className="icon color_black_50 icon-gen-iconfont-identity-reddit emotion-4"
                   style={
                     Object {
                       "fontSize": 18,
@@ -379578,7 +379600,7 @@ Array [
             >
               <div>
                 <span
-                  className="icon color_black_50 icon-gen-iconfont-identity-hn emotion-6"
+                  className="icon color_black_50 icon-gen-iconfont-identity-hn emotion-5"
                   style={
                     Object {
                       "fontSize": 18,
@@ -379610,6 +379632,71 @@ Array [
           }
         }
       >
+        <div
+          className="box2_horizontal box2_fullWidth"
+        >
+          <div
+            className="box2_horizontal box2_centered"
+            style={
+              Object {
+                "alignItems": "center",
+                "backgroundColor": "rgba(0, 0, 0, 0.05)",
+                "borderRadius": 4,
+                "flex": 1,
+                "margin": 8,
+                "marginLeft": 12,
+                "marginRight": 12,
+                "minHeight": 32,
+                "paddingBottom": 8,
+                "paddingLeft": 4,
+                "paddingRight": 4,
+                "paddingTop": 8,
+              }
+            }
+          >
+            <input
+              autoFocus={true}
+              className="emotion-6"
+              maxLength={50}
+              onBlur={[Function]}
+              onChange={[Function]}
+              onCompositionEnd={[Function]}
+              onCompositionStart={[Function]}
+              onFocus={[Function]}
+              onKeyDown={[Function]}
+              onKeyUp={[Function]}
+              placeholder="Search"
+              style={
+                Object {
+                  "WebkitFontSmoothing": "antialiased",
+                  "backgroundColor": "rgba(0, 0, 0, 0)",
+                  "borderWidth": 0,
+                  "color": "rgba(0, 0, 0, 0.50)",
+                  "fontFamily": "Keybase",
+                  "fontSize": 13,
+                  "fontWeight": 600,
+                  "height": 14,
+                  "lineHeight": "unset",
+                  "marginLeft": 4,
+                  "outline": "none",
+                  "textRendering": "optimizeLegibility",
+                }
+              }
+              value=""
+            />
+            <div
+              className="box2_vertical box2_centered"
+              style={
+                Object {
+                  "marginLeft": "auto",
+                }
+              }
+            />
+          </div>
+        </div>
+        <div
+          className="box2_gap_vertical_tiny"
+        />
         <div>
           <span
             className="icon color_black_50 icon-gen-iconfont-contact-book"
@@ -379670,26 +379757,20 @@ Array [
 
 exports[`Storyshots Team-Building Team Building - One line of users + 1 1`] = `
 Array [
-  .emotion-0::-webkit-inner-spin-button {
-  -webkit-appearance: none;
-  margin: 0;
+  .emotion-0 {
+  color: #4C8EFF;
 }
 
-.emotion-0::-webkit-input-placeholder {
-  color: rgba(0,0,0,0.50);
-}
-
-.emotion-0::-webkit-outer-spin-button {
-  -webkit-appearance: none;
-  margin: 0;
+.emotion-0:hover {
+  color: #4C8EFF;
 }
 
 .emotion-1 {
-  color: #4C8EFF;
+  color: rgba(0,0,0,0.50);
 }
 
 .emotion-1:hover {
-  color: #4C8EFF;
+  color: #1DA1F2;
 }
 
 .emotion-2 {
@@ -379697,7 +379778,7 @@ Array [
 }
 
 .emotion-2:hover {
-  color: #1DA1F2;
+  color: #3B5998;
 }
 
 .emotion-3 {
@@ -379705,7 +379786,7 @@ Array [
 }
 
 .emotion-3:hover {
-  color: #3B5998;
+  color: #333;
 }
 
 .emotion-4 {
@@ -379713,7 +379794,7 @@ Array [
 }
 
 .emotion-4:hover {
-  color: #333;
+  color: #ff4500;
 }
 
 .emotion-5 {
@@ -379721,15 +379802,21 @@ Array [
 }
 
 .emotion-5:hover {
-  color: #ff4500;
-}
-
-.emotion-6 {
-  color: rgba(0,0,0,0.50);
-}
-
-.emotion-6:hover {
   color: #FF6600;
+}
+
+.emotion-6::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.emotion-6::-webkit-input-placeholder {
+  color: rgba(0,0,0,0.35);
+}
+
+.emotion-6::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
 }
 
 <div
@@ -379755,152 +379842,31 @@ Array [
       }
     >
       <div
-        className="box2_vertical box2_fullWidth"
+        className="box2_horizontal box2_centered box2_alignItems_center"
+      >
+        <span
+          className="text_Header"
+          style={
+            Object {
+              "margin": 12,
+            }
+          }
+        >
+          The Title
+        </span>
+      </div>
+      <div
+        className="box2_horizontal box2_fullWidth"
         style={
           Object {
             "backgroundColor": "#F2F4F7",
-            "flexWrap": "wrap",
-            "paddingLeft": 16,
-            "paddingRight": 16,
-            "paddingTop": 16,
+            "paddingLeft": 12,
+            "paddingRight": 12,
           }
         }
       >
         <div
-          className="box2_horizontal box2_fullWidth"
-        >
-          <div
-            className="box2_horizontal box2_centered"
-            style={
-              Object {
-                "backgroundColor": "#FFFFFF",
-                "borderColor": "rgba(0, 0, 0, 0.20)",
-                "borderRadius": 3,
-                "borderStyle": "solid",
-                "borderWidth": 1,
-                "flex": 1,
-                "flexWrap": "wrap",
-                "maxHeight": 170,
-                "minHeight": 40,
-                "overflowY": "scroll",
-              }
-            }
-          >
-            <div
-              className="box2_horizontal box2_centered"
-              style={
-                Object {
-                  "flex": 1,
-                  "marginLeft": 12,
-                  "minHeight": 32,
-                }
-              }
-            >
-              <input
-                autoFocus={true}
-                className="emotion-0"
-                maxLength={50}
-                onBlur={[Function]}
-                onChange={[Function]}
-                onCompositionEnd={[Function]}
-                onCompositionStart={[Function]}
-                onFocus={[Function]}
-                onKeyDown={[Function]}
-                onKeyUp={[Function]}
-                placeholder="Add another username or enter to chat"
-                style={
-                  Object {
-                    "WebkitFontSmoothing": "antialiased",
-                    "borderWidth": 0,
-                    "color": "rgba(0, 0, 0, 0.85)",
-                    "flex": 1,
-                    "fontFamily": "Keybase",
-                    "fontSize": 14,
-                    "fontWeight": 500,
-                    "lineHeight": "unset",
-                    "outline": "none",
-                    "textRendering": "optimizeLegibility",
-                  }
-                }
-                value="chris"
-              />
-            </div>
-          </div>
-          <div
-            onClick={[Function]}
-            onMouseDown={[Function]}
-            onMouseUp={[Function]}
-            style={
-              Object {
-                "alignItems": "stretch",
-                "backgroundColor": "#4C8EFF",
-                "borderRadius": 3,
-                "cursor": "pointer",
-                "display": "flex",
-                "flexDirection": "column",
-                "height": 40,
-                "lineHeight": 0,
-                "marginLeft": 8,
-                "minWidth": undefined,
-                "position": "relative",
-                "textAlign": "left",
-                "transform": "none",
-                "transition": "none",
-                "width": 40,
-              }
-            }
-          >
-            <div
-              className="box2_vertical box2_centered hoverContainer"
-            >
-              <style>
-                
-    .hoverContainer { position: relative; }
-    .hoverContainer .hoverComponent { visibility: hidden; position: absolute; top: 0; }
-    .hoverContainer:hover .defaultComponent { visibility: hidden; }
-    .hoverContainer:hover .hoverComponent { visibility: visible; }
-  
-              </style>
-              <div
-                className="box2_horizontal box2_centered defaultComponent"
-              >
-                <span
-                  className="text_BodyBig"
-                  style={
-                    Object {
-                      "color": "#FFFFFF",
-                      "lineHeight": "40px",
-                    }
-                  }
-                >
-                  Go!
-                </span>
-              </div>
-              <div
-                className="box2_horizontal box2_centered hoverComponent"
-                style={
-                  Object {
-                    "justifyContent": "center",
-                    "width": "100%",
-                  }
-                }
-              >
-                <div>
-                  <span
-                    className="icon color_white_90_on_white icon-gen-iconfont-return"
-                    style={
-                      Object {
-                        "lineHeight": "40px",
-                      }
-                    }
-                  />
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-        <div
-          className="box2_horizontal box2_fullWidth"
+          className="box2_horizontal box2_centered"
           style={
             Object {
               "overflow": "hidden",
@@ -381472,6 +381438,93 @@ Array [
             </div>
           </div>
         </div>
+        <div
+          className="box2_horizontal box2_fullHeight"
+          style={
+            Object {
+              "marginLeft": "auto",
+            }
+          }
+        >
+          <div
+            onClick={[Function]}
+            onMouseDown={[Function]}
+            onMouseUp={[Function]}
+            style={
+              Object {
+                "alignItems": "stretch",
+                "backgroundColor": "#37BD99",
+                "borderRadius": 3,
+                "cursor": "pointer",
+                "display": "flex",
+                "flexDirection": "column",
+                "height": undefined,
+                "lineHeight": 0,
+                "marginBottom": 8,
+                "marginLeft": 8,
+                "marginTop": 8,
+                "minWidth": undefined,
+                "position": "relative",
+                "textAlign": "left",
+                "transform": "none",
+                "transition": "none",
+                "width": 62,
+              }
+            }
+          >
+            <div
+              className="box2_vertical box2_fullHeight box2_centeredChildren"
+            >
+              <div
+                className="box2_vertical box2_centered hoverContainer"
+              >
+                <style>
+                  
+    .hoverContainer { position: relative; }
+    .hoverContainer .hoverComponent { visibility: hidden; position: absolute; top: 0; }
+    .hoverContainer:hover .defaultComponent { visibility: hidden; }
+    .hoverContainer:hover .hoverComponent { visibility: visible; }
+  
+                </style>
+                <div
+                  className="box2_horizontal box2_centered defaultComponent"
+                >
+                  <span
+                    className="text_BodyBig"
+                    style={
+                      Object {
+                        "color": "#FFFFFF",
+                        "lineHeight": "40px",
+                      }
+                    }
+                  >
+                    Start
+                  </span>
+                </div>
+                <div
+                  className="box2_horizontal box2_centered hoverComponent"
+                  style={
+                    Object {
+                      "justifyContent": "center",
+                      "width": "100%",
+                    }
+                  }
+                >
+                  <div>
+                    <span
+                      className="icon color_white_90_on_white icon-gen-iconfont-return"
+                      style={
+                        Object {
+                          "lineHeight": "40px",
+                        }
+                      }
+                    />
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
       </div>
       <div
         className="box2_horizontal box2_fullWidth"
@@ -381525,7 +381578,7 @@ Array [
             >
               <div>
                 <span
-                  className="icon color_black_50 icon-gen-iconfont-contact-book emotion-1"
+                  className="icon color_black_50 icon-gen-iconfont-contact-book emotion-0"
                   style={
                     Object {
                       "fontSize": 18,
@@ -381587,7 +381640,7 @@ Array [
             >
               <div>
                 <span
-                  className="icon color_black_50 icon-gen-iconfont-identity-twitter emotion-2"
+                  className="icon color_black_50 icon-gen-iconfont-identity-twitter emotion-1"
                   style={
                     Object {
                       "fontSize": 18,
@@ -381649,7 +381702,7 @@ Array [
             >
               <div>
                 <span
-                  className="icon color_black_50 icon-gen-iconfont-identity-facebook emotion-3"
+                  className="icon color_black_50 icon-gen-iconfont-identity-facebook emotion-2"
                   style={
                     Object {
                       "fontSize": 18,
@@ -381711,7 +381764,7 @@ Array [
             >
               <div>
                 <span
-                  className="icon color_black_50 icon-gen-iconfont-identity-github emotion-4"
+                  className="icon color_black_50 icon-gen-iconfont-identity-github emotion-3"
                   style={
                     Object {
                       "fontSize": 18,
@@ -381773,7 +381826,7 @@ Array [
             >
               <div>
                 <span
-                  className="icon color_black_50 icon-gen-iconfont-identity-reddit emotion-5"
+                  className="icon color_black_50 icon-gen-iconfont-identity-reddit emotion-4"
                   style={
                     Object {
                       "fontSize": 18,
@@ -381835,7 +381888,7 @@ Array [
             >
               <div>
                 <span
-                  className="icon color_black_50 icon-gen-iconfont-identity-hn emotion-6"
+                  className="icon color_black_50 icon-gen-iconfont-identity-hn emotion-5"
                   style={
                     Object {
                       "fontSize": 18,
@@ -381867,6 +381920,86 @@ Array [
           }
         }
       >
+        <div
+          className="box2_horizontal box2_fullWidth"
+        >
+          <div
+            className="box2_horizontal box2_centered"
+            style={
+              Object {
+                "alignItems": "center",
+                "backgroundColor": "rgba(0, 0, 0, 0.05)",
+                "borderRadius": 4,
+                "flex": 1,
+                "margin": 8,
+                "marginLeft": 12,
+                "marginRight": 12,
+                "minHeight": 32,
+                "paddingBottom": 8,
+                "paddingLeft": 4,
+                "paddingRight": 4,
+                "paddingTop": 8,
+              }
+            }
+          >
+            <input
+              autoFocus={true}
+              className="emotion-6"
+              maxLength={50}
+              onBlur={[Function]}
+              onChange={[Function]}
+              onCompositionEnd={[Function]}
+              onCompositionStart={[Function]}
+              onFocus={[Function]}
+              onKeyDown={[Function]}
+              onKeyUp={[Function]}
+              placeholder="Search"
+              style={
+                Object {
+                  "WebkitFontSmoothing": "antialiased",
+                  "backgroundColor": "rgba(0, 0, 0, 0)",
+                  "borderWidth": 0,
+                  "color": "rgba(0, 0, 0, 0.50)",
+                  "fontFamily": "Keybase",
+                  "fontSize": 13,
+                  "fontWeight": 600,
+                  "height": 14,
+                  "lineHeight": "unset",
+                  "marginLeft": 4,
+                  "outline": "none",
+                  "textRendering": "optimizeLegibility",
+                }
+              }
+              value="chris"
+            />
+            <div
+              className="box2_vertical box2_centered"
+              style={
+                Object {
+                  "marginLeft": "auto",
+                }
+              }
+            >
+              <div>
+                <span
+                  className="icon color_black_50 hover_color_black icon-gen-iconfont-remove"
+                  onClick={[Function]}
+                  style={
+                    Object {
+                      "cursor": "pointer",
+                      "fontSize": 14,
+                      "marginLeft": 8,
+                      "marginRight": 8,
+                    }
+                  }
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+        <div
+          className="box2_gap_vertical_tiny"
+        />
         <div>
           <span
             className="icon color_black_50 icon-gen-iconfont-contact-book"
@@ -381927,26 +382060,20 @@ Array [
 
 exports[`Storyshots Team-Building Team Building - One line of users 1`] = `
 Array [
-  .emotion-0::-webkit-inner-spin-button {
-  -webkit-appearance: none;
-  margin: 0;
+  .emotion-0 {
+  color: #4C8EFF;
 }
 
-.emotion-0::-webkit-input-placeholder {
-  color: rgba(0,0,0,0.50);
-}
-
-.emotion-0::-webkit-outer-spin-button {
-  -webkit-appearance: none;
-  margin: 0;
+.emotion-0:hover {
+  color: #4C8EFF;
 }
 
 .emotion-1 {
-  color: #4C8EFF;
+  color: rgba(0,0,0,0.50);
 }
 
 .emotion-1:hover {
-  color: #4C8EFF;
+  color: #1DA1F2;
 }
 
 .emotion-2 {
@@ -381954,7 +382081,7 @@ Array [
 }
 
 .emotion-2:hover {
-  color: #1DA1F2;
+  color: #3B5998;
 }
 
 .emotion-3 {
@@ -381962,7 +382089,7 @@ Array [
 }
 
 .emotion-3:hover {
-  color: #3B5998;
+  color: #333;
 }
 
 .emotion-4 {
@@ -381970,7 +382097,7 @@ Array [
 }
 
 .emotion-4:hover {
-  color: #333;
+  color: #ff4500;
 }
 
 .emotion-5 {
@@ -381978,15 +382105,21 @@ Array [
 }
 
 .emotion-5:hover {
-  color: #ff4500;
-}
-
-.emotion-6 {
-  color: rgba(0,0,0,0.50);
-}
-
-.emotion-6:hover {
   color: #FF6600;
+}
+
+.emotion-6::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.emotion-6::-webkit-input-placeholder {
+  color: rgba(0,0,0,0.35);
+}
+
+.emotion-6::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
 }
 
 <div
@@ -382012,152 +382145,31 @@ Array [
       }
     >
       <div
-        className="box2_vertical box2_fullWidth"
+        className="box2_horizontal box2_centered box2_alignItems_center"
+      >
+        <span
+          className="text_Header"
+          style={
+            Object {
+              "margin": 12,
+            }
+          }
+        >
+          The Title
+        </span>
+      </div>
+      <div
+        className="box2_horizontal box2_fullWidth"
         style={
           Object {
             "backgroundColor": "#F2F4F7",
-            "flexWrap": "wrap",
-            "paddingLeft": 16,
-            "paddingRight": 16,
-            "paddingTop": 16,
+            "paddingLeft": 12,
+            "paddingRight": 12,
           }
         }
       >
         <div
-          className="box2_horizontal box2_fullWidth"
-        >
-          <div
-            className="box2_horizontal box2_centered"
-            style={
-              Object {
-                "backgroundColor": "#FFFFFF",
-                "borderColor": "rgba(0, 0, 0, 0.20)",
-                "borderRadius": 3,
-                "borderStyle": "solid",
-                "borderWidth": 1,
-                "flex": 1,
-                "flexWrap": "wrap",
-                "maxHeight": 170,
-                "minHeight": 40,
-                "overflowY": "scroll",
-              }
-            }
-          >
-            <div
-              className="box2_horizontal box2_centered"
-              style={
-                Object {
-                  "flex": 1,
-                  "marginLeft": 12,
-                  "minHeight": 32,
-                }
-              }
-            >
-              <input
-                autoFocus={true}
-                className="emotion-0"
-                maxLength={50}
-                onBlur={[Function]}
-                onChange={[Function]}
-                onCompositionEnd={[Function]}
-                onCompositionStart={[Function]}
-                onFocus={[Function]}
-                onKeyDown={[Function]}
-                onKeyUp={[Function]}
-                placeholder="Add another username or enter to chat"
-                style={
-                  Object {
-                    "WebkitFontSmoothing": "antialiased",
-                    "borderWidth": 0,
-                    "color": "rgba(0, 0, 0, 0.85)",
-                    "flex": 1,
-                    "fontFamily": "Keybase",
-                    "fontSize": 14,
-                    "fontWeight": 500,
-                    "lineHeight": "unset",
-                    "outline": "none",
-                    "textRendering": "optimizeLegibility",
-                  }
-                }
-                value="chris"
-              />
-            </div>
-          </div>
-          <div
-            onClick={[Function]}
-            onMouseDown={[Function]}
-            onMouseUp={[Function]}
-            style={
-              Object {
-                "alignItems": "stretch",
-                "backgroundColor": "#4C8EFF",
-                "borderRadius": 3,
-                "cursor": "pointer",
-                "display": "flex",
-                "flexDirection": "column",
-                "height": 40,
-                "lineHeight": 0,
-                "marginLeft": 8,
-                "minWidth": undefined,
-                "position": "relative",
-                "textAlign": "left",
-                "transform": "none",
-                "transition": "none",
-                "width": 40,
-              }
-            }
-          >
-            <div
-              className="box2_vertical box2_centered hoverContainer"
-            >
-              <style>
-                
-    .hoverContainer { position: relative; }
-    .hoverContainer .hoverComponent { visibility: hidden; position: absolute; top: 0; }
-    .hoverContainer:hover .defaultComponent { visibility: hidden; }
-    .hoverContainer:hover .hoverComponent { visibility: visible; }
-  
-              </style>
-              <div
-                className="box2_horizontal box2_centered defaultComponent"
-              >
-                <span
-                  className="text_BodyBig"
-                  style={
-                    Object {
-                      "color": "#FFFFFF",
-                      "lineHeight": "40px",
-                    }
-                  }
-                >
-                  Go!
-                </span>
-              </div>
-              <div
-                className="box2_horizontal box2_centered hoverComponent"
-                style={
-                  Object {
-                    "justifyContent": "center",
-                    "width": "100%",
-                  }
-                }
-              >
-                <div>
-                  <span
-                    className="icon color_white_90_on_white icon-gen-iconfont-return"
-                    style={
-                      Object {
-                        "lineHeight": "40px",
-                      }
-                    }
-                  />
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-        <div
-          className="box2_horizontal box2_fullWidth"
+          className="box2_horizontal box2_centered"
           style={
             Object {
               "overflow": "hidden",
@@ -383576,6 +383588,93 @@ Array [
             </div>
           </div>
         </div>
+        <div
+          className="box2_horizontal box2_fullHeight"
+          style={
+            Object {
+              "marginLeft": "auto",
+            }
+          }
+        >
+          <div
+            onClick={[Function]}
+            onMouseDown={[Function]}
+            onMouseUp={[Function]}
+            style={
+              Object {
+                "alignItems": "stretch",
+                "backgroundColor": "#37BD99",
+                "borderRadius": 3,
+                "cursor": "pointer",
+                "display": "flex",
+                "flexDirection": "column",
+                "height": undefined,
+                "lineHeight": 0,
+                "marginBottom": 8,
+                "marginLeft": 8,
+                "marginTop": 8,
+                "minWidth": undefined,
+                "position": "relative",
+                "textAlign": "left",
+                "transform": "none",
+                "transition": "none",
+                "width": 62,
+              }
+            }
+          >
+            <div
+              className="box2_vertical box2_fullHeight box2_centeredChildren"
+            >
+              <div
+                className="box2_vertical box2_centered hoverContainer"
+              >
+                <style>
+                  
+    .hoverContainer { position: relative; }
+    .hoverContainer .hoverComponent { visibility: hidden; position: absolute; top: 0; }
+    .hoverContainer:hover .defaultComponent { visibility: hidden; }
+    .hoverContainer:hover .hoverComponent { visibility: visible; }
+  
+                </style>
+                <div
+                  className="box2_horizontal box2_centered defaultComponent"
+                >
+                  <span
+                    className="text_BodyBig"
+                    style={
+                      Object {
+                        "color": "#FFFFFF",
+                        "lineHeight": "40px",
+                      }
+                    }
+                  >
+                    Start
+                  </span>
+                </div>
+                <div
+                  className="box2_horizontal box2_centered hoverComponent"
+                  style={
+                    Object {
+                      "justifyContent": "center",
+                      "width": "100%",
+                    }
+                  }
+                >
+                  <div>
+                    <span
+                      className="icon color_white_90_on_white icon-gen-iconfont-return"
+                      style={
+                        Object {
+                          "lineHeight": "40px",
+                        }
+                      }
+                    />
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
       </div>
       <div
         className="box2_horizontal box2_fullWidth"
@@ -383629,7 +383728,7 @@ Array [
             >
               <div>
                 <span
-                  className="icon color_black_50 icon-gen-iconfont-contact-book emotion-1"
+                  className="icon color_black_50 icon-gen-iconfont-contact-book emotion-0"
                   style={
                     Object {
                       "fontSize": 18,
@@ -383691,7 +383790,7 @@ Array [
             >
               <div>
                 <span
-                  className="icon color_black_50 icon-gen-iconfont-identity-twitter emotion-2"
+                  className="icon color_black_50 icon-gen-iconfont-identity-twitter emotion-1"
                   style={
                     Object {
                       "fontSize": 18,
@@ -383753,7 +383852,7 @@ Array [
             >
               <div>
                 <span
-                  className="icon color_black_50 icon-gen-iconfont-identity-facebook emotion-3"
+                  className="icon color_black_50 icon-gen-iconfont-identity-facebook emotion-2"
                   style={
                     Object {
                       "fontSize": 18,
@@ -383815,7 +383914,7 @@ Array [
             >
               <div>
                 <span
-                  className="icon color_black_50 icon-gen-iconfont-identity-github emotion-4"
+                  className="icon color_black_50 icon-gen-iconfont-identity-github emotion-3"
                   style={
                     Object {
                       "fontSize": 18,
@@ -383877,7 +383976,7 @@ Array [
             >
               <div>
                 <span
-                  className="icon color_black_50 icon-gen-iconfont-identity-reddit emotion-5"
+                  className="icon color_black_50 icon-gen-iconfont-identity-reddit emotion-4"
                   style={
                     Object {
                       "fontSize": 18,
@@ -383939,7 +384038,7 @@ Array [
             >
               <div>
                 <span
-                  className="icon color_black_50 icon-gen-iconfont-identity-hn emotion-6"
+                  className="icon color_black_50 icon-gen-iconfont-identity-hn emotion-5"
                   style={
                     Object {
                       "fontSize": 18,
@@ -383971,6 +384070,86 @@ Array [
           }
         }
       >
+        <div
+          className="box2_horizontal box2_fullWidth"
+        >
+          <div
+            className="box2_horizontal box2_centered"
+            style={
+              Object {
+                "alignItems": "center",
+                "backgroundColor": "rgba(0, 0, 0, 0.05)",
+                "borderRadius": 4,
+                "flex": 1,
+                "margin": 8,
+                "marginLeft": 12,
+                "marginRight": 12,
+                "minHeight": 32,
+                "paddingBottom": 8,
+                "paddingLeft": 4,
+                "paddingRight": 4,
+                "paddingTop": 8,
+              }
+            }
+          >
+            <input
+              autoFocus={true}
+              className="emotion-6"
+              maxLength={50}
+              onBlur={[Function]}
+              onChange={[Function]}
+              onCompositionEnd={[Function]}
+              onCompositionStart={[Function]}
+              onFocus={[Function]}
+              onKeyDown={[Function]}
+              onKeyUp={[Function]}
+              placeholder="Search"
+              style={
+                Object {
+                  "WebkitFontSmoothing": "antialiased",
+                  "backgroundColor": "rgba(0, 0, 0, 0)",
+                  "borderWidth": 0,
+                  "color": "rgba(0, 0, 0, 0.50)",
+                  "fontFamily": "Keybase",
+                  "fontSize": 13,
+                  "fontWeight": 600,
+                  "height": 14,
+                  "lineHeight": "unset",
+                  "marginLeft": 4,
+                  "outline": "none",
+                  "textRendering": "optimizeLegibility",
+                }
+              }
+              value="chris"
+            />
+            <div
+              className="box2_vertical box2_centered"
+              style={
+                Object {
+                  "marginLeft": "auto",
+                }
+              }
+            >
+              <div>
+                <span
+                  className="icon color_black_50 hover_color_black icon-gen-iconfont-remove"
+                  onClick={[Function]}
+                  style={
+                    Object {
+                      "cursor": "pointer",
+                      "fontSize": 14,
+                      "marginLeft": 8,
+                      "marginRight": 8,
+                    }
+                  }
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+        <div
+          className="box2_gap_vertical_tiny"
+        />
         <div>
           <span
             className="icon color_black_50 icon-gen-iconfont-contact-book"
@@ -384031,7 +384210,7 @@ Array [
 
 exports[`Storyshots Team-Building Team Building - Show role picker 1`] = `
 Array [
-  .emotion-1 {
+  .emotion-0 {
   -webkit-transition: background 0.1s ease-out;
   transition: background 0.1s ease-out;
   border-radius: 100%;
@@ -384044,11 +384223,11 @@ Array [
   opacity: 1;
 }
 
-.emotion-1:hover {
+.emotion-0:hover {
   border: solid 1px #4C8EFF;
 }
 
-.emotion-3 {
+.emotion-2 {
   -webkit-transition: background 0.1s ease-out;
   transition: background 0.1s ease-out;
   border-radius: 100%;
@@ -384061,30 +384240,24 @@ Array [
   opacity: 1;
 }
 
-.emotion-3:hover {
+.emotion-2:hover {
   border: solid 1px #4C8EFF;
 }
 
-.emotion-0::-webkit-inner-spin-button {
-  -webkit-appearance: none;
-  margin: 0;
+.emotion-4 {
+  color: #4C8EFF;
 }
 
-.emotion-0::-webkit-input-placeholder {
-  color: rgba(0,0,0,0.50);
-}
-
-.emotion-0::-webkit-outer-spin-button {
-  -webkit-appearance: none;
-  margin: 0;
+.emotion-4:hover {
+  color: #4C8EFF;
 }
 
 .emotion-5 {
-  color: #4C8EFF;
+  color: rgba(0,0,0,0.50);
 }
 
 .emotion-5:hover {
-  color: #4C8EFF;
+  color: #1DA1F2;
 }
 
 .emotion-6 {
@@ -384092,7 +384265,7 @@ Array [
 }
 
 .emotion-6:hover {
-  color: #1DA1F2;
+  color: #3B5998;
 }
 
 .emotion-7 {
@@ -384100,7 +384273,7 @@ Array [
 }
 
 .emotion-7:hover {
-  color: #3B5998;
+  color: #333;
 }
 
 .emotion-8 {
@@ -384108,7 +384281,7 @@ Array [
 }
 
 .emotion-8:hover {
-  color: #333;
+  color: #ff4500;
 }
 
 .emotion-9 {
@@ -384116,15 +384289,21 @@ Array [
 }
 
 .emotion-9:hover {
-  color: #ff4500;
-}
-
-.emotion-10 {
-  color: rgba(0,0,0,0.50);
-}
-
-.emotion-10:hover {
   color: #FF6600;
+}
+
+.emotion-10::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.emotion-10::-webkit-input-placeholder {
+  color: rgba(0,0,0,0.35);
+}
+
+.emotion-10::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
 }
 
 <div
@@ -384150,77 +384329,221 @@ Array [
       }
     >
       <div
-        className="box2_vertical box2_fullWidth"
+        className="box2_horizontal box2_centered box2_alignItems_center"
+      >
+        <span
+          className="text_Header"
+          style={
+            Object {
+              "margin": 12,
+            }
+          }
+        >
+          The Title
+        </span>
+      </div>
+      <div
+        className="box2_horizontal box2_fullWidth"
         style={
           Object {
             "backgroundColor": "#F2F4F7",
-            "flexWrap": "wrap",
-            "paddingLeft": 16,
-            "paddingRight": 16,
-            "paddingTop": 16,
+            "paddingLeft": 12,
+            "paddingRight": 12,
           }
         }
       >
         <div
-          className="box2_horizontal box2_fullWidth"
+          className="box2_horizontal box2_centered"
+          style={
+            Object {
+              "overflow": "hidden",
+              "paddingBottom": 12,
+              "paddingTop": 12,
+            }
+          }
         >
           <div
-            className="box2_horizontal box2_centered"
+            className=""
             style={
               Object {
-                "backgroundColor": "#FFFFFF",
-                "borderColor": "rgba(0, 0, 0, 0.20)",
-                "borderRadius": 3,
-                "borderStyle": "solid",
-                "borderWidth": 1,
-                "flex": 1,
-                "flexWrap": "wrap",
-                "maxHeight": 170,
-                "minHeight": 40,
-                "overflowY": "scroll",
+                "overflow": "auto",
               }
             }
           >
-            <div
-              className="box2_horizontal box2_centered"
-              style={
-                Object {
-                  "flex": 1,
-                  "marginLeft": 12,
-                  "minHeight": 32,
-                }
-              }
-            >
-              <input
-                autoFocus={true}
-                className="emotion-0"
-                maxLength={50}
-                onBlur={[Function]}
-                onChange={[Function]}
-                onCompositionEnd={[Function]}
-                onCompositionStart={[Function]}
-                onFocus={[Function]}
-                onKeyDown={[Function]}
-                onKeyUp={[Function]}
-                placeholder="Add another username or enter to chat"
+            <div>
+              <div
+                className="box2_horizontal box2_fullHeight"
                 style={
                   Object {
-                    "WebkitFontSmoothing": "antialiased",
-                    "borderWidth": 0,
-                    "color": "rgba(0, 0, 0, 0.85)",
-                    "flex": 1,
-                    "fontFamily": "Keybase",
-                    "fontSize": 14,
-                    "fontWeight": 500,
-                    "lineHeight": "unset",
-                    "outline": "none",
-                    "textRendering": "optimizeLegibility",
+                    "justifyContent": "flex-end",
                   }
                 }
-                value=""
-              />
+              >
+                <div
+                  className="box2_vertical box2_centered hoverContainer"
+                >
+                  <style>
+                    
+    .hoverContainer { position: relative; }
+    .hoverContainer .hoverComponent { visibility: hidden; position: absolute; top: 0; right: 0; }
+    .hoverContainer:hover .hoverComponent { visibility: visible; }
+    
+                  </style>
+                  <div
+                    className="box2_horizontal box2_centered user"
+                    style={
+                      Object {
+                        "flexShrink": 1,
+                        "marginLeft": 8,
+                        "marginRight": 8,
+                      }
+                    }
+                  >
+                    <div
+                      style={
+                        Object {
+                          "alignItems": "center",
+                          "display": "flex",
+                          "flexDirection": "column",
+                        }
+                      }
+                    >
+                      <div
+                        className="avatar avatar-user-size-48"
+                        style={Object {}}
+                      >
+                        <div
+                          className="avatar-background avatar-user-size-48"
+                        />
+                        <div
+                          className="avatar-user-image avatar-user-size-48"
+                          style={
+                            Object {
+                              "backgroundImage": "-webkit-image-set(url('icons/icon-placeholder-avatar-192.png') 1x, url('icons/icon-placeholder-avatar-192.png') 2x, url('icons/icon-placeholder-avatar-192.png') 3x)",
+                              "opacity": undefined,
+                            }
+                          }
+                        />
+                      </div>
+                      <div
+                        style={
+                          Object {
+                            "alignItems": "center",
+                            "color": "rgba(0, 0, 0, 0.50)",
+                            "display": "flex",
+                            "flexDirection": "column",
+                            "justifyContent": "center",
+                            "marginTop": 6,
+                            "overflow": "hidden",
+                            "textOverflow": "ellipsis",
+                            "width": 48,
+                          }
+                        }
+                      >
+                        <span
+                          className="text_BodyTinySemibold"
+                          style={
+                            Object {
+                              "color": "rgba(0, 0, 0, 0.50)",
+                              "display": "inline",
+                              "overflow": "hidden",
+                              "textAlign": "center",
+                              "textOverflow": "ellipsis",
+                              "whiteSpace": "nowrap",
+                              "width": 48,
+                            }
+                          }
+                        >
+                          <span
+                            className="text_BodyTinySemibold"
+                            style={Object {}}
+                          >
+                            <span
+                              className="text_BodyTinySemibold hover-underline"
+                              onClick={[Function]}
+                              style={
+                                Object {
+                                  "color": "#189e7a",
+                                  "cursor": "pointer",
+                                  "display": "inline",
+                                  "letterSpacing": 0.2,
+                                }
+                              }
+                            >
+                              max
+                            </span>
+                          </span>
+                        </span>
+                      </div>
+                    </div>
+                  </div>
+                  <div
+                    className="box2_horizontal box2_centered hoverComponent"
+                  >
+                    <div
+                      className="remove"
+                      onMouseLeave={[Function]}
+                      onMouseOver={[Function]}
+                      style={
+                        Object {
+                          "backgroundColor": "#FFFFFF",
+                          "borderRadius": 100,
+                          "cursor": "pointer",
+                          "height": 16,
+                          "marginRight": 8,
+                          "width": 16,
+                        }
+                      }
+                    >
+                      <div
+                        onClick={[Function]}
+                        onMouseDown={[Function]}
+                        onMouseUp={[Function]}
+                        style={
+                          Object {
+                            "alignItems": "stretch",
+                            "borderRadius": 0,
+                            "cursor": "pointer",
+                            "display": "flex",
+                            "flexDirection": "column",
+                            "height": undefined,
+                            "lineHeight": 0,
+                            "margin": "auto",
+                            "minWidth": undefined,
+                            "position": "relative",
+                            "textAlign": "center",
+                            "transform": "none",
+                            "transition": "none",
+                          }
+                        }
+                      >
+                        <div>
+                          <span
+                            className="icon color_black_50_on_white icon-gen-iconfont-close"
+                            style={
+                              Object {
+                                "fontSize": 12,
+                                "lineHeight": "16px",
+                              }
+                            }
+                          />
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
             </div>
           </div>
+        </div>
+        <div
+          className="box2_horizontal box2_fullHeight"
+          style={
+            Object {
+              "marginLeft": "auto",
+            }
+          }
+        >
           <div>
             <div
               onClick={[Function]}
@@ -384229,67 +384552,73 @@ Array [
               style={
                 Object {
                   "alignItems": "stretch",
-                  "backgroundColor": "#4C8EFF",
+                  "backgroundColor": "#37BD99",
                   "borderRadius": 3,
                   "cursor": "pointer",
                   "display": "flex",
                   "flexDirection": "column",
-                  "height": 40,
+                  "height": undefined,
                   "lineHeight": 0,
+                  "marginBottom": 8,
                   "marginLeft": 8,
+                  "marginTop": 8,
                   "minWidth": undefined,
                   "position": "relative",
                   "textAlign": "left",
                   "transform": "none",
                   "transition": "none",
-                  "width": 40,
+                  "width": 62,
                 }
               }
             >
               <div
-                className="box2_vertical box2_centered hoverContainer"
+                className="box2_vertical box2_fullHeight box2_centeredChildren"
               >
-                <style>
-                  
+                <div
+                  className="box2_vertical box2_centered hoverContainer"
+                >
+                  <style>
+                    
     .hoverContainer { position: relative; }
     .hoverContainer .hoverComponent { visibility: hidden; position: absolute; top: 0; }
     .hoverContainer:hover .defaultComponent { visibility: hidden; }
     .hoverContainer:hover .hoverComponent { visibility: visible; }
   
-                </style>
-                <div
-                  className="box2_horizontal box2_centered defaultComponent"
-                >
-                  <span
-                    className="text_BodyBig"
-                    style={
-                      Object {
-                        "color": "#FFFFFF",
-                        "lineHeight": "40px",
-                      }
-                    }
+                  </style>
+                  <div
+                    className="box2_horizontal box2_centered defaultComponent"
                   >
-                    Add
-                  </span>
-                </div>
-                <div
-                  className="box2_horizontal box2_centered hoverComponent"
-                  style={
-                    Object {
-                      "justifyContent": "center",
-                      "width": "100%",
-                    }
-                  }
-                >
-                  <div>
                     <span
-                      className="icon color_white_90_on_white icon-gen-iconfont-return"
+                      className="text_BodyBig"
                       style={
                         Object {
+                          "color": "#FFFFFF",
                           "lineHeight": "40px",
                         }
                       }
-                    />
+                    >
+                      Add
+                    </span>
+                  </div>
+                  <div
+                    className="box2_horizontal box2_centered hoverComponent"
+                    style={
+                      Object {
+                        "justifyContent": "center",
+                        "width": "100%",
+                      }
+                    }
+                  >
+                    <div>
+                      <span
+                        className="icon color_white_90_on_white icon-gen-iconfont-return"
+                        style={
+                          Object {
+                            "lineHeight": "40px",
+                          }
+                        }
+                      />
+                    </div>
                   </div>
                 </div>
               </div>
@@ -384369,7 +384698,7 @@ Array [
                           }
                         >
                           <div
-                            className="emotion-1"
+                            className="emotion-0"
                             selected={false}
                           >
                             <div
@@ -384501,7 +384830,7 @@ Array [
                           }
                         >
                           <div
-                            className="emotion-1"
+                            className="emotion-0"
                             selected={false}
                           >
                             <div
@@ -384633,7 +384962,7 @@ Array [
                           }
                         >
                           <div
-                            className="emotion-3"
+                            className="emotion-2"
                             selected={true}
                           >
                             <div
@@ -384916,7 +385245,7 @@ Array [
                           }
                         >
                           <div
-                            className="emotion-1"
+                            className="emotion-0"
                             selected={false}
                           >
                             <div
@@ -385190,190 +385519,6 @@ Array [
             </div>
           </div>
         </div>
-        <div
-          className="box2_horizontal box2_fullWidth"
-          style={
-            Object {
-              "overflow": "hidden",
-              "paddingBottom": 12,
-              "paddingTop": 12,
-            }
-          }
-        >
-          <div
-            className=""
-            style={
-              Object {
-                "overflow": "auto",
-              }
-            }
-          >
-            <div>
-              <div
-                className="box2_horizontal box2_fullHeight"
-                style={
-                  Object {
-                    "justifyContent": "flex-end",
-                  }
-                }
-              >
-                <div
-                  className="box2_vertical box2_centered hoverContainer"
-                >
-                  <style>
-                    
-    .hoverContainer { position: relative; }
-    .hoverContainer .hoverComponent { visibility: hidden; position: absolute; top: 0; right: 0; }
-    .hoverContainer:hover .hoverComponent { visibility: visible; }
-    
-                  </style>
-                  <div
-                    className="box2_horizontal box2_centered user"
-                    style={
-                      Object {
-                        "flexShrink": 1,
-                        "marginLeft": 8,
-                        "marginRight": 8,
-                      }
-                    }
-                  >
-                    <div
-                      style={
-                        Object {
-                          "alignItems": "center",
-                          "display": "flex",
-                          "flexDirection": "column",
-                        }
-                      }
-                    >
-                      <div
-                        className="avatar avatar-user-size-48"
-                        style={Object {}}
-                      >
-                        <div
-                          className="avatar-background avatar-user-size-48"
-                        />
-                        <div
-                          className="avatar-user-image avatar-user-size-48"
-                          style={
-                            Object {
-                              "backgroundImage": "-webkit-image-set(url('icons/icon-placeholder-avatar-192.png') 1x, url('icons/icon-placeholder-avatar-192.png') 2x, url('icons/icon-placeholder-avatar-192.png') 3x)",
-                              "opacity": undefined,
-                            }
-                          }
-                        />
-                      </div>
-                      <div
-                        style={
-                          Object {
-                            "alignItems": "center",
-                            "color": "rgba(0, 0, 0, 0.50)",
-                            "display": "flex",
-                            "flexDirection": "column",
-                            "justifyContent": "center",
-                            "marginTop": 6,
-                            "overflow": "hidden",
-                            "textOverflow": "ellipsis",
-                            "width": 48,
-                          }
-                        }
-                      >
-                        <span
-                          className="text_BodyTinySemibold"
-                          style={
-                            Object {
-                              "color": "rgba(0, 0, 0, 0.50)",
-                              "display": "inline",
-                              "overflow": "hidden",
-                              "textAlign": "center",
-                              "textOverflow": "ellipsis",
-                              "whiteSpace": "nowrap",
-                              "width": 48,
-                            }
-                          }
-                        >
-                          <span
-                            className="text_BodyTinySemibold"
-                            style={Object {}}
-                          >
-                            <span
-                              className="text_BodyTinySemibold hover-underline"
-                              onClick={[Function]}
-                              style={
-                                Object {
-                                  "color": "#189e7a",
-                                  "cursor": "pointer",
-                                  "display": "inline",
-                                  "letterSpacing": 0.2,
-                                }
-                              }
-                            >
-                              max
-                            </span>
-                          </span>
-                        </span>
-                      </div>
-                    </div>
-                  </div>
-                  <div
-                    className="box2_horizontal box2_centered hoverComponent"
-                  >
-                    <div
-                      className="remove"
-                      onMouseLeave={[Function]}
-                      onMouseOver={[Function]}
-                      style={
-                        Object {
-                          "backgroundColor": "#FFFFFF",
-                          "borderRadius": 100,
-                          "cursor": "pointer",
-                          "height": 16,
-                          "marginRight": 8,
-                          "width": 16,
-                        }
-                      }
-                    >
-                      <div
-                        onClick={[Function]}
-                        onMouseDown={[Function]}
-                        onMouseUp={[Function]}
-                        style={
-                          Object {
-                            "alignItems": "stretch",
-                            "borderRadius": 0,
-                            "cursor": "pointer",
-                            "display": "flex",
-                            "flexDirection": "column",
-                            "height": undefined,
-                            "lineHeight": 0,
-                            "margin": "auto",
-                            "minWidth": undefined,
-                            "position": "relative",
-                            "textAlign": "center",
-                            "transform": "none",
-                            "transition": "none",
-                          }
-                        }
-                      >
-                        <div>
-                          <span
-                            className="icon color_black_50_on_white icon-gen-iconfont-close"
-                            style={
-                              Object {
-                                "fontSize": 12,
-                                "lineHeight": "16px",
-                              }
-                            }
-                          />
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
       </div>
       <div
         className="box2_horizontal box2_fullWidth"
@@ -385427,7 +385572,7 @@ Array [
             >
               <div>
                 <span
-                  className="icon color_black_50 icon-gen-iconfont-contact-book emotion-5"
+                  className="icon color_black_50 icon-gen-iconfont-contact-book emotion-4"
                   style={
                     Object {
                       "fontSize": 18,
@@ -385489,7 +385634,7 @@ Array [
             >
               <div>
                 <span
-                  className="icon color_black_50 icon-gen-iconfont-identity-twitter emotion-6"
+                  className="icon color_black_50 icon-gen-iconfont-identity-twitter emotion-5"
                   style={
                     Object {
                       "fontSize": 18,
@@ -385551,7 +385696,7 @@ Array [
             >
               <div>
                 <span
-                  className="icon color_black_50 icon-gen-iconfont-identity-facebook emotion-7"
+                  className="icon color_black_50 icon-gen-iconfont-identity-facebook emotion-6"
                   style={
                     Object {
                       "fontSize": 18,
@@ -385613,7 +385758,7 @@ Array [
             >
               <div>
                 <span
-                  className="icon color_black_50 icon-gen-iconfont-identity-github emotion-8"
+                  className="icon color_black_50 icon-gen-iconfont-identity-github emotion-7"
                   style={
                     Object {
                       "fontSize": 18,
@@ -385675,7 +385820,7 @@ Array [
             >
               <div>
                 <span
-                  className="icon color_black_50 icon-gen-iconfont-identity-reddit emotion-9"
+                  className="icon color_black_50 icon-gen-iconfont-identity-reddit emotion-8"
                   style={
                     Object {
                       "fontSize": 18,
@@ -385737,7 +385882,7 @@ Array [
             >
               <div>
                 <span
-                  className="icon color_black_50 icon-gen-iconfont-identity-hn emotion-10"
+                  className="icon color_black_50 icon-gen-iconfont-identity-hn emotion-9"
                   style={
                     Object {
                       "fontSize": 18,
@@ -385769,6 +385914,71 @@ Array [
           }
         }
       >
+        <div
+          className="box2_horizontal box2_fullWidth"
+        >
+          <div
+            className="box2_horizontal box2_centered"
+            style={
+              Object {
+                "alignItems": "center",
+                "backgroundColor": "rgba(0, 0, 0, 0.05)",
+                "borderRadius": 4,
+                "flex": 1,
+                "margin": 8,
+                "marginLeft": 12,
+                "marginRight": 12,
+                "minHeight": 32,
+                "paddingBottom": 8,
+                "paddingLeft": 4,
+                "paddingRight": 4,
+                "paddingTop": 8,
+              }
+            }
+          >
+            <input
+              autoFocus={true}
+              className="emotion-10"
+              maxLength={50}
+              onBlur={[Function]}
+              onChange={[Function]}
+              onCompositionEnd={[Function]}
+              onCompositionStart={[Function]}
+              onFocus={[Function]}
+              onKeyDown={[Function]}
+              onKeyUp={[Function]}
+              placeholder="Search"
+              style={
+                Object {
+                  "WebkitFontSmoothing": "antialiased",
+                  "backgroundColor": "rgba(0, 0, 0, 0)",
+                  "borderWidth": 0,
+                  "color": "rgba(0, 0, 0, 0.50)",
+                  "fontFamily": "Keybase",
+                  "fontSize": 13,
+                  "fontWeight": 600,
+                  "height": 14,
+                  "lineHeight": "unset",
+                  "marginLeft": 4,
+                  "outline": "none",
+                  "textRendering": "optimizeLegibility",
+                }
+              }
+              value=""
+            />
+            <div
+              className="box2_vertical box2_centered"
+              style={
+                Object {
+                  "marginLeft": "auto",
+                }
+              }
+            />
+          </div>
+        </div>
+        <div
+          className="box2_gap_vertical_tiny"
+        />
         <div>
           <span
             className="icon color_black_50 icon-gen-iconfont-contact-book"
@@ -385829,26 +386039,20 @@ Array [
 
 exports[`Storyshots Team-Building Team Building 1`] = `
 Array [
-  .emotion-0::-webkit-inner-spin-button {
-  -webkit-appearance: none;
-  margin: 0;
+  .emotion-0 {
+  color: #4C8EFF;
 }
 
-.emotion-0::-webkit-input-placeholder {
-  color: rgba(0,0,0,0.50);
-}
-
-.emotion-0::-webkit-outer-spin-button {
-  -webkit-appearance: none;
-  margin: 0;
+.emotion-0:hover {
+  color: #4C8EFF;
 }
 
 .emotion-1 {
-  color: #4C8EFF;
+  color: rgba(0,0,0,0.50);
 }
 
 .emotion-1:hover {
-  color: #4C8EFF;
+  color: #1DA1F2;
 }
 
 .emotion-2 {
@@ -385856,7 +386060,7 @@ Array [
 }
 
 .emotion-2:hover {
-  color: #1DA1F2;
+  color: #3B5998;
 }
 
 .emotion-3 {
@@ -385864,7 +386068,7 @@ Array [
 }
 
 .emotion-3:hover {
-  color: #3B5998;
+  color: #333;
 }
 
 .emotion-4 {
@@ -385872,7 +386076,7 @@ Array [
 }
 
 .emotion-4:hover {
-  color: #333;
+  color: #ff4500;
 }
 
 .emotion-5 {
@@ -385880,15 +386084,21 @@ Array [
 }
 
 .emotion-5:hover {
-  color: #ff4500;
-}
-
-.emotion-6 {
-  color: rgba(0,0,0,0.50);
-}
-
-.emotion-6:hover {
   color: #FF6600;
+}
+
+.emotion-6::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.emotion-6::-webkit-input-placeholder {
+  color: rgba(0,0,0,0.35);
+}
+
+.emotion-6::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
 }
 
 <div
@@ -385914,152 +386124,31 @@ Array [
       }
     >
       <div
-        className="box2_vertical box2_fullWidth"
+        className="box2_horizontal box2_centered box2_alignItems_center"
+      >
+        <span
+          className="text_Header"
+          style={
+            Object {
+              "margin": 12,
+            }
+          }
+        >
+          The Title
+        </span>
+      </div>
+      <div
+        className="box2_horizontal box2_fullWidth"
         style={
           Object {
             "backgroundColor": "#F2F4F7",
-            "flexWrap": "wrap",
-            "paddingLeft": 16,
-            "paddingRight": 16,
-            "paddingTop": 16,
+            "paddingLeft": 12,
+            "paddingRight": 12,
           }
         }
       >
         <div
-          className="box2_horizontal box2_fullWidth"
-        >
-          <div
-            className="box2_horizontal box2_centered"
-            style={
-              Object {
-                "backgroundColor": "#FFFFFF",
-                "borderColor": "rgba(0, 0, 0, 0.20)",
-                "borderRadius": 3,
-                "borderStyle": "solid",
-                "borderWidth": 1,
-                "flex": 1,
-                "flexWrap": "wrap",
-                "maxHeight": 170,
-                "minHeight": 40,
-                "overflowY": "scroll",
-              }
-            }
-          >
-            <div
-              className="box2_horizontal box2_centered"
-              style={
-                Object {
-                  "flex": 1,
-                  "marginLeft": 12,
-                  "minHeight": 32,
-                }
-              }
-            >
-              <input
-                autoFocus={true}
-                className="emotion-0"
-                maxLength={50}
-                onBlur={[Function]}
-                onChange={[Function]}
-                onCompositionEnd={[Function]}
-                onCompositionStart={[Function]}
-                onFocus={[Function]}
-                onKeyDown={[Function]}
-                onKeyUp={[Function]}
-                placeholder="Add another username or enter to chat"
-                style={
-                  Object {
-                    "WebkitFontSmoothing": "antialiased",
-                    "borderWidth": 0,
-                    "color": "rgba(0, 0, 0, 0.85)",
-                    "flex": 1,
-                    "fontFamily": "Keybase",
-                    "fontSize": 14,
-                    "fontWeight": 500,
-                    "lineHeight": "unset",
-                    "outline": "none",
-                    "textRendering": "optimizeLegibility",
-                  }
-                }
-                value="chris"
-              />
-            </div>
-          </div>
-          <div
-            onClick={[Function]}
-            onMouseDown={[Function]}
-            onMouseUp={[Function]}
-            style={
-              Object {
-                "alignItems": "stretch",
-                "backgroundColor": "#4C8EFF",
-                "borderRadius": 3,
-                "cursor": "pointer",
-                "display": "flex",
-                "flexDirection": "column",
-                "height": 40,
-                "lineHeight": 0,
-                "marginLeft": 8,
-                "minWidth": undefined,
-                "position": "relative",
-                "textAlign": "left",
-                "transform": "none",
-                "transition": "none",
-                "width": 40,
-              }
-            }
-          >
-            <div
-              className="box2_vertical box2_centered hoverContainer"
-            >
-              <style>
-                
-    .hoverContainer { position: relative; }
-    .hoverContainer .hoverComponent { visibility: hidden; position: absolute; top: 0; }
-    .hoverContainer:hover .defaultComponent { visibility: hidden; }
-    .hoverContainer:hover .hoverComponent { visibility: visible; }
-  
-              </style>
-              <div
-                className="box2_horizontal box2_centered defaultComponent"
-              >
-                <span
-                  className="text_BodyBig"
-                  style={
-                    Object {
-                      "color": "#FFFFFF",
-                      "lineHeight": "40px",
-                    }
-                  }
-                >
-                  Go!
-                </span>
-              </div>
-              <div
-                className="box2_horizontal box2_centered hoverComponent"
-                style={
-                  Object {
-                    "justifyContent": "center",
-                    "width": "100%",
-                  }
-                }
-              >
-                <div>
-                  <span
-                    className="icon color_white_90_on_white icon-gen-iconfont-return"
-                    style={
-                      Object {
-                        "lineHeight": "40px",
-                      }
-                    }
-                  />
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-        <div
-          className="box2_horizontal box2_fullWidth"
+          className="box2_horizontal box2_centered"
           style={
             Object {
               "overflow": "hidden",
@@ -386550,6 +386639,93 @@ Array [
             </div>
           </div>
         </div>
+        <div
+          className="box2_horizontal box2_fullHeight"
+          style={
+            Object {
+              "marginLeft": "auto",
+            }
+          }
+        >
+          <div
+            onClick={[Function]}
+            onMouseDown={[Function]}
+            onMouseUp={[Function]}
+            style={
+              Object {
+                "alignItems": "stretch",
+                "backgroundColor": "#37BD99",
+                "borderRadius": 3,
+                "cursor": "pointer",
+                "display": "flex",
+                "flexDirection": "column",
+                "height": undefined,
+                "lineHeight": 0,
+                "marginBottom": 8,
+                "marginLeft": 8,
+                "marginTop": 8,
+                "minWidth": undefined,
+                "position": "relative",
+                "textAlign": "left",
+                "transform": "none",
+                "transition": "none",
+                "width": 62,
+              }
+            }
+          >
+            <div
+              className="box2_vertical box2_fullHeight box2_centeredChildren"
+            >
+              <div
+                className="box2_vertical box2_centered hoverContainer"
+              >
+                <style>
+                  
+    .hoverContainer { position: relative; }
+    .hoverContainer .hoverComponent { visibility: hidden; position: absolute; top: 0; }
+    .hoverContainer:hover .defaultComponent { visibility: hidden; }
+    .hoverContainer:hover .hoverComponent { visibility: visible; }
+  
+                </style>
+                <div
+                  className="box2_horizontal box2_centered defaultComponent"
+                >
+                  <span
+                    className="text_BodyBig"
+                    style={
+                      Object {
+                        "color": "#FFFFFF",
+                        "lineHeight": "40px",
+                      }
+                    }
+                  >
+                    Start
+                  </span>
+                </div>
+                <div
+                  className="box2_horizontal box2_centered hoverComponent"
+                  style={
+                    Object {
+                      "justifyContent": "center",
+                      "width": "100%",
+                    }
+                  }
+                >
+                  <div>
+                    <span
+                      className="icon color_white_90_on_white icon-gen-iconfont-return"
+                      style={
+                        Object {
+                          "lineHeight": "40px",
+                        }
+                      }
+                    />
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
       </div>
       <div
         className="box2_horizontal box2_fullWidth"
@@ -386603,7 +386779,7 @@ Array [
             >
               <div>
                 <span
-                  className="icon color_black_50 icon-gen-iconfont-contact-book emotion-1"
+                  className="icon color_black_50 icon-gen-iconfont-contact-book emotion-0"
                   style={
                     Object {
                       "fontSize": 18,
@@ -386665,7 +386841,7 @@ Array [
             >
               <div>
                 <span
-                  className="icon color_black_50 icon-gen-iconfont-identity-twitter emotion-2"
+                  className="icon color_black_50 icon-gen-iconfont-identity-twitter emotion-1"
                   style={
                     Object {
                       "fontSize": 18,
@@ -386727,7 +386903,7 @@ Array [
             >
               <div>
                 <span
-                  className="icon color_black_50 icon-gen-iconfont-identity-facebook emotion-3"
+                  className="icon color_black_50 icon-gen-iconfont-identity-facebook emotion-2"
                   style={
                     Object {
                       "fontSize": 18,
@@ -386789,7 +386965,7 @@ Array [
             >
               <div>
                 <span
-                  className="icon color_black_50 icon-gen-iconfont-identity-github emotion-4"
+                  className="icon color_black_50 icon-gen-iconfont-identity-github emotion-3"
                   style={
                     Object {
                       "fontSize": 18,
@@ -386851,7 +387027,7 @@ Array [
             >
               <div>
                 <span
-                  className="icon color_black_50 icon-gen-iconfont-identity-reddit emotion-5"
+                  className="icon color_black_50 icon-gen-iconfont-identity-reddit emotion-4"
                   style={
                     Object {
                       "fontSize": 18,
@@ -386913,7 +387089,7 @@ Array [
             >
               <div>
                 <span
-                  className="icon color_black_50 icon-gen-iconfont-identity-hn emotion-6"
+                  className="icon color_black_50 icon-gen-iconfont-identity-hn emotion-5"
                   style={
                     Object {
                       "fontSize": 18,
@@ -386945,6 +387121,86 @@ Array [
           }
         }
       >
+        <div
+          className="box2_horizontal box2_fullWidth"
+        >
+          <div
+            className="box2_horizontal box2_centered"
+            style={
+              Object {
+                "alignItems": "center",
+                "backgroundColor": "rgba(0, 0, 0, 0.05)",
+                "borderRadius": 4,
+                "flex": 1,
+                "margin": 8,
+                "marginLeft": 12,
+                "marginRight": 12,
+                "minHeight": 32,
+                "paddingBottom": 8,
+                "paddingLeft": 4,
+                "paddingRight": 4,
+                "paddingTop": 8,
+              }
+            }
+          >
+            <input
+              autoFocus={true}
+              className="emotion-6"
+              maxLength={50}
+              onBlur={[Function]}
+              onChange={[Function]}
+              onCompositionEnd={[Function]}
+              onCompositionStart={[Function]}
+              onFocus={[Function]}
+              onKeyDown={[Function]}
+              onKeyUp={[Function]}
+              placeholder="Search"
+              style={
+                Object {
+                  "WebkitFontSmoothing": "antialiased",
+                  "backgroundColor": "rgba(0, 0, 0, 0)",
+                  "borderWidth": 0,
+                  "color": "rgba(0, 0, 0, 0.50)",
+                  "fontFamily": "Keybase",
+                  "fontSize": 13,
+                  "fontWeight": 600,
+                  "height": 14,
+                  "lineHeight": "unset",
+                  "marginLeft": 4,
+                  "outline": "none",
+                  "textRendering": "optimizeLegibility",
+                }
+              }
+              value="chris"
+            />
+            <div
+              className="box2_vertical box2_centered"
+              style={
+                Object {
+                  "marginLeft": "auto",
+                }
+              }
+            >
+              <div>
+                <span
+                  className="icon color_black_50 hover_color_black icon-gen-iconfont-remove"
+                  onClick={[Function]}
+                  style={
+                    Object {
+                      "cursor": "pointer",
+                      "fontSize": 14,
+                      "marginLeft": 8,
+                      "marginRight": 8,
+                    }
+                  }
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+        <div
+          className="box2_gap_vertical_tiny"
+        />
         <div>
           <span
             className="icon color_black_50 icon-gen-iconfont-contact-book"
@@ -387005,21 +387261,7 @@ Array [
 
 exports[`Storyshots Team-Building TeamBox 1`] = `
 Array [
-  .emotion-0::-webkit-inner-spin-button {
-  -webkit-appearance: none;
-  margin: 0;
-}
-
-.emotion-0::-webkit-input-placeholder {
-  color: rgba(0,0,0,0.50);
-}
-
-.emotion-0::-webkit-outer-spin-button {
-  -webkit-appearance: none;
-  margin: 0;
-}
-
-<div
+  <div
     style={
       Object {
         "height": "100%",
@@ -387028,152 +387270,17 @@ Array [
     }
   >
     <div
-      className="box2_vertical box2_fullWidth"
+      className="box2_horizontal box2_fullWidth"
       style={
         Object {
           "backgroundColor": "#F2F4F7",
-          "flexWrap": "wrap",
-          "paddingLeft": 16,
-          "paddingRight": 16,
-          "paddingTop": 16,
+          "paddingLeft": 12,
+          "paddingRight": 12,
         }
       }
     >
       <div
-        className="box2_horizontal box2_fullWidth"
-      >
-        <div
-          className="box2_horizontal box2_centered"
-          style={
-            Object {
-              "backgroundColor": "#FFFFFF",
-              "borderColor": "rgba(0, 0, 0, 0.20)",
-              "borderRadius": 3,
-              "borderStyle": "solid",
-              "borderWidth": 1,
-              "flex": 1,
-              "flexWrap": "wrap",
-              "maxHeight": 170,
-              "minHeight": 40,
-              "overflowY": "scroll",
-            }
-          }
-        >
-          <div
-            className="box2_horizontal box2_centered"
-            style={
-              Object {
-                "flex": 1,
-                "marginLeft": 12,
-                "minHeight": 32,
-              }
-            }
-          >
-            <input
-              autoFocus={true}
-              className="emotion-0"
-              maxLength={50}
-              onBlur={[Function]}
-              onChange={[Function]}
-              onCompositionEnd={[Function]}
-              onCompositionStart={[Function]}
-              onFocus={[Function]}
-              onKeyDown={[Function]}
-              onKeyUp={[Function]}
-              placeholder="Add another username or enter to chat"
-              style={
-                Object {
-                  "WebkitFontSmoothing": "antialiased",
-                  "borderWidth": 0,
-                  "color": "rgba(0, 0, 0, 0.85)",
-                  "flex": 1,
-                  "fontFamily": "Keybase",
-                  "fontSize": 14,
-                  "fontWeight": 500,
-                  "lineHeight": "unset",
-                  "outline": "none",
-                  "textRendering": "optimizeLegibility",
-                }
-              }
-              value=""
-            />
-          </div>
-        </div>
-        <div
-          onClick={[Function]}
-          onMouseDown={[Function]}
-          onMouseUp={[Function]}
-          style={
-            Object {
-              "alignItems": "stretch",
-              "backgroundColor": "#4C8EFF",
-              "borderRadius": 3,
-              "cursor": "pointer",
-              "display": "flex",
-              "flexDirection": "column",
-              "height": 40,
-              "lineHeight": 0,
-              "marginLeft": 8,
-              "minWidth": undefined,
-              "position": "relative",
-              "textAlign": "left",
-              "transform": "none",
-              "transition": "none",
-              "width": 40,
-            }
-          }
-        >
-          <div
-            className="box2_vertical box2_centered hoverContainer"
-          >
-            <style>
-              
-    .hoverContainer { position: relative; }
-    .hoverContainer .hoverComponent { visibility: hidden; position: absolute; top: 0; }
-    .hoverContainer:hover .defaultComponent { visibility: hidden; }
-    .hoverContainer:hover .hoverComponent { visibility: visible; }
-  
-            </style>
-            <div
-              className="box2_horizontal box2_centered defaultComponent"
-            >
-              <span
-                className="text_BodyBig"
-                style={
-                  Object {
-                    "color": "#FFFFFF",
-                    "lineHeight": "40px",
-                  }
-                }
-              >
-                Go!
-              </span>
-            </div>
-            <div
-              className="box2_horizontal box2_centered hoverComponent"
-              style={
-                Object {
-                  "justifyContent": "center",
-                  "width": "100%",
-                }
-              }
-            >
-              <div>
-                <span
-                  className="icon color_white_90_on_white icon-gen-iconfont-return"
-                  style={
-                    Object {
-                      "lineHeight": "40px",
-                    }
-                  }
-                />
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-      <div
-        className="box2_horizontal box2_fullWidth"
+        className="box2_horizontal box2_centered"
         style={
           Object {
             "overflow": "hidden",
@@ -387505,6 +387612,93 @@ Array [
                       </div>
                     </div>
                   </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div
+        className="box2_horizontal box2_fullHeight"
+        style={
+          Object {
+            "marginLeft": "auto",
+          }
+        }
+      >
+        <div
+          onClick={[Function]}
+          onMouseDown={[Function]}
+          onMouseUp={[Function]}
+          style={
+            Object {
+              "alignItems": "stretch",
+              "backgroundColor": "#37BD99",
+              "borderRadius": 3,
+              "cursor": "pointer",
+              "display": "flex",
+              "flexDirection": "column",
+              "height": undefined,
+              "lineHeight": 0,
+              "marginBottom": 8,
+              "marginLeft": 8,
+              "marginTop": 8,
+              "minWidth": undefined,
+              "position": "relative",
+              "textAlign": "left",
+              "transform": "none",
+              "transition": "none",
+              "width": 62,
+            }
+          }
+        >
+          <div
+            className="box2_vertical box2_fullHeight box2_centeredChildren"
+          >
+            <div
+              className="box2_vertical box2_centered hoverContainer"
+            >
+              <style>
+                
+    .hoverContainer { position: relative; }
+    .hoverContainer .hoverComponent { visibility: hidden; position: absolute; top: 0; }
+    .hoverContainer:hover .defaultComponent { visibility: hidden; }
+    .hoverContainer:hover .hoverComponent { visibility: visible; }
+  
+              </style>
+              <div
+                className="box2_horizontal box2_centered defaultComponent"
+              >
+                <span
+                  className="text_BodyBig"
+                  style={
+                    Object {
+                      "color": "#FFFFFF",
+                      "lineHeight": "40px",
+                    }
+                  }
+                >
+                  Start
+                </span>
+              </div>
+              <div
+                className="box2_horizontal box2_centered hoverComponent"
+                style={
+                  Object {
+                    "justifyContent": "center",
+                    "width": "100%",
+                  }
+                }
+              >
+                <div>
+                  <span
+                    className="icon color_white_90_on_white icon-gen-iconfont-return"
+                    style={
+                      Object {
+                        "lineHeight": "40px",
+                      }
+                    }
+                  />
                 </div>
               </div>
             </div>

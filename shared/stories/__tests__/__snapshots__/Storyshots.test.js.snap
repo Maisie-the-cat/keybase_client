@@ -264601,6 +264601,30 @@ Array [
           }
         >
           <div
+            className="box2_horizontal box2_fullWidth"
+            style={
+              Object {
+                "justifyContent": "flex-end",
+                "paddingBottom": 0,
+                "paddingLeft": 16,
+                "paddingRight": 16,
+                "paddingTop": 16,
+              }
+            }
+          >
+            <div>
+              <span
+                className="icon color_black_50 hover_color_black icon-gen-iconfont-question-mark"
+                onClick={[Function]}
+                style={
+                  Object {
+                    "cursor": "pointer",
+                  }
+                }
+              />
+            </div>
+          </div>
+          <div
             className="box2_horizontal box2_fullWidth box2_centeredChildren"
             style={
               Object {
@@ -264643,130 +264667,141 @@ Array [
             }
           >
             <div
-              className="box2_vertical box2_fullWidth box2_alignItems_center"
+              className=""
               style={
                 Object {
-                  "flex": 1,
+                  "overflow": "auto",
                 }
               }
             >
-              <div
-                className="box2_vertical box2_centered"
-                style={
-                  Object {
-                    "width": 368,
-                  }
-                }
-              >
+              <div>
                 <div
-                  className="box2_horizontal box2_centered"
+                  className="box2_vertical box2_fullWidth box2_alignItems_center"
                   style={
                     Object {
-                      "alignItems": "center",
-                      "backgroundColor": "#FFFFFF",
-                      "borderColor": "rgba(0, 0, 0, 0.10)",
-                      "borderRadius": 4,
-                      "borderStyle": "solid",
-                      "borderWidth": 1,
-                      "height": 38,
-                      "margin": 0,
-                      "padding": 4,
-                      "paddingBottom": 0,
-                      "paddingLeft": 12,
-                      "paddingRight": 12,
-                      "paddingTop": 0,
-                      "width": 368,
-                    }
-                  }
-                >
-                  <input
-                    autoFocus={true}
-                    className="emotion-0"
-                    onBlur={[Function]}
-                    onChange={[Function]}
-                    onCompositionEnd={[Function]}
-                    onCompositionStart={[Function]}
-                    onFocus={[Function]}
-                    onKeyDown={[Function]}
-                    onKeyUp={[Function]}
-                    placeholder="Email address"
-                    style={
-                      Object {
-                        "WebkitFontSmoothing": "antialiased",
-                        "borderWidth": 0,
-                        "color": "rgba(0, 0, 0, 0.85)",
-                        "flex": 1,
-                        "fontFamily": "Keybase",
-                        "fontSize": 14,
-                        "fontWeight": 600,
-                        "lineHeight": "unset",
-                        "minWidth": 0,
-                        "outline": "none",
-                        "textRendering": "optimizeLegibility",
-                        "width": "100%",
-                      }
-                    }
-                    value=""
-                  />
-                </div>
-                <div
-                  className="box2_gap_vertical_tiny"
-                />
-                <div
-                  onClick={[Function]}
-                  style={
-                    Object {
-                      "alignItems": "flex-start",
-                      "cursor": "pointer",
-                      "display": "flex",
-                      "flexDirection": "row",
-                      "paddingBottom": 2,
-                      "paddingTop": 2,
-                      "width": "100%",
+                      "flex": 1,
                     }
                   }
                 >
                   <div
+                    className="box2_vertical box2_centered"
                     style={
                       Object {
-                        "backgroundColor": "#4C8EFF",
-                        "borderColor": "#4C8EFF",
-                        "borderRadius": 2,
-                        "borderStyle": "solid",
-                        "borderWidth": 1,
-                        "display": "flex",
-                        "flexDirection": "column",
-                        "height": 13,
-                        "justifyContent": "center",
-                        "marginRight": 8,
-                        "marginTop": 2,
-                        "position": "relative",
-                        "transition": "background 0.1s ease-out",
-                        "width": 13,
+                        "width": 368,
                       }
                     }
                   >
-                    <span
-                      className="icon color_white_90_on_white icon-gen-iconfont-check"
+                    <div
+                      className="box2_horizontal box2_centered"
                       style={
                         Object {
-                          "alignSelf": "center",
-                          "fontSize": 9,
-                          "transition": "opacity 0.1s ease-out",
+                          "alignItems": "center",
+                          "backgroundColor": "#FFFFFF",
+                          "borderColor": "rgba(0, 0, 0, 0.10)",
+                          "borderRadius": 4,
+                          "borderStyle": "solid",
+                          "borderWidth": 1,
+                          "height": 38,
+                          "margin": 0,
+                          "padding": 4,
+                          "paddingBottom": 0,
+                          "paddingLeft": 12,
+                          "paddingRight": 12,
+                          "paddingTop": 0,
+                          "width": 368,
                         }
                       }
+                    >
+                      <input
+                        autoFocus={true}
+                        className="emotion-0"
+                        onBlur={[Function]}
+                        onChange={[Function]}
+                        onCompositionEnd={[Function]}
+                        onCompositionStart={[Function]}
+                        onFocus={[Function]}
+                        onKeyDown={[Function]}
+                        onKeyUp={[Function]}
+                        placeholder="Email address"
+                        style={
+                          Object {
+                            "WebkitFontSmoothing": "antialiased",
+                            "borderWidth": 0,
+                            "color": "rgba(0, 0, 0, 0.85)",
+                            "flex": 1,
+                            "fontFamily": "Keybase",
+                            "fontSize": 14,
+                            "fontWeight": 600,
+                            "lineHeight": "unset",
+                            "minWidth": 0,
+                            "outline": "none",
+                            "textRendering": "optimizeLegibility",
+                            "width": "100%",
+                          }
+                        }
+                        value=""
+                      />
+                    </div>
+                    <div
+                      className="box2_gap_vertical_tiny"
                     />
-                  </div>
-                  <span
-                    className="text_Body"
-                    style={
-                      Object {
-                        "color": "rgba(0, 0, 0, 0.85)",
+                    <div
+                      onClick={[Function]}
+                      style={
+                        Object {
+                          "alignItems": "flex-start",
+                          "cursor": "pointer",
+                          "display": "flex",
+                          "flexDirection": "row",
+                          "paddingBottom": 2,
+                          "paddingTop": 2,
+                          "width": "100%",
+                        }
                       }
-                    }
-                  >
-                    Allow friends to find you by this email address
-                  </span>
+                    >
+                      <div
+                        style={
+                          Object {
+                            "backgroundColor": "#4C8EFF",
+                            "borderColor": "#4C8EFF",
+                            "borderRadius": 2,
+                            "borderStyle": "solid",
+                            "borderWidth": 1,
+                            "display": "flex",
+                            "flexDirection": "column",
+                            "height": 13,
+                            "justifyContent": "center",
+                            "marginRight": 8,
+                            "marginTop": 2,
+                            "position": "relative",
+                            "transition": "background 0.1s ease-out",
+                            "width": 13,
+                          }
+                        }
+                      >
+                        <span
+                          className="icon color_white_90_on_white icon-gen-iconfont-check"
+                          style={
+                            Object {
+                              "alignSelf": "center",
+                              "fontSize": 9,
+                              "transition": "opacity 0.1s ease-out",
+                            }
+                          }
+                        />
+                      </div>
+                      <span
+                        className="text_Body"
+                        style={
+                          Object {
+                            "color": "rgba(0, 0, 0, 0.85)",
+                          }
+                        }
+                      >
+                        Allow friends to find you by this email address
+                      </span>
+                    </div>
+                  </div>
                 </div>
               </div>
             </div>
@@ -264855,7 +264890,77 @@ Array [
                     }
                   }
                 >
-                  Continue
+                  Finish
+                </span>
+              </div>
+            </div>
+            <div
+              style={
+                Object {
+                  "flexShrink": 0,
+                  "height": 8,
+                  "width": 8,
+                }
+              }
+            />
+            <div
+              className=""
+              onClick={[Function]}
+              onMouseDown={[Function]}
+              onMouseEnter={[Function]}
+              onMouseLeave={[Function]}
+              onMouseUp={[Function]}
+              style={
+                Object {
+                  "alignItems": "center",
+                  "backgroundColor": "#e6e6e6",
+                  "borderRadius": 4,
+                  "cursor": "pointer",
+                  "display": "inline-block",
+                  "flexDirection": "column",
+                  "flexGrow": 1,
+                  "height": 32,
+                  "justifyContent": "center",
+                  "lineHeight": "inherit",
+                  "maxWidth": 460,
+                  "minWidth": "100px",
+                  "paddingLeft": 24,
+                  "paddingRight": 24,
+                  "position": "relative",
+                  "textAlign": "left",
+                  "transform": "none",
+                  "transition": "none",
+                  "width": 368,
+                }
+              }
+            >
+              <div
+                className="button__underlay button__underlay_black10"
+              />
+              <div
+                style={
+                  Object {
+                    "alignItems": "center",
+                    "display": "flex",
+                    "flexDirection": "row",
+                    "height": "100%",
+                    "justifyContent": "center",
+                    "pointerEvents": "none",
+                    "position": "relative",
+                  }
+                }
+              >
+                <span
+                  className="text_BodySemibold"
+                  style={
+                    Object {
+                      "color": "rgba(0, 0, 0, 0.85)",
+                      "textAlign": "center",
+                      "whiteSpace": "pre",
+                    }
+                  }
+                >
+                  Skip for now
                 </span>
               </div>
             </div>

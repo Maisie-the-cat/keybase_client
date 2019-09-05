@@ -281405,7 +281405,7 @@ Array [
                       "borderStyle": "solid",
                       "borderWidth": 1,
                       "height": 38,
-                      "width": 368,
+                      "width": "100%",
                     }
                   }
                 >
@@ -281553,6 +281553,7 @@ Array [
                         style={
                           Object {
                             "WebkitFontSmoothing": "antialiased",
+                            "backgroundColor": "rgba(0, 0, 0, 0)",
                             "borderWidth": 0,
                             "color": "rgba(0, 0, 0, 0.85)",
                             "flex": 1,
@@ -333345,7 +333346,55 @@ Array [
 
 exports[`Storyshots Provision/ForgotUsername Error 1`] = `
 Array [
-  <div
+  .emotion-2 {
+  -webkit-transition: background 0.1s ease-out;
+  transition: background 0.1s ease-out;
+  border-radius: 100%;
+  height: 14px;
+  margin-right: 8px;
+  position: relative;
+  width: 14px;
+  background-color: inherit;
+  border: solid 1px rgba(0,0,0,0.20);
+  opacity: 1;
+}
+
+.emotion-2:hover {
+  border: solid 1px #4C8EFF;
+}
+
+.emotion-0 {
+  -webkit-transition: background 0.1s ease-out;
+  transition: background 0.1s ease-out;
+  border-radius: 100%;
+  height: 14px;
+  margin-right: 8px;
+  position: relative;
+  width: 14px;
+  background-color: #4C8EFF;
+  border: solid 1px rgba(0,0,0,0.20);
+  opacity: 1;
+}
+
+.emotion-0:hover {
+  border: solid 1px #4C8EFF;
+}
+
+.emotion-1::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.emotion-1::-webkit-input-placeholder {
+  color: rgba(0,0,0,0.50);
+}
+
+.emotion-1::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+<div
     style={
       Object {
         "height": "100%",
@@ -333354,72 +333403,391 @@ Array [
     }
   >
     <div
-      style={
-        Object {
-          "alignItems": "flex-start",
-          "backgroundColor": "#FFFFFF",
-          "display": "flex",
-          "flex": 1,
-          "flexDirection": "column",
-          "justifyContent": "flex-start",
-          "padding": 64,
-        }
-      }
+      className="box2_vertical box2_fullHeight box2_fullWidth box2_alignItems_center"
     >
       <div
+        className="box2_vertical box2_fullWidth"
         style={
           Object {
-            "alignItems": "center",
-            "alignSelf": "stretch",
-            "display": "flex",
-            "flex": 1,
-            "flexDirection": "column",
-            "height": "100%",
-            "justifyContent": "center",
-            "width": "100%",
+            "backgroundColor": "#FFFFFF",
           }
         }
       >
+        <div
+          className="box2_horizontal box2_fullWidth box2_centeredChildren"
+          style={
+            Object {
+              "paddingBottom": 16,
+              "paddingLeft": 0,
+              "paddingRight": 0,
+              "paddingTop": 12,
+              "position": "relative",
+            }
+          }
+        >
+          <div
+            onClick={[Function]}
+            onMouseDown={[Function]}
+            onMouseUp={[Function]}
+            style={
+              Object {
+                "alignItems": "stretch",
+                "borderRadius": 0,
+                "bottom": 16,
+                "cursor": "pointer",
+                "display": "flex",
+                "flexDirection": "column",
+                "height": undefined,
+                "left": 16,
+                "lineHeight": 0,
+                "minWidth": undefined,
+                "position": "absolute",
+                "textAlign": "left",
+                "transform": "none",
+                "transition": "none",
+              }
+            }
+          >
+            <div
+              className="box2_horizontal box2_centered box2_alignItems_center"
+            >
+              <div>
+                <span
+                  className="icon color_black_50OrWhite_75 icon-gen-iconfont-arrow-left"
+                  style={
+                    Object {
+                      "fontSize": 12,
+                      "position": "relative",
+                      "top": 2,
+                    }
+                  }
+                />
+              </div>
+              <div
+                className="box2_gap_horizontal_xtiny"
+              />
+              <span
+                className="text_Body"
+                style={
+                  Object {
+                    "color": "rgba(0, 0, 0, 0.50)",
+                  }
+                }
+              >
+                Back
+              </span>
+            </div>
+          </div>
+          <span
+            className="text_Header"
+            style={Object {}}
+          >
+            Recover username
+          </span>
+        </div>
+      </div>
+      <div
+        className="box2_vertical box2_fullWidth box2_alignItems_center"
+        style={
+          Object {
+            "backgroundColor": "#F2F4F7",
+            "flex": 1,
+            "position": "relative",
+          }
+        }
+      >
+        <div
+          className="box2_vertical box2_fullWidth box2_alignItems_center"
+          style={
+            Object {
+              "flex": 1,
+              "paddingBottom": 64,
+              "paddingLeft": 16,
+              "paddingRight": 16,
+              "paddingTop": 64,
+            }
+          }
+        >
+          <div
+            className="box2_vertical box2_centered"
+            style={
+              Object {
+                "width": 400,
+              }
+            }
+          >
+            <div
+              onClick={[Function]}
+              style={
+                Object {
+                  "alignItems": "center",
+                  "cursor": "pointer",
+                  "display": "flex",
+                  "flexDirection": "row",
+                }
+              }
+            >
+              <div
+                className="emotion-0"
+                selected={true}
+              >
+                <div
+                  style={
+                    Object {
+                      "border": "solid 3px #FFFFFF",
+                      "borderRadius": 100,
+                      "color": "#FFFFFF",
+                      "hoverColor": "#FFFFFF",
+                      "left": 3,
+                      "position": "absolute",
+                      "top": 3,
+                      "transition": "opacity 0.1s ease-out",
+                    }
+                  }
+                />
+              </div>
+              <span
+                className="text_Body"
+                style={
+                  Object {
+                    "color": "rgba(0, 0, 0, 0.85)",
+                  }
+                }
+              >
+                Recover with email
+              </span>
+            </div>
+            <div
+              className="box2_gap_vertical_tiny"
+            />
+            <div
+              className="box2_vertical box2_centered"
+              style={
+                Object {
+                  "alignItems": "center",
+                  "backgroundColor": "#FFFFFF",
+                  "borderColor": "rgba(0, 0, 0, 0.10)",
+                  "borderRadius": 4,
+                  "borderStyle": "solid",
+                  "borderWidth": 1,
+                  "height": 52,
+                  "margin": 0,
+                  "position": "relative",
+                  "width": "100%",
+                }
+              }
+            >
+              <div
+                className="box2_vertical box2_fullHeight box2_fullWidth box2_centeredChildren box2_alignItems_flex-start"
+                style={
+                  Object {
+                    "position": "absolute",
+                  }
+                }
+              >
+                <span
+                  className="text_BodySmallSemibold"
+                  style={
+                    Object {
+                      "alignSelf": "flex-start",
+                      "color": "rgba(0, 0, 0, 0.50)",
+                      "paddingLeft": 12,
+                      "paddingRight": 12,
+                      "zIndex": 1,
+                    }
+                  }
+                >
+                  Email address
+                </span>
+              </div>
+              <div
+                className="box2_gap_vertical_xsmall"
+              />
+              <input
+                autoFocus={true}
+                className="emotion-1"
+                onBlur={[Function]}
+                onChange={[Function]}
+                onCompositionEnd={[Function]}
+                onCompositionStart={[Function]}
+                onFocus={[Function]}
+                onKeyDown={[Function]}
+                onKeyUp={[Function]}
+                style={
+                  Object {
+                    "WebkitFontSmoothing": "antialiased",
+                    "backgroundColor": "rgba(0, 0, 0, 0)",
+                    "borderWidth": 0,
+                    "color": "rgba(0, 0, 0, 0.85)",
+                    "flex": 1,
+                    "fontFamily": "Keybase",
+                    "fontSize": 14,
+                    "fontWeight": 600,
+                    "height": 52,
+                    "lineHeight": "unset",
+                    "maxHeight": 52,
+                    "minWidth": 0,
+                    "outline": "none",
+                    "paddingLeft": 12,
+                    "paddingRight": 12,
+                    "textRendering": "optimizeLegibility",
+                    "width": "100%",
+                    "zIndex": 10,
+                  }
+                }
+                value=""
+              />
+            </div>
+            <div
+              className="box2_gap_vertical_tiny"
+            />
+            <div
+              onClick={[Function]}
+              style={
+                Object {
+                  "alignItems": "center",
+                  "cursor": "pointer",
+                  "display": "flex",
+                  "flexDirection": "row",
+                }
+              }
+            >
+              <div
+                className="emotion-2"
+                selected={false}
+              >
+                <div
+                  style={
+                    Object {
+                      "border": "solid 3px #FFFFFF",
+                      "borderRadius": 100,
+                      "color": "#FFFFFF",
+                      "hoverColor": "#FFFFFF",
+                      "left": 3,
+                      "position": "absolute",
+                      "top": 3,
+                      "transition": "opacity 0.1s ease-out",
+                    }
+                  }
+                />
+              </div>
+              <span
+                className="text_Body"
+                style={
+                  Object {
+                    "color": "rgba(0, 0, 0, 0.85)",
+                  }
+                }
+              >
+                Recover with phone number
+              </span>
+            </div>
+          </div>
+        </div>
+        <div
+          className="box2_vertical box2_centered"
+          style={
+            Object {
+              "left": 0,
+              "position": "absolute",
+              "right": 0,
+              "top": 0,
+            }
+          }
+        >
+          <div
+            className="box2_horizontal box2_fullWidth"
+            style={
+              Object {
+                "backgroundColor": "#ff4d61",
+                "minHeight": 32,
+              }
+            }
+          >
+            <div
+              className="box2_vertical box2_centered box2_centeredChildren"
+              style={
+                Object {
+                  "flex": 1,
+                  "maxWidth": "100%",
+                  "paddingBottom": 8,
+                  "paddingLeft": 64,
+                  "paddingRight": 64,
+                  "paddingTop": 8,
+                }
+              }
+            >
+              <span
+                className="text_BodySmallSemibold"
+                style={
+                  Object {
+                    "maxWidth": "100%",
+                    "overflowWrap": "break-word",
+                    "textAlign": "center",
+                  }
+                }
+              >
+                <span
+                  className="text_BodySmallSemibold"
+                  style={
+                    Object {
+                      "color": "#FFFFFF",
+                    }
+                  }
+                >
+                  We couldn't find an account with that email address. Try again?
+                </span>
+              </span>
+            </div>
+          </div>
+        </div>
         <div
           style={
             Object {
               "alignItems": "center",
               "display": "flex",
               "flexDirection": "column",
-              "height": 430,
-              "marginTop": 40,
-              "width": 410,
+              "paddingBottom": 56,
+              "width": "100%",
             }
           }
         >
           <div
-            className="avatar avatar-user-size-128"
-          >
-            <div
-              className="avatar-background avatar-user-size-128"
-            />
-            <div
-              className="avatar-user-image avatar-user-size-128"
-              style={
-                Object {
-                  "backgroundImage": "-webkit-image-set(url('icons/icon-placeholder-avatar-256.png') 1x, url('icons/icon-placeholder-avatar-256.png') 2x, url('icons/icon-placeholder-avatar-960.png') 3x)",
-                  "opacity": undefined,
-                }
-              }
-            />
-          </div>
-          <div
             style={
               Object {
-                "alignItems": "stretch",
-                "alignSelf": "stretch",
-                "backgroundColor": "#FFFFFF",
+                "flexShrink": 0,
+                "height": 8,
+                "width": 8,
+              }
+            }
+          />
+          <div
+            className=""
+            onMouseDown={[Function]}
+            onMouseEnter={[Function]}
+            onMouseLeave={[Function]}
+            onMouseUp={[Function]}
+            style={
+              Object {
+                "alignItems": "center",
+                "backgroundColor": "#4C8EFF",
                 "borderRadius": 4,
-                "display": "flex",
+                "display": "inline-block",
                 "flexDirection": "column",
-                "marginTop": -64,
-                "padding": 30,
-                "paddingTop": 94,
+                "flexGrow": 1,
+                "height": 32,
+                "justifyContent": "center",
+                "lineHeight": "inherit",
+                "maxWidth": 460,
+                "minWidth": "100px",
+                "opacity": 0.3,
+                "paddingLeft": 24,
+                "paddingRight": 24,
+                "position": "relative",
+                "textAlign": "left",
+                "transform": "none",
+                "transition": "none",
+                "width": 368,
               }
             }
           >
@@ -333428,130 +333796,41 @@ Array [
                 Object {
                   "alignItems": "center",
                   "display": "flex",
-                  "flexDirection": "column",
-                  "marginBottom": 16,
-                  "marginTop": 16,
-                }
-              }
-            >
-              <span
-                className="text_BodySmallSemibold text_center"
-                style={
-                  Object {
-                    "color": "#3663EA",
-                    "display": "block",
-                    "minHeight": "17px",
-                  }
-                }
-              />
-              <input
-                autoFocus={true}
-                onBlur={[Function]}
-                onChange={[Function]}
-                onCompositionEnd={[Function]}
-                onCompositionStart={[Function]}
-                onFocus={[Function]}
-                onKeyDown={[Function]}
-                onKeyUp={[Function]}
-                placeholder="Email"
-                style={
-                  Object {
-                    "WebkitFontSmoothing": "antialiased",
-                    "backgroundColor": "rgba(0, 0, 0, 0)",
-                    "border": "none",
-                    "color": "rgba(0, 0, 0, 0.85)",
-                    "flex": 1,
-                    "fontFamily": "Keybase",
-                    "fontSize": 18,
-                    "fontWeight": 700,
-                    "height": 28,
-                    "lineHeight": "22px",
-                    "maxWidth": 460,
-                    "minWidth": 333,
-                    "outlineWidth": 0,
-                    "textAlign": "center",
-                    "textRendering": "optimizeLegibility",
-                  }
-                }
-                type="text"
-                value=""
-              />
-              <span
-                className="text_BodySmallError text_center"
-                style={
-                  Object {
-                    "marginTop": 4,
-                    "width": "100%",
-                  }
-                }
-              >
-                We couldn't find an account with that email address. Try again?
-              </span>
-            </div>
-            <div
-              className=""
-              onMouseDown={[Function]}
-              onMouseEnter={[Function]}
-              onMouseLeave={[Function]}
-              onMouseUp={[Function]}
-              style={
-                Object {
-                  "alignItems": "center",
-                  "alignSelf": "center",
-                  "backgroundColor": "#4C8EFF",
-                  "borderRadius": 4,
-                  "display": "inline-block",
-                  "flexDirection": "column",
-                  "flexGrow": 1,
-                  "height": 32,
+                  "flexDirection": "row",
+                  "height": "100%",
                   "justifyContent": "center",
-                  "lineHeight": "inherit",
-                  "marginTop": 24,
-                  "maxWidth": 460,
-                  "minWidth": "100px",
-                  "opacity": 0.3,
-                  "paddingLeft": 24,
-                  "paddingRight": 24,
+                  "pointerEvents": "none",
                   "position": "relative",
-                  "textAlign": "left",
-                  "transform": "none",
-                  "transition": "none",
-                  "width": "100%",
                 }
               }
             >
               <div
-                style={
-                  Object {
-                    "alignItems": "center",
-                    "display": "flex",
-                    "flexDirection": "row",
-                    "height": "100%",
-                    "justifyContent": "center",
-                    "pointerEvents": "none",
-                    "position": "relative",
-                  }
-                }
+                className="box2_vertical box2_centered box2_centeredChildren"
               >
-                <div
-                  className="box2_vertical box2_centered box2_centeredChildren"
-                >
-                  <span
-                    className="text_BodySemibold"
-                    style={
-                      Object {
-                        "color": "#FFFFFF",
-                        "textAlign": "center",
-                        "whiteSpace": "pre",
-                      }
+                <span
+                  className="text_BodySemibold"
+                  style={
+                    Object {
+                      "color": "#FFFFFF",
+                      "textAlign": "center",
+                      "whiteSpace": "pre",
                     }
-                  >
-                    Email a username reminder
-                  </span>
-                </div>
+                  }
+                >
+                  Recover username
+                </span>
               </div>
             </div>
           </div>
+          <div
+            style={
+              Object {
+                "flexShrink": 0,
+                "height": 8,
+                "width": 8,
+              }
+            }
+          />
         </div>
       </div>
     </div>
@@ -333572,7 +333851,55 @@ Array [
 
 exports[`Storyshots Provision/ForgotUsername Success 1`] = `
 Array [
-  <div
+  .emotion-2 {
+  -webkit-transition: background 0.1s ease-out;
+  transition: background 0.1s ease-out;
+  border-radius: 100%;
+  height: 14px;
+  margin-right: 8px;
+  position: relative;
+  width: 14px;
+  background-color: inherit;
+  border: solid 1px rgba(0,0,0,0.20);
+  opacity: 1;
+}
+
+.emotion-2:hover {
+  border: solid 1px #4C8EFF;
+}
+
+.emotion-0 {
+  -webkit-transition: background 0.1s ease-out;
+  transition: background 0.1s ease-out;
+  border-radius: 100%;
+  height: 14px;
+  margin-right: 8px;
+  position: relative;
+  width: 14px;
+  background-color: #4C8EFF;
+  border: solid 1px rgba(0,0,0,0.20);
+  opacity: 1;
+}
+
+.emotion-0:hover {
+  border: solid 1px #4C8EFF;
+}
+
+.emotion-1::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.emotion-1::-webkit-input-placeholder {
+  color: rgba(0,0,0,0.50);
+}
+
+.emotion-1::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+<div
     style={
       Object {
         "height": "100%",
@@ -333581,72 +333908,391 @@ Array [
     }
   >
     <div
-      style={
-        Object {
-          "alignItems": "flex-start",
-          "backgroundColor": "#FFFFFF",
-          "display": "flex",
-          "flex": 1,
-          "flexDirection": "column",
-          "justifyContent": "flex-start",
-          "padding": 64,
-        }
-      }
+      className="box2_vertical box2_fullHeight box2_fullWidth box2_alignItems_center"
     >
       <div
+        className="box2_vertical box2_fullWidth"
         style={
           Object {
-            "alignItems": "center",
-            "alignSelf": "stretch",
-            "display": "flex",
-            "flex": 1,
-            "flexDirection": "column",
-            "height": "100%",
-            "justifyContent": "center",
-            "width": "100%",
+            "backgroundColor": "#FFFFFF",
           }
         }
       >
+        <div
+          className="box2_horizontal box2_fullWidth box2_centeredChildren"
+          style={
+            Object {
+              "paddingBottom": 16,
+              "paddingLeft": 0,
+              "paddingRight": 0,
+              "paddingTop": 12,
+              "position": "relative",
+            }
+          }
+        >
+          <div
+            onClick={[Function]}
+            onMouseDown={[Function]}
+            onMouseUp={[Function]}
+            style={
+              Object {
+                "alignItems": "stretch",
+                "borderRadius": 0,
+                "bottom": 16,
+                "cursor": "pointer",
+                "display": "flex",
+                "flexDirection": "column",
+                "height": undefined,
+                "left": 16,
+                "lineHeight": 0,
+                "minWidth": undefined,
+                "position": "absolute",
+                "textAlign": "left",
+                "transform": "none",
+                "transition": "none",
+              }
+            }
+          >
+            <div
+              className="box2_horizontal box2_centered box2_alignItems_center"
+            >
+              <div>
+                <span
+                  className="icon color_black_50OrWhite_75 icon-gen-iconfont-arrow-left"
+                  style={
+                    Object {
+                      "fontSize": 12,
+                      "position": "relative",
+                      "top": 2,
+                    }
+                  }
+                />
+              </div>
+              <div
+                className="box2_gap_horizontal_xtiny"
+              />
+              <span
+                className="text_Body"
+                style={
+                  Object {
+                    "color": "rgba(0, 0, 0, 0.50)",
+                  }
+                }
+              >
+                Back
+              </span>
+            </div>
+          </div>
+          <span
+            className="text_Header"
+            style={Object {}}
+          >
+            Recover username
+          </span>
+        </div>
+      </div>
+      <div
+        className="box2_vertical box2_fullWidth box2_alignItems_center"
+        style={
+          Object {
+            "backgroundColor": "#F2F4F7",
+            "flex": 1,
+            "position": "relative",
+          }
+        }
+      >
+        <div
+          className="box2_vertical box2_fullWidth box2_alignItems_center"
+          style={
+            Object {
+              "flex": 1,
+              "paddingBottom": 64,
+              "paddingLeft": 16,
+              "paddingRight": 16,
+              "paddingTop": 64,
+            }
+          }
+        >
+          <div
+            className="box2_vertical box2_centered"
+            style={
+              Object {
+                "width": 400,
+              }
+            }
+          >
+            <div
+              onClick={[Function]}
+              style={
+                Object {
+                  "alignItems": "center",
+                  "cursor": "pointer",
+                  "display": "flex",
+                  "flexDirection": "row",
+                }
+              }
+            >
+              <div
+                className="emotion-0"
+                selected={true}
+              >
+                <div
+                  style={
+                    Object {
+                      "border": "solid 3px #FFFFFF",
+                      "borderRadius": 100,
+                      "color": "#FFFFFF",
+                      "hoverColor": "#FFFFFF",
+                      "left": 3,
+                      "position": "absolute",
+                      "top": 3,
+                      "transition": "opacity 0.1s ease-out",
+                    }
+                  }
+                />
+              </div>
+              <span
+                className="text_Body"
+                style={
+                  Object {
+                    "color": "rgba(0, 0, 0, 0.85)",
+                  }
+                }
+              >
+                Recover with email
+              </span>
+            </div>
+            <div
+              className="box2_gap_vertical_tiny"
+            />
+            <div
+              className="box2_vertical box2_centered"
+              style={
+                Object {
+                  "alignItems": "center",
+                  "backgroundColor": "#FFFFFF",
+                  "borderColor": "rgba(0, 0, 0, 0.10)",
+                  "borderRadius": 4,
+                  "borderStyle": "solid",
+                  "borderWidth": 1,
+                  "height": 52,
+                  "margin": 0,
+                  "position": "relative",
+                  "width": "100%",
+                }
+              }
+            >
+              <div
+                className="box2_vertical box2_fullHeight box2_fullWidth box2_centeredChildren box2_alignItems_flex-start"
+                style={
+                  Object {
+                    "position": "absolute",
+                  }
+                }
+              >
+                <span
+                  className="text_BodySmallSemibold"
+                  style={
+                    Object {
+                      "alignSelf": "flex-start",
+                      "color": "rgba(0, 0, 0, 0.50)",
+                      "paddingLeft": 12,
+                      "paddingRight": 12,
+                      "zIndex": 1,
+                    }
+                  }
+                >
+                  Email address
+                </span>
+              </div>
+              <div
+                className="box2_gap_vertical_xsmall"
+              />
+              <input
+                autoFocus={true}
+                className="emotion-1"
+                onBlur={[Function]}
+                onChange={[Function]}
+                onCompositionEnd={[Function]}
+                onCompositionStart={[Function]}
+                onFocus={[Function]}
+                onKeyDown={[Function]}
+                onKeyUp={[Function]}
+                style={
+                  Object {
+                    "WebkitFontSmoothing": "antialiased",
+                    "backgroundColor": "rgba(0, 0, 0, 0)",
+                    "borderWidth": 0,
+                    "color": "rgba(0, 0, 0, 0.85)",
+                    "flex": 1,
+                    "fontFamily": "Keybase",
+                    "fontSize": 14,
+                    "fontWeight": 600,
+                    "height": 52,
+                    "lineHeight": "unset",
+                    "maxHeight": 52,
+                    "minWidth": 0,
+                    "outline": "none",
+                    "paddingLeft": 12,
+                    "paddingRight": 12,
+                    "textRendering": "optimizeLegibility",
+                    "width": "100%",
+                    "zIndex": 10,
+                  }
+                }
+                value=""
+              />
+            </div>
+            <div
+              className="box2_gap_vertical_tiny"
+            />
+            <div
+              onClick={[Function]}
+              style={
+                Object {
+                  "alignItems": "center",
+                  "cursor": "pointer",
+                  "display": "flex",
+                  "flexDirection": "row",
+                }
+              }
+            >
+              <div
+                className="emotion-2"
+                selected={false}
+              >
+                <div
+                  style={
+                    Object {
+                      "border": "solid 3px #FFFFFF",
+                      "borderRadius": 100,
+                      "color": "#FFFFFF",
+                      "hoverColor": "#FFFFFF",
+                      "left": 3,
+                      "position": "absolute",
+                      "top": 3,
+                      "transition": "opacity 0.1s ease-out",
+                    }
+                  }
+                />
+              </div>
+              <span
+                className="text_Body"
+                style={
+                  Object {
+                    "color": "rgba(0, 0, 0, 0.85)",
+                  }
+                }
+              >
+                Recover with phone number
+              </span>
+            </div>
+          </div>
+        </div>
+        <div
+          className="box2_vertical box2_centered"
+          style={
+            Object {
+              "left": 0,
+              "position": "absolute",
+              "right": 0,
+              "top": 0,
+            }
+          }
+        >
+          <div
+            className="box2_horizontal box2_fullWidth"
+            style={
+              Object {
+                "backgroundColor": "#4C8EFF",
+                "minHeight": 32,
+              }
+            }
+          >
+            <div
+              className="box2_vertical box2_centered box2_centeredChildren"
+              style={
+                Object {
+                  "flex": 1,
+                  "maxWidth": "100%",
+                  "paddingBottom": 8,
+                  "paddingLeft": 64,
+                  "paddingRight": 64,
+                  "paddingTop": 8,
+                }
+              }
+            >
+              <span
+                className="text_BodySmallSemibold"
+                style={
+                  Object {
+                    "maxWidth": "100%",
+                    "overflowWrap": "break-word",
+                    "textAlign": "center",
+                  }
+                }
+              >
+                <span
+                  className="text_BodySmallSemibold"
+                  style={
+                    Object {
+                      "color": "#FFFFFF",
+                    }
+                  }
+                >
+                  A message with your username has been sent.
+                </span>
+              </span>
+            </div>
+          </div>
+        </div>
         <div
           style={
             Object {
               "alignItems": "center",
               "display": "flex",
               "flexDirection": "column",
-              "height": 430,
-              "marginTop": 40,
-              "width": 410,
+              "paddingBottom": 56,
+              "width": "100%",
             }
           }
         >
           <div
-            className="avatar avatar-user-size-128"
-          >
-            <div
-              className="avatar-background avatar-user-size-128"
-            />
-            <div
-              className="avatar-user-image avatar-user-size-128"
-              style={
-                Object {
-                  "backgroundImage": "-webkit-image-set(url('icons/icon-placeholder-avatar-256.png') 1x, url('icons/icon-placeholder-avatar-256.png') 2x, url('icons/icon-placeholder-avatar-960.png') 3x)",
-                  "opacity": undefined,
-                }
-              }
-            />
-          </div>
-          <div
             style={
               Object {
-                "alignItems": "stretch",
-                "alignSelf": "stretch",
-                "backgroundColor": "#FFFFFF",
+                "flexShrink": 0,
+                "height": 8,
+                "width": 8,
+              }
+            }
+          />
+          <div
+            className=""
+            onMouseDown={[Function]}
+            onMouseEnter={[Function]}
+            onMouseLeave={[Function]}
+            onMouseUp={[Function]}
+            style={
+              Object {
+                "alignItems": "center",
+                "backgroundColor": "#4C8EFF",
                 "borderRadius": 4,
-                "display": "flex",
+                "display": "inline-block",
                 "flexDirection": "column",
-                "marginTop": -64,
-                "padding": 30,
-                "paddingTop": 94,
+                "flexGrow": 1,
+                "height": 32,
+                "justifyContent": "center",
+                "lineHeight": "inherit",
+                "maxWidth": 460,
+                "minWidth": "100px",
+                "opacity": 0.3,
+                "paddingLeft": 24,
+                "paddingRight": 24,
+                "position": "relative",
+                "textAlign": "left",
+                "transform": "none",
+                "transition": "none",
+                "width": 368,
               }
             }
           >
@@ -333655,119 +334301,41 @@ Array [
                 Object {
                   "alignItems": "center",
                   "display": "flex",
-                  "flexDirection": "column",
-                  "marginBottom": 16,
-                  "marginTop": 16,
-                }
-              }
-            >
-              <span
-                className="text_BodySmallSemibold text_center"
-                style={
-                  Object {
-                    "color": "#3663EA",
-                    "display": "block",
-                    "minHeight": "17px",
-                  }
-                }
-              />
-              <input
-                autoFocus={true}
-                onBlur={[Function]}
-                onChange={[Function]}
-                onCompositionEnd={[Function]}
-                onCompositionStart={[Function]}
-                onFocus={[Function]}
-                onKeyDown={[Function]}
-                onKeyUp={[Function]}
-                placeholder="Email"
-                style={
-                  Object {
-                    "WebkitFontSmoothing": "antialiased",
-                    "backgroundColor": "rgba(0, 0, 0, 0)",
-                    "border": "none",
-                    "color": "rgba(0, 0, 0, 0.85)",
-                    "flex": 1,
-                    "fontFamily": "Keybase",
-                    "fontSize": 18,
-                    "fontWeight": 700,
-                    "height": 28,
-                    "lineHeight": "22px",
-                    "maxWidth": 460,
-                    "minWidth": 333,
-                    "outlineWidth": 0,
-                    "textAlign": "center",
-                    "textRendering": "optimizeLegibility",
-                  }
-                }
-                type="text"
-                value=""
-              />
-            </div>
-            <div
-              className=""
-              onMouseDown={[Function]}
-              onMouseEnter={[Function]}
-              onMouseLeave={[Function]}
-              onMouseUp={[Function]}
-              style={
-                Object {
-                  "alignItems": "center",
-                  "alignSelf": "center",
-                  "backgroundColor": "#4C8EFF",
-                  "borderRadius": 4,
-                  "display": "inline-block",
-                  "flexDirection": "column",
-                  "flexGrow": 1,
-                  "height": 32,
+                  "flexDirection": "row",
+                  "height": "100%",
                   "justifyContent": "center",
-                  "lineHeight": "inherit",
-                  "marginTop": 24,
-                  "maxWidth": 460,
-                  "minWidth": "100px",
-                  "opacity": 0.3,
-                  "paddingLeft": 24,
-                  "paddingRight": 24,
+                  "pointerEvents": "none",
                   "position": "relative",
-                  "textAlign": "left",
-                  "transform": "none",
-                  "transition": "none",
-                  "width": "100%",
                 }
               }
             >
               <div
-                style={
-                  Object {
-                    "alignItems": "center",
-                    "display": "flex",
-                    "flexDirection": "row",
-                    "height": "100%",
-                    "justifyContent": "center",
-                    "pointerEvents": "none",
-                    "position": "relative",
-                  }
-                }
+                className="box2_vertical box2_centered box2_centeredChildren"
               >
-                <div
-                  className="box2_vertical box2_centered box2_centeredChildren"
-                >
-                  <span
-                    className="text_BodySemibold"
-                    style={
-                      Object {
-                        "color": "#FFFFFF",
-                        "textAlign": "center",
-                        "whiteSpace": "pre",
-                      }
+                <span
+                  className="text_BodySemibold"
+                  style={
+                    Object {
+                      "color": "#FFFFFF",
+                      "textAlign": "center",
+                      "whiteSpace": "pre",
                     }
-                  >
-                    Username reminder emailed!
-                  </span>
-                </div>
+                  }
+                >
+                  Recover username
+                </span>
               </div>
             </div>
           </div>
+          <div
+            style={
+              Object {
+                "flexShrink": 0,
+                "height": 8,
+                "width": 8,
+              }
+            }
+          />
         </div>
       </div>
     </div>
@@ -407098,7 +407666,7 @@ Array [
               "borderStyle": "solid",
               "borderWidth": 1,
               "height": 38,
-              "width": 368,
+              "width": "100%",
             }
           }
         >
@@ -407246,6 +407814,7 @@ Array [
                 style={
                   Object {
                     "WebkitFontSmoothing": "antialiased",
+                    "backgroundColor": "rgba(0, 0, 0, 0)",
                     "borderWidth": 0,
                     "color": "rgba(0, 0, 0, 0.85)",
                     "flex": 1,

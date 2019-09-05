@@ -273362,542 +273362,278 @@ Array [
     }
   >
     <div
-      className="box2_vertical box2_fullHeight box2_fullWidth"
+      style={
+        Object {
+          "border": "1px solid rgba(0, 0, 0, 0.10)",
+          "borderRadius": 4,
+          "height": "500px",
+          "margin": 8,
+          "width": "500px",
+        }
+      }
     >
       <div
-        className="box2_vertical box2_fullWidth"
+        className="box2_vertical box2_fullHeight box2_fullWidth box2_alignItems_center"
+      >
+        <div
+          className="box2_horizontal box2_fullWidth"
+          style={
+            Object {
+              "justifyContent": "flex-end",
+              "padding": 16,
+            }
+          }
+        >
+          <div>
+            <span
+              className="icon color_black_50OrWhite_75 hover_color_blackOrWhite icon-gen-iconfont-question-mark"
+              onClick={[Function]}
+              style={
+                Object {
+                  "cursor": "pointer",
+                }
+              }
+            />
+          </div>
+        </div>
+        <div
+          className="box2_vertical box2_fullWidth"
+          style={
+            Object {
+              "backgroundColor": "#4C8EFF",
+              "justifyContent": "center",
+              "minHeight": 40,
+              "paddingBottom": 8,
+              "paddingLeft": 64,
+              "paddingRight": 64,
+              "paddingTop": 8,
+              "position": "absolute",
+              "top": 50,
+            }
+          }
+        >
+          <span
+            className="text_BodySmallSemibold text_center"
+            style={
+              Object {
+                "color": "#FFFFFF",
+              }
+            }
+          >
+            You just deleted your account!
+          </span>
+        </div>
+        <div
+          className="box2_vertical box2_fullHeight box2_fullWidth box2_centeredChildren box2_alignItems_center"
+        >
+          <div
+            className="box2_vertical box2_fullWidth box2_alignItems_center"
+          >
+            <img
+              draggable={false}
+              srcSet="icons/icon-keybase-logo-64.png 1x, icons/icon-keybase-logo-64@2x.png 2x"
+              style={
+                Object {
+                  "userSelect": "none",
+                }
+              }
+            />
+            <div
+              className="box2_gap_vertical_small"
+            />
+            <span
+              className="text_HeaderBig"
+              style={
+                Object {
+                  "color": "#ff6f21",
+                }
+              }
+            >
+              Join Keybase
+            </span>
+          </div>
+          <div
+            className="box2_gap_vertical_large"
+          />
+          <div
+            style={
+              Object {
+                "alignItems": "center",
+                "display": "flex",
+                "flexDirection": "column",
+                "paddingBottom": 56,
+                "width": 368,
+              }
+            }
+          >
+            <div
+              style={
+                Object {
+                  "flexShrink": 0,
+                  "height": 8,
+                  "width": 8,
+                }
+              }
+            />
+            <div
+              className=""
+              onClick={[Function]}
+              onMouseDown={[Function]}
+              onMouseEnter={[Function]}
+              onMouseLeave={[Function]}
+              onMouseUp={[Function]}
+              style={
+                Object {
+                  "alignItems": "center",
+                  "backgroundColor": "#4C8EFF",
+                  "borderRadius": 4,
+                  "cursor": "pointer",
+                  "display": "inline-block",
+                  "flexDirection": "column",
+                  "flexGrow": 1,
+                  "height": 32,
+                  "justifyContent": "center",
+                  "lineHeight": "inherit",
+                  "maxWidth": 460,
+                  "minWidth": "100px",
+                  "paddingLeft": 24,
+                  "paddingRight": 24,
+                  "position": "relative",
+                  "textAlign": "left",
+                  "transform": "none",
+                  "transition": "none",
+                  "width": "100%",
+                }
+              }
+            >
+              <div
+                className="button__underlay button__underlay_black10"
+              />
+              <div
+                style={
+                  Object {
+                    "alignItems": "center",
+                    "display": "flex",
+                    "flexDirection": "row",
+                    "height": "100%",
+                    "justifyContent": "center",
+                    "pointerEvents": "none",
+                    "position": "relative",
+                  }
+                }
+              >
+                <div
+                  className="box2_vertical box2_centered box2_centeredChildren"
+                >
+                  <span
+                    className="text_BodySemibold"
+                    style={
+                      Object {
+                        "color": "#FFFFFF",
+                        "textAlign": "center",
+                        "whiteSpace": "pre",
+                      }
+                    }
+                  >
+                    Create an account
+                  </span>
+                </div>
+              </div>
+            </div>
+            <div
+              style={
+                Object {
+                  "flexShrink": 0,
+                  "height": 8,
+                  "width": 8,
+                }
+              }
+            />
+            <div
+              className="button__border button__border_blue"
+              onClick={[Function]}
+              onMouseDown={[Function]}
+              onMouseEnter={[Function]}
+              onMouseLeave={[Function]}
+              onMouseUp={[Function]}
+              style={
+                Object {
+                  "alignItems": "center",
+                  "backgroundColor": "#FFFFFF",
+                  "borderRadius": 4,
+                  "cursor": "pointer",
+                  "display": "inline-block",
+                  "flexDirection": "column",
+                  "flexGrow": 1,
+                  "height": 32,
+                  "justifyContent": "center",
+                  "lineHeight": "inherit",
+                  "maxWidth": 460,
+                  "minWidth": "100px",
+                  "paddingLeft": 24,
+                  "paddingRight": 24,
+                  "position": "relative",
+                  "textAlign": "left",
+                  "transform": "none",
+                  "transition": "border 0.3s ease-out",
+                  "width": "100%",
+                }
+              }
+            >
+              <div
+                className="button__underlay button__underlay_blue"
+              />
+              <div
+                style={
+                  Object {
+                    "alignItems": "center",
+                    "display": "flex",
+                    "flexDirection": "row",
+                    "height": "100%",
+                    "justifyContent": "center",
+                    "pointerEvents": "none",
+                    "position": "relative",
+                  }
+                }
+              >
+                <div
+                  className="box2_vertical box2_centered box2_centeredChildren"
+                >
+                  <span
+                    className="text_BodySemibold"
+                    style={
+                      Object {
+                        "color": "#3663EA",
+                        "textAlign": "center",
+                        "whiteSpace": "pre",
+                      }
+                    }
+                  >
+                    Log in
+                  </span>
+                </div>
+              </div>
+            </div>
+            <div
+              style={
+                Object {
+                  "flexShrink": 0,
+                  "height": 8,
+                  "width": 8,
+                }
+              }
+            />
+          </div>
+        </div>
+      </div>
+      <div
+        pointerEvents="box-none"
         style={
           Object {
-            "backgroundColor": "#4C8EFF",
-            "justifyContent": "center",
-            "minHeight": 40,
-            "paddingBottom": 8,
-            "paddingLeft": 64,
-            "paddingRight": 64,
-            "paddingTop": 8,
             "position": "absolute",
           }
         }
-      >
-        <span
-          className="text_BodySmallSemibold text_center"
-          style={
-            Object {
-              "color": "#FFFFFF",
-            }
-          }
-        >
-          You just deleted your account!
-        </span>
-      </div>
-      <div
-        className="box2_vertical box2_fullHeight box2_fullWidth"
-        style={
-          Object {
-            "alignItems": "center",
-            "justifyContent": "center",
-            "padding": 40,
-          }
-        }
-      >
-        <div
-          className="box2_vertical box2_fullWidth"
-          style={
-            Object {
-              "alignItems": "center",
-            }
-          }
-        >
-          <img
-            draggable={false}
-            srcSet="icons/icon-keybase-logo-80.png 1x, icons/icon-keybase-logo-80@2x.png 2x"
-            style={
-              Object {
-                "userSelect": "none",
-              }
-            }
-          />
-          <div
-            className="box2_gap_vertical_small"
-          />
-          <span
-            className="text_HeaderBig"
-            style={
-              Object {
-                "color": "#ff6f21",
-              }
-            }
-          >
-            Join Keybase
-          </span>
-          <div
-            className="box2_gap_vertical_small"
-          />
-          <div
-            style={
-              Object {
-                "alignItems": "center",
-                "display": "flex",
-                "flexDirection": "row",
-                "justifyContent": "center",
-                "minHeight": 64,
-                "width": "100%",
-              }
-            }
-          >
-            <div
-              className=""
-              onClick={[Function]}
-              onMouseDown={[Function]}
-              onMouseEnter={[Function]}
-              onMouseLeave={[Function]}
-              onMouseUp={[Function]}
-              style={
-                Object {
-                  "alignItems": "center",
-                  "backgroundColor": "#4C8EFF",
-                  "borderRadius": 4,
-                  "cursor": "pointer",
-                  "display": "inline-block",
-                  "flexDirection": "column",
-                  "height": 32,
-                  "justifyContent": "center",
-                  "lineHeight": "inherit",
-                  "minWidth": "100px",
-                  "paddingLeft": 24,
-                  "paddingRight": 24,
-                  "position": "relative",
-                  "textAlign": "left",
-                  "transform": "none",
-                  "transition": "none",
-                }
-              }
-            >
-              <div
-                className="button__underlay button__underlay_black10"
-              />
-              <div
-                style={
-                  Object {
-                    "alignItems": "center",
-                    "display": "flex",
-                    "flexDirection": "row",
-                    "height": "100%",
-                    "justifyContent": "center",
-                    "pointerEvents": "none",
-                    "position": "relative",
-                  }
-                }
-              >
-                <div
-                  className="box2_vertical box2_centered box2_centeredChildren"
-                >
-                  <span
-                    className="text_BodySemibold"
-                    style={
-                      Object {
-                        "color": "#FFFFFF",
-                        "textAlign": "center",
-                        "whiteSpace": "pre",
-                      }
-                    }
-                  >
-                    Create an account
-                  </span>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-        <div
-          className="box2_gap_vertical_large"
-        />
-        <div
-          className="box2_vertical box2_fullWidth"
-          style={
-            Object {
-              "alignItems": "center",
-            }
-          }
-        >
-          <span
-            className="text_Body"
-            onClick={[Function]}
-            style={
-              Object {
-                "cursor": "pointer",
-              }
-            }
-          >
-            Already on Keybase?
-          </span>
-          <div
-            className="box2_gap_vertical_tiny"
-          />
-          <div
-            style={
-              Object {
-                "alignItems": "center",
-                "display": "flex",
-                "flexDirection": "row",
-                "justifyContent": "center",
-                "minHeight": 64,
-                "width": "100%",
-              }
-            }
-          >
-            <div
-              className=""
-              onClick={[Function]}
-              onMouseDown={[Function]}
-              onMouseEnter={[Function]}
-              onMouseLeave={[Function]}
-              onMouseUp={[Function]}
-              style={
-                Object {
-                  "alignItems": "center",
-                  "backgroundColor": "#e6e6e6",
-                  "borderRadius": 4,
-                  "cursor": "pointer",
-                  "display": "inline-block",
-                  "flexDirection": "column",
-                  "height": 32,
-                  "justifyContent": "center",
-                  "lineHeight": "inherit",
-                  "minWidth": "100px",
-                  "paddingLeft": 24,
-                  "paddingRight": 24,
-                  "position": "relative",
-                  "textAlign": "left",
-                  "transform": "none",
-                  "transition": "none",
-                }
-              }
-            >
-              <div
-                className="button__underlay button__underlay_black10"
-              />
-              <div
-                style={
-                  Object {
-                    "alignItems": "center",
-                    "display": "flex",
-                    "flexDirection": "row",
-                    "height": "100%",
-                    "justifyContent": "center",
-                    "pointerEvents": "none",
-                    "position": "relative",
-                  }
-                }
-              >
-                <div
-                  className="box2_vertical box2_centered box2_centeredChildren"
-                >
-                  <span
-                    className="text_BodySemibold"
-                    style={
-                      Object {
-                        "color": "rgba(0, 0, 0, 0.85)",
-                        "textAlign": "center",
-                        "whiteSpace": "pre",
-                      }
-                    }
-                  >
-                    Log in
-                  </span>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-        <div
-          className="box2_gap_vertical_large"
-        />
-        <span
-          className="text_BodySmall"
-          style={Object {}}
-        >
-          Send us feedback! Run
-           
-          <span
-            className="text_TerminalInline"
-            style={
-              Object {
-                "cursor": "text",
-                "userSelect": "text",
-              }
-            }
-          >
-            keybase log send
-          </span>
-           
-          from the terminal.
-        </span>
-      </div>
-    </div>
-    <div
-      id="modal-root"
-    />
-  </div>,
-  <div
-    pointerEvents="box-none"
-    style={
-      Object {
-        "position": "absolute",
-      }
-    }
-  />,
-]
-`;
-
-exports[`Storyshots Login/JoinOrLogin Feedback 1`] = `
-Array [
-  <div
-    style={
-      Object {
-        "height": "100%",
-        "width": "100%",
-      }
-    }
-  >
-    <div
-      className="box2_vertical box2_fullHeight box2_fullWidth"
-    >
-      <div
-        className="box2_vertical box2_fullHeight box2_fullWidth"
-        style={
-          Object {
-            "alignItems": "center",
-            "justifyContent": "center",
-            "padding": 40,
-          }
-        }
-      >
-        <div
-          className="box2_vertical box2_fullWidth"
-          style={
-            Object {
-              "alignItems": "center",
-            }
-          }
-        >
-          <img
-            draggable={false}
-            srcSet="icons/icon-keybase-logo-80.png 1x, icons/icon-keybase-logo-80@2x.png 2x"
-            style={
-              Object {
-                "userSelect": "none",
-              }
-            }
-          />
-          <div
-            className="box2_gap_vertical_small"
-          />
-          <span
-            className="text_HeaderBig"
-            style={
-              Object {
-                "color": "#ff6f21",
-              }
-            }
-          >
-            Join Keybase
-          </span>
-          <div
-            className="box2_gap_vertical_small"
-          />
-          <div
-            style={
-              Object {
-                "alignItems": "center",
-                "display": "flex",
-                "flexDirection": "row",
-                "justifyContent": "center",
-                "minHeight": 64,
-                "width": "100%",
-              }
-            }
-          >
-            <div
-              className=""
-              onClick={[Function]}
-              onMouseDown={[Function]}
-              onMouseEnter={[Function]}
-              onMouseLeave={[Function]}
-              onMouseUp={[Function]}
-              style={
-                Object {
-                  "alignItems": "center",
-                  "backgroundColor": "#4C8EFF",
-                  "borderRadius": 4,
-                  "cursor": "pointer",
-                  "display": "inline-block",
-                  "flexDirection": "column",
-                  "height": 32,
-                  "justifyContent": "center",
-                  "lineHeight": "inherit",
-                  "minWidth": "100px",
-                  "paddingLeft": 24,
-                  "paddingRight": 24,
-                  "position": "relative",
-                  "textAlign": "left",
-                  "transform": "none",
-                  "transition": "none",
-                }
-              }
-            >
-              <div
-                className="button__underlay button__underlay_black10"
-              />
-              <div
-                style={
-                  Object {
-                    "alignItems": "center",
-                    "display": "flex",
-                    "flexDirection": "row",
-                    "height": "100%",
-                    "justifyContent": "center",
-                    "pointerEvents": "none",
-                    "position": "relative",
-                  }
-                }
-              >
-                <div
-                  className="box2_vertical box2_centered box2_centeredChildren"
-                >
-                  <span
-                    className="text_BodySemibold"
-                    style={
-                      Object {
-                        "color": "#FFFFFF",
-                        "textAlign": "center",
-                        "whiteSpace": "pre",
-                      }
-                    }
-                  >
-                    Create an account
-                  </span>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-        <div
-          className="box2_gap_vertical_large"
-        />
-        <div
-          className="box2_vertical box2_fullWidth"
-          style={
-            Object {
-              "alignItems": "center",
-            }
-          }
-        >
-          <span
-            className="text_Body"
-            onClick={[Function]}
-            style={
-              Object {
-                "cursor": "pointer",
-              }
-            }
-          >
-            Already on Keybase?
-          </span>
-          <div
-            className="box2_gap_vertical_tiny"
-          />
-          <div
-            style={
-              Object {
-                "alignItems": "center",
-                "display": "flex",
-                "flexDirection": "row",
-                "justifyContent": "center",
-                "minHeight": 64,
-                "width": "100%",
-              }
-            }
-          >
-            <div
-              className=""
-              onClick={[Function]}
-              onMouseDown={[Function]}
-              onMouseEnter={[Function]}
-              onMouseLeave={[Function]}
-              onMouseUp={[Function]}
-              style={
-                Object {
-                  "alignItems": "center",
-                  "backgroundColor": "#e6e6e6",
-                  "borderRadius": 4,
-                  "cursor": "pointer",
-                  "display": "inline-block",
-                  "flexDirection": "column",
-                  "height": 32,
-                  "justifyContent": "center",
-                  "lineHeight": "inherit",
-                  "minWidth": "100px",
-                  "paddingLeft": 24,
-                  "paddingRight": 24,
-                  "position": "relative",
-                  "textAlign": "left",
-                  "transform": "none",
-                  "transition": "none",
-                }
-              }
-            >
-              <div
-                className="button__underlay button__underlay_black10"
-              />
-              <div
-                style={
-                  Object {
-                    "alignItems": "center",
-                    "display": "flex",
-                    "flexDirection": "row",
-                    "height": "100%",
-                    "justifyContent": "center",
-                    "pointerEvents": "none",
-                    "position": "relative",
-                  }
-                }
-              >
-                <div
-                  className="box2_vertical box2_centered box2_centeredChildren"
-                >
-                  <span
-                    className="text_BodySemibold"
-                    style={
-                      Object {
-                        "color": "rgba(0, 0, 0, 0.85)",
-                        "textAlign": "center",
-                        "whiteSpace": "pre",
-                      }
-                    }
-                  >
-                    Log in
-                  </span>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-        <div
-          className="box2_gap_vertical_large"
-        />
-        <span
-          className="text_BodySmallSecondaryLink hover-underline"
-          onClick={[Function]}
-          style={
-            Object {
-              "cursor": "pointer",
-            }
-          }
-        >
-          Problems logging in?
-        </span>
-      </div>
+      />
     </div>
     <div
       id="modal-root"
@@ -273925,63 +273661,92 @@ Array [
     }
   >
     <div
-      className="box2_vertical box2_fullHeight box2_fullWidth"
+      style={
+        Object {
+          "border": "1px solid rgba(0, 0, 0, 0.10)",
+          "borderRadius": 4,
+          "height": "500px",
+          "margin": 8,
+          "width": "500px",
+        }
+      }
     >
       <div
-        className="box2_vertical box2_fullHeight box2_fullWidth"
-        style={
-          Object {
-            "alignItems": "center",
-            "justifyContent": "center",
-            "padding": 40,
-          }
-        }
+        className="box2_vertical box2_fullHeight box2_fullWidth box2_alignItems_center"
       >
         <div
-          className="box2_vertical box2_fullWidth"
+          className="box2_horizontal box2_fullWidth"
           style={
             Object {
-              "alignItems": "center",
+              "justifyContent": "flex-end",
+              "padding": 16,
             }
           }
         >
-          <img
-            draggable={false}
-            srcSet="icons/icon-keybase-logo-80.png 1x, icons/icon-keybase-logo-80@2x.png 2x"
-            style={
-              Object {
-                "userSelect": "none",
+          <div>
+            <span
+              className="icon color_black_50OrWhite_75 hover_color_blackOrWhite icon-gen-iconfont-question-mark"
+              onClick={[Function]}
+              style={
+                Object {
+                  "cursor": "pointer",
+                }
               }
-            }
-          />
+            />
+          </div>
+        </div>
+        <div
+          className="box2_vertical box2_fullHeight box2_fullWidth box2_centeredChildren box2_alignItems_center"
+        >
           <div
-            className="box2_gap_vertical_small"
-          />
-          <span
-            className="text_HeaderBig"
-            style={
-              Object {
-                "color": "#ff6f21",
-              }
-            }
+            className="box2_vertical box2_fullWidth box2_alignItems_center"
           >
-            Join Keybase
-          </span>
+            <img
+              draggable={false}
+              srcSet="icons/icon-keybase-logo-64.png 1x, icons/icon-keybase-logo-64@2x.png 2x"
+              style={
+                Object {
+                  "userSelect": "none",
+                }
+              }
+            />
+            <div
+              className="box2_gap_vertical_small"
+            />
+            <span
+              className="text_HeaderBig"
+              style={
+                Object {
+                  "color": "#ff6f21",
+                }
+              }
+            >
+              Join Keybase
+            </span>
+          </div>
           <div
-            className="box2_gap_vertical_small"
+            className="box2_gap_vertical_large"
           />
           <div
             style={
               Object {
                 "alignItems": "center",
                 "display": "flex",
-                "flexDirection": "row",
-                "justifyContent": "center",
-                "minHeight": 64,
-                "width": "100%",
+                "flexDirection": "column",
+                "paddingBottom": 56,
+                "width": 368,
               }
             }
           >
+            <div
+              style={
+                Object {
+                  "flexShrink": 0,
+                  "height": 8,
+                  "width": 8,
+                }
+              }
+            />
             <div
               className=""
               onClick={[Function]}
@@ -273997,9 +273762,11 @@ Array [
                   "cursor": "pointer",
                   "display": "inline-block",
                   "flexDirection": "column",
+                  "flexGrow": 1,
                   "height": 32,
                   "justifyContent": "center",
                   "lineHeight": "inherit",
+                  "maxWidth": 460,
                   "minWidth": "100px",
                   "paddingLeft": 24,
                   "paddingRight": 24,
@@ -274007,6 +273774,7 @@ Array [
                   "textAlign": "left",
                   "transform": "none",
                   "transition": "none",
+                  "width": "100%",
                 }
               }
             >
@@ -274044,47 +273812,17 @@ Array [
                 </div>
               </div>
             </div>
-          </div>
-        </div>
-        <div
-          className="box2_gap_vertical_large"
-        />
-        <div
-          className="box2_vertical box2_fullWidth"
-          style={
-            Object {
-              "alignItems": "center",
-            }
-          }
-        >
-          <span
-            className="text_Body"
-            onClick={[Function]}
-            style={
-              Object {
-                "cursor": "pointer",
-              }
-            }
-          >
-            Already on Keybase?
-          </span>
-          <div
-            className="box2_gap_vertical_tiny"
-          />
-          <div
-            style={
-              Object {
-                "alignItems": "center",
-                "display": "flex",
-                "flexDirection": "row",
-                "justifyContent": "center",
-                "minHeight": 64,
-                "width": "100%",
-              }
-            }
-          >
             <div
-              className=""
+              style={
+                Object {
+                  "flexShrink": 0,
+                  "height": 8,
+                  "width": 8,
+                }
+              }
+            />
+            <div
+              className="button__border button__border_blue"
               onClick={[Function]}
               onMouseDown={[Function]}
               onMouseEnter={[Function]}
@@ -274093,26 +273831,29 @@ Array [
               style={
                 Object {
                   "alignItems": "center",
-                  "backgroundColor": "#e6e6e6",
+                  "backgroundColor": "#FFFFFF",
                   "borderRadius": 4,
                   "cursor": "pointer",
                   "display": "inline-block",
                   "flexDirection": "column",
+                  "flexGrow": 1,
                   "height": 32,
                   "justifyContent": "center",
                   "lineHeight": "inherit",
+                  "maxWidth": 460,
                   "minWidth": "100px",
                   "paddingLeft": 24,
                   "paddingRight": 24,
                   "position": "relative",
                   "textAlign": "left",
                   "transform": "none",
-                  "transition": "none",
+                  "transition": "border 0.3s ease-out",
+                  "width": "100%",
                 }
               }
             >
               <div
-                className="button__underlay button__underlay_black10"
+                className="button__underlay button__underlay_blue"
               />
               <div
                 style={
@@ -274134,7 +273875,7 @@ Array [
                     className="text_BodySemibold"
                     style={
                       Object {
-                        "color": "rgba(0, 0, 0, 0.85)",
+                        "color": "#3663EA",
                         "textAlign": "center",
                         "whiteSpace": "pre",
                       }
@@ -274145,32 +273886,26 @@ Array [
                 </div>
               </div>
             </div>
+            <div
+              style={
+                Object {
+                  "flexShrink": 0,
+                  "height": 8,
+                  "width": 8,
+                }
+              }
+            />
           </div>
         </div>
-        <div
-          className="box2_gap_vertical_large"
-        />
-        <span
-          className="text_BodySmall"
-          style={Object {}}
-        >
-          Send us feedback! Run
-           
-          <span
-            className="text_TerminalInline"
-            style={
-              Object {
-                "cursor": "text",
-                "userSelect": "text",
-              }
-            }
-          >
-            keybase log send
-          </span>
-           
-          from the terminal.
-        </span>
       </div>
+      <div
+        pointerEvents="box-none"
+        style={
+          Object {
+            "position": "absolute",
+          }
+        }
+      />
     </div>
     <div
       id="modal-root"
@@ -274198,63 +273933,92 @@ Array [
     }
   >
     <div
-      className="box2_vertical box2_fullHeight box2_fullWidth"
+      style={
+        Object {
+          "border": "1px solid rgba(0, 0, 0, 0.10)",
+          "borderRadius": 4,
+          "height": "500px",
+          "margin": 8,
+          "width": "500px",
+        }
+      }
     >
       <div
-        className="box2_vertical box2_fullHeight box2_fullWidth"
-        style={
-          Object {
-            "alignItems": "center",
-            "justifyContent": "center",
-            "padding": 40,
-          }
-        }
+        className="box2_vertical box2_fullHeight box2_fullWidth box2_alignItems_center"
       >
         <div
-          className="box2_vertical box2_fullWidth"
+          className="box2_horizontal box2_fullWidth"
           style={
             Object {
-              "alignItems": "center",
+              "justifyContent": "flex-end",
+              "padding": 16,
             }
           }
         >
-          <img
-            draggable={false}
-            srcSet="icons/icon-keybase-logo-80.png 1x, icons/icon-keybase-logo-80@2x.png 2x"
-            style={
-              Object {
-                "userSelect": "none",
+          <div>
+            <span
+              className="icon color_black_50OrWhite_75 hover_color_blackOrWhite icon-gen-iconfont-question-mark"
+              onClick={[Function]}
+              style={
+                Object {
+                  "cursor": "pointer",
+                }
               }
-            }
-          />
+            />
+          </div>
+        </div>
+        <div
+          className="box2_vertical box2_fullHeight box2_fullWidth box2_centeredChildren box2_alignItems_center"
+        >
           <div
-            className="box2_gap_vertical_small"
-          />
-          <span
-            className="text_HeaderBig"
-            style={
-              Object {
-                "color": "#ff6f21",
-              }
-            }
+            className="box2_vertical box2_fullWidth box2_alignItems_center"
           >
-            Join Keybase
-          </span>
+            <img
+              draggable={false}
+              srcSet="icons/icon-keybase-logo-64.png 1x, icons/icon-keybase-logo-64@2x.png 2x"
+              style={
+                Object {
+                  "userSelect": "none",
+                }
+              }
+            />
+            <div
+              className="box2_gap_vertical_small"
+            />
+            <span
+              className="text_HeaderBig"
+              style={
+                Object {
+                  "color": "#ff6f21",
+                }
+              }
+            >
+              Join Keybase
+            </span>
+          </div>
           <div
-            className="box2_gap_vertical_small"
+            className="box2_gap_vertical_large"
           />
           <div
             style={
               Object {
                 "alignItems": "center",
                 "display": "flex",
-                "flexDirection": "row",
-                "justifyContent": "center",
-                "minHeight": 64,
-                "width": "100%",
+                "flexDirection": "column",
+                "paddingBottom": 56,
+                "width": 368,
               }
             }
           >
+            <div
+              style={
+                Object {
+                  "flexShrink": 0,
+                  "height": 8,
+                  "width": 8,
+                }
+              }
+            />
             <div
               className=""
               onClick={[Function]}
@@ -274270,9 +274034,11 @@ Array [
                   "cursor": "pointer",
                   "display": "inline-block",
                   "flexDirection": "column",
+                  "flexGrow": 1,
                   "height": 32,
                   "justifyContent": "center",
                   "lineHeight": "inherit",
+                  "maxWidth": 460,
                   "minWidth": "100px",
                   "paddingLeft": 24,
                   "paddingRight": 24,
@@ -274280,6 +274046,7 @@ Array [
                   "textAlign": "left",
                   "transform": "none",
                   "transition": "none",
+                  "width": "100%",
                 }
               }
             >
@@ -274317,47 +274084,17 @@ Array [
                 </div>
               </div>
             </div>
-          </div>
-        </div>
-        <div
-          className="box2_gap_vertical_large"
-        />
-        <div
-          className="box2_vertical box2_fullWidth"
-          style={
-            Object {
-              "alignItems": "center",
-            }
-          }
-        >
-          <span
-            className="text_Body"
-            onClick={[Function]}
-            style={
-              Object {
-                "cursor": "pointer",
-              }
-            }
-          >
-            Already on Keybase?
-          </span>
-          <div
-            className="box2_gap_vertical_tiny"
-          />
-          <div
-            style={
-              Object {
-                "alignItems": "center",
-                "display": "flex",
-                "flexDirection": "row",
-                "justifyContent": "center",
-                "minHeight": 64,
-                "width": "100%",
-              }
-            }
-          >
             <div
-              className=""
+              style={
+                Object {
+                  "flexShrink": 0,
+                  "height": 8,
+                  "width": 8,
+                }
+              }
+            />
+            <div
+              className="button__border button__border_blue"
               onClick={[Function]}
               onMouseDown={[Function]}
               onMouseEnter={[Function]}
@@ -274366,26 +274103,29 @@ Array [
               style={
                 Object {
                   "alignItems": "center",
-                  "backgroundColor": "#e6e6e6",
+                  "backgroundColor": "#FFFFFF",
                   "borderRadius": 4,
                   "cursor": "pointer",
                   "display": "inline-block",
                   "flexDirection": "column",
+                  "flexGrow": 1,
                   "height": 32,
                   "justifyContent": "center",
                   "lineHeight": "inherit",
+                  "maxWidth": 460,
                   "minWidth": "100px",
                   "paddingLeft": 24,
                   "paddingRight": 24,
                   "position": "relative",
                   "textAlign": "left",
                   "transform": "none",
-                  "transition": "none",
+                  "transition": "border 0.3s ease-out",
+                  "width": "100%",
                 }
               }
             >
               <div
-                className="button__underlay button__underlay_black10"
+                className="button__underlay button__underlay_blue"
               />
               <div
                 style={
@@ -274407,7 +274147,7 @@ Array [
                     className="text_BodySemibold"
                     style={
                       Object {
-                        "color": "rgba(0, 0, 0, 0.85)",
+                        "color": "#3663EA",
                         "textAlign": "center",
                         "whiteSpace": "pre",
                       }
@@ -274418,46 +274158,100 @@ Array [
                 </div>
               </div>
             </div>
+            <div
+              style={
+                Object {
+                  "flexShrink": 0,
+                  "height": 8,
+                  "width": 8,
+                }
+              }
+            />
+            <div
+              className="button__border button__border_blue"
+              onClick={[Function]}
+              onMouseDown={[Function]}
+              onMouseEnter={[Function]}
+              onMouseLeave={[Function]}
+              onMouseUp={[Function]}
+              style={
+                Object {
+                  "alignItems": "center",
+                  "backgroundColor": "#FFFFFF",
+                  "borderRadius": 4,
+                  "cursor": "pointer",
+                  "display": "inline-block",
+                  "flexDirection": "column",
+                  "flexGrow": 1,
+                  "height": 32,
+                  "justifyContent": "center",
+                  "lineHeight": "inherit",
+                  "maxWidth": 460,
+                  "minWidth": "100px",
+                  "paddingLeft": 24,
+                  "paddingRight": 24,
+                  "position": "relative",
+                  "textAlign": "left",
+                  "transform": "none",
+                  "transition": "border 0.3s ease-out",
+                  "width": "100%",
+                }
+              }
+            >
+              <div
+                className="button__underlay button__underlay_blue"
+              />
+              <div
+                style={
+                  Object {
+                    "alignItems": "center",
+                    "display": "flex",
+                    "flexDirection": "row",
+                    "height": "100%",
+                    "justifyContent": "center",
+                    "pointerEvents": "none",
+                    "position": "relative",
+                  }
+                }
+              >
+                <div
+                  className="box2_vertical box2_centered box2_centeredChildren"
+                >
+                  <span
+                    className="text_BodySemibold"
+                    style={
+                      Object {
+                        "color": "#3663EA",
+                        "textAlign": "center",
+                        "whiteSpace": "pre",
+                      }
+                    }
+                  >
+                    Configure a proxy
+                  </span>
+                </div>
+              </div>
+            </div>
+            <div
+              style={
+                Object {
+                  "flexShrink": 0,
+                  "height": 8,
+                  "width": 8,
+                }
+              }
+            />
           </div>
         </div>
-        <div
-          className="box2_gap_vertical_large"
-        />
-        <span
-          className="text_BodySmall"
-          style={Object {}}
-        >
-          Send us feedback! Run
-           
-          <span
-            className="text_TerminalInline"
-            style={
-              Object {
-                "cursor": "text",
-                "userSelect": "text",
-              }
-            }
-          >
-            keybase log send
-          </span>
-           
-          from the terminal.
-        </span>
-        <div
-          className="box2_gap_vertical_large"
-        />
-        <span
-          className="text_BodySmallPrimaryLink hover-underline"
-          onClick={[Function]}
-          style={
-            Object {
-              "cursor": "pointer",
-            }
-          }
-        >
-          Configure a Proxy
-        </span>
       </div>
+      <div
+        pointerEvents="box-none"
+        style={
+          Object {
+            "position": "absolute",
+          }
+        }
+      />
     </div>
     <div
       id="modal-root"

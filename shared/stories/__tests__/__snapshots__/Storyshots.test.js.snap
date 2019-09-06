@@ -331827,7 +331827,21 @@ Array [
 
 exports[`Storyshots Provision/Password Error 1`] = `
 Array [
-  <div
+  .emotion-0::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.emotion-0::-webkit-input-placeholder {
+  color: rgba(0,0,0,0.50);
+}
+
+.emotion-0::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+<div
     style={
       Object {
         "height": "100%",
@@ -331836,221 +331850,407 @@ Array [
     }
   >
     <div
-      style={
-        Object {
-          "alignItems": "flex-start",
-          "backgroundColor": "#FFFFFF",
-          "display": "flex",
-          "flex": 1,
-          "flexDirection": "column",
-          "justifyContent": "flex-start",
-          "padding": 64,
-        }
-      }
+      className="box2_vertical box2_fullHeight box2_fullWidth box2_alignItems_center"
     >
       <div
+        className="box2_vertical box2_fullWidth"
         style={
           Object {
-            "alignItems": "center",
-            "alignSelf": "stretch",
-            "display": "flex",
-            "flex": 1,
-            "flexDirection": "column",
-            "height": "100%",
-            "justifyContent": "center",
-            "marginTop": 40,
-            "width": "100%",
+            "backgroundColor": "#FFFFFF",
           }
         }
       >
+        <div
+          className="box2_horizontal box2_fullWidth box2_centeredChildren"
+          style={
+            Object {
+              "paddingBottom": 16,
+              "paddingLeft": 0,
+              "paddingRight": 0,
+              "paddingTop": 12,
+              "position": "relative",
+            }
+          }
+        >
+          <div
+            onClick={[Function]}
+            onMouseDown={[Function]}
+            onMouseUp={[Function]}
+            style={
+              Object {
+                "alignItems": "stretch",
+                "borderRadius": 0,
+                "bottom": 16,
+                "cursor": "pointer",
+                "display": "flex",
+                "flexDirection": "column",
+                "height": undefined,
+                "left": 16,
+                "lineHeight": 0,
+                "minWidth": undefined,
+                "position": "absolute",
+                "textAlign": "left",
+                "transform": "none",
+                "transition": "none",
+              }
+            }
+          >
+            <div
+              className="box2_horizontal box2_centered box2_alignItems_center"
+            >
+              <div>
+                <span
+                  className="icon color_black_50OrWhite_75 icon-gen-iconfont-arrow-left"
+                  style={
+                    Object {
+                      "fontSize": 12,
+                      "position": "relative",
+                      "top": 2,
+                    }
+                  }
+                />
+              </div>
+              <div
+                className="box2_gap_horizontal_xtiny"
+              />
+              <span
+                className="text_Body"
+                style={
+                  Object {
+                    "color": "rgba(0, 0, 0, 0.50)",
+                  }
+                }
+              >
+                Back
+              </span>
+            </div>
+          </div>
+          <span
+            className="text_Header"
+            style={Object {}}
+          >
+            Enter your password
+          </span>
+        </div>
+      </div>
+      <div
+        className="box2_vertical box2_fullWidth box2_alignItems_center"
+        style={
+          Object {
+            "backgroundColor": "#F2F4F7",
+            "flex": 1,
+            "position": "relative",
+          }
+        }
+      >
+        <div
+          className="box2_vertical box2_fullWidth box2_alignItems_center"
+          style={
+            Object {
+              "flex": 1,
+              "paddingBottom": 64,
+              "paddingLeft": 16,
+              "paddingRight": 16,
+              "paddingTop": 64,
+            }
+          }
+        >
+          <div
+            style={
+              Object {
+                "alignItems": "center",
+                "display": "flex",
+                "flexDirection": "column",
+                "height": "auto",
+                "marginTop": 40,
+                "width": 410,
+              }
+            }
+          >
+            <div
+              className="avatar avatar-user-size-96"
+            >
+              <div
+                className="avatar-background avatar-user-size-96"
+              />
+              <div
+                className="avatar-user-image avatar-user-size-96"
+                style={
+                  Object {
+                    "backgroundImage": "-webkit-image-set(url('icons/icon-placeholder-avatar-lighter-192.png') 1x, url('icons/icon-placeholder-avatar-lighter-192.png') 2x, url('icons/icon-placeholder-avatar-lighter-960.png') 3x)",
+                    "opacity": undefined,
+                  }
+                }
+              />
+            </div>
+            <div
+              style={
+                Object {
+                  "alignItems": "stretch",
+                  "alignSelf": "stretch",
+                  "backgroundColor": "rgba(0, 0, 0, 0)",
+                  "borderRadius": 4,
+                  "display": "flex",
+                  "flexDirection": "column",
+                  "marginTop": -48,
+                  "padding": 30,
+                  "paddingTop": 78,
+                }
+              }
+            >
+              <div
+                className="box2_vertical box2_fullWidth"
+                style={
+                  Object {
+                    "width": 400,
+                  }
+                }
+              >
+                <div
+                  className="box2_vertical box2_centered"
+                  style={
+                    Object {
+                      "alignItems": "center",
+                      "backgroundColor": "#FFFFFF",
+                      "borderColor": "rgba(0, 0, 0, 0.10)",
+                      "borderRadius": 4,
+                      "borderStyle": "solid",
+                      "borderWidth": 1,
+                      "height": 52,
+                      "margin": 0,
+                      "position": "relative",
+                      "width": "100%",
+                    }
+                  }
+                >
+                  <div
+                    className="box2_vertical box2_fullHeight box2_fullWidth box2_centeredChildren box2_alignItems_flex-start"
+                    style={
+                      Object {
+                        "position": "absolute",
+                      }
+                    }
+                  >
+                    <span
+                      className="text_BodySmallSemibold"
+                      style={
+                        Object {
+                          "alignSelf": "flex-start",
+                          "color": "rgba(0, 0, 0, 0.50)",
+                          "paddingLeft": 12,
+                          "paddingRight": 12,
+                          "zIndex": 1,
+                        }
+                      }
+                    >
+                      Password
+                    </span>
+                  </div>
+                  <div
+                    className="box2_gap_vertical_xsmall"
+                  />
+                  <input
+                    autoFocus={true}
+                    className="emotion-0"
+                    onBlur={[Function]}
+                    onChange={[Function]}
+                    onCompositionEnd={[Function]}
+                    onCompositionStart={[Function]}
+                    onFocus={[Function]}
+                    onKeyDown={[Function]}
+                    onKeyUp={[Function]}
+                    style={
+                      Object {
+                        "WebkitFontSmoothing": "antialiased",
+                        "backgroundColor": "rgba(0, 0, 0, 0)",
+                        "borderWidth": 0,
+                        "color": "rgba(0, 0, 0, 0.85)",
+                        "flex": 1,
+                        "fontFamily": "Keybase",
+                        "fontSize": 14,
+                        "fontWeight": 600,
+                        "height": 52,
+                        "lineHeight": "unset",
+                        "maxHeight": 52,
+                        "minWidth": 0,
+                        "outline": "none",
+                        "paddingLeft": 12,
+                        "paddingRight": 12,
+                        "textRendering": "optimizeLegibility",
+                        "width": "100%",
+                        "zIndex": 10,
+                      }
+                    }
+                    type="password"
+                    value=""
+                  />
+                </div>
+                <div
+                  className="box2_gap_vertical_xsmall"
+                />
+                <span
+                  className="text_BodySmallSecondaryLink hover-underline"
+                  onClick={[Function]}
+                  style={
+                    Object {
+                      "alignSelf": "flex-end",
+                      "cursor": "pointer",
+                    }
+                  }
+                >
+                  Forgot password?
+                </span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div
+          className="box2_vertical box2_centered"
+          style={
+            Object {
+              "left": 0,
+              "position": "absolute",
+              "right": 0,
+              "top": 0,
+            }
+          }
+        >
+          <div
+            className="box2_horizontal box2_fullWidth"
+            style={
+              Object {
+                "backgroundColor": "#ff4d61",
+                "minHeight": 32,
+              }
+            }
+          >
+            <div
+              className="box2_vertical box2_centered box2_centeredChildren"
+              style={
+                Object {
+                  "flex": 1,
+                  "maxWidth": "100%",
+                  "paddingBottom": 8,
+                  "paddingLeft": 64,
+                  "paddingRight": 64,
+                  "paddingTop": 8,
+                }
+              }
+            >
+              <span
+                className="text_BodySmallSemibold"
+                style={
+                  Object {
+                    "maxWidth": "100%",
+                    "overflowWrap": "break-word",
+                    "textAlign": "center",
+                  }
+                }
+              >
+                <span
+                  className="text_BodySmallSemibold"
+                  style={
+                    Object {
+                      "color": "#FFFFFF",
+                    }
+                  }
+                >
+                  error here!
+                </span>
+              </span>
+            </div>
+          </div>
+        </div>
         <div
           style={
             Object {
               "alignItems": "center",
               "display": "flex",
               "flexDirection": "column",
-              "height": 430,
-              "width": 410,
+              "paddingBottom": 56,
+              "width": "100%",
             }
           }
         >
           <div
-            className="avatar avatar-user-size-128"
-          >
-            <div
-              className="avatar-background avatar-user-size-128"
-            />
-            <div
-              className="avatar-user-image avatar-user-size-128"
-              style={
-                Object {
-                  "backgroundImage": "-webkit-image-set(url('icons/icon-placeholder-avatar-256.png') 1x, url('icons/icon-placeholder-avatar-256.png') 2x, url('icons/icon-placeholder-avatar-960.png') 3x)",
-                  "opacity": undefined,
-                }
+            style={
+              Object {
+                "flexShrink": 0,
+                "height": 8,
+                "width": 8,
               }
-            />
-          </div>
+            }
+          />
           <div
+            className=""
+            onMouseDown={[Function]}
+            onMouseEnter={[Function]}
+            onMouseLeave={[Function]}
+            onMouseUp={[Function]}
             style={
               Object {
                 "alignItems": "center",
-                "alignSelf": "stretch",
-                "backgroundColor": "#FFFFFF",
+                "backgroundColor": "#4C8EFF",
                 "borderRadius": 4,
-                "display": "flex",
+                "display": "inline-block",
                 "flexDirection": "column",
-                "marginTop": -64,
-                "padding": 30,
-                "paddingTop": 94,
+                "flexGrow": 1,
+                "height": 32,
+                "justifyContent": "center",
+                "lineHeight": "inherit",
+                "maxWidth": 460,
+                "minWidth": "100px",
+                "opacity": 0.3,
+                "paddingLeft": 24,
+                "paddingRight": 24,
+                "position": "relative",
+                "textAlign": "left",
+                "transform": "none",
+                "transition": "none",
+                "width": 368,
               }
             }
           >
-            <span
-              className="text_HeaderBig"
-              style={
-                Object {
-                  "color": "#ff6f21",
-                }
-              }
-            >
-              ciphersaurus_rex
-            </span>
             <div
               style={
                 Object {
                   "alignItems": "center",
                   "display": "flex",
-                  "flexDirection": "column",
-                  "marginBottom": 48,
-                  "marginTop": 40,
-                }
-              }
-            >
-              <span
-                className="text_BodySmallSemibold text_center"
-                style={
-                  Object {
-                    "color": "#3663EA",
-                    "display": "block",
-                    "minHeight": "17px",
-                  }
-                }
-              />
-              <input
-                autoFocus={true}
-                onBlur={[Function]}
-                onChange={[Function]}
-                onCompositionEnd={[Function]}
-                onCompositionStart={[Function]}
-                onFocus={[Function]}
-                onKeyDown={[Function]}
-                onKeyUp={[Function]}
-                placeholder="Password"
-                style={
-                  Object {
-                    "WebkitFontSmoothing": "antialiased",
-                    "backgroundColor": "rgba(0, 0, 0, 0)",
-                    "border": "none",
-                    "color": "rgba(0, 0, 0, 0.85)",
-                    "flex": 1,
-                    "fontFamily": "Keybase",
-                    "fontSize": 18,
-                    "fontWeight": 700,
-                    "height": 28,
-                    "lineHeight": "22px",
-                    "maxWidth": 460,
-                    "minWidth": 333,
-                    "outlineWidth": 0,
-                    "textAlign": "center",
-                    "textRendering": "optimizeLegibility",
-                  }
-                }
-                type="password"
-                value=""
-              />
-              <span
-                className="text_BodySmallError text_center"
-                style={
-                  Object {
-                    "marginTop": 4,
-                    "width": "100%",
-                  }
-                }
-              >
-                error here!
-              </span>
-            </div>
-            <div
-              className=""
-              onMouseDown={[Function]}
-              onMouseEnter={[Function]}
-              onMouseLeave={[Function]}
-              onMouseUp={[Function]}
-              style={
-                Object {
-                  "alignItems": "center",
-                  "backgroundColor": "#4C8EFF",
-                  "borderRadius": 4,
-                  "display": "inline-block",
-                  "flexDirection": "column",
-                  "height": 32,
+                  "flexDirection": "row",
+                  "height": "100%",
                   "justifyContent": "center",
-                  "lineHeight": "inherit",
-                  "minWidth": "100px",
-                  "opacity": 0.3,
-                  "paddingLeft": 24,
-                  "paddingRight": 24,
+                  "pointerEvents": "none",
                   "position": "relative",
-                  "textAlign": "left",
-                  "transform": "none",
-                  "transition": "none",
                 }
               }
             >
               <div
-                style={
-                  Object {
-                    "alignItems": "center",
-                    "display": "flex",
-                    "flexDirection": "row",
-                    "height": "100%",
-                    "justifyContent": "center",
-                    "pointerEvents": "none",
-                    "position": "relative",
-                  }
-                }
+                className="box2_vertical box2_centered box2_centeredChildren"
               >
-                <div
-                  className="box2_vertical box2_centered box2_centeredChildren"
-                >
-                  <span
-                    className="text_BodySemibold"
-                    style={
-                      Object {
-                        "color": "#FFFFFF",
-                        "textAlign": "center",
-                        "whiteSpace": "pre",
-                      }
+                <span
+                  className="text_BodySemibold"
+                  style={
+                    Object {
+                      "color": "#FFFFFF",
+                      "textAlign": "center",
+                      "whiteSpace": "pre",
                     }
-                  >
-                    Continue
-                  </span>
-                </div>
+                  }
+                >
+                  Continue
+                </span>
               </div>
             </div>
-            <span
-              className="text_BodySmallSecondaryLink hover-underline"
-              onClick={[Function]}
-              style={
-                Object {
-                  "cursor": "pointer",
-                  "marginTop": 20,
-                }
-              }
-            >
-              Forgot password?
-            </span>
           </div>
+          <div
+            style={
+              Object {
+                "flexShrink": 0,
+                "height": 8,
+                "width": 8,
+              }
+            }
+          />
         </div>
       </div>
     </div>
@@ -332071,7 +332271,21 @@ Array [
 
 exports[`Storyshots Provision/Password None 1`] = `
 Array [
-  <div
+  .emotion-0::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.emotion-0::-webkit-input-placeholder {
+  color: rgba(0,0,0,0.50);
+}
+
+.emotion-0::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+<div
     style={
       Object {
         "height": "100%",
@@ -332080,699 +332294,361 @@ Array [
     }
   >
     <div
-      style={
-        Object {
-          "alignItems": "flex-start",
-          "backgroundColor": "#FFFFFF",
-          "display": "flex",
-          "flex": 1,
-          "flexDirection": "column",
-          "justifyContent": "flex-start",
-          "padding": 64,
-        }
-      }
+      className="box2_vertical box2_fullHeight box2_fullWidth box2_alignItems_center"
     >
       <div
+        className="box2_vertical box2_fullWidth"
         style={
           Object {
-            "alignItems": "center",
-            "alignSelf": "stretch",
-            "display": "flex",
-            "flex": 1,
-            "flexDirection": "column",
-            "height": "100%",
-            "justifyContent": "center",
-            "marginTop": 40,
-            "width": "100%",
+            "backgroundColor": "#FFFFFF",
           }
         }
       >
         <div
+          className="box2_horizontal box2_fullWidth box2_centeredChildren"
           style={
             Object {
-              "alignItems": "center",
-              "display": "flex",
-              "flexDirection": "column",
-              "height": 430,
-              "width": 410,
+              "paddingBottom": 16,
+              "paddingLeft": 0,
+              "paddingRight": 0,
+              "paddingTop": 12,
+              "position": "relative",
             }
           }
         >
           <div
-            className="avatar avatar-user-size-128"
-          >
-            <div
-              className="avatar-background avatar-user-size-128"
-            />
-            <div
-              className="avatar-user-image avatar-user-size-128"
-              style={
-                Object {
-                  "backgroundImage": "-webkit-image-set(url('icons/icon-placeholder-avatar-256.png') 1x, url('icons/icon-placeholder-avatar-256.png') 2x, url('icons/icon-placeholder-avatar-960.png') 3x)",
-                  "opacity": undefined,
-                }
-              }
-            />
-          </div>
-          <div
+            onClick={[Function]}
+            onMouseDown={[Function]}
+            onMouseUp={[Function]}
             style={
               Object {
-                "alignItems": "center",
-                "alignSelf": "stretch",
-                "backgroundColor": "#FFFFFF",
-                "borderRadius": 4,
+                "alignItems": "stretch",
+                "borderRadius": 0,
+                "bottom": 16,
+                "cursor": "pointer",
                 "display": "flex",
                 "flexDirection": "column",
-                "marginTop": -64,
-                "padding": 30,
-                "paddingTop": 94,
+                "height": undefined,
+                "left": 16,
+                "lineHeight": 0,
+                "minWidth": undefined,
+                "position": "absolute",
+                "textAlign": "left",
+                "transform": "none",
+                "transition": "none",
               }
             }
           >
-            <span
-              className="text_HeaderBig"
-              style={
-                Object {
-                  "color": "#ff6f21",
-                }
-              }
-            >
-              ciphersaurus_rex
-            </span>
             <div
-              style={
-                Object {
-                  "alignItems": "center",
-                  "display": "flex",
-                  "flexDirection": "column",
-                  "marginBottom": 48,
-                  "marginTop": 40,
-                }
-              }
+              className="box2_horizontal box2_centered box2_alignItems_center"
             >
-              <span
-                className="text_BodySmallSemibold text_center"
-                style={
-                  Object {
-                    "color": "#3663EA",
-                    "display": "block",
-                    "minHeight": "17px",
+              <div>
+                <span
+                  className="icon color_black_50OrWhite_75 icon-gen-iconfont-arrow-left"
+                  style={
+                    Object {
+                      "fontSize": 12,
+                      "position": "relative",
+                      "top": 2,
+                    }
                   }
-                }
-              />
-              <input
-                autoFocus={true}
-                onBlur={[Function]}
-                onChange={[Function]}
-                onCompositionEnd={[Function]}
-                onCompositionStart={[Function]}
-                onFocus={[Function]}
-                onKeyDown={[Function]}
-                onKeyUp={[Function]}
-                placeholder="Password"
-                style={
-                  Object {
-                    "WebkitFontSmoothing": "antialiased",
-                    "backgroundColor": "rgba(0, 0, 0, 0)",
-                    "border": "none",
-                    "color": "rgba(0, 0, 0, 0.85)",
-                    "flex": 1,
-                    "fontFamily": "Keybase",
-                    "fontSize": 18,
-                    "fontWeight": 700,
-                    "height": 28,
-                    "lineHeight": "22px",
-                    "maxWidth": 460,
-                    "minWidth": 333,
-                    "outlineWidth": 0,
-                    "textAlign": "center",
-                    "textRendering": "optimizeLegibility",
-                  }
-                }
-                type="password"
-                value=""
-              />
-            </div>
-            <div
-              className=""
-              onMouseDown={[Function]}
-              onMouseEnter={[Function]}
-              onMouseLeave={[Function]}
-              onMouseUp={[Function]}
-              style={
-                Object {
-                  "alignItems": "center",
-                  "backgroundColor": "#4C8EFF",
-                  "borderRadius": 4,
-                  "display": "inline-block",
-                  "flexDirection": "column",
-                  "height": 32,
-                  "justifyContent": "center",
-                  "lineHeight": "inherit",
-                  "minWidth": "100px",
-                  "opacity": 0.3,
-                  "paddingLeft": 24,
-                  "paddingRight": 24,
-                  "position": "relative",
-                  "textAlign": "left",
-                  "transform": "none",
-                  "transition": "none",
-                }
-              }
-            >
+                />
+              </div>
               <div
+                className="box2_gap_horizontal_xtiny"
+              />
+              <span
+                className="text_Body"
                 style={
                   Object {
-                    "alignItems": "center",
-                    "display": "flex",
-                    "flexDirection": "row",
-                    "height": "100%",
-                    "justifyContent": "center",
-                    "pointerEvents": "none",
-                    "position": "relative",
+                    "color": "rgba(0, 0, 0, 0.50)",
                   }
                 }
               >
-                <div
-                  className="box2_vertical box2_centered box2_centeredChildren"
-                >
-                  <span
-                    className="text_BodySemibold"
-                    style={
-                      Object {
-                        "color": "#FFFFFF",
-                        "textAlign": "center",
-                        "whiteSpace": "pre",
-                      }
-                    }
-                  >
-                    Continue
-                  </span>
-                </div>
-              </div>
+                Back
+              </span>
             </div>
-            <span
-              className="text_BodySmallSecondaryLink hover-underline"
-              onClick={[Function]}
-              style={
-                Object {
-                  "cursor": "pointer",
-                  "marginTop": 20,
-                }
-              }
-            >
-              Forgot password?
-            </span>
           </div>
+          <span
+            className="text_Header"
+            style={Object {}}
+          >
+            Enter your password
+          </span>
         </div>
       </div>
-    </div>
-    <div
-      id="modal-root"
-    />
-  </div>,
-  <div
-    pointerEvents="box-none"
-    style={
-      Object {
-        "position": "absolute",
-      }
-    }
-  />,
-]
-`;
-
-exports[`Storyshots Provision/Password Show typing 1`] = `
-Array [
-  <div
-    style={
-      Object {
-        "height": "100%",
-        "width": "100%",
-      }
-    }
-  >
-    <div
-      style={
-        Object {
-          "alignItems": "flex-start",
-          "backgroundColor": "#FFFFFF",
-          "display": "flex",
-          "flex": 1,
-          "flexDirection": "column",
-          "justifyContent": "flex-start",
-          "padding": 64,
-        }
-      }
-    >
       <div
+        className="box2_vertical box2_fullWidth box2_alignItems_center"
         style={
           Object {
-            "alignItems": "center",
-            "alignSelf": "stretch",
-            "display": "flex",
+            "backgroundColor": "#F2F4F7",
             "flex": 1,
-            "flexDirection": "column",
-            "height": "100%",
-            "justifyContent": "center",
-            "marginTop": 40,
-            "width": "100%",
+            "position": "relative",
           }
         }
       >
         <div
+          className="box2_vertical box2_fullWidth box2_alignItems_center"
           style={
             Object {
-              "alignItems": "center",
-              "display": "flex",
-              "flexDirection": "column",
-              "height": 430,
-              "width": 410,
+              "flex": 1,
+              "paddingBottom": 64,
+              "paddingLeft": 16,
+              "paddingRight": 16,
+              "paddingTop": 64,
             }
           }
         >
           <div
-            className="avatar avatar-user-size-128"
-          >
-            <div
-              className="avatar-background avatar-user-size-128"
-            />
-            <div
-              className="avatar-user-image avatar-user-size-128"
-              style={
-                Object {
-                  "backgroundImage": "-webkit-image-set(url('icons/icon-placeholder-avatar-256.png') 1x, url('icons/icon-placeholder-avatar-256.png') 2x, url('icons/icon-placeholder-avatar-960.png') 3x)",
-                  "opacity": undefined,
-                }
-              }
-            />
-          </div>
-          <div
             style={
               Object {
                 "alignItems": "center",
-                "alignSelf": "stretch",
-                "backgroundColor": "#FFFFFF",
-                "borderRadius": 4,
                 "display": "flex",
                 "flexDirection": "column",
-                "marginTop": -64,
-                "padding": 30,
-                "paddingTop": 94,
+                "height": "auto",
+                "marginTop": 40,
+                "width": 410,
               }
             }
           >
-            <span
-              className="text_HeaderBig"
-              style={
-                Object {
-                  "color": "#ff6f21",
-                }
-              }
-            >
-              ciphersaurus_rex
-            </span>
             <div
-              style={
-                Object {
-                  "alignItems": "center",
-                  "display": "flex",
-                  "flexDirection": "column",
-                  "marginBottom": 48,
-                  "marginTop": 40,
-                }
-              }
+              className="avatar avatar-user-size-96"
             >
-              <span
-                className="text_BodySmallSemibold text_center"
+              <div
+                className="avatar-background avatar-user-size-96"
+              />
+              <div
+                className="avatar-user-image avatar-user-size-96"
                 style={
                   Object {
-                    "color": "#3663EA",
-                    "display": "block",
-                    "minHeight": "17px",
+                    "backgroundImage": "-webkit-image-set(url('icons/icon-placeholder-avatar-lighter-192.png') 1x, url('icons/icon-placeholder-avatar-lighter-192.png') 2x, url('icons/icon-placeholder-avatar-lighter-960.png') 3x)",
+                    "opacity": undefined,
                   }
                 }
-              >
-                Password
-              </span>
-              <input
-                autoFocus={true}
-                onBlur={[Function]}
-                onChange={[Function]}
-                onCompositionEnd={[Function]}
-                onCompositionStart={[Function]}
-                onFocus={[Function]}
-                onKeyDown={[Function]}
-                onKeyUp={[Function]}
-                placeholder="Password"
-                style={
-                  Object {
-                    "WebkitFontSmoothing": "antialiased",
-                    "backgroundColor": "rgba(0, 0, 0, 0)",
-                    "border": "none",
-                    "color": "rgba(0, 0, 0, 0.85)",
-                    "flex": 1,
-                    "fontFamily": "Keybase",
-                    "fontSize": 18,
-                    "fontWeight": 700,
-                    "height": 28,
-                    "lineHeight": "22px",
-                    "maxWidth": 460,
-                    "minWidth": 333,
-                    "outlineWidth": 0,
-                    "textAlign": "center",
-                    "textRendering": "optimizeLegibility",
-                  }
-                }
-                type="password"
-                value="hunter2"
               />
             </div>
             <div
-              className=""
-              onClick={[Function]}
-              onMouseDown={[Function]}
-              onMouseEnter={[Function]}
-              onMouseLeave={[Function]}
-              onMouseUp={[Function]}
               style={
                 Object {
-                  "alignItems": "center",
-                  "backgroundColor": "#4C8EFF",
+                  "alignItems": "stretch",
+                  "alignSelf": "stretch",
+                  "backgroundColor": "rgba(0, 0, 0, 0)",
                   "borderRadius": 4,
-                  "cursor": "pointer",
-                  "display": "inline-block",
+                  "display": "flex",
                   "flexDirection": "column",
-                  "height": 32,
-                  "justifyContent": "center",
-                  "lineHeight": "inherit",
-                  "minWidth": "100px",
-                  "paddingLeft": 24,
-                  "paddingRight": 24,
-                  "position": "relative",
-                  "textAlign": "left",
-                  "transform": "none",
-                  "transition": "none",
+                  "marginTop": -48,
+                  "padding": 30,
+                  "paddingTop": 78,
                 }
               }
             >
               <div
-                className="button__underlay button__underlay_black10"
-              />
-              <div
+                className="box2_vertical box2_fullWidth"
                 style={
                   Object {
-                    "alignItems": "center",
-                    "display": "flex",
-                    "flexDirection": "row",
-                    "height": "100%",
-                    "justifyContent": "center",
-                    "pointerEvents": "none",
-                    "position": "relative",
+                    "width": 400,
                   }
                 }
               >
                 <div
-                  className="box2_vertical box2_centered box2_centeredChildren"
+                  className="box2_vertical box2_centered"
+                  style={
+                    Object {
+                      "alignItems": "center",
+                      "backgroundColor": "#FFFFFF",
+                      "borderColor": "rgba(0, 0, 0, 0.10)",
+                      "borderRadius": 4,
+                      "borderStyle": "solid",
+                      "borderWidth": 1,
+                      "height": 52,
+                      "margin": 0,
+                      "position": "relative",
+                      "width": "100%",
+                    }
+                  }
                 >
-                  <span
-                    className="text_BodySemibold"
+                  <div
+                    className="box2_vertical box2_fullHeight box2_fullWidth box2_centeredChildren box2_alignItems_flex-start"
                     style={
                       Object {
-                        "color": "#FFFFFF",
-                        "textAlign": "center",
-                        "whiteSpace": "pre",
+                        "position": "absolute",
                       }
                     }
                   >
-                    Continue
-                  </span>
+                    <span
+                      className="text_BodySmallSemibold"
+                      style={
+                        Object {
+                          "alignSelf": "flex-start",
+                          "color": "rgba(0, 0, 0, 0.50)",
+                          "paddingLeft": 12,
+                          "paddingRight": 12,
+                          "zIndex": 1,
+                        }
+                      }
+                    >
+                      Password
+                    </span>
+                  </div>
+                  <div
+                    className="box2_gap_vertical_xsmall"
+                  />
+                  <input
+                    autoFocus={true}
+                    className="emotion-0"
+                    onBlur={[Function]}
+                    onChange={[Function]}
+                    onCompositionEnd={[Function]}
+                    onCompositionStart={[Function]}
+                    onFocus={[Function]}
+                    onKeyDown={[Function]}
+                    onKeyUp={[Function]}
+                    style={
+                      Object {
+                        "WebkitFontSmoothing": "antialiased",
+                        "backgroundColor": "rgba(0, 0, 0, 0)",
+                        "borderWidth": 0,
+                        "color": "rgba(0, 0, 0, 0.85)",
+                        "flex": 1,
+                        "fontFamily": "Keybase",
+                        "fontSize": 14,
+                        "fontWeight": 600,
+                        "height": 52,
+                        "lineHeight": "unset",
+                        "maxHeight": 52,
+                        "minWidth": 0,
+                        "outline": "none",
+                        "paddingLeft": 12,
+                        "paddingRight": 12,
+                        "textRendering": "optimizeLegibility",
+                        "width": "100%",
+                        "zIndex": 10,
+                      }
+                    }
+                    type="password"
+                    value=""
+                  />
                 </div>
+                <div
+                  className="box2_gap_vertical_xsmall"
+                />
+                <span
+                  className="text_BodySmallSecondaryLink hover-underline"
+                  onClick={[Function]}
+                  style={
+                    Object {
+                      "alignSelf": "flex-end",
+                      "cursor": "pointer",
+                    }
+                  }
+                >
+                  Forgot password?
+                </span>
               </div>
             </div>
-            <span
-              className="text_BodySmallSecondaryLink hover-underline"
-              onClick={[Function]}
-              style={
-                Object {
-                  "cursor": "pointer",
-                  "marginTop": 20,
-                }
-              }
-            >
-              Forgot password?
-            </span>
           </div>
         </div>
-      </div>
-    </div>
-    <div
-      id="modal-root"
-    />
-  </div>,
-  <div
-    pointerEvents="box-none"
-    style={
-      Object {
-        "position": "absolute",
-      }
-    }
-  />,
-]
-`;
-
-exports[`Storyshots Provision/Password Show typing error 1`] = `
-Array [
-  <div
-    style={
-      Object {
-        "height": "100%",
-        "width": "100%",
-      }
-    }
-  >
-    <div
-      style={
-        Object {
-          "alignItems": "flex-start",
-          "backgroundColor": "#FFFFFF",
-          "display": "flex",
-          "flex": 1,
-          "flexDirection": "column",
-          "justifyContent": "flex-start",
-          "padding": 64,
-        }
-      }
-    >
-      <div
-        style={
-          Object {
-            "alignItems": "center",
-            "alignSelf": "stretch",
-            "display": "flex",
-            "flex": 1,
-            "flexDirection": "column",
-            "height": "100%",
-            "justifyContent": "center",
-            "marginTop": 40,
-            "width": "100%",
+        <div
+          className="box2_vertical box2_centered"
+          style={
+            Object {
+              "left": 0,
+              "position": "absolute",
+              "right": 0,
+              "top": 0,
+            }
           }
-        }
-      >
+        />
         <div
           style={
             Object {
               "alignItems": "center",
               "display": "flex",
               "flexDirection": "column",
-              "height": 430,
-              "width": 410,
+              "paddingBottom": 56,
+              "width": "100%",
             }
           }
         >
           <div
-            className="avatar avatar-user-size-128"
-          >
-            <div
-              className="avatar-background avatar-user-size-128"
-            />
-            <div
-              className="avatar-user-image avatar-user-size-128"
-              style={
-                Object {
-                  "backgroundImage": "-webkit-image-set(url('icons/icon-placeholder-avatar-256.png') 1x, url('icons/icon-placeholder-avatar-256.png') 2x, url('icons/icon-placeholder-avatar-960.png') 3x)",
-                  "opacity": undefined,
-                }
+            style={
+              Object {
+                "flexShrink": 0,
+                "height": 8,
+                "width": 8,
               }
-            />
-          </div>
+            }
+          />
           <div
+            className=""
+            onMouseDown={[Function]}
+            onMouseEnter={[Function]}
+            onMouseLeave={[Function]}
+            onMouseUp={[Function]}
             style={
               Object {
                 "alignItems": "center",
-                "alignSelf": "stretch",
-                "backgroundColor": "#FFFFFF",
+                "backgroundColor": "#4C8EFF",
                 "borderRadius": 4,
-                "display": "flex",
+                "display": "inline-block",
                 "flexDirection": "column",
-                "marginTop": -64,
-                "padding": 30,
-                "paddingTop": 94,
+                "flexGrow": 1,
+                "height": 32,
+                "justifyContent": "center",
+                "lineHeight": "inherit",
+                "maxWidth": 460,
+                "minWidth": "100px",
+                "opacity": 0.3,
+                "paddingLeft": 24,
+                "paddingRight": 24,
+                "position": "relative",
+                "textAlign": "left",
+                "transform": "none",
+                "transition": "none",
+                "width": 368,
               }
             }
           >
-            <span
-              className="text_HeaderBig"
-              style={
-                Object {
-                  "color": "#ff6f21",
-                }
-              }
-            >
-              ciphersaurus_rex
-            </span>
             <div
               style={
                 Object {
                   "alignItems": "center",
                   "display": "flex",
-                  "flexDirection": "column",
-                  "marginBottom": 48,
-                  "marginTop": 40,
-                }
-              }
-            >
-              <span
-                className="text_BodySmallSemibold text_center"
-                style={
-                  Object {
-                    "color": "#3663EA",
-                    "display": "block",
-                    "minHeight": "17px",
-                  }
-                }
-              >
-                Password
-              </span>
-              <input
-                autoFocus={true}
-                onBlur={[Function]}
-                onChange={[Function]}
-                onCompositionEnd={[Function]}
-                onCompositionStart={[Function]}
-                onFocus={[Function]}
-                onKeyDown={[Function]}
-                onKeyUp={[Function]}
-                placeholder="Password"
-                style={
-                  Object {
-                    "WebkitFontSmoothing": "antialiased",
-                    "backgroundColor": "rgba(0, 0, 0, 0)",
-                    "border": "none",
-                    "color": "rgba(0, 0, 0, 0.85)",
-                    "flex": 1,
-                    "fontFamily": "Keybase",
-                    "fontSize": 18,
-                    "fontWeight": 700,
-                    "height": 28,
-                    "lineHeight": "22px",
-                    "maxWidth": 460,
-                    "minWidth": 333,
-                    "outlineWidth": 0,
-                    "textAlign": "center",
-                    "textRendering": "optimizeLegibility",
-                  }
-                }
-                type="password"
-                value="hunter2"
-              />
-              <span
-                className="text_BodySmallError text_center"
-                style={
-                  Object {
-                    "marginTop": 4,
-                    "width": "100%",
-                  }
-                }
-              >
-                too weak
-              </span>
-            </div>
-            <div
-              className=""
-              onClick={[Function]}
-              onMouseDown={[Function]}
-              onMouseEnter={[Function]}
-              onMouseLeave={[Function]}
-              onMouseUp={[Function]}
-              style={
-                Object {
-                  "alignItems": "center",
-                  "backgroundColor": "#4C8EFF",
-                  "borderRadius": 4,
-                  "cursor": "pointer",
-                  "display": "inline-block",
-                  "flexDirection": "column",
-                  "height": 32,
+                  "flexDirection": "row",
+                  "height": "100%",
                   "justifyContent": "center",
-                  "lineHeight": "inherit",
-                  "minWidth": "100px",
-                  "paddingLeft": 24,
-                  "paddingRight": 24,
+                  "pointerEvents": "none",
                   "position": "relative",
-                  "textAlign": "left",
-                  "transform": "none",
-                  "transition": "none",
                 }
               }
             >
               <div
-                className="button__underlay button__underlay_black10"
-              />
-              <div
-                style={
-                  Object {
-                    "alignItems": "center",
-                    "display": "flex",
-                    "flexDirection": "row",
-                    "height": "100%",
-                    "justifyContent": "center",
-                    "pointerEvents": "none",
-                    "position": "relative",
-                  }
-                }
+                className="box2_vertical box2_centered box2_centeredChildren"
               >
-                <div
-                  className="box2_vertical box2_centered box2_centeredChildren"
-                >
-                  <span
-                    className="text_BodySemibold"
-                    style={
-                      Object {
-                        "color": "#FFFFFF",
-                        "textAlign": "center",
-                        "whiteSpace": "pre",
-                      }
+                <span
+                  className="text_BodySemibold"
+                  style={
+                    Object {
+                      "color": "#FFFFFF",
+                      "textAlign": "center",
+                      "whiteSpace": "pre",
                     }
-                  >
-                    Continue
-                  </span>
-                </div>
+                  }
+                >
+                  Continue
+                </span>
               </div>
             </div>
-            <span
-              className="text_BodySmallSecondaryLink hover-underline"
-              onClick={[Function]}
-              style={
-                Object {
-                  "cursor": "pointer",
-                  "marginTop": 20,
-                }
-              }
-            >
-              Forgot password?
-            </span>
           </div>
+          <div
+            style={
+              Object {
+                "flexShrink": 0,
+                "height": 8,
+                "width": 8,
+              }
+            }
+          />
         </div>
       </div>
     </div>

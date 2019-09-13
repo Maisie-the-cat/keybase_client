@@ -481043,6 +481043,8 @@ Array [
                         <div
                           onClick={[Function]}
                           onMouseDown={[Function]}
+                          onMouseEnter={[Function]}
+                          onMouseLeave={[Function]}
                           onMouseUp={[Function]}
                           style={
                             Object {
@@ -481058,11 +481060,12 @@ Array [
                               "textAlign": "left",
                               "transform": "none",
                               "transition": "none",
+                              "width": "100%",
                             }
                           }
                         >
                           <div
-                            className="box2_horizontal box2_centered"
+                            className="box2_horizontal box2_fullWidth"
                             style={
                               Object {
                                 "alignItems": "center",
@@ -481075,33 +481078,56 @@ Array [
                             }
                           >
                             <div
-                              className="box2_horizontal box2_centered box2_centeredChildren"
                               style={
                                 Object {
-                                  "backgroundColor": "rgba(0, 0, 0, 0.05)",
-                                  "borderRadius": 4,
-                                  "height": 22,
-                                  "paddingLeft": 8,
-                                  "paddingRight": 8,
+                                  "alignItems": "center",
+                                  "flexGrow": 1,
+                                  "height": "100%",
+                                  "position": "relative",
                                 }
                               }
                             >
-                              <span
-                                className="text_BodySmallSemibold"
+                              <div
                                 style={
                                   Object {
-                                    "color": "rgba(0, 0, 0, 0.50)",
+                                    "bottom": 0,
+                                    "left": 0,
+                                    "position": "absolute",
+                                    "right": 0,
+                                    "top": 0,
                                   }
                                 }
                               >
-                                +6 display currencies
-                              </span>
+                                <div
+                                  className="box2_horizontal box2_fullHeight box2_fullWidth box2_centeredChildren"
+                                >
+                                  <span
+                                    className="text_Body"
+                                    style={
+                                      Object {
+                                        "width": "100%",
+                                      }
+                                    }
+                                  >
+                                    Lumens displayed as 
+                                    <span
+                                      className="text_BodyExtrabold"
+                                      style={Object {}}
+                                    >
+                                      CAD
+                                       (
+                                      $
+                                      )
+                                    </span>
+                                  </span>
+                                </div>
+                              </div>
                             </div>
                           </div>
                         </div>
                       </div>
                       <div
-                        className="box2_vertical box2_fullWidth"
+                        className="box2_vertical box2_centered"
                         style={
                           Object {
                             "alignSelf": "stretch",
@@ -481110,54 +481136,279 @@ Array [
                         }
                       >
                         <div
+                          onClick={[Function]}
+                          onMouseDown={[Function]}
+                          onMouseEnter={[Function]}
+                          onMouseLeave={[Function]}
+                          onMouseUp={[Function]}
                           style={
                             Object {
-                              "backgroundColor": "rgba(0, 0, 0, 0.10)",
-                              "flex": 1,
-                              "maxHeight": 1,
-                              "minHeight": 1,
-                            }
-                          }
-                        />
-                      </div>
-                      <div
-                        className="box2_vertical box2_fullWidth"
-                        style={
-                          Object {
-                            "height": 1,
-                          }
-                        }
-                      />
-                      <div
-                        className="box2_vertical box2_fullWidth"
-                        style={
-                          Object {
-                            "alignSelf": "stretch",
-                            "flexShrink": 0,
-                          }
-                        }
-                      >
-                        <div
-                          className="box2_vertical box2_fullWidth"
-                          style={
-                            Object {
-                              "alignItems": "flex-start",
-                              "backgroundColor": "#F7F9FC",
-                              "height": 32,
-                              "justifyContent": "center",
-                              "paddingBottom": 8,
-                              "paddingLeft": 16,
-                              "paddingRight": 16,
-                              "paddingTop": 8,
+                              "alignItems": "stretch",
+                              "borderRadius": 0,
+                              "cursor": "pointer",
+                              "display": "flex",
+                              "flexDirection": "column",
+                              "height": undefined,
+                              "lineHeight": 0,
+                              "minWidth": undefined,
+                              "position": "relative",
+                              "textAlign": "left",
+                              "transform": "none",
+                              "transition": "none",
+                              "width": "100%",
                             }
                           }
                         >
-                          <span
-                            className="text_BodySmallSemibold"
-                            style={Object {}}
+                          <div
+                            className="box2_horizontal box2_fullWidth"
+                            style={
+                              Object {
+                                "alignItems": "center",
+                                "height": 40,
+                                "paddingLeft": 16,
+                                "paddingRight": 16,
+                                "position": "relative",
+                                "width": "100%",
+                              }
+                            }
                           >
-                            Other assets
-                          </span>
+                            <div
+                              style={
+                                Object {
+                                  "alignItems": "center",
+                                  "flexGrow": 1,
+                                  "height": "100%",
+                                  "position": "relative",
+                                }
+                              }
+                            >
+                              <div
+                                style={
+                                  Object {
+                                    "bottom": 0,
+                                    "left": 0,
+                                    "position": "absolute",
+                                    "right": 0,
+                                    "top": 0,
+                                  }
+                                }
+                              >
+                                <div
+                                  className="box2_horizontal box2_fullHeight box2_fullWidth box2_centeredChildren"
+                                >
+                                  <span
+                                    className="text_Body"
+                                    style={
+                                      Object {
+                                        "width": "100%",
+                                      }
+                                    }
+                                  >
+                                    Lumens displayed as 
+                                    <span
+                                      className="text_BodyExtrabold"
+                                      style={Object {}}
+                                    >
+                                      CRC
+                                       (
+                                      ₡
+                                      )
+                                    </span>
+                                  </span>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                      <div
+                        className="box2_vertical box2_centered"
+                        style={
+                          Object {
+                            "alignSelf": "stretch",
+                            "flexShrink": 0,
+                          }
+                        }
+                      >
+                        <div
+                          onClick={[Function]}
+                          onMouseDown={[Function]}
+                          onMouseEnter={[Function]}
+                          onMouseLeave={[Function]}
+                          onMouseUp={[Function]}
+                          style={
+                            Object {
+                              "alignItems": "stretch",
+                              "borderRadius": 0,
+                              "cursor": "pointer",
+                              "display": "flex",
+                              "flexDirection": "column",
+                              "height": undefined,
+                              "lineHeight": 0,
+                              "minWidth": undefined,
+                              "position": "relative",
+                              "textAlign": "left",
+                              "transform": "none",
+                              "transition": "none",
+                              "width": "100%",
+                            }
+                          }
+                        >
+                          <div
+                            className="box2_horizontal box2_fullWidth"
+                            style={
+                              Object {
+                                "alignItems": "center",
+                                "height": 40,
+                                "paddingLeft": 16,
+                                "paddingRight": 16,
+                                "position": "relative",
+                                "width": "100%",
+                              }
+                            }
+                          >
+                            <div
+                              style={
+                                Object {
+                                  "alignItems": "center",
+                                  "flexGrow": 1,
+                                  "height": "100%",
+                                  "position": "relative",
+                                }
+                              }
+                            >
+                              <div
+                                style={
+                                  Object {
+                                    "bottom": 0,
+                                    "left": 0,
+                                    "position": "absolute",
+                                    "right": 0,
+                                    "top": 0,
+                                  }
+                                }
+                              >
+                                <div
+                                  className="box2_horizontal box2_fullHeight box2_fullWidth box2_centeredChildren"
+                                >
+                                  <span
+                                    className="text_Body"
+                                    style={
+                                      Object {
+                                        "width": "100%",
+                                      }
+                                    }
+                                  >
+                                    Lumens displayed as 
+                                    <span
+                                      className="text_BodyExtrabold"
+                                      style={Object {}}
+                                    >
+                                      JPY
+                                       (
+                                      ¥
+                                      )
+                                    </span>
+                                  </span>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                      <div
+                        className="box2_vertical box2_centered"
+                        style={
+                          Object {
+                            "alignSelf": "stretch",
+                            "flexShrink": 0,
+                          }
+                        }
+                      >
+                        <div
+                          onClick={[Function]}
+                          onMouseDown={[Function]}
+                          onMouseEnter={[Function]}
+                          onMouseLeave={[Function]}
+                          onMouseUp={[Function]}
+                          style={
+                            Object {
+                              "alignItems": "stretch",
+                              "borderRadius": 0,
+                              "cursor": "pointer",
+                              "display": "flex",
+                              "flexDirection": "column",
+                              "height": undefined,
+                              "lineHeight": 0,
+                              "minWidth": undefined,
+                              "position": "relative",
+                              "textAlign": "left",
+                              "transform": "none",
+                              "transition": "none",
+                              "width": "100%",
+                            }
+                          }
+                        >
+                          <div
+                            className="box2_horizontal box2_fullWidth"
+                            style={
+                              Object {
+                                "alignItems": "center",
+                                "height": 40,
+                                "paddingLeft": 16,
+                                "paddingRight": 16,
+                                "position": "relative",
+                                "width": "100%",
+                              }
+                            }
+                          >
+                            <div
+                              style={
+                                Object {
+                                  "alignItems": "center",
+                                  "flexGrow": 1,
+                                  "height": "100%",
+                                  "position": "relative",
+                                }
+                              }
+                            >
+                              <div
+                                style={
+                                  Object {
+                                    "bottom": 0,
+                                    "left": 0,
+                                    "position": "absolute",
+                                    "right": 0,
+                                    "top": 0,
+                                  }
+                                }
+                              >
+                                <div
+                                  className="box2_horizontal box2_fullHeight box2_fullWidth box2_centeredChildren"
+                                >
+                                  <span
+                                    className="text_Body"
+                                    style={
+                                      Object {
+                                        "width": "100%",
+                                      }
+                                    }
+                                  >
+                                    Lumens displayed as 
+                                    <span
+                                      className="text_BodyExtrabold"
+                                      style={Object {}}
+                                    >
+                                      FJD
+                                       (
+                                      $
+                                      )
+                                    </span>
+                                  </span>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
                         </div>
                       </div>
                     </div>

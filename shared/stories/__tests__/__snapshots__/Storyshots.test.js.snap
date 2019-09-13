@@ -466450,7 +466450,7 @@ Array [
                         }
                       }
                     >
-                      Public note
+                      Public memo
                     </span>
                     <span
                       className="text_Body"
@@ -467165,7 +467165,7 @@ Lorem ipsum dolor sit amet, consectetur adipisicing elit.
                         }
                       }
                     >
-                      Public note
+                      Public memo
                     </span>
                     <span
                       className="text_Body"
@@ -467903,7 +467903,7 @@ Lorem ipsum dolor sit amet, consectetur adipisicing elit.
                         }
                       }
                     >
-                      Public note
+                      Public memo
                     </span>
                     <span
                       className="text_Body"
@@ -483177,6 +483177,108 @@ Array [
       style={
         Object {
           "backgroundColor": "#ff4d61",
+          "flex": 1,
+          "marginTop": 8,
+          "maxHeight": 1,
+          "minHeight": 1,
+        }
+      }
+    />
+    <div
+      id="modal-root"
+    />
+  </div>,
+  <div
+    pointerEvents="box-none"
+    style={
+      Object {
+        "position": "absolute",
+      }
+    }
+  />,
+]
+`;
+
+exports[`Storyshots Wallets/SendForm/Note and Memo Public memo override from a federated address 1`] = `
+Array [
+  .emotion-0::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.emotion-0::-webkit-input-placeholder {
+  color: rgba(0,0,0,0.20);
+}
+
+.emotion-0::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+<div
+    style={
+      Object {
+        "height": "100%",
+        "width": "100%",
+      }
+    }
+  >
+    <div
+      className="box2_vertical box2_fullWidth"
+      style={
+        Object {
+          "marginTop": 8,
+          "paddingLeft": 16,
+          "paddingRight": 16,
+        }
+      }
+    >
+      <textarea
+        className="emotion-0"
+        onBlur={[Function]}
+        onChange={[Function]}
+        onCompositionEnd={[Function]}
+        onCompositionStart={[Function]}
+        onFocus={[Function]}
+        onKeyDown={[Function]}
+        onKeyUp={[Function]}
+        placeholder="Add a public memo (on Stellar)"
+        readOnly="readonly"
+        rows={2}
+        style={
+          Object {
+            "WebkitFontSmoothing": "antialiased",
+            "backgroundColor": "#FFFFFF",
+            "borderWidth": 0,
+            "color": "#aaaaaa",
+            "fontFamily": "Keybase",
+            "fontSize": 14,
+            "fontWeight": 500,
+            "height": "initial",
+            "lineHeight": "18px",
+            "maxHeight": 108,
+            "minHeight": 36,
+            "outline": "none",
+            "paddingBottom": 0,
+            "paddingTop": 0,
+            "resize": "none",
+            "textRendering": "optimizeLegibility",
+            "width": "100%",
+          }
+        }
+        value="Ref #1234567890"
+      />
+      <span
+        className="text_BodyTiny"
+        style={Object {}}
+      >
+        This memo was provided by the recipient and cannot be changed.
+      </span>
+    </div>
+    <div
+      style={
+        Object {
+          "backgroundColor": "rgba(0, 0, 0, 0.10)",
           "flex": 1,
           "marginTop": 8,
           "maxHeight": 1,

@@ -111931,6 +111931,24 @@ Array [
               </div>
               <div>
                 <span
+                  className="icon color_black_50OrWhite_75 hover_color_blackOrWhite icon-gen-iconfont-skull"
+                  onClick={[Function]}
+                  onMouseEnter={[Function]}
+                  onMouseLeave={[Function]}
+                  style={
+                    Object {
+                      "borderColor": "rgba(0, 0, 0, 0.10)",
+                      "borderStyle": "solid",
+                      "borderWidth": 1,
+                      "cursor": "pointer",
+                      "display": "inline-block",
+                      "margin": 5,
+                    }
+                  }
+                />
+              </div>
+              <div>
+                <span
                   className="icon color_black_50OrWhite_75 hover_color_blackOrWhite icon-gen-iconfont-wave-2"
                   onClick={[Function]}
                   onMouseEnter={[Function]}
@@ -116141,6 +116159,37 @@ Array [
                     draggable={false}
                     onClick={[Function]}
                     srcSet="icons/icon-search-twitter-inactive-32.png 1x, icons/icon-search-twitter-inactive-32@2x.png 2x"
+                    style={
+                      Object {
+                        "cursor": "pointer",
+                        "userSelect": "none",
+                      }
+                    }
+                    title="hint text"
+                  />
+                </span>
+              </div>
+              <div>
+                <span
+                  className="icon color_black_50OrWhite_75 hover_color_blackOrWhite icon-gen-icon-skull-32"
+                  onClick={[Function]}
+                  onMouseEnter={[Function]}
+                  onMouseLeave={[Function]}
+                  style={
+                    Object {
+                      "borderColor": "rgba(0, 0, 0, 0.10)",
+                      "borderStyle": "solid",
+                      "borderWidth": 1,
+                      "cursor": "pointer",
+                      "display": "inline-block",
+                      "margin": 5,
+                    }
+                  }
+                >
+                  <img
+                    draggable={false}
+                    onClick={[Function]}
+                    srcSet="icons/icon-skull-32.png 1x, icons/icon-skull-32@2x.png 2x"
                     style={
                       Object {
                         "cursor": "pointer",
@@ -334480,10 +334529,10 @@ Array [
           style={
             Object {
               "flex": 1,
-              "paddingBottom": 64,
-              "paddingLeft": 16,
-              "paddingRight": 16,
-              "paddingTop": 64,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "paddingRight": 0,
+              "paddingTop": 0,
             }
           }
         >
@@ -334526,16 +334575,30 @@ Array [
                     }
                   }
                 >
-                  <span
-                    className="text_Body text_center"
+                  <div
+                    className="box2_vertical box2_centered"
                     style={
                       Object {
                         "paddingBottom": 16,
                       }
                     }
                   >
-                    For security reasons, you need to authorize with an existing device. Which of your existing devices would you like to use?
-                  </span>
+                    <span
+                      className="text_Body text_center"
+                      style={Object {}}
+                    >
+                      For security reasons, you need to authorize this 
+                      computer
+                       
+                      with another device or a paper key.
+                    </span>
+                    <span
+                      className="text_Body text_center"
+                      style={Object {}}
+                    >
+                      Which do you have handy?
+                    </span>
+                  </div>
                   <div
                     className="ReactListMock"
                   >
@@ -334644,7 +334707,12 @@ Array [
                                     style={Object {}}
                                   >
                                     iphone
-                                    
+                                  </span>
+                                  <span
+                                    className="text_BodySmall"
+                                    style={Object {}}
+                                  >
+                                    Phone
                                   </span>
                                 </div>
                               </div>
@@ -334786,7 +334854,12 @@ Array [
                                     style={Object {}}
                                   >
                                     Home Computer
-                                    
+                                  </span>
+                                  <span
+                                    className="text_BodySmall"
+                                    style={Object {}}
+                                  >
+                                    Computer
                                   </span>
                                 </div>
                               </div>
@@ -334928,7 +335001,12 @@ Array [
                                     style={Object {}}
                                   >
                                     Android Nexus 5x
-                                    
+                                  </span>
+                                  <span
+                                    className="text_BodySmall"
+                                    style={Object {}}
+                                  >
+                                    Phone
                                   </span>
                                 </div>
                               </div>
@@ -335070,7 +335148,6 @@ Array [
                                     style={Object {}}
                                   >
                                     Tuba Contest
-                                    ...
                                   </span>
                                   <span
                                     className="text_BodySmall"
@@ -335100,54 +335177,156 @@ Array [
                       </div>
                     </div>
                     <div
-                      className="box2_vertical box2_centered"
-                      style={
-                        Object {
-                          "paddingLeft": 16,
-                          "paddingRight": 16,
-                          "paddingTop": 16,
-                        }
-                      }
+                      className="box2_vertical box2_fullWidth"
                     >
-                      <div
-                        className="box2_horizontal box2_fullWidth"
-                      >
-                        <div>
-                          <span
-                            className="icon color_black_50OrWhite_75 icon-gen-iconfont-wrenches"
-                          />
-                        </div>
-                        <div
-                          className="box2_gap_horizontal_tiny"
-                        />
-                        <span
-                          className="text_BodySmallSemibold"
-                          style={Object {}}
-                        >
-                          Troubleshooting
-                        </span>
-                      </div>
-                      <div
-                        className="box2_gap_vertical_small"
-                      />
                       <span
-                        className="text_BodySemibold"
-                        style={Object {}}
+                        className="text_BodySmall"
+                        style={
+                          Object {
+                            "backgroundColor": "#F2F4F7",
+                            "color": "rgba(0, 0, 0, 0.50)",
+                            "paddingBottom": 12,
+                            "paddingLeft": 12,
+                            "paddingRight": 12,
+                            "paddingTop": 12,
+                          }
+                        }
                       >
-                        If you have lost all of your devices, or if you uninstalled Keybase from all of them, you can
-                         
-                        <span
-                          className="text_BodySemiboldLink hover-underline"
-                          onClick={[Function]}
+                        or
+                      </span>
+                      <div
+                        onClick={[Function]}
+                        onMouseDown={[Function]}
+                        onMouseUp={[Function]}
+                        style={
+                          Object {
+                            "alignItems": "stretch",
+                            "borderRadius": 0,
+                            "cursor": "pointer",
+                            "display": "flex",
+                            "flexDirection": "column",
+                            "flexShrink": 0,
+                            "height": undefined,
+                            "lineHeight": 0,
+                            "minHeight": 48,
+                            "minWidth": undefined,
+                            "position": "relative",
+                            "textAlign": "left",
+                            "transform": "none",
+                            "transition": "none",
+                            "width": "100%",
+                          }
+                        }
+                      >
+                        <div
+                          className="box2_horizontal box2_fullWidth listItem2"
                           style={
                             Object {
-                              "cursor": "pointer",
+                              "alignItems": "center",
+                              "minHeight": 48,
+                              "position": "relative",
                             }
                           }
                         >
-                          reset your account.
-                        </span>
-                      </span>
+                          <div
+                            className="box2_vertical box2_centered box2_centeredChildren box2_alignSelf_flex-start"
+                            style={
+                              Object {
+                                "minHeight": 48,
+                                "position": "absolute",
+                                "width": 56,
+                              }
+                            }
+                          >
+                            <img
+                              draggable={false}
+                              srcSet="icons/icon-skull-32.png 1x, icons/icon-skull-32@2x.png 2x"
+                              style={
+                                Object {
+                                  "userSelect": "none",
+                                }
+                              }
+                            />
+                          </div>
+                          <div
+                            className="box2_horizontal box2_centered"
+                            style={
+                              Object {
+                                "flexGrow": 1,
+                                "marginLeft": 56,
+                                "minHeight": 48,
+                                "position": "relative",
+                              }
+                            }
+                          >
+                            <div
+                              style={
+                                Object {
+                                  "flexGrow": 1,
+                                  "position": "relative",
+                                }
+                              }
+                            >
+                              <div
+                                style={
+                                  Object {
+                                    "bottom": 0,
+                                    "left": 0,
+                                    "position": "absolute",
+                                    "right": 0,
+                                    "top": 0,
+                                  }
+                                }
+                              >
+                                <div
+                                  className="box2_horizontal box2_fullHeight"
+                                  style={
+                                    Object {
+                                      "alignItems": "center",
+                                      "flexGrow": 1,
+                                      "flexShrink": 1,
+                                      "justifyContent": "flex-start",
+                                      "maxWidth": "100%",
+                                      "position": "relative",
+                                    }
+                                  }
+                                >
+                                  <div
+                                    className="box2_vertical box2_fullWidth"
+                                  >
+                                    <span
+                                      className="text_BodySemibold"
+                                      style={Object {}}
+                                    >
+                                      I lost all my devices/paper keys
+                                    </span>
+                                    <span
+                                      className="text_BodySmall"
+                                      style={Object {}}
+                                    >
+                                      Reset your account
+                                    </span>
+                                  </div>
+                                </div>
+                              </div>
+                            </div>
+                            <div
+                              className="box2_horizontal box2_centered box2_alignSelf_flex-start"
+                              style={
+                                Object {
+                                  "alignItems": "center",
+                                  "flexGrow": 0,
+                                  "flexShrink": 0,
+                                  "justifyContent": "flex-start",
+                                  "marginRight": 8,
+                                  "minHeight": 48,
+                                  "position": "relative",
+                                }
+                              }
+                            />
+                          </div>
+                        </div>
+                      </div>
                     </div>
                   </div>
                 </div>
@@ -335284,10 +335463,10 @@ Array [
           style={
             Object {
               "flex": 1,
-              "paddingBottom": 64,
-              "paddingLeft": 16,
-              "paddingRight": 16,
-              "paddingTop": 64,
+              "paddingBottom": 0,
+              "paddingLeft": 0,
+              "paddingRight": 0,
+              "paddingTop": 0,
             }
           }
         >
@@ -335330,16 +335509,30 @@ Array [
                     }
                   }
                 >
-                  <span
-                    className="text_Body text_center"
+                  <div
+                    className="box2_vertical box2_centered"
                     style={
                       Object {
                         "paddingBottom": 16,
                       }
                     }
                   >
-                    For security reasons, you need to authorize with an existing device. Which of your existing devices would you like to use?
-                  </span>
+                    <span
+                      className="text_Body text_center"
+                      style={Object {}}
+                    >
+                      For security reasons, you need to authorize this 
+                      computer
+                       
+                      with another device or a paper key.
+                    </span>
+                    <span
+                      className="text_Body text_center"
+                      style={Object {}}
+                    >
+                      Which do you have handy?
+                    </span>
+                  </div>
                   <div
                     className="ReactListMock"
                   >
@@ -335448,7 +335641,12 @@ Array [
                                     style={Object {}}
                                   >
                                     name: 0
-                                    
+                                  </span>
+                                  <span
+                                    className="text_BodySmall"
+                                    style={Object {}}
+                                  >
+                                    Computer
                                   </span>
                                 </div>
                               </div>
@@ -335590,7 +335788,12 @@ Array [
                                     style={Object {}}
                                   >
                                     name: 1
-                                    
+                                  </span>
+                                  <span
+                                    className="text_BodySmall"
+                                    style={Object {}}
+                                  >
+                                    Phone
                                   </span>
                                 </div>
                               </div>
@@ -335732,7 +335935,6 @@ Array [
                                     style={Object {}}
                                   >
                                     name: 2
-                                    ...
                                   </span>
                                   <span
                                     className="text_BodySmall"
@@ -335880,7 +336082,12 @@ Array [
                                     style={Object {}}
                                   >
                                     name: 3
-                                    
+                                  </span>
+                                  <span
+                                    className="text_BodySmall"
+                                    style={Object {}}
+                                  >
+                                    Computer
                                   </span>
                                 </div>
                               </div>
@@ -336022,7 +336229,12 @@ Array [
                                     style={Object {}}
                                   >
                                     name: 4
-                                    
+                                  </span>
+                                  <span
+                                    className="text_BodySmall"
+                                    style={Object {}}
+                                  >
+                                    Phone
                                   </span>
                                 </div>
                               </div>
@@ -336164,7 +336376,6 @@ Array [
                                     style={Object {}}
                                   >
                                     name: 5
-                                    ...
                                   </span>
                                   <span
                                     className="text_BodySmall"
@@ -336312,7 +336523,12 @@ Array [
                                     style={Object {}}
                                   >
                                     name: 6
-                                    
+                                  </span>
+                                  <span
+                                    className="text_BodySmall"
+                                    style={Object {}}
+                                  >
+                                    Computer
                                   </span>
                                 </div>
                               </div>
@@ -336454,7 +336670,12 @@ Array [
                                     style={Object {}}
                                   >
                                     name: 7
-                                    
+                                  </span>
+                                  <span
+                                    className="text_BodySmall"
+                                    style={Object {}}
+                                  >
+                                    Phone
                                   </span>
                                 </div>
                               </div>
@@ -336596,7 +336817,6 @@ Array [
                                     style={Object {}}
                                   >
                                     name: 8
-                                    ...
                                   </span>
                                   <span
                                     className="text_BodySmall"
@@ -336744,7 +336964,12 @@ Array [
                                     style={Object {}}
                                   >
                                     name: 9
-                                    
+                                  </span>
+                                  <span
+                                    className="text_BodySmall"
+                                    style={Object {}}
+                                  >
+                                    Computer
                                   </span>
                                 </div>
                               </div>

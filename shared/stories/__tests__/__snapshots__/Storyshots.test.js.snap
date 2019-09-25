@@ -27701,21 +27701,16 @@ Array [
 
 exports[`Storyshots Chat/Conversation/Input Can’t write 1`] = `
 Array [
-  .emotion-0:hover .timer,
-.emotion-0.expanded .timer {
-  color: rgba(0,0,0,0.85);
-}
-
-.emotion-1::-webkit-inner-spin-button {
+  .emotion-0::-webkit-inner-spin-button {
   -webkit-appearance: none;
   margin: 0;
 }
 
-.emotion-1::-webkit-input-placeholder {
+.emotion-0::-webkit-input-placeholder {
   color: rgba(0,0,0,0.50);
 }
 
-.emotion-1::-webkit-outer-spin-button {
+.emotion-0::-webkit-outer-spin-button {
   -webkit-appearance: none;
   margin: 0;
 }
@@ -27784,42 +27779,6 @@ Array [
               }
             }
           >
-            <div
-              className=" emotion-0"
-              onClick={[Function]}
-              style={
-                Object {
-                  "alignItems": "center",
-                  "alignSelf": "stretch",
-                  "borderBottomLeftRadius": 3,
-                  "borderRight": "1px solid rgba(0, 0, 0, 0.20)",
-                  "borderTopLeftRadius": 3,
-                  "display": "flex",
-                  "flexDirection": "column",
-                  "justifyContent": "center",
-                  "textAlign": "center",
-                  "width": 32,
-                }
-              }
-            >
-              <div
-                style={
-                  Object {
-                    "display": "flex",
-                  }
-                }
-              >
-                <span
-                  className="icon color_black_50OrWhite_75 icon-gen-iconfont-timer timer"
-                  style={
-                    Object {
-                      "color": "rgba(0, 0, 0, 0.20)",
-                      "padding": 4,
-                    }
-                  }
-                />
-              </div>
-            </div>
             <input
               multiple={true}
               onChange={[Function]}
@@ -27845,7 +27804,7 @@ Array [
             >
               <textarea
                 autoFocus={false}
-                className="mousetrap emotion-1"
+                className="mousetrap emotion-0"
                 onBlur={[Function]}
                 onChange={[Function]}
                 onCompositionEnd={[Function]}
@@ -27853,7 +27812,7 @@ Array [
                 onFocus={[Function]}
                 onKeyDown={[Function]}
                 onKeyUp={[Function]}
-                placeholder="You must be at least an admin to post"
+                placeholder="You must be at least an admin to post."
                 readOnly="readonly"
                 rows={1}
                 style={

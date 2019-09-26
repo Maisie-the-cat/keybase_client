@@ -28193,12 +28193,7 @@ Array [
 
 exports[`Storyshots Chat/Conversation/Input Exploding 1`] = `
 Array [
-  .emotion-0:hover .timer,
-.emotion-0.expanded .timer {
-  color: rgba(0,0,0,0.85);
-}
-
-.emotion-1::-webkit-inner-spin-button {
+  .emotion-1::-webkit-inner-spin-button {
   -webkit-appearance: none;
   margin: 0;
 }
@@ -28210,6 +28205,11 @@ Array [
 .emotion-1::-webkit-outer-spin-button {
   -webkit-appearance: none;
   margin: 0;
+}
+
+.emotion-0:hover .timer,
+.emotion-0.expanded .timer {
+  color: rgba(0,0,0,0.85);
 }
 
 <div
@@ -28525,12 +28525,7 @@ Array [
 
 exports[`Storyshots Chat/Conversation/Input Normal 1`] = `
 Array [
-  .emotion-0:hover .timer,
-.emotion-0.expanded .timer {
-  color: rgba(0,0,0,0.85);
-}
-
-.emotion-1::-webkit-inner-spin-button {
+  .emotion-1::-webkit-inner-spin-button {
   -webkit-appearance: none;
   margin: 0;
 }
@@ -28542,6 +28537,11 @@ Array [
 .emotion-1::-webkit-outer-spin-button {
   -webkit-appearance: none;
   margin: 0;
+}
+
+.emotion-0:hover .timer,
+.emotion-0.expanded .timer {
+  color: rgba(0,0,0,0.85);
 }
 
 <div
@@ -28857,12 +28857,7 @@ Array [
 
 exports[`Storyshots Chat/Conversation/Input Pending waiting 1`] = `
 Array [
-  .emotion-0:hover .timer,
-.emotion-0.expanded .timer {
-  color: rgba(0,0,0,0.85);
-}
-
-.emotion-1::-webkit-inner-spin-button {
+  .emotion-1::-webkit-inner-spin-button {
   -webkit-appearance: none;
   margin: 0;
 }
@@ -28874,6 +28869,11 @@ Array [
 .emotion-1::-webkit-outer-spin-button {
   -webkit-appearance: none;
   margin: 0;
+}
+
+.emotion-0:hover .timer,
+.emotion-0.expanded .timer {
+  color: rgba(0,0,0,0.85);
 }
 
 <div
@@ -83300,7 +83300,21 @@ Array [
 
 exports[`Storyshots Chat/Teams ManageChannels - Unsaved Subscription 1`] = `
 Array [
-  <div
+  .emotion-0::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.emotion-0::-webkit-input-placeholder {
+  color: rgba(0,0,0,0.50);
+}
+
+.emotion-0::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+<div
     style={
       Object {
         "height": "100%",
@@ -83444,6 +83458,115 @@ Array [
                  
                 chat channels
               </span>
+              <div
+                className="box2_horizontal box2_fullWidth"
+                style={
+                  Object {
+                    "paddingBottom": 8,
+                    "paddingLeft": 24,
+                    "paddingRight": 24,
+                  }
+                }
+              >
+                <div
+                  onClick={[Function]}
+                  onMouseDown={[Function]}
+                  onMouseEnter={[Function]}
+                  onMouseLeave={[Function]}
+                  onMouseOver={[Function]}
+                  onMouseUp={[Function]}
+                  style={
+                    Object {
+                      "WebkitAppRegion": "no-drag",
+                      "alignItems": "center",
+                      "backgroundColor": "rgba(0, 0, 0, 0.10)",
+                      "borderRadius": 4,
+                      "cursor": "text",
+                      "display": "flex",
+                      "flexDirection": "row",
+                      "flexGrow": 1,
+                      "flexShrink": 1,
+                      "height": 32,
+                      "justifyContent": "center",
+                      "lineHeight": 0,
+                      "minWidth": undefined,
+                      "paddingLeft": 12,
+                      "paddingRight": 12,
+                      "position": "relative",
+                      "textAlign": "left",
+                      "transform": "none",
+                      "transition": "none",
+                    }
+                  }
+                >
+                  <div
+                    style={
+                      Object {
+                        "marginTop": 2,
+                      }
+                    }
+                  >
+                    <span
+                      className="icon color_black_50OrWhite_75 icon-gen-iconfont-search"
+                      style={
+                        Object {
+                          "marginRight": 8,
+                        }
+                      }
+                    />
+                  </div>
+                  <div
+                    className="box2_horizontal box2_centered"
+                    style={
+                      Object {
+                        "alignItems": "center",
+                        "backgroundColor": "rgba(0, 0, 0, 0)",
+                        "borderColor": "rgba(0, 0, 0, 0.10)",
+                        "borderRadius": 4,
+                        "borderStyle": "solid",
+                        "borderWidth": 0,
+                        "flexGrow": 1,
+                        "flexShrink": 1,
+                        "margin": 0,
+                        "padding": 4,
+                        "paddingLeft": 0,
+                        "paddingRight": 0,
+                        "width": "100%",
+                      }
+                    }
+                  >
+                    <input
+                      className="emotion-0"
+                      onBlur={[Function]}
+                      onChange={[Function]}
+                      onCompositionEnd={[Function]}
+                      onCompositionStart={[Function]}
+                      onFocus={[Function]}
+                      onKeyDown={[Function]}
+                      onKeyUp={[Function]}
+                      placeholder="Search channels in stripe.usa (undefinedF)"
+                      style={
+                        Object {
+                          "WebkitFontSmoothing": "antialiased",
+                          "backgroundColor": "rgba(0, 0, 0, 0)",
+                          "borderWidth": 0,
+                          "color": "rgba(0, 0, 0, 0.85)",
+                          "flex": 1,
+                          "fontFamily": "Keybase",
+                          "fontSize": 14,
+                          "fontWeight": 600,
+                          "lineHeight": "unset",
+                          "minWidth": 0,
+                          "outline": "none",
+                          "textRendering": "optimizeLegibility",
+                          "width": 0,
+                        }
+                      }
+                      value=""
+                    />
+                  </div>
+                </div>
+              </div>
               <div
                 className=""
                 style={
@@ -84724,7 +84847,21 @@ Array [
 
 exports[`Storyshots Chat/Teams ManageChannels - no channels 1`] = `
 Array [
-  <div
+  .emotion-0::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.emotion-0::-webkit-input-placeholder {
+  color: rgba(0,0,0,0.50);
+}
+
+.emotion-0::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+<div
     style={
       Object {
         "height": "100%",
@@ -84903,6 +85040,115 @@ Array [
                 }
               />
               <div
+                className="box2_horizontal box2_fullWidth"
+                style={
+                  Object {
+                    "paddingBottom": 8,
+                    "paddingLeft": 24,
+                    "paddingRight": 24,
+                  }
+                }
+              >
+                <div
+                  onClick={[Function]}
+                  onMouseDown={[Function]}
+                  onMouseEnter={[Function]}
+                  onMouseLeave={[Function]}
+                  onMouseOver={[Function]}
+                  onMouseUp={[Function]}
+                  style={
+                    Object {
+                      "WebkitAppRegion": "no-drag",
+                      "alignItems": "center",
+                      "backgroundColor": "rgba(0, 0, 0, 0.10)",
+                      "borderRadius": 4,
+                      "cursor": "text",
+                      "display": "flex",
+                      "flexDirection": "row",
+                      "flexGrow": 1,
+                      "flexShrink": 1,
+                      "height": 32,
+                      "justifyContent": "center",
+                      "lineHeight": 0,
+                      "minWidth": undefined,
+                      "paddingLeft": 12,
+                      "paddingRight": 12,
+                      "position": "relative",
+                      "textAlign": "left",
+                      "transform": "none",
+                      "transition": "none",
+                    }
+                  }
+                >
+                  <div
+                    style={
+                      Object {
+                        "marginTop": 2,
+                      }
+                    }
+                  >
+                    <span
+                      className="icon color_black_50OrWhite_75 icon-gen-iconfont-search"
+                      style={
+                        Object {
+                          "marginRight": 8,
+                        }
+                      }
+                    />
+                  </div>
+                  <div
+                    className="box2_horizontal box2_centered"
+                    style={
+                      Object {
+                        "alignItems": "center",
+                        "backgroundColor": "rgba(0, 0, 0, 0)",
+                        "borderColor": "rgba(0, 0, 0, 0.10)",
+                        "borderRadius": 4,
+                        "borderStyle": "solid",
+                        "borderWidth": 0,
+                        "flexGrow": 1,
+                        "flexShrink": 1,
+                        "margin": 0,
+                        "padding": 4,
+                        "paddingLeft": 0,
+                        "paddingRight": 0,
+                        "width": "100%",
+                      }
+                    }
+                  >
+                    <input
+                      className="emotion-0"
+                      onBlur={[Function]}
+                      onChange={[Function]}
+                      onCompositionEnd={[Function]}
+                      onCompositionStart={[Function]}
+                      onFocus={[Function]}
+                      onKeyDown={[Function]}
+                      onKeyUp={[Function]}
+                      placeholder="Search channels in stripe.usa (undefinedF)"
+                      style={
+                        Object {
+                          "WebkitFontSmoothing": "antialiased",
+                          "backgroundColor": "rgba(0, 0, 0, 0)",
+                          "borderWidth": 0,
+                          "color": "rgba(0, 0, 0, 0.85)",
+                          "flex": 1,
+                          "fontFamily": "Keybase",
+                          "fontSize": 14,
+                          "fontWeight": 600,
+                          "lineHeight": "unset",
+                          "minWidth": 0,
+                          "outline": "none",
+                          "textRendering": "optimizeLegibility",
+                          "width": 0,
+                        }
+                      }
+                      value=""
+                    />
+                  </div>
+                </div>
+              </div>
+              <div
                 className=""
                 style={
                   Object {
@@ -85080,11 +85326,25 @@ Array [
 
 exports[`Storyshots Chat/Teams ManageChannels 1`] = `
 Array [
-  .emotion-0 {
+  .emotion-0::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.emotion-0::-webkit-input-placeholder {
+  color: rgba(0,0,0,0.50);
+}
+
+.emotion-0::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.emotion-1 {
   opacity: 0;
 }
 
-.channel-row:hover .emotion-0 {
+.channel-row:hover .emotion-1 {
   opacity: 1;
 }
 
@@ -85270,6 +85530,115 @@ Array [
                 chat channels
               </span>
               <div
+                className="box2_horizontal box2_fullWidth"
+                style={
+                  Object {
+                    "paddingBottom": 8,
+                    "paddingLeft": 24,
+                    "paddingRight": 24,
+                  }
+                }
+              >
+                <div
+                  onClick={[Function]}
+                  onMouseDown={[Function]}
+                  onMouseEnter={[Function]}
+                  onMouseLeave={[Function]}
+                  onMouseOver={[Function]}
+                  onMouseUp={[Function]}
+                  style={
+                    Object {
+                      "WebkitAppRegion": "no-drag",
+                      "alignItems": "center",
+                      "backgroundColor": "rgba(0, 0, 0, 0.10)",
+                      "borderRadius": 4,
+                      "cursor": "text",
+                      "display": "flex",
+                      "flexDirection": "row",
+                      "flexGrow": 1,
+                      "flexShrink": 1,
+                      "height": 32,
+                      "justifyContent": "center",
+                      "lineHeight": 0,
+                      "minWidth": undefined,
+                      "paddingLeft": 12,
+                      "paddingRight": 12,
+                      "position": "relative",
+                      "textAlign": "left",
+                      "transform": "none",
+                      "transition": "none",
+                    }
+                  }
+                >
+                  <div
+                    style={
+                      Object {
+                        "marginTop": 2,
+                      }
+                    }
+                  >
+                    <span
+                      className="icon color_black_50OrWhite_75 icon-gen-iconfont-search"
+                      style={
+                        Object {
+                          "marginRight": 8,
+                        }
+                      }
+                    />
+                  </div>
+                  <div
+                    className="box2_horizontal box2_centered"
+                    style={
+                      Object {
+                        "alignItems": "center",
+                        "backgroundColor": "rgba(0, 0, 0, 0)",
+                        "borderColor": "rgba(0, 0, 0, 0.10)",
+                        "borderRadius": 4,
+                        "borderStyle": "solid",
+                        "borderWidth": 0,
+                        "flexGrow": 1,
+                        "flexShrink": 1,
+                        "margin": 0,
+                        "padding": 4,
+                        "paddingLeft": 0,
+                        "paddingRight": 0,
+                        "width": "100%",
+                      }
+                    }
+                  >
+                    <input
+                      className="emotion-0"
+                      onBlur={[Function]}
+                      onChange={[Function]}
+                      onCompositionEnd={[Function]}
+                      onCompositionStart={[Function]}
+                      onFocus={[Function]}
+                      onKeyDown={[Function]}
+                      onKeyUp={[Function]}
+                      placeholder="Search channels in stripe.usa (undefinedF)"
+                      style={
+                        Object {
+                          "WebkitFontSmoothing": "antialiased",
+                          "backgroundColor": "rgba(0, 0, 0, 0)",
+                          "borderWidth": 0,
+                          "color": "rgba(0, 0, 0, 0.85)",
+                          "flex": 1,
+                          "fontFamily": "Keybase",
+                          "fontSize": 14,
+                          "fontWeight": 600,
+                          "lineHeight": "unset",
+                          "minWidth": 0,
+                          "outline": "none",
+                          "textRendering": "optimizeLegibility",
+                          "width": 0,
+                        }
+                      }
+                      value=""
+                    />
+                  </div>
+                </div>
+              </div>
+              <div
                 className=""
                 style={
                   Object {
@@ -85436,7 +85805,7 @@ Array [
                           </span>
                         </div>
                         <div
-                          className="emotion-0"
+                          className="emotion-1"
                           onClick={[Function]}
                           style={
                             Object {
@@ -85621,7 +85990,7 @@ Array [
                           </span>
                         </div>
                         <div
-                          className="emotion-0"
+                          className="emotion-1"
                           onClick={[Function]}
                           style={
                             Object {
@@ -85807,7 +86176,7 @@ Array [
                           </span>
                         </div>
                         <div
-                          className="emotion-0"
+                          className="emotion-1"
                           onClick={[Function]}
                           style={
                             Object {
@@ -85993,7 +86362,7 @@ Array [
                           </span>
                         </div>
                         <div
-                          className="emotion-0"
+                          className="emotion-1"
                           onClick={[Function]}
                           style={
                             Object {
@@ -86179,7 +86548,7 @@ Array [
                           </span>
                         </div>
                         <div
-                          className="emotion-0"
+                          className="emotion-1"
                           onClick={[Function]}
                           style={
                             Object {
@@ -86364,7 +86733,7 @@ Array [
                           </span>
                         </div>
                         <div
-                          className="emotion-0"
+                          className="emotion-1"
                           onClick={[Function]}
                           style={
                             Object {
@@ -86549,7 +86918,7 @@ Array [
                           </span>
                         </div>
                         <div
-                          className="emotion-0"
+                          className="emotion-1"
                           onClick={[Function]}
                           style={
                             Object {
@@ -323842,7 +324211,21 @@ Array [
 
 exports[`Storyshots Provision/ForgotUsername Error 1`] = `
 Array [
-  .emotion-2 {
+  .emotion-1::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.emotion-1::-webkit-input-placeholder {
+  color: rgba(0,0,0,0.50);
+}
+
+.emotion-1::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.emotion-2 {
   -webkit-transition: background 0.1s ease-out;
   transition: background 0.1s ease-out;
   border-radius: 100%;
@@ -323874,20 +324257,6 @@ Array [
 
 .emotion-0:hover {
   border: solid 1px #4C8EFF;
-}
-
-.emotion-1::-webkit-inner-spin-button {
-  -webkit-appearance: none;
-  margin: 0;
-}
-
-.emotion-1::-webkit-input-placeholder {
-  color: rgba(0,0,0,0.50);
-}
-
-.emotion-1::-webkit-outer-spin-button {
-  -webkit-appearance: none;
-  margin: 0;
 }
 
 <div
@@ -324347,7 +324716,21 @@ Array [
 
 exports[`Storyshots Provision/ForgotUsername Success 1`] = `
 Array [
-  .emotion-2 {
+  .emotion-1::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.emotion-1::-webkit-input-placeholder {
+  color: rgba(0,0,0,0.50);
+}
+
+.emotion-1::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.emotion-2 {
   -webkit-transition: background 0.1s ease-out;
   transition: background 0.1s ease-out;
   border-radius: 100%;
@@ -324379,20 +324762,6 @@ Array [
 
 .emotion-0:hover {
   border: solid 1px #4C8EFF;
-}
-
-.emotion-1::-webkit-inner-spin-button {
-  -webkit-appearance: none;
-  margin: 0;
-}
-
-.emotion-1::-webkit-input-placeholder {
-  color: rgba(0,0,0,0.50);
-}
-
-.emotion-1::-webkit-outer-spin-button {
-  -webkit-appearance: none;
-  margin: 0;
 }
 
 <div
@@ -342969,7 +343338,7 @@ Array [
       style={
         Object {
           "alignItems": "center",
-          "backgroundColor": "rgba(0, 0, 0, 0.05)",
+          "backgroundColor": "rgba(0, 0, 0, 0.50)",
           "bottom": 0,
           "display": "flex",
           "flexDirection": "column",
@@ -393628,7 +393997,21 @@ Array [
 
 exports[`Storyshots Team-Building Team Building - Show role picker 1`] = `
 Array [
-  .emotion-0 {
+  .emotion-4::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.emotion-4::-webkit-input-placeholder {
+  color: rgba(0,0,0,0.50);
+}
+
+.emotion-4::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.emotion-0 {
   -webkit-transition: background 0.1s ease-out;
   transition: background 0.1s ease-out;
   border-radius: 100%;
@@ -393660,20 +394043,6 @@ Array [
 
 .emotion-2:hover {
   border: solid 1px #4C8EFF;
-}
-
-.emotion-4::-webkit-inner-spin-button {
-  -webkit-appearance: none;
-  margin: 0;
-}
-
-.emotion-4::-webkit-input-placeholder {
-  color: rgba(0,0,0,0.50);
-}
-
-.emotion-4::-webkit-outer-spin-button {
-  -webkit-appearance: none;
-  margin: 0;
 }
 
 <div
@@ -700842,7 +701211,21 @@ Array [
 
 exports[`Storyshots Wallets/Wallet/Settings/Popups Inflation destination error 1`] = `
 Array [
-  .emotion-1 {
+  .emotion-4::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.emotion-4::-webkit-input-placeholder {
+  color: rgba(0,0,0,0.50);
+}
+
+.emotion-4::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.emotion-1 {
   -webkit-transition: background 0.1s ease-out;
   transition: background 0.1s ease-out;
   border-radius: 100%;
@@ -700874,20 +701257,6 @@ Array [
 
 .emotion-0:hover {
   border: solid 1px #4C8EFF;
-}
-
-.emotion-4::-webkit-inner-spin-button {
-  -webkit-appearance: none;
-  margin: 0;
-}
-
-.emotion-4::-webkit-input-placeholder {
-  color: rgba(0,0,0,0.50);
-}
-
-.emotion-4::-webkit-outer-spin-button {
-  -webkit-appearance: none;
-  margin: 0;
 }
 
 <div
@@ -701583,7 +701952,21 @@ Array [
 
 exports[`Storyshots Wallets/Wallet/Settings/Popups Inflation destination no lumenaut 1`] = `
 Array [
-  .emotion-0 {
+  .emotion-3::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.emotion-3::-webkit-input-placeholder {
+  color: rgba(0,0,0,0.50);
+}
+
+.emotion-3::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.emotion-0 {
   -webkit-transition: background 0.1s ease-out;
   transition: background 0.1s ease-out;
   border-radius: 100%;
@@ -701615,20 +701998,6 @@ Array [
 
 .emotion-2:hover {
   border: solid 1px #4C8EFF;
-}
-
-.emotion-3::-webkit-inner-spin-button {
-  -webkit-appearance: none;
-  margin: 0;
-}
-
-.emotion-3::-webkit-input-placeholder {
-  color: rgba(0,0,0,0.50);
-}
-
-.emotion-3::-webkit-outer-spin-button {
-  -webkit-appearance: none;
-  margin: 0;
 }
 
 <div
@@ -702215,7 +702584,21 @@ Array [
 
 exports[`Storyshots Wallets/Wallet/Settings/Popups Inflation destination normal 1`] = `
 Array [
-  .emotion-1 {
+  .emotion-4::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.emotion-4::-webkit-input-placeholder {
+  color: rgba(0,0,0,0.50);
+}
+
+.emotion-4::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.emotion-1 {
   -webkit-transition: background 0.1s ease-out;
   transition: background 0.1s ease-out;
   border-radius: 100%;
@@ -702247,20 +702630,6 @@ Array [
 
 .emotion-0:hover {
   border: solid 1px #4C8EFF;
-}
-
-.emotion-4::-webkit-inner-spin-button {
-  -webkit-appearance: none;
-  margin: 0;
-}
-
-.emotion-4::-webkit-input-placeholder {
-  color: rgba(0,0,0,0.50);
-}
-
-.emotion-4::-webkit-outer-spin-button {
-  -webkit-appearance: none;
-  margin: 0;
 }
 
 <div
@@ -702947,7 +703316,21 @@ Array [
 
 exports[`Storyshots Wallets/Wallet/Settings/Popups Inflation destination sdf 1`] = `
 Array [
-  .emotion-0 {
+  .emotion-4::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.emotion-4::-webkit-input-placeholder {
+  color: rgba(0,0,0,0.50);
+}
+
+.emotion-4::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.emotion-0 {
   -webkit-transition: background 0.1s ease-out;
   transition: background 0.1s ease-out;
   border-radius: 100%;
@@ -702979,20 +703362,6 @@ Array [
 
 .emotion-1:hover {
   border: solid 1px #4C8EFF;
-}
-
-.emotion-4::-webkit-inner-spin-button {
-  -webkit-appearance: none;
-  margin: 0;
-}
-
-.emotion-4::-webkit-input-placeholder {
-  color: rgba(0,0,0,0.50);
-}
-
-.emotion-4::-webkit-outer-spin-button {
-  -webkit-appearance: none;
-  margin: 0;
 }
 
 <div

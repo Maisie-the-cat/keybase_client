@@ -695766,8 +695766,7 @@ Array [
                 className="box2_gap_vertical_tiny"
               />
               <div
-                className="button__border button__border_blue"
-                onClick={[Function]}
+                className="button__border"
                 onMouseDown={[Function]}
                 onMouseEnter={[Function]}
                 onMouseLeave={[Function]}
@@ -695778,13 +695777,13 @@ Array [
                     "alignSelf": "flex-start",
                     "backgroundColor": "#FFFFFF",
                     "borderRadius": 4,
-                    "cursor": "pointer",
                     "display": "inline-block",
                     "flexDirection": "column",
                     "height": 32,
                     "justifyContent": "center",
                     "lineHeight": "inherit",
                     "minWidth": "100px",
+                    "opacity": 0.3,
                     "paddingLeft": 24,
                     "paddingRight": 24,
                     "position": "relative",
@@ -695794,9 +695793,6 @@ Array [
                   }
                 }
               >
-                <div
-                  className="button__underlay button__underlay_blue"
-                />
                 <div
                   style={
                     Object {
@@ -695828,6 +695824,15 @@ Array [
                   </div>
                 </div>
               </div>
+              <div
+                className="box2_gap_vertical_tiny"
+              />
+              <span
+                className="text_BodySmall"
+                style={Object {}}
+              >
+                The inflation destination can only be changed from a mobile device over 7 days old.
+              </span>
             </div>
             <div
               className="box2_gap_vertical_tiny"

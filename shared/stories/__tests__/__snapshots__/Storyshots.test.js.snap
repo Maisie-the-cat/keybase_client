@@ -53600,48 +53600,57 @@ Array [
       className="box2_vertical box2_fullHeight box2_fullWidth"
     >
       <div
-        onClick={[Function]}
-        onMouseDown={[Function]}
-        onMouseUp={[Function]}
+        className="box2_vertical box2_centered"
         style={
           Object {
-            "alignItems": "stretch",
-            "backgroundImage": "linear-gradient(transparent, #FFFFFF 75%)",
-            "borderRadius": 0,
-            "cursor": "pointer",
-            "display": "flex",
-            "flexDirection": "column",
-            "height": undefined,
-            "lineHeight": 0,
-            "minWidth": undefined,
+            "alignItems": "center",
             "paddingBottom": 16,
             "paddingTop": 16,
-            "position": "relative",
-            "textAlign": "left",
-            "transform": "none",
-            "transition": "none",
             "width": "100%",
           }
         }
       >
         <div
-          className="box2_horizontal box2_centered"
+          className=""
+          onClick={[Function]}
+          onMouseDown={[Function]}
+          onMouseEnter={[Function]}
+          onMouseLeave={[Function]}
+          onMouseUp={[Function]}
           style={
             Object {
+              "alignItems": "center",
               "backgroundColor": "#4C8EFF",
-              "borderRadius": 28,
-              "paddingBottom": 8,
-              "paddingLeft": 16,
-              "paddingRight": 16,
-              "paddingTop": 8,
+              "borderRadius": 4,
+              "cursor": "pointer",
+              "display": "inline-block",
+              "flexDirection": "column",
+              "height": 28,
+              "justifyContent": "center",
+              "lineHeight": "inherit",
+              "minWidth": undefined,
+              "paddingLeft": 12,
+              "paddingRight": 12,
+              "position": "relative",
+              "textAlign": "left",
+              "transform": "none",
+              "transition": "none",
             }
           }
         >
-          <span
-            className="text_Body"
+          <div
+            className="button__underlay button__underlay_black10"
+          />
+          <div
             style={
               Object {
-                "color": "#FFFFFF",
+                "alignItems": "center",
+                "display": "flex",
+                "flexDirection": "row",
+                "height": "100%",
+                "justifyContent": "center",
+                "pointerEvents": "none",
+                "position": "relative",
               }
             }
           >
@@ -53653,18 +53662,32 @@ Array [
               }
             >
               <span
-                className="icon color_black_50OrWhite_75 icon-gen-iconfont-arrow-full-down"
+                className="icon color_white_90_on_white icon-gen-iconfont-arrow-full-down"
                 style={
                   Object {
-                    "color": "#FFFFFF",
                     "fontSize": 12,
+                    "paddingRight": 8,
                   }
                 }
               />
             </div>
-             
-            Jump to recent messages
-          </span>
+            <div
+              className="box2_vertical box2_centered box2_centeredChildren"
+            >
+              <span
+                className="text_BodySemibold"
+                style={
+                  Object {
+                    "color": "#FFFFFF",
+                    "textAlign": "center",
+                    "whiteSpace": "pre",
+                  }
+                }
+              >
+                Jump to recent messages
+              </span>
+            </div>
+          </div>
         </div>
       </div>
       <div

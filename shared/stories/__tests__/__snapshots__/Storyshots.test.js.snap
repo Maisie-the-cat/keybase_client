@@ -38747,8 +38747,46 @@ Array [
 
 exports[`Storyshots Chat/Conversation/React Button :+1: 2 1`] = `
 Array [
-  .emotion-0 {
+  @keyframes animation-0 {
+  from {
+    -webkit-transform: translateX(-30px);
+    -ms-transform: translateX(-30px);
+    transform: translateX(-30px);
+  }
+
+  to {
+    -webkit-transform: translateX(-8px);
+    -ms-transform: translateX(-8px);
+    transform: translateX(-8px);
+  }
+}
+
+@keyframes animation-1 {
+  from {
+    -webkit-transform: translateX(-8px);
+    -ms-transform: translateX(-8px);
+    transform: translateX(-8px);
+  }
+
+  to {
+    -webkit-transform: translateX(22px);
+    -ms-transform: translateX(22px);
+    transform: translateX(22px);
+  }
+}
+
+.emotion-0 {
   border-color: rgba(0,0,0,0.10);
+}
+
+.emotion-0 .centered {
+  -webkit-animation: animation-0 300ms cubic-bezier(0.175,0.885,0.32,1.275) forwards;
+  animation: animation-0 300ms cubic-bezier(0.175,0.885,0.32,1.275) forwards;
+}
+
+.emotion-0 .offscreen {
+  -webkit-animation: animation-1 300ms cubic-bezier(0.175,0.885,0.32,1.275) forwards;
+  animation: animation-1 300ms cubic-bezier(0.175,0.885,0.32,1.275) forwards;
 }
 
 <div
@@ -38771,7 +38809,8 @@ Array [
     >
       <div
         border={0}
-        className="noShadow emotion-0"
+        className=" emotion-0"
+        onClick={[Function]}
         onMouseDown={[Function]}
         onMouseEnter={[Function]}
         onMouseLeave={[Function]}
@@ -38784,6 +38823,7 @@ Array [
             "borderRadius": 4,
             "borderStyle": "solid",
             "borderWidth": 1,
+            "cursor": "pointer",
             "display": "flex",
             "flexDirection": "column",
             "height": 24,
@@ -38885,8 +38925,46 @@ Array [
 
 exports[`Storyshots Chat/Conversation/React Button :+1: active 3 1`] = `
 Array [
-  .emotion-0 {
+  @keyframes animation-0 {
+  from {
+    -webkit-transform: translateX(-30px);
+    -ms-transform: translateX(-30px);
+    transform: translateX(-30px);
+  }
+
+  to {
+    -webkit-transform: translateX(-8px);
+    -ms-transform: translateX(-8px);
+    transform: translateX(-8px);
+  }
+}
+
+@keyframes animation-1 {
+  from {
+    -webkit-transform: translateX(-8px);
+    -ms-transform: translateX(-8px);
+    transform: translateX(-8px);
+  }
+
+  to {
+    -webkit-transform: translateX(22px);
+    -ms-transform: translateX(22px);
+    transform: translateX(22px);
+  }
+}
+
+.emotion-0 {
   border-color: rgba(0,0,0,0.10);
+}
+
+.emotion-0 .centered {
+  -webkit-animation: animation-0 300ms cubic-bezier(0.175,0.885,0.32,1.275) forwards;
+  animation: animation-0 300ms cubic-bezier(0.175,0.885,0.32,1.275) forwards;
+}
+
+.emotion-0 .offscreen {
+  -webkit-animation: animation-1 300ms cubic-bezier(0.175,0.885,0.32,1.275) forwards;
+  animation: animation-1 300ms cubic-bezier(0.175,0.885,0.32,1.275) forwards;
 }
 
 <div
@@ -38910,6 +38988,7 @@ Array [
       <div
         border={0}
         className="noShadow emotion-0"
+        onClick={[Function]}
         onMouseDown={[Function]}
         onMouseEnter={[Function]}
         onMouseLeave={[Function]}
@@ -38923,6 +39002,7 @@ Array [
             "borderRadius": 4,
             "borderStyle": "solid",
             "borderWidth": 1,
+            "cursor": "pointer",
             "display": "flex",
             "flexDirection": "column",
             "height": 24,

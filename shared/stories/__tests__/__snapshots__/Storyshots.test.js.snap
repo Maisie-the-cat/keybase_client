@@ -284109,7 +284109,7 @@ Array [
 ]
 `;
 
-exports[`Storyshots Login/RecoverPassword/PromptReset Prompt 1`] = `
+exports[`Storyshots Login/RecoverPassword/PromptReset Reset account 1`] = `
 Array [
   <div
     style={
@@ -284264,9 +284264,6 @@ Array [
             >
               If you have lost all of your devices, or if you logged out or uninstalled Keybase from all of them and forgot your password, you can reset your account.
             </span>
-            <div
-              className="box2_gap_vertical_medium"
-            />
             <span
               className="text_Body text_center"
               style={
@@ -284404,7 +284401,7 @@ Array [
 ]
 `;
 
-exports[`Storyshots Login/RecoverPassword/ResetPassword Prompt 1`] = `
+exports[`Storyshots Login/RecoverPassword/PromptReset Reset password 1`] = `
 Array [
   <div
     style={
@@ -284534,10 +284531,10 @@ Array [
           >
             <div>
               <span
-                className="icon color_black_50OrWhite_75 icon-gen-iconfont-skull"
+                className="icon color_blackOrWhite icon-gen-iconfont-skull"
                 style={
                   Object {
-                    "fontSize": 36,
+                    "fontSize": 24,
                   }
                 }
               />
@@ -284545,28 +284542,28 @@ Array [
             <div
               className="box2_gap_vertical_medium"
             />
-            <div
-              className="box2_vertical box2_centered box2_alignItems_center"
+            <span
+              className="text_Body text_center"
+              style={
+                Object {
+                  "maxWidth": 500,
+                  "paddingBottom": 16,
+                  "paddingLeft": 24,
+                  "paddingRight": 24,
+                  "paddingTop": 0,
+                }
+              }
             >
+              If you have forgotten your password you can reset it here. You will keep your username, but
+               
               <span
-                className="text_Body"
+                className="text_BodyBold"
                 style={Object {}}
               >
-                If you have forgotten your password you can reset it here.
+                lose all your encrypted data, including all of your uploaded private PGP keys
               </span>
-              <span
-                className="text_Body"
-                style={Object {}}
-              >
-                You will keep your username, but lose all your encrypted data,
-              </span>
-              <span
-                className="text_Body"
-                style={Object {}}
-              >
-                including all of your uploaded private PGP keys.
-              </span>
-            </div>
+              .
+            </span>
           </div>
         </div>
         <div
@@ -284649,7 +284646,7 @@ Array [
                     }
                   }
                 >
-                  Send reset link
+                  Send a link
                 </span>
               </div>
             </div>
@@ -284666,14 +284663,6 @@ Array [
         </div>
       </div>
     </div>
-    <div
-      pointerEvents="box-none"
-      style={
-        Object {
-          "position": "absolute",
-        }
-      }
-    />
     <div
       id="modal-root"
     />

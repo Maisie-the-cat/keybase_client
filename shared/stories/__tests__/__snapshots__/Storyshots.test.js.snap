@@ -64996,7 +64996,21 @@ Array [
 
 exports[`Storyshots Chat/ConversationList Collapsed - no filter 1`] = `
 Array [
-  <div
+  .emotion-0 {
+  bottom: 1px;
+  color: rgba(0,0,0,0.20);
+  position: absolute;
+  right: 1px;
+}
+
+.emotion-0.stroke {
+  -webkit-text-stroke: 3px #F2F4F7;
+  bottom: 0;
+  color: #F2F4F7;
+  right: 0;
+}
+
+<div
     style={
       Object {
         "height": "100%",
@@ -65333,18 +65347,31 @@ Array [
                           />
                         </div>
                       </div>
-                      <img
-                        draggable={false}
-                        srcSet="icons/icon-shh-19-16.png 1x, icons/icon-shh-19-16@2x.png 2x, icons/icon-shh-19-16@3x.png 3x"
+                      <div
                         style={
                           Object {
-                            "bottom": 0,
+                            "bottom": -3,
                             "position": "absolute",
-                            "right": 0,
-                            "userSelect": "none",
+                            "right": -1,
                           }
                         }
-                      />
+                      >
+                        <div>
+                          <span
+                            className="icon color_black_50OrWhite_75 icon-gen-iconfont-shh stroke emotion-0"
+                            style={
+                              Object {
+                                "fontSize": 18,
+                              }
+                            }
+                          />
+                        </div>
+                        <div>
+                          <span
+                            className="icon color_black_50OrWhite_75 icon-gen-iconfont-shh emotion-0"
+                          />
+                        </div>
+                      </div>
                     </div>
                   </div>
                   <div
@@ -66258,7 +66285,21 @@ Array [
 
 exports[`Storyshots Chat/ConversationList Collapsed 1`] = `
 Array [
-  <div
+  .emotion-0 {
+  bottom: 1px;
+  color: rgba(0,0,0,0.20);
+  position: absolute;
+  right: 1px;
+}
+
+.emotion-0.stroke {
+  -webkit-text-stroke: 3px #F2F4F7;
+  bottom: 0;
+  color: #F2F4F7;
+  right: 0;
+}
+
+<div
     style={
       Object {
         "height": "100%",
@@ -66595,18 +66636,31 @@ Array [
                           />
                         </div>
                       </div>
-                      <img
-                        draggable={false}
-                        srcSet="icons/icon-shh-19-16.png 1x, icons/icon-shh-19-16@2x.png 2x, icons/icon-shh-19-16@3x.png 3x"
+                      <div
                         style={
                           Object {
-                            "bottom": 0,
+                            "bottom": -3,
                             "position": "absolute",
-                            "right": 0,
-                            "userSelect": "none",
+                            "right": -1,
                           }
                         }
-                      />
+                      >
+                        <div>
+                          <span
+                            className="icon color_black_50OrWhite_75 icon-gen-iconfont-shh stroke emotion-0"
+                            style={
+                              Object {
+                                "fontSize": 18,
+                              }
+                            }
+                          />
+                        </div>
+                        <div>
+                          <span
+                            className="icon color_black_50OrWhite_75 icon-gen-iconfont-shh emotion-0"
+                          />
+                        </div>
+                      </div>
                     </div>
                   </div>
                   <div
@@ -67520,7 +67574,21 @@ Array [
 
 exports[`Storyshots Chat/ConversationList Expanded 1`] = `
 Array [
-  <div
+  .emotion-0 {
+  bottom: 1px;
+  color: rgba(0,0,0,0.20);
+  position: absolute;
+  right: 1px;
+}
+
+.emotion-0.stroke {
+  -webkit-text-stroke: 3px #F2F4F7;
+  bottom: 0;
+  color: #F2F4F7;
+  right: 0;
+}
+
+<div
     style={
       Object {
         "height": "100%",
@@ -67857,18 +67925,31 @@ Array [
                           />
                         </div>
                       </div>
-                      <img
-                        draggable={false}
-                        srcSet="icons/icon-shh-19-16.png 1x, icons/icon-shh-19-16@2x.png 2x, icons/icon-shh-19-16@3x.png 3x"
+                      <div
                         style={
                           Object {
-                            "bottom": 0,
+                            "bottom": -3,
                             "position": "absolute",
-                            "right": 0,
-                            "userSelect": "none",
+                            "right": -1,
                           }
                         }
-                      />
+                      >
+                        <div>
+                          <span
+                            className="icon color_black_50OrWhite_75 icon-gen-iconfont-shh stroke emotion-0"
+                            style={
+                              Object {
+                                "fontSize": 18,
+                              }
+                            }
+                          />
+                        </div>
+                        <div>
+                          <span
+                            className="icon color_black_50OrWhite_75 icon-gen-iconfont-shh emotion-0"
+                          />
+                        </div>
+                      </div>
                     </div>
                   </div>
                   <div
@@ -80394,7 +80475,27 @@ Array [
 
 exports[`Storyshots Chat/Inbox Big Teams 1`] = `
 Array [
-  <div
+  .emotion-0 .grabLines {
+  opacity: 0;
+  -webkit-transition: opacity 0.25s ease-in-out;
+  transition: opacity 0.25s ease-in-out;
+}
+
+.emotion-0 .grabLinesContainer {
+  opacity: 0.5;
+  -webkit-transition: opacity 0.25s ease-in-out;
+  transition: opacity 0.25s ease-in-out;
+}
+
+.emotion-0:hover .grabLines {
+  opacity: 1;
+}
+
+.emotion-0:hover .grabLinesContainer {
+  opacity: 1;
+}
+
+<div
     style={
       Object {
         "height": "100%",
@@ -80403,9 +80504,10 @@ Array [
     }
   >
     <div
+      className="emotion-0"
       style={
         Object {
-          "backgroundColor": "#F2F4F7",
+          "backgroundColor": "#F9F9FA",
           "contain": "strict",
           "display": "flex",
           "flexDirection": "column",
@@ -80417,6 +80519,9 @@ Array [
       }
     >
       <div
+        onDragEnd={[Function]}
+        onDragOver={[Function]}
+        onDrop={[Function]}
         style={
           Object {
             "flex": 1,
@@ -80647,8 +80752,6 @@ Array [
                   >
                     <div
                       className="box2_horizontal box2_fullWidth hover_background_color_blueGreyDark"
-                      onMouseLeave={[Function]}
-                      onMouseOver={[Function]}
                       style={
                         Object {
                           "alignItems": "center",
@@ -80743,8 +80846,6 @@ Array [
                   >
                     <div
                       className="box2_horizontal box2_fullWidth hover_background_color_blueGreyDark"
-                      onMouseLeave={[Function]}
-                      onMouseOver={[Function]}
                       style={
                         Object {
                           "alignItems": "center",
@@ -80839,8 +80940,6 @@ Array [
                   >
                     <div
                       className="box2_horizontal box2_fullWidth hover_background_color_blueGreyDark"
-                      onMouseLeave={[Function]}
-                      onMouseOver={[Function]}
                       style={
                         Object {
                           "alignItems": "center",
@@ -80939,8 +81038,6 @@ Array [
                   >
                     <div
                       className="box2_horizontal box2_fullWidth hover_background_color_blueGreyDark"
-                      onMouseLeave={[Function]}
-                      onMouseOver={[Function]}
                       style={
                         Object {
                           "alignItems": "center",
@@ -80982,16 +81079,16 @@ Array [
                           video-games
                         </span>
                       </span>
-                      <img
-                        draggable={false}
-                        srcSet="icons/icon-shh-19-16.png 1x, icons/icon-shh-19-16@2x.png 2x, icons/icon-shh-19-16@3x.png 3x"
-                        style={
-                          Object {
-                            "marginLeft": 4,
-                            "userSelect": "none",
+                      <div>
+                        <span
+                          className="icon color_black_20OrBlack icon-gen-iconfont-shh"
+                          style={
+                            Object {
+                              "marginLeft": 4,
+                            }
                           }
-                        }
-                      />
+                        />
+                      </div>
                     </div>
                   </div>
                 </div>
@@ -81187,8 +81284,6 @@ Array [
                   >
                     <div
                       className="box2_horizontal box2_fullWidth hover_background_color_blueGreyDark"
-                      onMouseLeave={[Function]}
-                      onMouseOver={[Function]}
                       style={
                         Object {
                           "alignItems": "center",
@@ -81284,8 +81379,6 @@ Array [
                   >
                     <div
                       className="box2_horizontal box2_fullWidth hover_background_color_blueGreyDark"
-                      onMouseLeave={[Function]}
-                      onMouseOver={[Function]}
                       style={
                         Object {
                           "alignItems": "center",
@@ -81380,8 +81473,6 @@ Array [
                   >
                     <div
                       className="box2_horizontal box2_fullWidth hover_background_color_blueGreyDark"
-                      onMouseLeave={[Function]}
-                      onMouseOver={[Function]}
                       style={
                         Object {
                           "alignItems": "center",
@@ -81423,16 +81514,16 @@ Array [
                           random
                         </span>
                       </span>
-                      <img
-                        draggable={false}
-                        srcSet="icons/icon-shh-19-16.png 1x, icons/icon-shh-19-16@2x.png 2x, icons/icon-shh-19-16@3x.png 3x"
-                        style={
-                          Object {
-                            "marginLeft": 4,
-                            "userSelect": "none",
+                      <div>
+                        <span
+                          className="icon color_black_20OrBlack icon-gen-iconfont-shh"
+                          style={
+                            Object {
+                              "marginLeft": 4,
+                            }
                           }
-                        }
-                      />
+                        />
+                      </div>
                     </div>
                   </div>
                 </div>
@@ -81486,8 +81577,6 @@ Array [
                   >
                     <div
                       className="box2_horizontal box2_fullWidth hover_background_color_blueGreyDark"
-                      onMouseLeave={[Function]}
-                      onMouseOver={[Function]}
                       style={
                         Object {
                           "alignItems": "center",
@@ -81529,16 +81618,16 @@ Array [
                           happy-hour
                         </span>
                       </span>
-                      <img
-                        draggable={false}
-                        srcSet="icons/icon-shh-19-16.png 1x, icons/icon-shh-19-16@2x.png 2x, icons/icon-shh-19-16@3x.png 3x"
-                        style={
-                          Object {
-                            "marginLeft": 4,
-                            "userSelect": "none",
+                      <div>
+                        <span
+                          className="icon color_black_20OrBlack icon-gen-iconfont-shh"
+                          style={
+                            Object {
+                              "marginLeft": 4,
+                            }
                           }
-                        }
-                      />
+                        />
+                      </div>
                     </div>
                   </div>
                 </div>
@@ -81558,7 +81647,7 @@ Array [
                   className="box2_vertical box2_centered"
                   style={
                     Object {
-                      "backgroundColor": "#F2F4F7",
+                      "backgroundColor": "#F9F9FA",
                       "flexShrink": 0,
                       "padding": 16,
                       "width": "100%",
@@ -81726,7 +81815,27 @@ Array [
 
 exports[`Storyshots Chat/Inbox Divider 1`] = `
 Array [
-  .emotion-0 .conversation-gear {
+  .emotion-6 .grabLines {
+  opacity: 0;
+  -webkit-transition: opacity 0.25s ease-in-out;
+  transition: opacity 0.25s ease-in-out;
+}
+
+.emotion-6 .grabLinesContainer {
+  opacity: 0.5;
+  -webkit-transition: opacity 0.25s ease-in-out;
+  transition: opacity 0.25s ease-in-out;
+}
+
+.emotion-6:hover .grabLines {
+  opacity: 1;
+}
+
+.emotion-6:hover .grabLinesContainer {
+  opacity: 1;
+}
+
+.emotion-0 .conversation-gear {
   display: none;
 }
 
@@ -81747,9 +81856,10 @@ Array [
     }
   >
     <div
+      className="emotion-6"
       style={
         Object {
-          "backgroundColor": "#F2F4F7",
+          "backgroundColor": "#F9F9FA",
           "contain": "strict",
           "display": "flex",
           "flexDirection": "column",
@@ -81761,6 +81871,9 @@ Array [
       }
     >
       <div
+        onDragEnd={[Function]}
+        onDragOver={[Function]}
+        onDrop={[Function]}
         style={
           Object {
             "flex": 1,
@@ -81794,7 +81907,7 @@ Array [
             <div
               style={
                 Object {
-                  "height": 996,
+                  "height": 1012,
                   "pointerEvents": undefined,
                   "width": "100%",
                 }
@@ -82997,22 +83110,95 @@ Array [
               <div
                 style={
                   Object {
-                    "height": 68,
+                    "height": 84,
                     "left": 0,
-                    "position": "absolute",
+                    "position": "relative",
                     "top": 336,
                     "width": "100%",
                   }
                 }
               >
                 <div
+                  className="grabLinesContainer"
+                  draggable={true}
+                  style={
+                    Object {
+                      "backgroundColor": "rgba(0, 0, 0, 0.05)",
+                      "bottom": 8,
+                      "cursor": "row-resize",
+                      "display": "flex",
+                      "flexDirection": "row",
+                      "height": 8,
+                      "justifyContent": "center",
+                      "position": "absolute",
+                      "width": "100%",
+                    }
+                  }
+                >
+                  <div
+                    className="box2_vertical box2_centered grabLines"
+                    style={
+                      Object {
+                        "paddingTop": 1,
+                        "width": 16,
+                      }
+                    }
+                  >
+                    <div
+                      className="box2_horizontal box2_centered"
+                      style={
+                        Object {
+                          "backgroundColor": "rgba(0, 0, 0, 0.35)",
+                          "height": 1,
+                          "marginBottom": 1,
+                          "width": "100%",
+                        }
+                      }
+                    />
+                    <div
+                      className="box2_horizontal box2_centered"
+                      style={
+                        Object {
+                          "backgroundColor": "rgba(0, 0, 0, 0.35)",
+                          "height": 1,
+                          "marginBottom": 1,
+                          "width": "100%",
+                        }
+                      }
+                    />
+                    <div
+                      className="box2_horizontal box2_centered"
+                      style={
+                        Object {
+                          "backgroundColor": "rgba(0, 0, 0, 0.35)",
+                          "height": 1,
+                          "marginBottom": 1,
+                          "width": "100%",
+                        }
+                      }
+                    />
+                  </div>
+                </div>
+                <div
+                  style={
+                    Object {
+                      "backgroundColor": "#F9F9FA",
+                      "bottom": 0,
+                      "height": 8,
+                      "position": "absolute",
+                      "width": "100%",
+                    }
+                  }
+                />
+                <div
                   className="box2_vertical box2_centered"
                   style={
                     Object {
+                      "backgroundColor": "#F2F4F7",
                       "display": "flex",
                       "flexDirection": "column",
                       "flexShrink": 0,
-                      "height": 68,
+                      "height": 84,
                       "justifyContent": "center",
                       "marginBottom": 8,
                       "width": "100%",
@@ -83035,6 +83221,7 @@ Array [
                         "alignSelf": "center",
                         "backgroundColor": "#e6e6e6",
                         "borderRadius": 4,
+                        "bottom": 8,
                         "cursor": "pointer",
                         "display": "inline-block",
                         "flexDirection": "column",
@@ -83130,7 +83317,7 @@ Array [
                     "left": 0,
                     "pointerEvents": "auto",
                     "position": "absolute",
-                    "top": 404,
+                    "top": 420,
                     "width": "100%",
                   }
                 }
@@ -83295,7 +83482,27 @@ Array [
 
 exports[`Storyshots Chat/Inbox Empty 1`] = `
 Array [
-  <div
+  .emotion-0 .grabLines {
+  opacity: 0;
+  -webkit-transition: opacity 0.25s ease-in-out;
+  transition: opacity 0.25s ease-in-out;
+}
+
+.emotion-0 .grabLinesContainer {
+  opacity: 0.5;
+  -webkit-transition: opacity 0.25s ease-in-out;
+  transition: opacity 0.25s ease-in-out;
+}
+
+.emotion-0:hover .grabLines {
+  opacity: 1;
+}
+
+.emotion-0:hover .grabLinesContainer {
+  opacity: 1;
+}
+
+<div
     style={
       Object {
         "height": "100%",
@@ -83304,9 +83511,10 @@ Array [
     }
   >
     <div
+      className="emotion-0"
       style={
         Object {
-          "backgroundColor": "#F2F4F7",
+          "backgroundColor": "#F9F9FA",
           "contain": "strict",
           "display": "flex",
           "flexDirection": "column",
@@ -83318,6 +83526,9 @@ Array [
       }
     >
       <div
+        onDragEnd={[Function]}
+        onDragOver={[Function]}
+        onDrop={[Function]}
         style={
           Object {
             "flex": 1,
@@ -83364,7 +83575,7 @@ Array [
         className="box2_vertical box2_centered"
         style={
           Object {
-            "backgroundColor": "#F2F4F7",
+            "backgroundColor": "#F9F9FA",
             "flexShrink": 0,
             "padding": 16,
             "width": "100%",
@@ -83527,7 +83738,27 @@ Array [
 
 exports[`Storyshots Chat/Inbox Expanded teams 1`] = `
 Array [
-  .emotion-0 .conversation-gear {
+  .emotion-8 .grabLines {
+  opacity: 0;
+  -webkit-transition: opacity 0.25s ease-in-out;
+  transition: opacity 0.25s ease-in-out;
+}
+
+.emotion-8 .grabLinesContainer {
+  opacity: 0.5;
+  -webkit-transition: opacity 0.25s ease-in-out;
+  transition: opacity 0.25s ease-in-out;
+}
+
+.emotion-8:hover .grabLines {
+  opacity: 1;
+}
+
+.emotion-8:hover .grabLinesContainer {
+  opacity: 1;
+}
+
+.emotion-0 .conversation-gear {
   display: none;
 }
 
@@ -83548,9 +83779,10 @@ Array [
     }
   >
     <div
+      className="emotion-8"
       style={
         Object {
-          "backgroundColor": "#F2F4F7",
+          "backgroundColor": "#F9F9FA",
           "contain": "strict",
           "display": "flex",
           "flexDirection": "column",
@@ -83562,6 +83794,9 @@ Array [
       }
     >
       <div
+        onDragEnd={[Function]}
+        onDragOver={[Function]}
+        onDrop={[Function]}
         style={
           Object {
             "flex": 1,
@@ -85200,7 +85435,7 @@ Array [
         className="box2_vertical box2_centered"
         style={
           Object {
-            "backgroundColor": "#F2F4F7",
+            "backgroundColor": "#F9F9FA",
             "flexShrink": 0,
             "padding": 16,
             "width": "100%",
@@ -85363,7 +85598,27 @@ Array [
 
 exports[`Storyshots Chat/Inbox Simple 1`] = `
 Array [
-  .emotion-0 .conversation-gear {
+  .emotion-8 .grabLines {
+  opacity: 0;
+  -webkit-transition: opacity 0.25s ease-in-out;
+  transition: opacity 0.25s ease-in-out;
+}
+
+.emotion-8 .grabLinesContainer {
+  opacity: 0.5;
+  -webkit-transition: opacity 0.25s ease-in-out;
+  transition: opacity 0.25s ease-in-out;
+}
+
+.emotion-8:hover .grabLines {
+  opacity: 1;
+}
+
+.emotion-8:hover .grabLinesContainer {
+  opacity: 1;
+}
+
+.emotion-0 .conversation-gear {
   display: none;
 }
 
@@ -85384,9 +85639,10 @@ Array [
     }
   >
     <div
+      className="emotion-8"
       style={
         Object {
-          "backgroundColor": "#F2F4F7",
+          "backgroundColor": "#F9F9FA",
           "contain": "strict",
           "display": "flex",
           "flexDirection": "column",
@@ -85398,6 +85654,9 @@ Array [
       }
     >
       <div
+        onDragEnd={[Function]}
+        onDragOver={[Function]}
+        onDrop={[Function]}
         style={
           Object {
             "flex": 1,
@@ -87036,7 +87295,7 @@ Array [
         className="box2_vertical box2_centered"
         style={
           Object {
-            "backgroundColor": "#F2F4F7",
+            "backgroundColor": "#F9F9FA",
             "flexShrink": 0,
             "padding": 16,
             "width": "100%",
@@ -378335,6 +378594,23 @@ Array [
               style={
                 Object {
                   "backgroundColor": "#E0E8F6",
+                  "height": 60,
+                  "width": 60,
+                }
+              }
+            />
+          </div>
+          <div>
+            <span
+              className="text_BodySmall"
+              style={Object {}}
+            >
+              blueGreyLight: #F9F9FA
+            </span>
+            <div
+              style={
+                Object {
+                  "backgroundColor": "#F9F9FA",
                   "height": 60,
                   "width": 60,
                 }

@@ -64996,7 +64996,21 @@ Array [
 
 exports[`Storyshots Chat/ConversationList Collapsed - no filter 1`] = `
 Array [
-  <div
+  .emotion-0 {
+  bottom: 1px;
+  color: rgba(0,0,0,0.20);
+  position: absolute;
+  right: 1px;
+}
+
+.emotion-0.stroke {
+  -webkit-text-stroke: 3px #F2F4F7;
+  bottom: 0;
+  color: #F2F4F7;
+  right: 0;
+}
+
+<div
     style={
       Object {
         "height": "100%",
@@ -65333,18 +65347,31 @@ Array [
                           />
                         </div>
                       </div>
-                      <img
-                        draggable={false}
-                        srcSet="icons/icon-shh-19-16.png 1x, icons/icon-shh-19-16@2x.png 2x, icons/icon-shh-19-16@3x.png 3x"
+                      <div
                         style={
                           Object {
-                            "bottom": 0,
+                            "bottom": -3,
                             "position": "absolute",
-                            "right": 0,
-                            "userSelect": "none",
+                            "right": -1,
                           }
                         }
-                      />
+                      >
+                        <div>
+                          <span
+                            className="icon color_black_50OrWhite_75 icon-gen-iconfont-shh stroke emotion-0"
+                            style={
+                              Object {
+                                "fontSize": 18,
+                              }
+                            }
+                          />
+                        </div>
+                        <div>
+                          <span
+                            className="icon color_black_50OrWhite_75 icon-gen-iconfont-shh emotion-0"
+                          />
+                        </div>
+                      </div>
                     </div>
                   </div>
                   <div
@@ -66258,7 +66285,21 @@ Array [
 
 exports[`Storyshots Chat/ConversationList Collapsed 1`] = `
 Array [
-  <div
+  .emotion-0 {
+  bottom: 1px;
+  color: rgba(0,0,0,0.20);
+  position: absolute;
+  right: 1px;
+}
+
+.emotion-0.stroke {
+  -webkit-text-stroke: 3px #F2F4F7;
+  bottom: 0;
+  color: #F2F4F7;
+  right: 0;
+}
+
+<div
     style={
       Object {
         "height": "100%",
@@ -66595,18 +66636,31 @@ Array [
                           />
                         </div>
                       </div>
-                      <img
-                        draggable={false}
-                        srcSet="icons/icon-shh-19-16.png 1x, icons/icon-shh-19-16@2x.png 2x, icons/icon-shh-19-16@3x.png 3x"
+                      <div
                         style={
                           Object {
-                            "bottom": 0,
+                            "bottom": -3,
                             "position": "absolute",
-                            "right": 0,
-                            "userSelect": "none",
+                            "right": -1,
                           }
                         }
-                      />
+                      >
+                        <div>
+                          <span
+                            className="icon color_black_50OrWhite_75 icon-gen-iconfont-shh stroke emotion-0"
+                            style={
+                              Object {
+                                "fontSize": 18,
+                              }
+                            }
+                          />
+                        </div>
+                        <div>
+                          <span
+                            className="icon color_black_50OrWhite_75 icon-gen-iconfont-shh emotion-0"
+                          />
+                        </div>
+                      </div>
                     </div>
                   </div>
                   <div
@@ -67520,7 +67574,21 @@ Array [
 
 exports[`Storyshots Chat/ConversationList Expanded 1`] = `
 Array [
-  <div
+  .emotion-0 {
+  bottom: 1px;
+  color: rgba(0,0,0,0.20);
+  position: absolute;
+  right: 1px;
+}
+
+.emotion-0.stroke {
+  -webkit-text-stroke: 3px #F2F4F7;
+  bottom: 0;
+  color: #F2F4F7;
+  right: 0;
+}
+
+<div
     style={
       Object {
         "height": "100%",
@@ -67857,18 +67925,31 @@ Array [
                           />
                         </div>
                       </div>
-                      <img
-                        draggable={false}
-                        srcSet="icons/icon-shh-19-16.png 1x, icons/icon-shh-19-16@2x.png 2x, icons/icon-shh-19-16@3x.png 3x"
+                      <div
                         style={
                           Object {
-                            "bottom": 0,
+                            "bottom": -3,
                             "position": "absolute",
-                            "right": 0,
-                            "userSelect": "none",
+                            "right": -1,
                           }
                         }
-                      />
+                      >
+                        <div>
+                          <span
+                            className="icon color_black_50OrWhite_75 icon-gen-iconfont-shh stroke emotion-0"
+                            style={
+                              Object {
+                                "fontSize": 18,
+                              }
+                            }
+                          />
+                        </div>
+                        <div>
+                          <span
+                            className="icon color_black_50OrWhite_75 icon-gen-iconfont-shh emotion-0"
+                          />
+                        </div>
+                      </div>
                     </div>
                   </div>
                   <div
@@ -80394,7 +80475,27 @@ Array [
 
 exports[`Storyshots Chat/Inbox Big Teams 1`] = `
 Array [
-  <div
+  .emotion-0 .grabLines {
+  opacity: 0;
+  -webkit-transition: opacity 0.25s ease-in-out;
+  transition: opacity 0.25s ease-in-out;
+}
+
+.emotion-0 .grabLinesContainer {
+  opacity: 0.5;
+  -webkit-transition: opacity 0.25s ease-in-out;
+  transition: opacity 0.25s ease-in-out;
+}
+
+.emotion-0:hover .grabLines {
+  opacity: 1;
+}
+
+.emotion-0:hover .grabLinesContainer {
+  opacity: 1;
+}
+
+<div
     style={
       Object {
         "height": "100%",
@@ -80403,9 +80504,10 @@ Array [
     }
   >
     <div
+      className="emotion-0"
       style={
         Object {
-          "backgroundColor": "#F2F4F7",
+          "backgroundColor": "#F9F9FA",
           "contain": "strict",
           "display": "flex",
           "flexDirection": "column",
@@ -80417,6 +80519,9 @@ Array [
       }
     >
       <div
+        onDragEnd={[Function]}
+        onDragOver={[Function]}
+        onDrop={[Function]}
         style={
           Object {
             "flex": 1,
@@ -80556,6 +80661,7 @@ Array [
                     </div>
                   </div>
                   <div
+                    className="hover_container"
                     onClick={[Function]}
                     onMouseDown={[Function]}
                     onMouseUp={[Function]}
@@ -80572,6 +80678,7 @@ Array [
                         "padding": 6,
                         "position": "relative",
                         "textAlign": "left",
+                        "top": 2,
                         "transform": "none",
                         "transition": "none",
                       }
@@ -80579,12 +80686,7 @@ Array [
                   >
                     <div>
                       <span
-                        className="icon color_black_35 icon-gen-iconfont-gear Kb.icon"
-                        style={
-                          Object {
-                            "fontSize": 12,
-                          }
-                        }
+                        className="icon color_black_35 icon-gen-iconfont-gear hover_contained_color_black"
                       />
                     </div>
                     <div
@@ -80650,8 +80752,6 @@ Array [
                   >
                     <div
                       className="box2_horizontal box2_fullWidth hover_background_color_blueGreyDark"
-                      onMouseLeave={[Function]}
-                      onMouseOver={[Function]}
                       style={
                         Object {
                           "alignItems": "center",
@@ -80746,8 +80846,6 @@ Array [
                   >
                     <div
                       className="box2_horizontal box2_fullWidth hover_background_color_blueGreyDark"
-                      onMouseLeave={[Function]}
-                      onMouseOver={[Function]}
                       style={
                         Object {
                           "alignItems": "center",
@@ -80842,8 +80940,6 @@ Array [
                   >
                     <div
                       className="box2_horizontal box2_fullWidth hover_background_color_blueGreyDark"
-                      onMouseLeave={[Function]}
-                      onMouseOver={[Function]}
                       style={
                         Object {
                           "alignItems": "center",
@@ -80942,8 +81038,6 @@ Array [
                   >
                     <div
                       className="box2_horizontal box2_fullWidth hover_background_color_blueGreyDark"
-                      onMouseLeave={[Function]}
-                      onMouseOver={[Function]}
                       style={
                         Object {
                           "alignItems": "center",
@@ -80985,16 +81079,16 @@ Array [
                           video-games
                         </span>
                       </span>
-                      <img
-                        draggable={false}
-                        srcSet="icons/icon-shh-19-16.png 1x, icons/icon-shh-19-16@2x.png 2x, icons/icon-shh-19-16@3x.png 3x"
-                        style={
-                          Object {
-                            "marginLeft": 4,
-                            "userSelect": "none",
+                      <div>
+                        <span
+                          className="icon color_black_20OrBlack icon-gen-iconfont-shh"
+                          style={
+                            Object {
+                              "marginLeft": 4,
+                            }
                           }
-                        }
-                      />
+                        />
+                      </div>
                     </div>
                   </div>
                 </div>
@@ -81099,6 +81193,7 @@ Array [
                     </div>
                   </div>
                   <div
+                    className="hover_container"
                     onClick={[Function]}
                     onMouseDown={[Function]}
                     onMouseUp={[Function]}
@@ -81115,6 +81210,7 @@ Array [
                         "padding": 6,
                         "position": "relative",
                         "textAlign": "left",
+                        "top": 2,
                         "transform": "none",
                         "transition": "none",
                       }
@@ -81122,12 +81218,7 @@ Array [
                   >
                     <div>
                       <span
-                        className="icon color_black_35 icon-gen-iconfont-gear Kb.icon"
-                        style={
-                          Object {
-                            "fontSize": 12,
-                          }
-                        }
+                        className="icon color_black_35 icon-gen-iconfont-gear hover_contained_color_black"
                       />
                     </div>
                     <div
@@ -81193,8 +81284,6 @@ Array [
                   >
                     <div
                       className="box2_horizontal box2_fullWidth hover_background_color_blueGreyDark"
-                      onMouseLeave={[Function]}
-                      onMouseOver={[Function]}
                       style={
                         Object {
                           "alignItems": "center",
@@ -81290,8 +81379,6 @@ Array [
                   >
                     <div
                       className="box2_horizontal box2_fullWidth hover_background_color_blueGreyDark"
-                      onMouseLeave={[Function]}
-                      onMouseOver={[Function]}
                       style={
                         Object {
                           "alignItems": "center",
@@ -81386,8 +81473,6 @@ Array [
                   >
                     <div
                       className="box2_horizontal box2_fullWidth hover_background_color_blueGreyDark"
-                      onMouseLeave={[Function]}
-                      onMouseOver={[Function]}
                       style={
                         Object {
                           "alignItems": "center",
@@ -81429,16 +81514,16 @@ Array [
                           random
                         </span>
                       </span>
-                      <img
-                        draggable={false}
-                        srcSet="icons/icon-shh-19-16.png 1x, icons/icon-shh-19-16@2x.png 2x, icons/icon-shh-19-16@3x.png 3x"
-                        style={
-                          Object {
-                            "marginLeft": 4,
-                            "userSelect": "none",
+                      <div>
+                        <span
+                          className="icon color_black_20OrBlack icon-gen-iconfont-shh"
+                          style={
+                            Object {
+                              "marginLeft": 4,
+                            }
                           }
-                        }
-                      />
+                        />
+                      </div>
                     </div>
                   </div>
                 </div>
@@ -81492,8 +81577,6 @@ Array [
                   >
                     <div
                       className="box2_horizontal box2_fullWidth hover_background_color_blueGreyDark"
-                      onMouseLeave={[Function]}
-                      onMouseOver={[Function]}
                       style={
                         Object {
                           "alignItems": "center",
@@ -81535,16 +81618,16 @@ Array [
                           happy-hour
                         </span>
                       </span>
-                      <img
-                        draggable={false}
-                        srcSet="icons/icon-shh-19-16.png 1x, icons/icon-shh-19-16@2x.png 2x, icons/icon-shh-19-16@3x.png 3x"
-                        style={
-                          Object {
-                            "marginLeft": 4,
-                            "userSelect": "none",
+                      <div>
+                        <span
+                          className="icon color_black_20OrBlack icon-gen-iconfont-shh"
+                          style={
+                            Object {
+                              "marginLeft": 4,
+                            }
                           }
-                        }
-                      />
+                        />
+                      </div>
                     </div>
                   </div>
                 </div>
@@ -81564,7 +81647,7 @@ Array [
                   className="box2_vertical box2_centered"
                   style={
                     Object {
-                      "backgroundColor": "#F2F4F7",
+                      "backgroundColor": "#F9F9FA",
                       "flexShrink": 0,
                       "padding": 16,
                       "width": "100%",
@@ -81732,7 +81815,27 @@ Array [
 
 exports[`Storyshots Chat/Inbox Divider 1`] = `
 Array [
-  .emotion-0 .conversation-gear {
+  .emotion-6 .grabLines {
+  opacity: 0;
+  -webkit-transition: opacity 0.25s ease-in-out;
+  transition: opacity 0.25s ease-in-out;
+}
+
+.emotion-6 .grabLinesContainer {
+  opacity: 0.5;
+  -webkit-transition: opacity 0.25s ease-in-out;
+  transition: opacity 0.25s ease-in-out;
+}
+
+.emotion-6:hover .grabLines {
+  opacity: 1;
+}
+
+.emotion-6:hover .grabLinesContainer {
+  opacity: 1;
+}
+
+.emotion-0 .conversation-gear {
   display: none;
 }
 
@@ -81753,9 +81856,10 @@ Array [
     }
   >
     <div
+      className="emotion-6"
       style={
         Object {
-          "backgroundColor": "#F2F4F7",
+          "backgroundColor": "#F9F9FA",
           "contain": "strict",
           "display": "flex",
           "flexDirection": "column",
@@ -81767,6 +81871,9 @@ Array [
       }
     >
       <div
+        onDragEnd={[Function]}
+        onDragOver={[Function]}
+        onDrop={[Function]}
         style={
           Object {
             "flex": 1,
@@ -81800,7 +81907,7 @@ Array [
             <div
               style={
                 Object {
-                  "height": 996,
+                  "height": 1012,
                   "pointerEvents": undefined,
                   "width": "100%",
                 }
@@ -81978,7 +82085,6 @@ Array [
                               style={
                                 Object {
                                   "cursor": "pointer",
-                                  "fontSize": 14,
                                   "position": "relative",
                                   "right": 4,
                                 }
@@ -82186,7 +82292,6 @@ Array [
                               style={
                                 Object {
                                   "cursor": "pointer",
-                                  "fontSize": 14,
                                   "position": "relative",
                                   "right": 4,
                                 }
@@ -82397,7 +82502,6 @@ Array [
                               style={
                                 Object {
                                   "cursor": "pointer",
-                                  "fontSize": 14,
                                   "position": "relative",
                                   "right": 4,
                                 }
@@ -82597,7 +82701,6 @@ Array [
                               style={
                                 Object {
                                   "cursor": "pointer",
-                                  "fontSize": 14,
                                   "position": "relative",
                                   "right": 4,
                                 }
@@ -82782,7 +82885,6 @@ Array [
                               style={
                                 Object {
                                   "cursor": "pointer",
-                                  "fontSize": 14,
                                   "position": "relative",
                                   "right": 4,
                                 }
@@ -82993,7 +83095,6 @@ Array [
                               style={
                                 Object {
                                   "cursor": "pointer",
-                                  "fontSize": 14,
                                   "position": "relative",
                                   "right": 4,
                                 }
@@ -83009,22 +83110,95 @@ Array [
               <div
                 style={
                   Object {
-                    "height": 68,
+                    "height": 84,
                     "left": 0,
-                    "position": "absolute",
+                    "position": "relative",
                     "top": 336,
                     "width": "100%",
                   }
                 }
               >
                 <div
+                  className="grabLinesContainer"
+                  draggable={true}
+                  style={
+                    Object {
+                      "backgroundColor": "rgba(0, 0, 0, 0.05)",
+                      "bottom": 8,
+                      "cursor": "row-resize",
+                      "display": "flex",
+                      "flexDirection": "row",
+                      "height": 8,
+                      "justifyContent": "center",
+                      "position": "absolute",
+                      "width": "100%",
+                    }
+                  }
+                >
+                  <div
+                    className="box2_vertical box2_centered grabLines"
+                    style={
+                      Object {
+                        "paddingTop": 1,
+                        "width": 16,
+                      }
+                    }
+                  >
+                    <div
+                      className="box2_horizontal box2_centered"
+                      style={
+                        Object {
+                          "backgroundColor": "rgba(0, 0, 0, 0.35)",
+                          "height": 1,
+                          "marginBottom": 1,
+                          "width": "100%",
+                        }
+                      }
+                    />
+                    <div
+                      className="box2_horizontal box2_centered"
+                      style={
+                        Object {
+                          "backgroundColor": "rgba(0, 0, 0, 0.35)",
+                          "height": 1,
+                          "marginBottom": 1,
+                          "width": "100%",
+                        }
+                      }
+                    />
+                    <div
+                      className="box2_horizontal box2_centered"
+                      style={
+                        Object {
+                          "backgroundColor": "rgba(0, 0, 0, 0.35)",
+                          "height": 1,
+                          "marginBottom": 1,
+                          "width": "100%",
+                        }
+                      }
+                    />
+                  </div>
+                </div>
+                <div
+                  style={
+                    Object {
+                      "backgroundColor": "#F9F9FA",
+                      "bottom": 0,
+                      "height": 8,
+                      "position": "absolute",
+                      "width": "100%",
+                    }
+                  }
+                />
+                <div
                   className="box2_vertical box2_centered"
                   style={
                     Object {
+                      "backgroundColor": "#F2F4F7",
                       "display": "flex",
                       "flexDirection": "column",
                       "flexShrink": 0,
-                      "height": 68,
+                      "height": 84,
                       "justifyContent": "center",
                       "marginBottom": 8,
                       "width": "100%",
@@ -83047,6 +83221,7 @@ Array [
                         "alignSelf": "center",
                         "backgroundColor": "#e6e6e6",
                         "borderRadius": 4,
+                        "bottom": 8,
                         "cursor": "pointer",
                         "display": "inline-block",
                         "flexDirection": "column",
@@ -83142,7 +83317,7 @@ Array [
                     "left": 0,
                     "pointerEvents": "auto",
                     "position": "absolute",
-                    "top": 404,
+                    "top": 420,
                     "width": "100%",
                   }
                 }
@@ -83235,6 +83410,7 @@ Array [
                     </div>
                   </div>
                   <div
+                    className="hover_container"
                     onClick={[Function]}
                     onMouseDown={[Function]}
                     onMouseUp={[Function]}
@@ -83251,6 +83427,7 @@ Array [
                         "padding": 6,
                         "position": "relative",
                         "textAlign": "left",
+                        "top": 2,
                         "transform": "none",
                         "transition": "none",
                       }
@@ -83258,12 +83435,7 @@ Array [
                   >
                     <div>
                       <span
-                        className="icon color_black_35 icon-gen-iconfont-gear Kb.icon"
-                        style={
-                          Object {
-                            "fontSize": 12,
-                          }
-                        }
+                        className="icon color_black_35 icon-gen-iconfont-gear hover_contained_color_black"
                       />
                     </div>
                     <div
@@ -83310,7 +83482,27 @@ Array [
 
 exports[`Storyshots Chat/Inbox Empty 1`] = `
 Array [
-  <div
+  .emotion-0 .grabLines {
+  opacity: 0;
+  -webkit-transition: opacity 0.25s ease-in-out;
+  transition: opacity 0.25s ease-in-out;
+}
+
+.emotion-0 .grabLinesContainer {
+  opacity: 0.5;
+  -webkit-transition: opacity 0.25s ease-in-out;
+  transition: opacity 0.25s ease-in-out;
+}
+
+.emotion-0:hover .grabLines {
+  opacity: 1;
+}
+
+.emotion-0:hover .grabLinesContainer {
+  opacity: 1;
+}
+
+<div
     style={
       Object {
         "height": "100%",
@@ -83319,9 +83511,10 @@ Array [
     }
   >
     <div
+      className="emotion-0"
       style={
         Object {
-          "backgroundColor": "#F2F4F7",
+          "backgroundColor": "#F9F9FA",
           "contain": "strict",
           "display": "flex",
           "flexDirection": "column",
@@ -83333,6 +83526,9 @@ Array [
       }
     >
       <div
+        onDragEnd={[Function]}
+        onDragOver={[Function]}
+        onDrop={[Function]}
         style={
           Object {
             "flex": 1,
@@ -83379,7 +83575,7 @@ Array [
         className="box2_vertical box2_centered"
         style={
           Object {
-            "backgroundColor": "#F2F4F7",
+            "backgroundColor": "#F9F9FA",
             "flexShrink": 0,
             "padding": 16,
             "width": "100%",
@@ -83542,7 +83738,27 @@ Array [
 
 exports[`Storyshots Chat/Inbox Expanded teams 1`] = `
 Array [
-  .emotion-0 .conversation-gear {
+  .emotion-8 .grabLines {
+  opacity: 0;
+  -webkit-transition: opacity 0.25s ease-in-out;
+  transition: opacity 0.25s ease-in-out;
+}
+
+.emotion-8 .grabLinesContainer {
+  opacity: 0.5;
+  -webkit-transition: opacity 0.25s ease-in-out;
+  transition: opacity 0.25s ease-in-out;
+}
+
+.emotion-8:hover .grabLines {
+  opacity: 1;
+}
+
+.emotion-8:hover .grabLinesContainer {
+  opacity: 1;
+}
+
+.emotion-0 .conversation-gear {
   display: none;
 }
 
@@ -83563,9 +83779,10 @@ Array [
     }
   >
     <div
+      className="emotion-8"
       style={
         Object {
-          "backgroundColor": "#F2F4F7",
+          "backgroundColor": "#F9F9FA",
           "contain": "strict",
           "display": "flex",
           "flexDirection": "column",
@@ -83577,6 +83794,9 @@ Array [
       }
     >
       <div
+        onDragEnd={[Function]}
+        onDragOver={[Function]}
+        onDrop={[Function]}
         style={
           Object {
             "flex": 1,
@@ -83788,7 +84008,6 @@ Array [
                               style={
                                 Object {
                                   "cursor": "pointer",
-                                  "fontSize": 14,
                                   "position": "relative",
                                   "right": 4,
                                 }
@@ -83996,7 +84215,6 @@ Array [
                               style={
                                 Object {
                                   "cursor": "pointer",
-                                  "fontSize": 14,
                                   "position": "relative",
                                   "right": 4,
                                 }
@@ -84207,7 +84425,6 @@ Array [
                               style={
                                 Object {
                                   "cursor": "pointer",
-                                  "fontSize": 14,
                                   "position": "relative",
                                   "right": 4,
                                 }
@@ -84407,7 +84624,6 @@ Array [
                               style={
                                 Object {
                                   "cursor": "pointer",
-                                  "fontSize": 14,
                                   "position": "relative",
                                   "right": 4,
                                 }
@@ -84592,7 +84808,6 @@ Array [
                               style={
                                 Object {
                                   "cursor": "pointer",
-                                  "fontSize": 14,
                                   "position": "relative",
                                   "right": 4,
                                 }
@@ -84803,7 +85018,6 @@ Array [
                               style={
                                 Object {
                                   "cursor": "pointer",
-                                  "fontSize": 14,
                                   "position": "relative",
                                   "right": 4,
                                 }
@@ -85003,7 +85217,6 @@ Array [
                               style={
                                 Object {
                                   "cursor": "pointer",
-                                  "fontSize": 14,
                                   "position": "relative",
                                   "right": 4,
                                 }
@@ -85202,7 +85415,6 @@ Array [
                               style={
                                 Object {
                                   "cursor": "pointer",
-                                  "fontSize": 14,
                                   "position": "relative",
                                   "right": 4,
                                 }
@@ -85223,7 +85435,7 @@ Array [
         className="box2_vertical box2_centered"
         style={
           Object {
-            "backgroundColor": "#F2F4F7",
+            "backgroundColor": "#F9F9FA",
             "flexShrink": 0,
             "padding": 16,
             "width": "100%",
@@ -85386,7 +85598,27 @@ Array [
 
 exports[`Storyshots Chat/Inbox Simple 1`] = `
 Array [
-  .emotion-0 .conversation-gear {
+  .emotion-8 .grabLines {
+  opacity: 0;
+  -webkit-transition: opacity 0.25s ease-in-out;
+  transition: opacity 0.25s ease-in-out;
+}
+
+.emotion-8 .grabLinesContainer {
+  opacity: 0.5;
+  -webkit-transition: opacity 0.25s ease-in-out;
+  transition: opacity 0.25s ease-in-out;
+}
+
+.emotion-8:hover .grabLines {
+  opacity: 1;
+}
+
+.emotion-8:hover .grabLinesContainer {
+  opacity: 1;
+}
+
+.emotion-0 .conversation-gear {
   display: none;
 }
 
@@ -85407,9 +85639,10 @@ Array [
     }
   >
     <div
+      className="emotion-8"
       style={
         Object {
-          "backgroundColor": "#F2F4F7",
+          "backgroundColor": "#F9F9FA",
           "contain": "strict",
           "display": "flex",
           "flexDirection": "column",
@@ -85421,6 +85654,9 @@ Array [
       }
     >
       <div
+        onDragEnd={[Function]}
+        onDragOver={[Function]}
+        onDrop={[Function]}
         style={
           Object {
             "flex": 1,
@@ -85632,7 +85868,6 @@ Array [
                               style={
                                 Object {
                                   "cursor": "pointer",
-                                  "fontSize": 14,
                                   "position": "relative",
                                   "right": 4,
                                 }
@@ -85840,7 +86075,6 @@ Array [
                               style={
                                 Object {
                                   "cursor": "pointer",
-                                  "fontSize": 14,
                                   "position": "relative",
                                   "right": 4,
                                 }
@@ -86051,7 +86285,6 @@ Array [
                               style={
                                 Object {
                                   "cursor": "pointer",
-                                  "fontSize": 14,
                                   "position": "relative",
                                   "right": 4,
                                 }
@@ -86251,7 +86484,6 @@ Array [
                               style={
                                 Object {
                                   "cursor": "pointer",
-                                  "fontSize": 14,
                                   "position": "relative",
                                   "right": 4,
                                 }
@@ -86436,7 +86668,6 @@ Array [
                               style={
                                 Object {
                                   "cursor": "pointer",
-                                  "fontSize": 14,
                                   "position": "relative",
                                   "right": 4,
                                 }
@@ -86647,7 +86878,6 @@ Array [
                               style={
                                 Object {
                                   "cursor": "pointer",
-                                  "fontSize": 14,
                                   "position": "relative",
                                   "right": 4,
                                 }
@@ -86847,7 +87077,6 @@ Array [
                               style={
                                 Object {
                                   "cursor": "pointer",
-                                  "fontSize": 14,
                                   "position": "relative",
                                   "right": 4,
                                 }
@@ -87046,7 +87275,6 @@ Array [
                               style={
                                 Object {
                                   "cursor": "pointer",
-                                  "fontSize": 14,
                                   "position": "relative",
                                   "right": 4,
                                 }
@@ -87067,7 +87295,7 @@ Array [
         className="box2_vertical box2_centered"
         style={
           Object {
-            "backgroundColor": "#F2F4F7",
+            "backgroundColor": "#F9F9FA",
             "flexShrink": 0,
             "padding": 16,
             "width": "100%",
@@ -145239,6 +145467,68 @@ Array [
                     draggable={false}
                     onClick={[Function]}
                     srcSet="releases/release-4.7.0-pinned-messages.png 1x, releases/release-4.7.0-pinned-messages@2x.png 2x, releases/release-4.7.0-pinned-messages@3x.png 3x"
+                    style={
+                      Object {
+                        "cursor": "pointer",
+                        "userSelect": "none",
+                      }
+                    }
+                    title="hint text"
+                  />
+                </span>
+              </div>
+              <div>
+                <span
+                  className="icon color_black_50OrWhite_75 hover_color_blackOrWhite icon-gen-release-4.8.0-audio-messages"
+                  onClick={[Function]}
+                  onMouseEnter={[Function]}
+                  onMouseLeave={[Function]}
+                  style={
+                    Object {
+                      "borderColor": "rgba(0, 0, 0, 0.10)",
+                      "borderStyle": "solid",
+                      "borderWidth": 1,
+                      "cursor": "pointer",
+                      "display": "inline-block",
+                      "margin": 5,
+                    }
+                  }
+                >
+                  <img
+                    draggable={false}
+                    onClick={[Function]}
+                    srcSet="releases/release-4.8.0-audio-messages.png 1x, releases/release-4.8.0-audio-messages@2x.png 2x, releases/release-4.8.0-audio-messages@3x.png 3x"
+                    style={
+                      Object {
+                        "cursor": "pointer",
+                        "userSelect": "none",
+                      }
+                    }
+                    title="hint text"
+                  />
+                </span>
+              </div>
+              <div>
+                <span
+                  className="icon color_black_50OrWhite_75 hover_color_blackOrWhite icon-gen-release-4.8.0-file-sync"
+                  onClick={[Function]}
+                  onMouseEnter={[Function]}
+                  onMouseLeave={[Function]}
+                  style={
+                    Object {
+                      "borderColor": "rgba(0, 0, 0, 0.10)",
+                      "borderStyle": "solid",
+                      "borderWidth": 1,
+                      "cursor": "pointer",
+                      "display": "inline-block",
+                      "margin": 5,
+                    }
+                  }
+                >
+                  <img
+                    draggable={false}
+                    onClick={[Function]}
+                    srcSet="releases/release-4.8.0-file-sync.png 1x, releases/release-4.8.0-file-sync@2x.png 2x, releases/release-4.8.0-file-sync@3x.png 3x"
                     style={
                       Object {
                         "cursor": "pointer",
@@ -257101,14 +257391,14 @@ Array [
                       style={
                         Object {
                           "alignItems": "center",
-                          "backgroundColor": "#37BD99",
+                          "backgroundColor": "#cccccc",
                           "borderRadius": 8,
                           "display": "flex",
                           "flexDirection": "row",
                           "flexShrink": 0,
                           "height": 16,
                           "marginLeft": 10,
-                          "paddingLeft": 10,
+                          "paddingLeft": 2,
                           "transition": "all 100ms ease-in-out",
                           "width": 24,
                         }
@@ -257354,9 +257644,31 @@ Array [
                   }
                 }
               >
-                You're resolving a conflict in /keybase/private/alice,bob. This is your local view.You should make sure to copy any changes you want to keep into the global view before clearing away this view.
+                This is a conflicted copy of
               </span>
                
+              <span
+                className="text_BodySmallSemibold underline-hover-no-underline"
+                onClick={[Function]}
+                style={
+                  Object {
+                    "color": "rgba(71, 31, 17, 0.75)",
+                    "cursor": "pointer",
+                  }
+                }
+              >
+                /keybsae/team/keybasefriends
+              </span>
+              <span
+                className="text_BodySmallSemibold"
+                style={
+                  Object {
+                    "color": "rgba(71, 31, 17, 0.75)",
+                  }
+                }
+              >
+                .
+              </span>
             </span>
             <span
               className="text_BodySmallSemibold"
@@ -257368,6 +257680,7 @@ Array [
                 }
               }
             >
+               
               <span
                 className="text_BodySmallSemibold underline-hover-no-underline"
                 onClick={[Function]}
@@ -257378,8 +257691,9 @@ Array [
                   }
                 }
               >
-                See the global view
+                Open in Finder
               </span>
+               
                
               <span
                 className="text_BodySmallSemibold underline-hover-no-underline"
@@ -257392,20 +257706,6 @@ Array [
                 }
               >
                 Delete this conflict view
-              </span>
-               
-               
-              <span
-                className="text_BodySmallSemibold underline-hover-no-underline"
-                onClick={[Function]}
-                style={
-                  Object {
-                    "color": "rgba(71, 31, 17, 0.75)",
-                    "cursor": "pointer",
-                  }
-                }
-              >
-                Please let us know
               </span>
                
                
@@ -257557,7 +257857,7 @@ Array [
                   }
                 }
               >
-                Your changes to /keybase/private/alice,bob conflict with changes made to this folder on another device. Automatic conflict resolution has failed, so you need to manually resolve the conflict. This is not supposed to happen!
+                Your changes to this folder conflict with changes made on another device. Automatic conflict resolution has failed, so you need to manually resolve the conflict.
               </span>
                
             </span>
@@ -257582,21 +257882,7 @@ Array [
                   }
                 }
               >
-                Start resolving
-              </span>
-               
-               
-              <span
-                className="text_BodySmallSemibold underline-hover-no-underline"
-                onClick={[Function]}
-                style={
-                  Object {
-                    "color": "rgba(71, 31, 17, 0.75)",
-                    "cursor": "pointer",
-                  }
-                }
-              >
-                Please let us know
+                Resolve conflict
               </span>
                
                
@@ -257666,7 +257952,7 @@ Array [
           className="box2_horizontal box2_fullWidth"
           style={
             Object {
-              "backgroundColor": "#ff4d61",
+              "backgroundColor": "#37BD99",
               "minHeight": 32,
             }
           }
@@ -257702,9 +257988,8 @@ Array [
                   }
                 }
               >
-                This is the rest of the world's view of /keybase/private/alice,bob. When you're satisfied with this view, you can delete the local conflict view.
+                Local conflicted copies were created.
               </span>
-               
             </span>
             <span
               className="text_BodySmallSemibold"
@@ -257727,7 +258012,7 @@ Array [
                   }
                 }
               >
-                See local changes (version 1 of 3)
+                Open conflicted copy #1
               </span>
                
                
@@ -257741,7 +258026,7 @@ Array [
                   }
                 }
               >
-                See local changes (version 2 of 3)
+                Open conflicted copy #2
               </span>
                
                
@@ -257755,7 +258040,7 @@ Array [
                   }
                 }
               >
-                See local changes (version 3 of 3)
+                Open conflicted copy #3
               </span>
                
             </span>
@@ -257769,20 +258054,6 @@ Array [
                 }
               }
             >
-               
-              <span
-                className="text_BodySmallSemibold underline-hover-no-underline"
-                onClick={[Function]}
-                style={
-                  Object {
-                    "color": "#FFFFFF",
-                    "cursor": "pointer",
-                  }
-                }
-              >
-                Please let us know
-              </span>
-               
                
               <span
                 className="text_BodySmallSemibold underline-hover-no-underline"
@@ -257850,7 +258121,7 @@ Array [
           className="box2_horizontal box2_fullWidth"
           style={
             Object {
-              "backgroundColor": "#ff4d61",
+              "backgroundColor": "#37BD99",
               "minHeight": 32,
             }
           }
@@ -257886,9 +258157,8 @@ Array [
                   }
                 }
               >
-                This is the rest of the world's view of /keybase/private/alice,bob. When you're satisfied with this view, you can delete the local conflict view.
+                A local conflicted copy was created.
               </span>
-               
             </span>
             <span
               className="text_BodySmallSemibold"
@@ -257911,7 +258181,7 @@ Array [
                   }
                 }
               >
-                See local changes
+                Open conflicted copy
               </span>
                
             </span>
@@ -257925,20 +258195,6 @@ Array [
                 }
               }
             >
-               
-              <span
-                className="text_BodySmallSemibold underline-hover-no-underline"
-                onClick={[Function]}
-                style={
-                  Object {
-                    "color": "#FFFFFF",
-                    "cursor": "pointer",
-                  }
-                }
-              >
-                Please let us know
-              </span>
-               
                
               <span
                 className="text_BodySmallSemibold underline-hover-no-underline"
@@ -258042,7 +258298,7 @@ Array [
                   }
                 }
               >
-                This is the rest of the world's view of /keybase/private/alice,bob. Your changes to this view conflict with changes made to this folder on another device. Automatic conflict resolution has failed, so you need to manually resolve the conflict. This is not supposed to happen!
+                Your changes to this folder conflict with changes made on another device. Automatic conflict resolution has failed, so you need to manually resolve the conflict.
               </span>
                
             </span>
@@ -258067,21 +258323,7 @@ Array [
                   }
                 }
               >
-                Start resolving
-              </span>
-               
-               
-              <span
-                className="text_BodySmallSemibold underline-hover-no-underline"
-                onClick={[Function]}
-                style={
-                  Object {
-                    "color": "#FFFFFF",
-                    "cursor": "pointer",
-                  }
-                }
-              >
-                Please let us know
+                Resolve conflict
               </span>
                
                
@@ -262681,14 +262923,14 @@ Array [
                               style={
                                 Object {
                                   "alignItems": "center",
-                                  "backgroundColor": "#37BD99",
+                                  "backgroundColor": "#cccccc",
                                   "borderRadius": 8,
                                   "display": "flex",
                                   "flexDirection": "row",
                                   "flexShrink": 0,
                                   "height": 16,
                                   "marginLeft": 10,
-                                  "paddingLeft": 10,
+                                  "paddingLeft": 2,
                                   "transition": "all 100ms ease-in-out",
                                   "width": 24,
                                 }
@@ -265612,14 +265854,14 @@ Array [
                     style={
                       Object {
                         "alignItems": "center",
-                        "backgroundColor": "#37BD99",
+                        "backgroundColor": "#cccccc",
                         "borderRadius": 8,
                         "display": "flex",
                         "flexDirection": "row",
                         "flexShrink": 0,
                         "height": 16,
                         "marginLeft": 10,
-                        "paddingLeft": 10,
+                        "paddingLeft": 2,
                         "transition": "all 100ms ease-in-out",
                         "width": 24,
                       }
@@ -266257,14 +266499,14 @@ Array [
                               style={
                                 Object {
                                   "alignItems": "center",
-                                  "backgroundColor": "#37BD99",
+                                  "backgroundColor": "#cccccc",
                                   "borderRadius": 8,
                                   "display": "flex",
                                   "flexDirection": "row",
                                   "flexShrink": 0,
                                   "height": 16,
                                   "marginLeft": 10,
-                                  "paddingLeft": 10,
+                                  "paddingLeft": 2,
                                   "transition": "all 100ms ease-in-out",
                                   "width": 24,
                                 }
@@ -266884,14 +267126,14 @@ Array [
                               style={
                                 Object {
                                   "alignItems": "center",
-                                  "backgroundColor": "#37BD99",
+                                  "backgroundColor": "#cccccc",
                                   "borderRadius": 8,
                                   "display": "flex",
                                   "flexDirection": "row",
                                   "flexShrink": 0,
                                   "height": 16,
                                   "marginLeft": 10,
-                                  "paddingLeft": 10,
+                                  "paddingLeft": 2,
                                   "transition": "all 100ms ease-in-out",
                                   "width": 24,
                                 }
@@ -378366,6 +378608,23 @@ Array [
               style={
                 Object {
                   "backgroundColor": "#E0E8F6",
+                  "height": 60,
+                  "width": 60,
+                }
+              }
+            />
+          </div>
+          <div>
+            <span
+              className="text_BodySmall"
+              style={Object {}}
+            >
+              blueGreyLight: #F9F9FA
+            </span>
+            <div
+              style={
+                Object {
+                  "backgroundColor": "#F9F9FA",
                   "height": 60,
                   "width": 60,
                 }

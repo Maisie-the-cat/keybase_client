@@ -145477,6 +145477,68 @@ Array [
                   />
                 </span>
               </div>
+              <div>
+                <span
+                  className="icon color_black_50OrWhite_75 hover_color_blackOrWhite icon-gen-release-4.8.0-audio-messages"
+                  onClick={[Function]}
+                  onMouseEnter={[Function]}
+                  onMouseLeave={[Function]}
+                  style={
+                    Object {
+                      "borderColor": "rgba(0, 0, 0, 0.10)",
+                      "borderStyle": "solid",
+                      "borderWidth": 1,
+                      "cursor": "pointer",
+                      "display": "inline-block",
+                      "margin": 5,
+                    }
+                  }
+                >
+                  <img
+                    draggable={false}
+                    onClick={[Function]}
+                    srcSet="releases/release-4.8.0-audio-messages.png 1x, releases/release-4.8.0-audio-messages@2x.png 2x, releases/release-4.8.0-audio-messages@3x.png 3x"
+                    style={
+                      Object {
+                        "cursor": "pointer",
+                        "userSelect": "none",
+                      }
+                    }
+                    title="hint text"
+                  />
+                </span>
+              </div>
+              <div>
+                <span
+                  className="icon color_black_50OrWhite_75 hover_color_blackOrWhite icon-gen-release-4.8.0-file-sync"
+                  onClick={[Function]}
+                  onMouseEnter={[Function]}
+                  onMouseLeave={[Function]}
+                  style={
+                    Object {
+                      "borderColor": "rgba(0, 0, 0, 0.10)",
+                      "borderStyle": "solid",
+                      "borderWidth": 1,
+                      "cursor": "pointer",
+                      "display": "inline-block",
+                      "margin": 5,
+                    }
+                  }
+                >
+                  <img
+                    draggable={false}
+                    onClick={[Function]}
+                    srcSet="releases/release-4.8.0-file-sync.png 1x, releases/release-4.8.0-file-sync@2x.png 2x, releases/release-4.8.0-file-sync@3x.png 3x"
+                    style={
+                      Object {
+                        "cursor": "pointer",
+                        "userSelect": "none",
+                      }
+                    }
+                    title="hint text"
+                  />
+                </span>
+              </div>
             </div>
           </div>
         </div>
@@ -257582,9 +257644,31 @@ Array [
                   }
                 }
               >
-                You're resolving a conflict in /keybase/private/alice,bob. This is your local view.You should make sure to copy any changes you want to keep into the global view before clearing away this view.
+                This is a conflicted copy of
               </span>
                
+              <span
+                className="text_BodySmallSemibold underline-hover-no-underline"
+                onClick={[Function]}
+                style={
+                  Object {
+                    "color": "rgba(71, 31, 17, 0.75)",
+                    "cursor": "pointer",
+                  }
+                }
+              >
+                /keybsae/team/keybasefriends
+              </span>
+              <span
+                className="text_BodySmallSemibold"
+                style={
+                  Object {
+                    "color": "rgba(71, 31, 17, 0.75)",
+                  }
+                }
+              >
+                .
+              </span>
             </span>
             <span
               className="text_BodySmallSemibold"
@@ -257596,6 +257680,7 @@ Array [
                 }
               }
             >
+               
               <span
                 className="text_BodySmallSemibold underline-hover-no-underline"
                 onClick={[Function]}
@@ -257606,8 +257691,9 @@ Array [
                   }
                 }
               >
-                See the global view
+                Open in Finder
               </span>
+               
                
               <span
                 className="text_BodySmallSemibold underline-hover-no-underline"
@@ -257620,20 +257706,6 @@ Array [
                 }
               >
                 Delete this conflict view
-              </span>
-               
-               
-              <span
-                className="text_BodySmallSemibold underline-hover-no-underline"
-                onClick={[Function]}
-                style={
-                  Object {
-                    "color": "rgba(71, 31, 17, 0.75)",
-                    "cursor": "pointer",
-                  }
-                }
-              >
-                Please let us know
               </span>
                
                
@@ -257785,7 +257857,7 @@ Array [
                   }
                 }
               >
-                Your changes to /keybase/private/alice,bob conflict with changes made to this folder on another device. Automatic conflict resolution has failed, so you need to manually resolve the conflict. This is not supposed to happen!
+                Your changes to this folder conflict with changes made on another device. Automatic conflict resolution has failed, so you need to manually resolve the conflict.
               </span>
                
             </span>
@@ -257810,21 +257882,7 @@ Array [
                   }
                 }
               >
-                Start resolving
-              </span>
-               
-               
-              <span
-                className="text_BodySmallSemibold underline-hover-no-underline"
-                onClick={[Function]}
-                style={
-                  Object {
-                    "color": "rgba(71, 31, 17, 0.75)",
-                    "cursor": "pointer",
-                  }
-                }
-              >
-                Please let us know
+                Resolve conflict
               </span>
                
                
@@ -257894,7 +257952,7 @@ Array [
           className="box2_horizontal box2_fullWidth"
           style={
             Object {
-              "backgroundColor": "#ff4d61",
+              "backgroundColor": "#37BD99",
               "minHeight": 32,
             }
           }
@@ -257930,9 +257988,8 @@ Array [
                   }
                 }
               >
-                This is the rest of the world's view of /keybase/private/alice,bob. When you're satisfied with this view, you can delete the local conflict view.
+                Local conflicted copies were created.
               </span>
-               
             </span>
             <span
               className="text_BodySmallSemibold"
@@ -257955,7 +258012,7 @@ Array [
                   }
                 }
               >
-                See local changes (version 1 of 3)
+                Open conflicted copy #1
               </span>
                
                
@@ -257969,7 +258026,7 @@ Array [
                   }
                 }
               >
-                See local changes (version 2 of 3)
+                Open conflicted copy #2
               </span>
                
                
@@ -257983,7 +258040,7 @@ Array [
                   }
                 }
               >
-                See local changes (version 3 of 3)
+                Open conflicted copy #3
               </span>
                
             </span>
@@ -257997,20 +258054,6 @@ Array [
                 }
               }
             >
-               
-              <span
-                className="text_BodySmallSemibold underline-hover-no-underline"
-                onClick={[Function]}
-                style={
-                  Object {
-                    "color": "#FFFFFF",
-                    "cursor": "pointer",
-                  }
-                }
-              >
-                Please let us know
-              </span>
-               
                
               <span
                 className="text_BodySmallSemibold underline-hover-no-underline"
@@ -258078,7 +258121,7 @@ Array [
           className="box2_horizontal box2_fullWidth"
           style={
             Object {
-              "backgroundColor": "#ff4d61",
+              "backgroundColor": "#37BD99",
               "minHeight": 32,
             }
           }
@@ -258114,9 +258157,8 @@ Array [
                   }
                 }
               >
-                This is the rest of the world's view of /keybase/private/alice,bob. When you're satisfied with this view, you can delete the local conflict view.
+                A local conflicted copy was created.
               </span>
-               
             </span>
             <span
               className="text_BodySmallSemibold"
@@ -258139,7 +258181,7 @@ Array [
                   }
                 }
               >
-                See local changes
+                Open conflicted copy
               </span>
                
             </span>
@@ -258153,20 +258195,6 @@ Array [
                 }
               }
             >
-               
-              <span
-                className="text_BodySmallSemibold underline-hover-no-underline"
-                onClick={[Function]}
-                style={
-                  Object {
-                    "color": "#FFFFFF",
-                    "cursor": "pointer",
-                  }
-                }
-              >
-                Please let us know
-              </span>
-               
                
               <span
                 className="text_BodySmallSemibold underline-hover-no-underline"
@@ -258270,7 +258298,7 @@ Array [
                   }
                 }
               >
-                This is the rest of the world's view of /keybase/private/alice,bob. Your changes to this view conflict with changes made to this folder on another device. Automatic conflict resolution has failed, so you need to manually resolve the conflict. This is not supposed to happen!
+                Your changes to this folder conflict with changes made on another device. Automatic conflict resolution has failed, so you need to manually resolve the conflict.
               </span>
                
             </span>
@@ -258295,21 +258323,7 @@ Array [
                   }
                 }
               >
-                Start resolving
-              </span>
-               
-               
-              <span
-                className="text_BodySmallSemibold underline-hover-no-underline"
-                onClick={[Function]}
-                style={
-                  Object {
-                    "color": "#FFFFFF",
-                    "cursor": "pointer",
-                  }
-                }
-              >
-                Please let us know
+                Resolve conflict
               </span>
                
                

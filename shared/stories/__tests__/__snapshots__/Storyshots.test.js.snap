@@ -764,7 +764,14 @@ Array [
     }
   >
     <div
-      className="box2_vertical box2_centered box2_centeredChildren"
+      className="box2_horizontal box2_centered"
+      style={
+        Object {
+          "alignItems": "center",
+          "alignSelf": "flex-start",
+          "marginLeft": 57,
+        }
+      }
     >
       <span
         className="text_BodySmall"
@@ -773,248 +780,278 @@ Array [
         You don't seem to know chris.
       </span>
       <div
-        className="box2_gap_vertical_tiny"
+        className="box2_gap_horizontal_xsmall"
       />
       <div
-        className="button__border button__border_blue"
-        onClick={[Function]}
-        onMouseDown={[Function]}
-        onMouseEnter={[Function]}
-        onMouseLeave={[Function]}
-        onMouseUp={[Function]}
         style={
           Object {
             "alignItems": "center",
-            "backgroundColor": "#FFFFFF",
-            "borderRadius": 4,
-            "cursor": "pointer",
-            "display": "inline-block",
-            "flexDirection": "column",
-            "height": 32,
+            "display": "flex",
+            "flexDirection": "row",
             "justifyContent": "center",
-            "lineHeight": "inherit",
-            "minWidth": "100px",
-            "paddingBottom": 0,
-            "paddingLeft": 16,
-            "paddingRight": 16,
-            "paddingTop": 0,
-            "position": "relative",
-            "textAlign": "left",
-            "transform": "none",
-            "transition": "border 0.3s ease-out",
-            "width": "100%",
+            "minHeight": 64,
+            "width": "",
           }
         }
       >
         <div
-          className="button__underlay button__underlay_blue"
-        />
-        <div
+          className="button__border button__border_blue"
+          onClick={[Function]}
+          onMouseDown={[Function]}
+          onMouseEnter={[Function]}
+          onMouseLeave={[Function]}
+          onMouseUp={[Function]}
           style={
             Object {
               "alignItems": "center",
-              "display": "flex",
-              "flexDirection": "row",
-              "height": "100%",
+              "backgroundColor": "#FFFFFF",
+              "borderRadius": 4,
+              "cursor": "pointer",
+              "display": "inline-block",
+              "flexDirection": "column",
+              "height": 28,
               "justifyContent": "center",
-              "pointerEvents": "none",
+              "lineHeight": "inherit",
+              "minWidth": undefined,
+              "paddingLeft": 12,
+              "paddingRight": 12,
               "position": "relative",
+              "textAlign": "left",
+              "transform": "none",
+              "transition": "border 0.3s ease-out",
+              "width": "",
             }
           }
         >
-          <span
-            className="text_BodyBig"
+          <div
+            className="button__underlay button__underlay_blue"
+          />
+          <div
             style={
               Object {
-                "color": "#3663EA",
-                "paddingRight": 4,
+                "alignItems": "center",
+                "display": "flex",
+                "flexDirection": "row",
+                "height": "100%",
+                "justifyContent": "center",
+                "pointerEvents": "none",
+                "position": "relative",
               }
             }
           >
-            Wave
-          </span>
-          <span
-            className="emoji-mart-emoji"
-            onClick={[Function]}
-            onMouseEnter={[Function]}
-            onMouseLeave={[Function]}
-            title="wave"
-          >
             <span
-              style={
-                Object {
-                  "backgroundImage": "url([object Object])",
-                  "backgroundPosition": "27.45098039215686% 72.54901960784314%",
-                  "backgroundSize": "5200% 5200%",
-                  "display": "inline-block",
-                  "height": 18,
-                  "width": 18,
-                }
-              }
-            >
-              <span
-                className="emoji-mart-emoji emoji-mart-emoji-native"
-                onClick={[Function]}
-                onMouseEnter={[Function]}
-                onMouseLeave={[Function]}
-                title={null}
-              >
-                <span
-                  style={
-                    Object {
-                      "fontSize": 0,
-                    }
-                  }
-                >
-                  👋
-                </span>
-              </span>
-            </span>
-          </span>
-          <div
-            className="box2_vertical box2_centered box2_centeredChildren"
-          />
-        </div>
-      </div>
-      <div
-        className="box2_gap_vertical_tiny"
-      />
-      <div
-        className="button__border button__border_blue"
-        onClick={[Function]}
-        onMouseDown={[Function]}
-        onMouseEnter={[Function]}
-        onMouseLeave={[Function]}
-        onMouseUp={[Function]}
-        style={
-          Object {
-            "alignItems": "center",
-            "backgroundColor": "#FFFFFF",
-            "borderRadius": 4,
-            "cursor": "pointer",
-            "display": "inline-block",
-            "flexDirection": "column",
-            "height": 32,
-            "justifyContent": "center",
-            "lineHeight": "inherit",
-            "minWidth": "100px",
-            "paddingBottom": 0,
-            "paddingLeft": 16,
-            "paddingRight": 16,
-            "paddingTop": 0,
-            "position": "relative",
-            "textAlign": "left",
-            "transform": "none",
-            "transition": "border 0.3s ease-out",
-            "width": "100%",
-          }
-        }
-      >
-        <div
-          className="button__underlay button__underlay_blue"
-        />
-        <div
-          style={
-            Object {
-              "alignItems": "center",
-              "display": "flex",
-              "flexDirection": "row",
-              "height": "100%",
-              "justifyContent": "center",
-              "pointerEvents": "none",
-              "position": "relative",
-            }
-          }
-        >
-          <div
-            className="box2_vertical box2_centered box2_centeredChildren"
-          >
-            <span
-              className="text_BodySemibold"
+              className="text_BodyBig"
               style={
                 Object {
                   "color": "#3663EA",
-                  "textAlign": "center",
-                  "whiteSpace": "pre",
+                  "paddingRight": 4,
                 }
               }
             >
-              View Profile
+              Wave
             </span>
+            <span
+              className="emoji-mart-emoji"
+              onClick={[Function]}
+              onMouseEnter={[Function]}
+              onMouseLeave={[Function]}
+              title="wave"
+            >
+              <span
+                style={
+                  Object {
+                    "backgroundImage": "url([object Object])",
+                    "backgroundPosition": "27.45098039215686% 72.54901960784314%",
+                    "backgroundSize": "5200% 5200%",
+                    "display": "inline-block",
+                    "height": 18,
+                    "width": 18,
+                  }
+                }
+              >
+                <span
+                  className="emoji-mart-emoji emoji-mart-emoji-native"
+                  onClick={[Function]}
+                  onMouseEnter={[Function]}
+                  onMouseLeave={[Function]}
+                  title={null}
+                >
+                  <span
+                    style={
+                      Object {
+                        "fontSize": 0,
+                      }
+                    }
+                  >
+                    👋
+                  </span>
+                </span>
+              </span>
+            </span>
+            <div
+              className="box2_vertical box2_centered box2_centeredChildren"
+            />
           </div>
         </div>
-      </div>
-      <div
-        className="box2_gap_vertical_tiny"
-      />
-      <div
-        className=""
-        onClick={[Function]}
-        onMouseDown={[Function]}
-        onMouseEnter={[Function]}
-        onMouseLeave={[Function]}
-        onMouseUp={[Function]}
-        style={
-          Object {
-            "alignItems": "center",
-            "backgroundColor": "#ff4d61",
-            "borderRadius": 4,
-            "cursor": "pointer",
-            "display": "inline-block",
-            "flexDirection": "column",
-            "height": 32,
-            "justifyContent": "center",
-            "lineHeight": "inherit",
-            "minWidth": "100px",
-            "paddingBottom": 0,
-            "paddingLeft": 16,
-            "paddingRight": 16,
-            "paddingTop": 0,
-            "position": "relative",
-            "textAlign": "left",
-            "transform": "none",
-            "transition": "none",
-            "width": "100%",
-          }
-        }
-      >
-        <div
-          className="button__underlay button__underlay_black10"
-        />
         <div
           style={
             Object {
+              "flexShrink": 0,
+              "height": 8,
+              "width": 8,
+            }
+          }
+        />
+        <div
+          className="button__border button__border_blue"
+          onClick={[Function]}
+          onMouseDown={[Function]}
+          onMouseEnter={[Function]}
+          onMouseLeave={[Function]}
+          onMouseUp={[Function]}
+          style={
+            Object {
               "alignItems": "center",
-              "display": "flex",
-              "flexDirection": "row",
-              "height": "100%",
+              "backgroundColor": "#FFFFFF",
+              "borderRadius": 4,
+              "cursor": "pointer",
+              "display": "inline-block",
+              "flexDirection": "column",
+              "height": 28,
               "justifyContent": "center",
-              "pointerEvents": "none",
+              "lineHeight": "inherit",
+              "minWidth": undefined,
+              "paddingLeft": 12,
+              "paddingRight": 12,
               "position": "relative",
+              "textAlign": "left",
+              "transform": "none",
+              "transition": "border 0.3s ease-out",
+              "width": "",
             }
           }
         >
           <div
-            className="box2_vertical box2_centered box2_centeredChildren"
-          >
-            <span
-              className="text_BodySemibold"
-              style={
-                Object {
-                  "color": "#FFFFFF",
-                  "textAlign": "center",
-                  "whiteSpace": "pre",
-                }
+            className="button__underlay button__underlay_blue"
+          />
+          <div
+            style={
+              Object {
+                "alignItems": "center",
+                "display": "flex",
+                "flexDirection": "row",
+                "height": "100%",
+                "justifyContent": "center",
+                "pointerEvents": "none",
+                "position": "relative",
               }
+            }
+          >
+            <div
+              className="box2_vertical box2_centered box2_centeredChildren"
             >
-              Block
-            </span>
+              <span
+                className="text_BodySemibold"
+                style={
+                  Object {
+                    "color": "#3663EA",
+                    "textAlign": "center",
+                    "whiteSpace": "pre",
+                  }
+                }
+              >
+                View profile
+              </span>
+            </div>
+          </div>
+        </div>
+        <div
+          style={
+            Object {
+              "flexShrink": 0,
+              "height": 8,
+              "width": 8,
+            }
+          }
+        />
+        <div
+          className="button__border button__border_red"
+          onClick={[Function]}
+          onMouseDown={[Function]}
+          onMouseEnter={[Function]}
+          onMouseLeave={[Function]}
+          onMouseUp={[Function]}
+          style={
+            Object {
+              "alignItems": "center",
+              "backgroundColor": "#FFFFFF",
+              "borderRadius": 4,
+              "cursor": "pointer",
+              "display": "inline-block",
+              "flexDirection": "column",
+              "height": 28,
+              "justifyContent": "center",
+              "lineHeight": "inherit",
+              "minWidth": undefined,
+              "paddingLeft": 12,
+              "paddingRight": 12,
+              "position": "relative",
+              "textAlign": "left",
+              "transform": "none",
+              "transition": "border 0.3s ease-out",
+              "width": "",
+            }
+          }
+        >
+          <div
+            className="button__underlay button__underlay_red"
+          />
+          <div
+            style={
+              Object {
+                "alignItems": "center",
+                "display": "flex",
+                "flexDirection": "row",
+                "height": "100%",
+                "justifyContent": "center",
+                "pointerEvents": "none",
+                "position": "relative",
+              }
+            }
+          >
+            <div
+              className="box2_vertical box2_centered box2_centeredChildren"
+            >
+              <span
+                className="text_BodySemibold"
+                style={
+                  Object {
+                    "color": "#eb253b",
+                    "textAlign": "center",
+                    "whiteSpace": "pre",
+                  }
+                }
+              >
+                Block
+              </span>
+            </div>
           </div>
         </div>
       </div>
       <div
-        className="box2_gap_vertical_tiny"
+        className="box2_gap_horizontal_xsmall"
       />
+      <div>
+        <span
+          className="icon color_black_50OrWhite_75 hover_color_blackOrWhite icon-gen-iconfont-remove"
+          onClick={[Function]}
+          style={
+            Object {
+              "cursor": "pointer",
+            }
+          }
+        />
+      </div>
     </div>
     <div
       pointerEvents="box-none"
@@ -2985,7 +3022,14 @@ Array [
     }
   >
     <div
-      className="box2_vertical box2_centered box2_centeredChildren"
+      className="box2_horizontal box2_centered"
+      style={
+        Object {
+          "alignItems": "center",
+          "alignSelf": "flex-start",
+          "marginLeft": 57,
+        }
+      }
     >
       <span
         className="text_BodySmall"
@@ -2994,180 +3038,206 @@ Array [
         You don't seem to know chris.
       </span>
       <div
-        className="box2_gap_vertical_tiny"
+        className="box2_gap_horizontal_xsmall"
       />
       <div
-        className="button__border button__border_blue"
-        onClick={[Function]}
-        onMouseDown={[Function]}
-        onMouseEnter={[Function]}
-        onMouseLeave={[Function]}
-        onMouseUp={[Function]}
         style={
           Object {
             "alignItems": "center",
-            "backgroundColor": "#FFFFFF",
-            "borderRadius": 4,
-            "cursor": "pointer",
-            "display": "inline-block",
-            "flexDirection": "column",
-            "height": 32,
+            "display": "flex",
+            "flexDirection": "row",
             "justifyContent": "center",
-            "lineHeight": "inherit",
-            "minWidth": "100px",
-            "paddingBottom": 0,
-            "paddingLeft": 16,
-            "paddingRight": 16,
-            "paddingTop": 0,
-            "position": "relative",
-            "textAlign": "left",
-            "transform": "none",
-            "transition": "border 0.3s ease-out",
-            "width": "100%",
+            "minHeight": 64,
+            "width": "",
           }
         }
       >
         <div
-          className="button__underlay button__underlay_blue"
-        />
-        <div
+          className="button__border button__border_blue"
+          onClick={[Function]}
+          onMouseDown={[Function]}
+          onMouseEnter={[Function]}
+          onMouseLeave={[Function]}
+          onMouseUp={[Function]}
           style={
             Object {
               "alignItems": "center",
-              "display": "flex",
-              "flexDirection": "row",
-              "height": "100%",
+              "backgroundColor": "#FFFFFF",
+              "borderRadius": 4,
+              "cursor": "pointer",
+              "display": "inline-block",
+              "flexDirection": "column",
+              "height": 28,
               "justifyContent": "center",
-              "pointerEvents": "none",
+              "lineHeight": "inherit",
+              "minWidth": undefined,
+              "paddingLeft": 12,
+              "paddingRight": 12,
               "position": "relative",
+              "textAlign": "left",
+              "transform": "none",
+              "transition": "border 0.3s ease-out",
+              "width": "",
             }
           }
         >
-          <span
-            className="text_BodyBig"
+          <div
+            className="button__underlay button__underlay_blue"
+          />
+          <div
             style={
               Object {
-                "color": "#3663EA",
-                "paddingRight": 4,
+                "alignItems": "center",
+                "display": "flex",
+                "flexDirection": "row",
+                "height": "100%",
+                "justifyContent": "center",
+                "pointerEvents": "none",
+                "position": "relative",
               }
             }
           >
-            Wave at everyone
-          </span>
-          <span
-            className="emoji-mart-emoji"
-            onClick={[Function]}
-            onMouseEnter={[Function]}
-            onMouseLeave={[Function]}
-            title="wave"
-          >
             <span
+              className="text_BodyBig"
               style={
                 Object {
-                  "backgroundImage": "url([object Object])",
-                  "backgroundPosition": "27.45098039215686% 72.54901960784314%",
-                  "backgroundSize": "5200% 5200%",
-                  "display": "inline-block",
-                  "height": 18,
-                  "width": 18,
+                  "color": "#3663EA",
+                  "paddingRight": 4,
                 }
               }
             >
+              Wave at everyone
+            </span>
+            <span
+              className="emoji-mart-emoji"
+              onClick={[Function]}
+              onMouseEnter={[Function]}
+              onMouseLeave={[Function]}
+              title="wave"
+            >
               <span
-                className="emoji-mart-emoji emoji-mart-emoji-native"
-                onClick={[Function]}
-                onMouseEnter={[Function]}
-                onMouseLeave={[Function]}
-                title={null}
+                style={
+                  Object {
+                    "backgroundImage": "url([object Object])",
+                    "backgroundPosition": "27.45098039215686% 72.54901960784314%",
+                    "backgroundSize": "5200% 5200%",
+                    "display": "inline-block",
+                    "height": 18,
+                    "width": 18,
+                  }
+                }
               >
                 <span
-                  style={
-                    Object {
-                      "fontSize": 0,
-                    }
-                  }
+                  className="emoji-mart-emoji emoji-mart-emoji-native"
+                  onClick={[Function]}
+                  onMouseEnter={[Function]}
+                  onMouseLeave={[Function]}
+                  title={null}
                 >
-                  👋
+                  <span
+                    style={
+                      Object {
+                        "fontSize": 0,
+                      }
+                    }
+                  >
+                    👋
+                  </span>
                 </span>
               </span>
             </span>
-          </span>
-          <div
-            className="box2_vertical box2_centered box2_centeredChildren"
-          />
+            <div
+              className="box2_vertical box2_centered box2_centeredChildren"
+            />
+          </div>
         </div>
-      </div>
-      <div
-        className="box2_gap_vertical_tiny"
-      />
-      <div
-        className=""
-        onClick={[Function]}
-        onMouseDown={[Function]}
-        onMouseEnter={[Function]}
-        onMouseLeave={[Function]}
-        onMouseUp={[Function]}
-        style={
-          Object {
-            "alignItems": "center",
-            "backgroundColor": "#ff4d61",
-            "borderRadius": 4,
-            "cursor": "pointer",
-            "display": "inline-block",
-            "flexDirection": "column",
-            "height": 32,
-            "justifyContent": "center",
-            "lineHeight": "inherit",
-            "minWidth": "100px",
-            "paddingBottom": 0,
-            "paddingLeft": 16,
-            "paddingRight": 16,
-            "paddingTop": 0,
-            "position": "relative",
-            "textAlign": "left",
-            "transform": "none",
-            "transition": "none",
-            "width": "100%",
-          }
-        }
-      >
-        <div
-          className="button__underlay button__underlay_black10"
-        />
         <div
           style={
             Object {
+              "flexShrink": 0,
+              "height": 8,
+              "width": 8,
+            }
+          }
+        />
+        <div
+          className="button__border button__border_red"
+          onClick={[Function]}
+          onMouseDown={[Function]}
+          onMouseEnter={[Function]}
+          onMouseLeave={[Function]}
+          onMouseUp={[Function]}
+          style={
+            Object {
               "alignItems": "center",
-              "display": "flex",
-              "flexDirection": "row",
-              "height": "100%",
+              "backgroundColor": "#FFFFFF",
+              "borderRadius": 4,
+              "cursor": "pointer",
+              "display": "inline-block",
+              "flexDirection": "column",
+              "height": 28,
               "justifyContent": "center",
-              "pointerEvents": "none",
+              "lineHeight": "inherit",
+              "minWidth": undefined,
+              "paddingLeft": 12,
+              "paddingRight": 12,
               "position": "relative",
+              "textAlign": "left",
+              "transform": "none",
+              "transition": "border 0.3s ease-out",
+              "width": "",
             }
           }
         >
           <div
-            className="box2_vertical box2_centered box2_centeredChildren"
-          >
-            <span
-              className="text_BodySemibold"
-              style={
-                Object {
-                  "color": "#FFFFFF",
-                  "textAlign": "center",
-                  "whiteSpace": "pre",
-                }
+            className="button__underlay button__underlay_red"
+          />
+          <div
+            style={
+              Object {
+                "alignItems": "center",
+                "display": "flex",
+                "flexDirection": "row",
+                "height": "100%",
+                "justifyContent": "center",
+                "pointerEvents": "none",
+                "position": "relative",
               }
+            }
+          >
+            <div
+              className="box2_vertical box2_centered box2_centeredChildren"
             >
-              Block
-            </span>
+              <span
+                className="text_BodySemibold"
+                style={
+                  Object {
+                    "color": "#eb253b",
+                    "textAlign": "center",
+                    "whiteSpace": "pre",
+                  }
+                }
+              >
+                Block
+              </span>
+            </div>
           </div>
         </div>
       </div>
       <div
-        className="box2_gap_vertical_tiny"
+        className="box2_gap_horizontal_xsmall"
       />
+      <div>
+        <span
+          className="icon color_black_50OrWhite_75 hover_color_blackOrWhite icon-gen-iconfont-remove"
+          onClick={[Function]}
+          style={
+            Object {
+              "cursor": "pointer",
+            }
+          }
+        />
+      </div>
     </div>
     <div
       pointerEvents="box-none"
@@ -3934,7 +4004,14 @@ Array [
     }
   >
     <div
-      className="box2_vertical box2_centered box2_centeredChildren"
+      className="box2_horizontal box2_centered"
+      style={
+        Object {
+          "alignItems": "center",
+          "alignSelf": "flex-start",
+          "marginLeft": 57,
+        }
+      }
     >
       <span
         className="text_BodySmall"
@@ -3943,144 +4020,170 @@ Array [
         chris added you to this team.
       </span>
       <div
-        className="box2_gap_vertical_tiny"
+        className="box2_gap_horizontal_xsmall"
       />
       <div
-        className="button__border button__border_blue"
-        onClick={[Function]}
-        onMouseDown={[Function]}
-        onMouseEnter={[Function]}
-        onMouseLeave={[Function]}
-        onMouseUp={[Function]}
         style={
           Object {
             "alignItems": "center",
-            "backgroundColor": "#FFFFFF",
-            "borderRadius": 4,
-            "cursor": "pointer",
-            "display": "inline-block",
-            "flexDirection": "column",
-            "height": 32,
+            "display": "flex",
+            "flexDirection": "row",
             "justifyContent": "center",
-            "lineHeight": "inherit",
-            "minWidth": "100px",
-            "paddingBottom": 0,
-            "paddingLeft": 16,
-            "paddingRight": 16,
-            "paddingTop": 0,
-            "position": "relative",
-            "textAlign": "left",
-            "transform": "none",
-            "transition": "border 0.3s ease-out",
-            "width": "100%",
+            "minHeight": 64,
+            "width": "",
           }
         }
       >
         <div
-          className="button__underlay button__underlay_blue"
-        />
-        <div
+          className="button__border button__border_blue"
+          onClick={[Function]}
+          onMouseDown={[Function]}
+          onMouseEnter={[Function]}
+          onMouseLeave={[Function]}
+          onMouseUp={[Function]}
           style={
             Object {
               "alignItems": "center",
-              "display": "flex",
-              "flexDirection": "row",
-              "height": "100%",
+              "backgroundColor": "#FFFFFF",
+              "borderRadius": 4,
+              "cursor": "pointer",
+              "display": "inline-block",
+              "flexDirection": "column",
+              "height": 28,
               "justifyContent": "center",
-              "pointerEvents": "none",
+              "lineHeight": "inherit",
+              "minWidth": undefined,
+              "paddingLeft": 12,
+              "paddingRight": 12,
               "position": "relative",
+              "textAlign": "left",
+              "transform": "none",
+              "transition": "border 0.3s ease-out",
+              "width": "",
             }
           }
         >
           <div
-            className="box2_vertical box2_centered box2_centeredChildren"
-          >
-            <span
-              className="text_BodySemibold"
-              style={
-                Object {
-                  "color": "#3663EA",
-                  "textAlign": "center",
-                  "whiteSpace": "pre",
-                }
+            className="button__underlay button__underlay_blue"
+          />
+          <div
+            style={
+              Object {
+                "alignItems": "center",
+                "display": "flex",
+                "flexDirection": "row",
+                "height": "100%",
+                "justifyContent": "center",
+                "pointerEvents": "none",
+                "position": "relative",
               }
+            }
+          >
+            <div
+              className="box2_vertical box2_centered box2_centeredChildren"
             >
-              View team
-            </span>
+              <span
+                className="text_BodySemibold"
+                style={
+                  Object {
+                    "color": "#3663EA",
+                    "textAlign": "center",
+                    "whiteSpace": "pre",
+                  }
+                }
+              >
+                View team
+              </span>
+            </div>
           </div>
         </div>
-      </div>
-      <div
-        className="box2_gap_vertical_tiny"
-      />
-      <div
-        className=""
-        onClick={[Function]}
-        onMouseDown={[Function]}
-        onMouseEnter={[Function]}
-        onMouseLeave={[Function]}
-        onMouseUp={[Function]}
-        style={
-          Object {
-            "alignItems": "center",
-            "backgroundColor": "#ff4d61",
-            "borderRadius": 4,
-            "cursor": "pointer",
-            "display": "inline-block",
-            "flexDirection": "column",
-            "height": 32,
-            "justifyContent": "center",
-            "lineHeight": "inherit",
-            "minWidth": "100px",
-            "paddingBottom": 0,
-            "paddingLeft": 16,
-            "paddingRight": 16,
-            "paddingTop": 0,
-            "position": "relative",
-            "textAlign": "left",
-            "transform": "none",
-            "transition": "none",
-            "width": "100%",
-          }
-        }
-      >
-        <div
-          className="button__underlay button__underlay_black10"
-        />
         <div
           style={
             Object {
+              "flexShrink": 0,
+              "height": 8,
+              "width": 8,
+            }
+          }
+        />
+        <div
+          className="button__border button__border_red"
+          onClick={[Function]}
+          onMouseDown={[Function]}
+          onMouseEnter={[Function]}
+          onMouseLeave={[Function]}
+          onMouseUp={[Function]}
+          style={
+            Object {
               "alignItems": "center",
-              "display": "flex",
-              "flexDirection": "row",
-              "height": "100%",
+              "backgroundColor": "#FFFFFF",
+              "borderRadius": 4,
+              "cursor": "pointer",
+              "display": "inline-block",
+              "flexDirection": "column",
+              "height": 28,
               "justifyContent": "center",
-              "pointerEvents": "none",
+              "lineHeight": "inherit",
+              "minWidth": undefined,
+              "paddingLeft": 12,
+              "paddingRight": 12,
               "position": "relative",
+              "textAlign": "left",
+              "transform": "none",
+              "transition": "border 0.3s ease-out",
+              "width": "",
             }
           }
         >
           <div
-            className="box2_vertical box2_centered box2_centeredChildren"
-          >
-            <span
-              className="text_BodySemibold"
-              style={
-                Object {
-                  "color": "#FFFFFF",
-                  "textAlign": "center",
-                  "whiteSpace": "pre",
-                }
+            className="button__underlay button__underlay_red"
+          />
+          <div
+            style={
+              Object {
+                "alignItems": "center",
+                "display": "flex",
+                "flexDirection": "row",
+                "height": "100%",
+                "justifyContent": "center",
+                "pointerEvents": "none",
+                "position": "relative",
               }
+            }
+          >
+            <div
+              className="box2_vertical box2_centered box2_centeredChildren"
             >
-              Block
-            </span>
+              <span
+                className="text_BodySemibold"
+                style={
+                  Object {
+                    "color": "#eb253b",
+                    "textAlign": "center",
+                    "whiteSpace": "pre",
+                  }
+                }
+              >
+                Block
+              </span>
+            </div>
           </div>
         </div>
       </div>
       <div
-        className="box2_gap_vertical_tiny"
+        className="box2_gap_horizontal_xsmall"
       />
+      <div>
+        <span
+          className="icon color_black_50OrWhite_75 hover_color_blackOrWhite icon-gen-iconfont-remove"
+          onClick={[Function]}
+          style={
+            Object {
+              "cursor": "pointer",
+            }
+          }
+        />
+      </div>
     </div>
     <div
       pointerEvents="box-none"

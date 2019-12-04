@@ -169601,6 +169601,7 @@ Array [
             "borderWidth": 1,
             "height": 52,
             "margin": 0,
+            "minHeight": 52,
             "position": "relative",
             "width": "100%",
           }
@@ -169648,14 +169649,16 @@ Array [
               "borderWidth": 0,
               "color": "rgba(0, 0, 0, 0.85)",
               "flex": 1,
+              "flexGrow": 1,
               "fontFamily": "Keybase",
               "fontSize": 14,
               "fontWeight": 600,
-              "height": 52,
               "lineHeight": "unset",
-              "maxHeight": 52,
+              "marginTop": 10,
+              "maxHeight": 14,
               "minWidth": 0,
               "outline": "none",
+              "paddingBottom": 3,
               "paddingLeft": 12,
               "paddingRight": 12,
               "textRendering": "optimizeLegibility",
@@ -169726,6 +169729,7 @@ Array [
             "borderWidth": 1,
             "height": 52,
             "margin": 0,
+            "minHeight": 52,
             "position": "relative",
             "width": "100%",
           }
@@ -169773,14 +169777,16 @@ Array [
               "borderWidth": 0,
               "color": "rgba(0, 0, 0, 0.85)",
               "flex": 1,
+              "flexGrow": 1,
               "fontFamily": "Keybase",
               "fontSize": 14,
               "fontWeight": 600,
-              "height": 52,
               "lineHeight": "unset",
-              "maxHeight": 52,
+              "marginTop": 10,
+              "maxHeight": 14,
               "minWidth": 0,
               "outline": "none",
+              "paddingBottom": 3,
               "paddingLeft": 12,
               "paddingRight": 12,
               "textRendering": "optimizeLegibility",
@@ -169850,6 +169856,7 @@ Array [
             "borderWidth": 1,
             "height": 52,
             "margin": 0,
+            "minHeight": 52,
             "position": "relative",
             "width": "100%",
           }
@@ -169897,14 +169904,16 @@ Array [
               "borderWidth": 0,
               "color": "rgba(0, 0, 0, 0.85)",
               "flex": 1,
+              "flexGrow": 1,
               "fontFamily": "Keybase",
               "fontSize": 14,
               "fontWeight": 600,
-              "height": 52,
               "lineHeight": "unset",
-              "maxHeight": 52,
+              "marginTop": 10,
+              "maxHeight": 14,
               "minWidth": 0,
               "outline": "none",
+              "paddingBottom": 3,
               "paddingLeft": 12,
               "paddingRight": 12,
               "textRendering": "optimizeLegibility",
@@ -169974,6 +169983,7 @@ Array [
             "borderWidth": 1,
             "height": 56,
             "margin": 0,
+            "minHeight": 56,
             "position": "relative",
             "width": "100%",
           }
@@ -170021,16 +170031,284 @@ Array [
               "borderWidth": 0,
               "color": "rgba(0, 0, 0, 0.85)",
               "flex": 1,
+              "flexGrow": 1,
               "fontFamily": "Keybase",
               "fontSize": 18,
-              "fontWeight": 800,
-              "height": 56,
+              "fontWeight": 700,
               "lineHeight": "unset",
-              "maxHeight": 56,
+              "marginTop": 10,
+              "maxHeight": 18,
               "minWidth": 0,
               "outline": "none",
+              "paddingBottom": 3,
               "paddingLeft": 12,
               "paddingRight": 12,
+              "textRendering": "optimizeLegibility",
+              "width": "100%",
+              "zIndex": 0,
+            }
+          }
+        />
+      </div>
+    </div>
+    <div
+      id="modal-root"
+    />
+  </div>,
+  <div
+    pointerEvents="box-none"
+    style={
+      Object {
+        "position": "absolute",
+      }
+    }
+  />,
+]
+`;
+
+exports[`Storyshots Common/Labeled input Multiline large text with a placeholder 1`] = `
+Array [
+  .emotion-0::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.emotion-0::-webkit-input-placeholder {
+  color: rgba(0,0,0,0.50);
+}
+
+.emotion-0::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+<div
+    style={
+      Object {
+        "height": "100%",
+        "width": "100%",
+      }
+    }
+  >
+    <div
+      style={
+        Object {
+          "maxWidth": 400,
+          "padding": 10,
+        }
+      }
+    >
+      <div
+        className="box2_vertical box2_centered"
+        style={
+          Object {
+            "alignItems": "center",
+            "backgroundColor": "#FFFFFF",
+            "borderColor": "rgba(0, 0, 0, 0.10)",
+            "borderRadius": 4,
+            "borderStyle": "solid",
+            "borderWidth": 1,
+            "height": undefined,
+            "margin": 0,
+            "minHeight": 74,
+            "position": "relative",
+            "width": "100%",
+          }
+        }
+      >
+        <div
+          className="box2_vertical box2_fullHeight box2_fullWidth box2_centeredChildren box2_alignItems_flex-start"
+          style={
+            Object {
+              "position": "absolute",
+            }
+          }
+        >
+          <span
+            className="text_BodyTinySemibold"
+            style={
+              Object {
+                "alignSelf": "flex-start",
+                "color": "rgba(0, 0, 0, 0.85)",
+                "height": "100%",
+                "paddingLeft": 12,
+                "paddingRight": 12,
+                "paddingTop": 6,
+                "zIndex": 0,
+              }
+            }
+          >
+            Large text
+          </span>
+        </div>
+        <div
+          className="box2_gap_vertical_xsmall"
+        />
+        <textarea
+          className="emotion-0"
+          onBlur={[Function]}
+          onChange={[Function]}
+          onCompositionEnd={[Function]}
+          onCompositionStart={[Function]}
+          onFocus={[Function]}
+          onKeyDown={[Function]}
+          onKeyUp={[Function]}
+          placeholder="Ex: hello world!"
+          rows={2}
+          style={
+            Object {
+              "WebkitFontSmoothing": "antialiased",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "borderWidth": 0,
+              "color": "rgba(0, 0, 0, 0.85)",
+              "flexGrow": 1,
+              "fontFamily": "Keybase",
+              "fontSize": 18,
+              "fontWeight": 700,
+              "height": "initial",
+              "lineHeight": "22px",
+              "marginTop": 10,
+              "maxHeight": 93.60000000000001,
+              "minHeight": 44,
+              "outline": "none",
+              "paddingBottom": 3,
+              "paddingLeft": 12,
+              "paddingRight": 12,
+              "paddingTop": 0,
+              "resize": "none",
+              "textRendering": "optimizeLegibility",
+              "width": "100%",
+              "zIndex": 0,
+            }
+          }
+        />
+      </div>
+    </div>
+    <div
+      id="modal-root"
+    />
+  </div>,
+  <div
+    pointerEvents="box-none"
+    style={
+      Object {
+        "position": "absolute",
+      }
+    }
+  />,
+]
+`;
+
+exports[`Storyshots Common/Labeled input Multiline with a placeholder 1`] = `
+Array [
+  .emotion-0::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.emotion-0::-webkit-input-placeholder {
+  color: rgba(0,0,0,0.50);
+}
+
+.emotion-0::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+<div
+    style={
+      Object {
+        "height": "100%",
+        "width": "100%",
+      }
+    }
+  >
+    <div
+      style={
+        Object {
+          "maxWidth": 400,
+          "padding": 10,
+        }
+      }
+    >
+      <div
+        className="box2_vertical box2_centered"
+        style={
+          Object {
+            "alignItems": "center",
+            "backgroundColor": "#FFFFFF",
+            "borderColor": "rgba(0, 0, 0, 0.10)",
+            "borderRadius": 4,
+            "borderStyle": "solid",
+            "borderWidth": 1,
+            "height": undefined,
+            "margin": 0,
+            "minHeight": 66,
+            "position": "relative",
+            "width": "100%",
+          }
+        }
+      >
+        <div
+          className="box2_vertical box2_fullHeight box2_fullWidth box2_centeredChildren box2_alignItems_flex-start"
+          style={
+            Object {
+              "position": "absolute",
+            }
+          }
+        >
+          <span
+            className="text_BodyTinySemibold"
+            style={
+              Object {
+                "alignSelf": "flex-start",
+                "color": "rgba(0, 0, 0, 0.85)",
+                "height": "100%",
+                "paddingLeft": 12,
+                "paddingRight": 12,
+                "paddingTop": 6,
+                "zIndex": 0,
+              }
+            }
+          >
+            Large text
+          </span>
+        </div>
+        <div
+          className="box2_gap_vertical_xsmall"
+        />
+        <textarea
+          className="emotion-0"
+          onBlur={[Function]}
+          onChange={[Function]}
+          onCompositionEnd={[Function]}
+          onCompositionStart={[Function]}
+          onFocus={[Function]}
+          onKeyDown={[Function]}
+          onKeyUp={[Function]}
+          placeholder="Ex: hello world!"
+          rows={2}
+          style={
+            Object {
+              "WebkitFontSmoothing": "antialiased",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "borderWidth": 0,
+              "color": "rgba(0, 0, 0, 0.85)",
+              "flexGrow": 1,
+              "fontFamily": "Keybase",
+              "fontSize": 14,
+              "fontWeight": 600,
+              "height": "initial",
+              "lineHeight": "18px",
+              "marginTop": 10,
+              "maxHeight": 54.60000000000001,
+              "minHeight": 36,
+              "outline": "none",
+              "paddingBottom": 3,
+              "paddingLeft": 12,
+              "paddingRight": 12,
+              "paddingTop": 0,
+              "resize": "none",
               "textRendering": "optimizeLegibility",
               "width": "100%",
               "zIndex": 0,
@@ -284344,6 +284622,7 @@ Array [
                         "borderWidth": 1,
                         "height": 52,
                         "margin": 0,
+                        "minHeight": 52,
                         "position": "relative",
                         "width": "100%",
                       }
@@ -284392,14 +284671,16 @@ Array [
                           "borderWidth": 0,
                           "color": "rgba(0, 0, 0, 0.85)",
                           "flex": 1,
+                          "flexGrow": 1,
                           "fontFamily": "Keybase",
                           "fontSize": 14,
                           "fontWeight": 600,
-                          "height": 52,
                           "lineHeight": "unset",
-                          "maxHeight": 52,
+                          "marginTop": 10,
+                          "maxHeight": 14,
                           "minWidth": 0,
                           "outline": "none",
+                          "paddingBottom": 3,
                           "paddingLeft": 12,
                           "paddingRight": 12,
                           "textRendering": "optimizeLegibility",
@@ -284884,6 +285165,7 @@ Array [
                         "borderWidth": 1,
                         "height": 52,
                         "margin": 0,
+                        "minHeight": 52,
                         "position": "relative",
                         "width": "100%",
                       }
@@ -284932,14 +285214,16 @@ Array [
                           "borderWidth": 0,
                           "color": "rgba(0, 0, 0, 0.85)",
                           "flex": 1,
+                          "flexGrow": 1,
                           "fontFamily": "Keybase",
                           "fontSize": 14,
                           "fontWeight": 600,
-                          "height": 52,
                           "lineHeight": "unset",
-                          "maxHeight": 52,
+                          "marginTop": 10,
+                          "maxHeight": 14,
                           "minWidth": 0,
                           "outline": "none",
+                          "paddingBottom": 3,
                           "paddingLeft": 12,
                           "paddingRight": 12,
                           "textRendering": "optimizeLegibility",
@@ -285424,6 +285708,7 @@ Array [
                         "borderWidth": 1,
                         "height": 52,
                         "margin": 0,
+                        "minHeight": 52,
                         "position": "relative",
                         "width": "100%",
                       }
@@ -285472,14 +285757,16 @@ Array [
                           "borderWidth": 0,
                           "color": "rgba(0, 0, 0, 0.85)",
                           "flex": 1,
+                          "flexGrow": 1,
                           "fontFamily": "Keybase",
                           "fontSize": 14,
                           "fontWeight": 600,
-                          "height": 52,
                           "lineHeight": "unset",
-                          "maxHeight": 52,
+                          "marginTop": 10,
+                          "maxHeight": 14,
                           "minWidth": 0,
                           "outline": "none",
+                          "paddingBottom": 3,
                           "paddingLeft": 12,
                           "paddingRight": 12,
                           "textRendering": "optimizeLegibility",
@@ -286010,6 +286297,7 @@ Array [
                         "borderWidth": 1,
                         "height": 52,
                         "margin": 0,
+                        "minHeight": 52,
                         "position": "relative",
                         "width": "100%",
                       }
@@ -286058,14 +286346,16 @@ Array [
                           "borderWidth": 0,
                           "color": "rgba(0, 0, 0, 0.85)",
                           "flex": 1,
+                          "flexGrow": 1,
                           "fontFamily": "Keybase",
                           "fontSize": 14,
                           "fontWeight": 600,
-                          "height": 52,
                           "lineHeight": "unset",
-                          "maxHeight": 52,
+                          "marginTop": 10,
+                          "maxHeight": 14,
                           "minWidth": 0,
                           "outline": "none",
+                          "paddingBottom": 3,
                           "paddingLeft": 12,
                           "paddingRight": 12,
                           "textRendering": "optimizeLegibility",
@@ -286596,6 +286886,7 @@ Array [
                         "borderWidth": 1,
                         "height": 52,
                         "margin": 0,
+                        "minHeight": 52,
                         "position": "relative",
                         "width": "100%",
                       }
@@ -286644,14 +286935,16 @@ Array [
                           "borderWidth": 0,
                           "color": "rgba(0, 0, 0, 0.85)",
                           "flex": 1,
+                          "flexGrow": 1,
                           "fontFamily": "Keybase",
                           "fontSize": 14,
                           "fontWeight": 600,
-                          "height": 52,
                           "lineHeight": "unset",
-                          "maxHeight": 52,
+                          "marginTop": 10,
+                          "maxHeight": 14,
                           "minWidth": 0,
                           "outline": "none",
+                          "paddingBottom": 3,
                           "paddingLeft": 12,
                           "paddingRight": 12,
                           "textRendering": "optimizeLegibility",
@@ -288702,7 +288995,7 @@ Array [
             className="box2_vertical box2_fullHeight box2_fullWidth box2_alignItems_center"
           >
             <div
-              className="box2_vertical box2_centered box2_centeredChildren"
+              className="box2_vertical box2_fullWidth box2_centeredChildren"
               style={
                 Object {
                   "flexGrow": 1,
@@ -288716,7 +289009,7 @@ Array [
               >
                 <img
                   draggable={false}
-                  srcSet="icons/icon-paper-key-48.png 1x, icons/icon-paper-key-48@2x.png 2x, icons/icon-paper-key-48@3x.png 3x"
+                  srcSet="icons/icon-paper-key-96.png 1x, icons/icon-paper-key-96@2x.png 2x, icons/icon-paper-key-96@3x.png 3x"
                   style={
                     Object {
                       "userSelect": "none",
@@ -288731,54 +289024,100 @@ Array [
                 className="box2_gap_vertical_medium"
               />
               <div
-                className="box2_vertical box2_centered"
+                className="box2_vertical box2_fullWidth"
                 style={
                   Object {
-                    "backgroundColor": "#FFFFFF",
-                    "borderColor": "rgba(0, 0, 0, 0.10)",
-                    "borderRadius": 4,
-                    "borderStyle": "solid",
-                    "borderWidth": 1,
-                    "minHeight": 77,
-                    "padding": 16,
                     "width": "100%",
                   }
                 }
               >
-                <textarea
-                  autoFocus={true}
-                  className="emotion-0"
-                  onBlur={[Function]}
-                  onChange={[Function]}
-                  onCompositionEnd={[Function]}
-                  onCompositionStart={[Function]}
-                  onFocus={[Function]}
-                  onKeyDown={[Function]}
-                  onKeyUp={[Function]}
-                  placeholder="Type in your paper key"
-                  rows={2}
+                <div
+                  className="box2_vertical box2_centered"
                   style={
                     Object {
-                      "WebkitFontSmoothing": "antialiased",
-                      "borderWidth": 0,
-                      "color": "rgba(0, 0, 0, 0.85)",
-                      "fontFamily": "Source Code Pro",
-                      "fontSize": 18,
-                      "fontWeight": 500,
-                      "height": "initial",
-                      "lineHeight": "22px",
-                      "maxHeight": 66,
-                      "minHeight": 44,
-                      "outline": "none",
-                      "paddingBottom": 0,
-                      "paddingTop": 0,
-                      "resize": "none",
-                      "textRendering": "optimizeLegibility",
+                      "alignItems": "center",
+                      "backgroundColor": "#FFFFFF",
+                      "borderColor": "rgba(0, 0, 0, 0.10)",
+                      "borderRadius": 4,
+                      "borderStyle": "solid",
+                      "borderWidth": 1,
+                      "height": undefined,
+                      "margin": 0,
+                      "minHeight": 74,
+                      "position": "relative",
                       "width": "100%",
                     }
                   }
-                  value=""
-                />
+                >
+                  <div
+                    className="box2_vertical box2_fullHeight box2_fullWidth box2_centeredChildren box2_alignItems_flex-start"
+                    style={
+                      Object {
+                        "position": "absolute",
+                      }
+                    }
+                  >
+                    <span
+                      className="text_BodyTinySemibold"
+                      style={
+                        Object {
+                          "alignSelf": "flex-start",
+                          "color": "rgba(0, 0, 0, 0.85)",
+                          "height": "100%",
+                          "paddingLeft": 12,
+                          "paddingRight": 12,
+                          "paddingTop": 6,
+                          "zIndex": 0,
+                        }
+                      }
+                    >
+                      Type your paper key
+                    </span>
+                  </div>
+                  <div
+                    className="box2_gap_vertical_xsmall"
+                  />
+                  <textarea
+                    autoFocus={true}
+                    className="emotion-0"
+                    onBlur={[Function]}
+                    onChange={[Function]}
+                    onCompositionEnd={[Function]}
+                    onCompositionStart={[Function]}
+                    onFocus={[Function]}
+                    onKeyDown={[Function]}
+                    onKeyUp={[Function]}
+                    placeholder="Ex: garage blue three..."
+                    rows={2}
+                    style={
+                      Object {
+                        "WebkitFontSmoothing": "antialiased",
+                        "backgroundColor": "rgba(0, 0, 0, 0)",
+                        "borderWidth": 0,
+                        "color": "rgba(0, 0, 0, 0.85)",
+                        "flexGrow": 1,
+                        "fontFamily": "Source Code Pro",
+                        "fontSize": 18,
+                        "fontWeight": 500,
+                        "height": "initial",
+                        "lineHeight": "22px",
+                        "marginTop": 10,
+                        "maxHeight": 70.2,
+                        "minHeight": 44,
+                        "outline": "none",
+                        "paddingBottom": 3,
+                        "paddingLeft": 12,
+                        "paddingRight": 12,
+                        "paddingTop": 0,
+                        "resize": "none",
+                        "textRendering": "optimizeLegibility",
+                        "width": "100%",
+                        "zIndex": 0,
+                      }
+                    }
+                    value=""
+                  />
+                </div>
               </div>
               <div
                 className="box2_gap_vertical_medium"
@@ -289039,7 +289378,7 @@ Array [
             className="box2_vertical box2_fullHeight box2_fullWidth box2_alignItems_center"
           >
             <div
-              className="box2_vertical box2_centered box2_centeredChildren"
+              className="box2_vertical box2_fullWidth box2_centeredChildren"
               style={
                 Object {
                   "flexGrow": 1,
@@ -289053,7 +289392,7 @@ Array [
               >
                 <img
                   draggable={false}
-                  srcSet="icons/icon-paper-key-48.png 1x, icons/icon-paper-key-48@2x.png 2x, icons/icon-paper-key-48@3x.png 3x"
+                  srcSet="icons/icon-paper-key-96.png 1x, icons/icon-paper-key-96@2x.png 2x, icons/icon-paper-key-96@3x.png 3x"
                   style={
                     Object {
                       "userSelect": "none",
@@ -289068,54 +289407,100 @@ Array [
                 className="box2_gap_vertical_medium"
               />
               <div
-                className="box2_vertical box2_centered"
+                className="box2_vertical box2_fullWidth"
                 style={
                   Object {
-                    "backgroundColor": "#FFFFFF",
-                    "borderColor": "rgba(0, 0, 0, 0.10)",
-                    "borderRadius": 4,
-                    "borderStyle": "solid",
-                    "borderWidth": 1,
-                    "minHeight": 77,
-                    "padding": 16,
                     "width": "100%",
                   }
                 }
               >
-                <textarea
-                  autoFocus={true}
-                  className="emotion-0"
-                  onBlur={[Function]}
-                  onChange={[Function]}
-                  onCompositionEnd={[Function]}
-                  onCompositionStart={[Function]}
-                  onFocus={[Function]}
-                  onKeyDown={[Function]}
-                  onKeyUp={[Function]}
-                  placeholder="Type in your paper key"
-                  rows={2}
+                <div
+                  className="box2_vertical box2_centered"
                   style={
                     Object {
-                      "WebkitFontSmoothing": "antialiased",
-                      "borderWidth": 0,
-                      "color": "rgba(0, 0, 0, 0.85)",
-                      "fontFamily": "Source Code Pro",
-                      "fontSize": 18,
-                      "fontWeight": 500,
-                      "height": "initial",
-                      "lineHeight": "22px",
-                      "maxHeight": 66,
-                      "minHeight": 44,
-                      "outline": "none",
-                      "paddingBottom": 0,
-                      "paddingTop": 0,
-                      "resize": "none",
-                      "textRendering": "optimizeLegibility",
+                      "alignItems": "center",
+                      "backgroundColor": "#FFFFFF",
+                      "borderColor": "rgba(0, 0, 0, 0.10)",
+                      "borderRadius": 4,
+                      "borderStyle": "solid",
+                      "borderWidth": 1,
+                      "height": undefined,
+                      "margin": 0,
+                      "minHeight": 74,
+                      "position": "relative",
                       "width": "100%",
                     }
                   }
-                  value=""
-                />
+                >
+                  <div
+                    className="box2_vertical box2_fullHeight box2_fullWidth box2_centeredChildren box2_alignItems_flex-start"
+                    style={
+                      Object {
+                        "position": "absolute",
+                      }
+                    }
+                  >
+                    <span
+                      className="text_BodyTinySemibold"
+                      style={
+                        Object {
+                          "alignSelf": "flex-start",
+                          "color": "rgba(0, 0, 0, 0.85)",
+                          "height": "100%",
+                          "paddingLeft": 12,
+                          "paddingRight": 12,
+                          "paddingTop": 6,
+                          "zIndex": 0,
+                        }
+                      }
+                    >
+                      Type your paper key
+                    </span>
+                  </div>
+                  <div
+                    className="box2_gap_vertical_xsmall"
+                  />
+                  <textarea
+                    autoFocus={true}
+                    className="emotion-0"
+                    onBlur={[Function]}
+                    onChange={[Function]}
+                    onCompositionEnd={[Function]}
+                    onCompositionStart={[Function]}
+                    onFocus={[Function]}
+                    onKeyDown={[Function]}
+                    onKeyUp={[Function]}
+                    placeholder="Ex: garage blue three..."
+                    rows={2}
+                    style={
+                      Object {
+                        "WebkitFontSmoothing": "antialiased",
+                        "backgroundColor": "rgba(0, 0, 0, 0)",
+                        "borderWidth": 0,
+                        "color": "rgba(0, 0, 0, 0.85)",
+                        "flexGrow": 1,
+                        "fontFamily": "Source Code Pro",
+                        "fontSize": 18,
+                        "fontWeight": 500,
+                        "height": "initial",
+                        "lineHeight": "22px",
+                        "marginTop": 10,
+                        "maxHeight": 70.2,
+                        "minHeight": 44,
+                        "outline": "none",
+                        "paddingBottom": 3,
+                        "paddingLeft": 12,
+                        "paddingRight": 12,
+                        "paddingTop": 0,
+                        "resize": "none",
+                        "textRendering": "optimizeLegibility",
+                        "width": "100%",
+                        "zIndex": 0,
+                      }
+                    }
+                    value=""
+                  />
+                </div>
               </div>
             </div>
           </div>
@@ -291072,6 +291457,7 @@ Array [
                   "borderWidth": 1,
                   "height": 52,
                   "margin": 0,
+                  "minHeight": 52,
                   "position": "relative",
                   "width": 368,
                 }
@@ -291120,14 +291506,16 @@ Array [
                     "borderWidth": 0,
                     "color": "rgba(0, 0, 0, 0.85)",
                     "flex": 1,
+                    "flexGrow": 1,
                     "fontFamily": "Keybase",
                     "fontSize": 14,
                     "fontWeight": 600,
-                    "height": 52,
                     "lineHeight": "unset",
-                    "maxHeight": 52,
+                    "marginTop": 10,
+                    "maxHeight": 14,
                     "minWidth": 0,
                     "outline": "none",
+                    "paddingBottom": 3,
                     "paddingLeft": 12,
                     "paddingRight": 12,
                     "textRendering": "optimizeLegibility",
@@ -295533,6 +295921,7 @@ Array [
                       "borderWidth": 1,
                       "height": 52,
                       "margin": 0,
+                      "minHeight": 52,
                       "position": "relative",
                       "width": 368,
                     }
@@ -295581,14 +295970,16 @@ Array [
                         "borderWidth": 0,
                         "color": "rgba(0, 0, 0, 0.85)",
                         "flex": 1,
+                        "flexGrow": 1,
                         "fontFamily": "Keybase",
                         "fontSize": 14,
                         "fontWeight": 600,
-                        "height": 52,
                         "lineHeight": "unset",
-                        "maxHeight": 52,
+                        "marginTop": 10,
+                        "maxHeight": 14,
                         "minWidth": 0,
                         "outline": "none",
+                        "paddingBottom": 3,
                         "paddingLeft": 12,
                         "paddingRight": 12,
                         "textRendering": "optimizeLegibility",
@@ -295973,6 +296364,7 @@ Array [
                           "borderWidth": 1,
                           "height": 52,
                           "margin": 0,
+                          "minHeight": 52,
                           "position": "relative",
                           "width": 368,
                         }
@@ -296021,14 +296413,16 @@ Array [
                             "borderWidth": 0,
                             "color": "rgba(0, 0, 0, 0.85)",
                             "flex": 1,
+                            "flexGrow": 1,
                             "fontFamily": "Keybase",
                             "fontSize": 14,
                             "fontWeight": 600,
-                            "height": 52,
                             "lineHeight": "unset",
-                            "maxHeight": 52,
+                            "marginTop": 10,
+                            "maxHeight": 14,
                             "minWidth": 0,
                             "outline": "none",
+                            "paddingBottom": 3,
                             "paddingLeft": 12,
                             "paddingRight": 12,
                             "textRendering": "optimizeLegibility",
@@ -296955,6 +297349,7 @@ Array [
                       "borderWidth": 1,
                       "height": 52,
                       "margin": 0,
+                      "minHeight": 52,
                       "position": "relative",
                       "width": 368,
                     }
@@ -297004,14 +297399,16 @@ Array [
                         "borderWidth": 0,
                         "color": "rgba(0, 0, 0, 0.85)",
                         "flex": 1,
+                        "flexGrow": 1,
                         "fontFamily": "Keybase",
                         "fontSize": 14,
                         "fontWeight": 600,
-                        "height": 52,
                         "lineHeight": "unset",
-                        "maxHeight": 52,
+                        "marginTop": 10,
+                        "maxHeight": 14,
                         "minWidth": 0,
                         "outline": "none",
+                        "paddingBottom": 3,
                         "paddingLeft": 12,
                         "paddingRight": 12,
                         "textRendering": "optimizeLegibility",
@@ -297428,6 +297825,7 @@ Array [
                       "borderWidth": 1,
                       "height": 52,
                       "margin": 0,
+                      "minHeight": 52,
                       "position": "relative",
                       "width": 368,
                     }
@@ -297477,14 +297875,16 @@ Array [
                         "borderWidth": 0,
                         "color": "rgba(0, 0, 0, 0.85)",
                         "flex": 1,
+                        "flexGrow": 1,
                         "fontFamily": "Keybase",
                         "fontSize": 14,
                         "fontWeight": 600,
-                        "height": 52,
                         "lineHeight": "unset",
-                        "maxHeight": 52,
+                        "marginTop": 10,
+                        "maxHeight": 14,
                         "minWidth": 0,
                         "outline": "none",
+                        "paddingBottom": 3,
                         "paddingLeft": 12,
                         "paddingRight": 12,
                         "textRendering": "optimizeLegibility",
@@ -345767,6 +346167,7 @@ Array [
                   "borderWidth": 1,
                   "height": 52,
                   "margin": 0,
+                  "minHeight": 52,
                   "position": "relative",
                   "width": "100%",
                 }
@@ -345815,14 +346216,16 @@ Array [
                     "borderWidth": 0,
                     "color": "rgba(0, 0, 0, 0.85)",
                     "flex": 1,
+                    "flexGrow": 1,
                     "fontFamily": "Keybase",
                     "fontSize": 14,
                     "fontWeight": 600,
-                    "height": 52,
                     "lineHeight": "unset",
-                    "maxHeight": 52,
+                    "marginTop": 10,
+                    "maxHeight": 14,
                     "minWidth": 0,
                     "outline": "none",
+                    "paddingBottom": 3,
                     "paddingLeft": 12,
                     "paddingRight": 12,
                     "textRendering": "optimizeLegibility",
@@ -346277,6 +346680,7 @@ Array [
                   "borderWidth": 1,
                   "height": 52,
                   "margin": 0,
+                  "minHeight": 52,
                   "position": "relative",
                   "width": "100%",
                 }
@@ -346325,14 +346729,16 @@ Array [
                     "borderWidth": 0,
                     "color": "rgba(0, 0, 0, 0.85)",
                     "flex": 1,
+                    "flexGrow": 1,
                     "fontFamily": "Keybase",
                     "fontSize": 14,
                     "fontWeight": 600,
-                    "height": 52,
                     "lineHeight": "unset",
-                    "maxHeight": 52,
+                    "marginTop": 10,
+                    "maxHeight": 14,
                     "minWidth": 0,
                     "outline": "none",
+                    "paddingBottom": 3,
                     "paddingLeft": 12,
                     "paddingRight": 12,
                     "textRendering": "optimizeLegibility",
@@ -348019,6 +348425,7 @@ Array [
                           "borderWidth": 1,
                           "height": 52,
                           "margin": 0,
+                          "minHeight": 52,
                           "position": "relative",
                           "width": "100%",
                         }
@@ -348067,14 +348474,16 @@ Array [
                             "borderWidth": 0,
                             "color": "rgba(0, 0, 0, 0.85)",
                             "flex": 1,
+                            "flexGrow": 1,
                             "fontFamily": "Keybase",
                             "fontSize": 14,
                             "fontWeight": 600,
-                            "height": 52,
                             "lineHeight": "unset",
-                            "maxHeight": 52,
+                            "marginTop": 10,
+                            "maxHeight": 14,
                             "minWidth": 0,
                             "outline": "none",
+                            "paddingBottom": 3,
                             "paddingLeft": 12,
                             "paddingRight": 12,
                             "textRendering": "optimizeLegibility",
@@ -348485,6 +348894,7 @@ Array [
                           "borderWidth": 1,
                           "height": 52,
                           "margin": 0,
+                          "minHeight": 52,
                           "position": "relative",
                           "width": "100%",
                         }
@@ -348533,14 +348943,16 @@ Array [
                             "borderWidth": 0,
                             "color": "rgba(0, 0, 0, 0.85)",
                             "flex": 1,
+                            "flexGrow": 1,
                             "fontFamily": "Keybase",
                             "fontSize": 14,
                             "fontWeight": 600,
-                            "height": 52,
                             "lineHeight": "unset",
-                            "maxHeight": 52,
+                            "marginTop": 10,
+                            "maxHeight": 14,
                             "minWidth": 0,
                             "outline": "none",
+                            "paddingBottom": 3,
                             "paddingLeft": 12,
                             "paddingRight": 12,
                             "textRendering": "optimizeLegibility",
@@ -437740,6 +438152,7 @@ Array [
                       "borderWidth": 1,
                       "height": 52,
                       "margin": 0,
+                      "minHeight": 52,
                       "position": "relative",
                       "width": "100%",
                     }
@@ -437789,14 +438202,16 @@ Array [
                         "borderWidth": 0,
                         "color": "rgba(0, 0, 0, 0.85)",
                         "flex": 1,
+                        "flexGrow": 1,
                         "fontFamily": "Keybase",
                         "fontSize": 14,
                         "fontWeight": 600,
-                        "height": 52,
                         "lineHeight": "unset",
-                        "maxHeight": 52,
+                        "marginTop": 10,
+                        "maxHeight": 14,
                         "minWidth": 0,
                         "outline": "none",
+                        "paddingBottom": 3,
                         "paddingLeft": 12,
                         "paddingRight": 12,
                         "textRendering": "optimizeLegibility",
@@ -438189,6 +438604,7 @@ Array [
                       "borderWidth": 1,
                       "height": 52,
                       "margin": 0,
+                      "minHeight": 52,
                       "position": "relative",
                       "width": "100%",
                     }
@@ -438238,14 +438654,16 @@ Array [
                         "borderWidth": 0,
                         "color": "rgba(0, 0, 0, 0.85)",
                         "flex": 1,
+                        "flexGrow": 1,
                         "fontFamily": "Keybase",
                         "fontSize": 14,
                         "fontWeight": 600,
-                        "height": 52,
                         "lineHeight": "unset",
-                        "maxHeight": 52,
+                        "marginTop": 10,
+                        "maxHeight": 14,
                         "minWidth": 0,
                         "outline": "none",
+                        "paddingBottom": 3,
                         "paddingLeft": 12,
                         "paddingRight": 12,
                         "textRendering": "optimizeLegibility",

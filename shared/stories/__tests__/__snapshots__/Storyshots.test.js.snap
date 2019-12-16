@@ -281797,75 +281797,6 @@ Array [
       className="box2_vertical box2_fullWidth"
     >
       <div
-        className="box2_horizontal box2_fullWidth"
-        style={
-          Object {
-            "backgroundColor": "#FFF75A",
-            "flexShrink": 0,
-            "minHeight": 32,
-          }
-        }
-      >
-        <div
-          className="box2_vertical box2_centered box2_centeredChildren"
-          style={
-            Object {
-              "flex": 1,
-              "maxWidth": "100%",
-              "paddingBottom": 8,
-              "paddingLeft": 16,
-              "paddingRight": 16,
-              "paddingTop": 8,
-            }
-          }
-        >
-          <span
-            className="text_BodySmallSemibold"
-            style={
-              Object {
-                "maxWidth": "100%",
-                "overflowWrap": "break-word",
-                "textAlign": "center",
-              }
-            }
-          >
-            <span
-              className="text_BodySmallSemibold"
-              style={
-                Object {
-                  "color": "rgba(71, 31, 17, 0.75)",
-                }
-              }
-            >
-              Your Keybase app is out of date.
-            </span>
-          </span>
-          <span
-            className="text_BodySmallSemibold"
-            style={
-              Object {
-                "color": "rgba(71, 31, 17, 0.75)",
-              }
-            }
-          >
-            Please
-             
-            <span
-              className="text_BodySmallSemibold clickable underline"
-              onClick={[Function]}
-              style={
-                Object {
-                  "color": "rgba(71, 31, 17, 0.75)",
-                }
-              }
-            >
-              update now
-            </span>
-            .
-          </span>
-        </div>
-      </div>
-      <div
         className="box2_gap_vertical_small"
       />
       <div
@@ -281909,7 +281840,7 @@ Array [
                 }
               }
             >
-              Your Keybase app is critically out of date.
+              Your Keybase app is critically out of date Please run \`keybase update check\` to update your Keybase app.
             </span>
           </span>
           <span
@@ -281981,7 +281912,7 @@ Array [
                 }
               }
             >
-              Your Keybase app is critically out of date: This is a critical message.
+              Your Keybase app is critically out of date.
             </span>
           </span>
           <span
@@ -753757,12 +753688,12 @@ Array [
             style={
               Object {
                 "backgroundColor": "#FFFFFF",
-                "borderRadius": 8,
-                "height": 8,
-                "minWidth": 8,
+                "borderRadius": 12,
+                "height": 12,
+                "minWidth": 12,
                 "position": "absolute",
-                "right": 1,
-                "top": 3,
+                "right": -1,
+                "top": 1,
               }
             }
           >
@@ -753770,16 +753701,15 @@ Array [
               style={
                 Object {
                   "alignItems": "center",
-                  "backgroundColor": "rgba(0, 0, 0, 0.85)",
-                  "borderRadius": 5,
+                  "backgroundColor": "#4C8EFF",
+                  "borderRadius": 8,
                   "display": "flex",
                   "flexDirection": "row",
-                  "height": 5,
+                  "height": 8,
                   "justifyContent": "center",
-                  "minWidth": 5,
+                  "minWidth": 8,
                   "paddingLeft": 0,
                   "paddingRight": 0,
-                  "position": "absolute",
                 }
               }
             />
@@ -753912,7 +753842,7 @@ Array [
               onMouseOver={[Function]}
             >
               <div
-                className="background_color_greenLighter"
+                className="background_color_greenLighterOrGreen"
                 onClick={[Function]}
                 style={
                   Object {
@@ -753942,7 +753872,11 @@ Array [
                   </div>
                   <span
                     className="text_BodySmallSuccess"
-                    style={Object {}}
+                    style={
+                      Object {
+                        "color": "#189e7a",
+                      }
+                    }
                   >
                     Update available
                   </span>
@@ -754415,636 +754349,6 @@ Array [
                   style={
                     Object {
                       "alignSelf": "center",
-                      "maxHeight": 150,
-                      "maxWidth": 300,
-                      "userSelect": "none",
-                    }
-                  }
-                />
-              </div>
-              <div
-                className="box2_horizontal box2_centered"
-                style={
-                  Object {
-                    "alignSelf": "flex-start",
-                    "flexWrap": "wrap",
-                    "justifyContent": "space-between",
-                  }
-                }
-              >
-                <div
-                  className=""
-                  onClick={[Function]}
-                  onMouseDown={[Function]}
-                  onMouseEnter={[Function]}
-                  onMouseLeave={[Function]}
-                  onMouseUp={[Function]}
-                  style={
-                    Object {
-                      "alignItems": "center",
-                      "backgroundColor": "#4C8EFF",
-                      "borderRadius": 4,
-                      "cursor": "pointer",
-                      "display": "inline-block",
-                      "flexDirection": "column",
-                      "height": 28,
-                      "justifyContent": "center",
-                      "lineHeight": "inherit",
-                      "marginTop": 12,
-                      "minWidth": undefined,
-                      "paddingLeft": 12,
-                      "paddingRight": 12,
-                      "position": "relative",
-                      "textAlign": "left",
-                      "transform": "none",
-                      "transition": "none",
-                    }
-                  }
-                >
-                  <div
-                    className="button__underlay button__underlay_black10"
-                  />
-                  <div
-                    style={
-                      Object {
-                        "alignItems": "center",
-                        "display": "flex",
-                        "flexDirection": "row",
-                        "height": "100%",
-                        "justifyContent": "center",
-                        "pointerEvents": "none",
-                        "position": "relative",
-                      }
-                    }
-                  >
-                    <div
-                      className="box2_vertical box2_centered box2_centeredChildren"
-                    >
-                      <span
-                        className="text_BodySemibold"
-                        style={
-                          Object {
-                            "color": "#FFFFFF",
-                            "textAlign": "center",
-                            "whiteSpace": "pre",
-                          }
-                        }
-                      >
-                        Lots to do on this button
-                      </span>
-                    </div>
-                  </div>
-                </div>
-                <div
-                  className="box2_gap_horizontal_xtiny"
-                />
-                <div
-                  className="button__border button__border_blue"
-                  onClick={[Function]}
-                  onMouseDown={[Function]}
-                  onMouseEnter={[Function]}
-                  onMouseLeave={[Function]}
-                  onMouseUp={[Function]}
-                  style={
-                    Object {
-                      "alignItems": "center",
-                      "backgroundColor": "#FFFFFF",
-                      "borderRadius": 4,
-                      "cursor": "pointer",
-                      "display": "inline-block",
-                      "flexDirection": "column",
-                      "height": 28,
-                      "justifyContent": "center",
-                      "lineHeight": "inherit",
-                      "marginTop": 12,
-                      "minWidth": undefined,
-                      "paddingLeft": 12,
-                      "paddingRight": 12,
-                      "position": "relative",
-                      "textAlign": "left",
-                      "transform": "none",
-                      "transition": "border 0.3s ease-out",
-                    }
-                  }
-                >
-                  <div
-                    className="button__underlay button__underlay_blue"
-                  />
-                  <div
-                    style={
-                      Object {
-                        "alignItems": "center",
-                        "display": "flex",
-                        "flexDirection": "row",
-                        "height": "100%",
-                        "justifyContent": "center",
-                        "pointerEvents": "none",
-                        "position": "relative",
-                      }
-                    }
-                  >
-                    <div
-                      className="box2_vertical box2_centered box2_centeredChildren"
-                    >
-                      <span
-                        className="text_BodySemibold"
-                        style={
-                          Object {
-                            "color": "#3663EA",
-                            "textAlign": "center",
-                            "whiteSpace": "pre",
-                          }
-                        }
-                      >
-                        Lots here as well
-                      </span>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-    <div
-      id="modal-root"
-    />
-  </div>,
-  <div
-    pointerEvents="box-none"
-    style={
-      Object {
-        "position": "absolute",
-      }
-    }
-  />,
-]
-`;
-
-exports[`Storyshots What's New/New Feature Row Round Image 1`] = `
-Array [
-  <div
-    style={
-      Object {
-        "height": "100%",
-        "width": "100%",
-      }
-    }
-  >
-    <div
-      className=""
-      style={
-        Object {
-          "height": "100%",
-          "overflow": "auto",
-          "width": "100%",
-        }
-      }
-    >
-      <div>
-        <div
-          className="box2_vertical box2_centered box2_alignItems_flex-start"
-          style={
-            Object {
-              "backgroundColor": "#F2F4F7",
-              "borderRadius": 3,
-              "flexWrap": "wrap",
-              "marginTop": 16,
-              "maxHeight": 424,
-              "maxWidth": 284,
-              "paddingBottom": 8,
-              "paddingLeft": 8,
-              "paddingRight": 8,
-              "paddingTop": 8,
-            }
-          }
-        >
-          <div
-            className="box2_horizontal box2_fullWidth"
-            style={
-              Object {
-                "alignSelf": "flex-start",
-                "marginTop": 0,
-              }
-            }
-          >
-            <div
-              className="box2_vertical box2_fullWidth"
-              style={
-                Object {
-                  "backgroundColor": "#FFFFFF",
-                  "borderRadius": 3,
-                  "flexShrink": 1,
-                  "paddingBottom": 8,
-                  "paddingLeft": 16,
-                  "paddingRight": 16,
-                  "paddingTop": 8,
-                }
-              }
-            >
-              <span
-                className="text_BodySmall"
-              >
-                Some short text
-              </span>
-              <div
-                className="box2_vertical box2_centered"
-                style={
-                  Object {
-                    "marginTop": 8,
-                  }
-                }
-              >
-                <img
-                  draggable={false}
-                  srcSet="releases/release-4.7.0-dark-mode.png 1x, releases/release-4.7.0-dark-mode@2x.png 2x, releases/release-4.7.0-dark-mode@3x.png 3x"
-                  style={
-                    Object {
-                      "alignSelf": "center",
-                      "borderColor": "#e6e6e6",
-                      "borderRadius": "100%",
-                      "borderStyle": "solid",
-                      "borderWidth": 2,
-                      "maxHeight": 150,
-                      "maxWidth": 300,
-                      "userSelect": "none",
-                    }
-                  }
-                />
-              </div>
-              <div
-                className="box2_horizontal box2_centered"
-                style={
-                  Object {
-                    "alignSelf": "flex-start",
-                    "flexWrap": "wrap",
-                    "justifyContent": "space-between",
-                  }
-                }
-              />
-            </div>
-          </div>
-        </div>
-        <div
-          className="box2_vertical box2_centered box2_alignItems_flex-start"
-          style={
-            Object {
-              "backgroundColor": "#F2F4F7",
-              "borderRadius": 3,
-              "flexWrap": "wrap",
-              "marginTop": 16,
-              "maxHeight": 424,
-              "maxWidth": 284,
-              "paddingBottom": 8,
-              "paddingLeft": 8,
-              "paddingRight": 8,
-              "paddingTop": 8,
-            }
-          }
-        >
-          <div
-            className="box2_horizontal box2_fullWidth"
-            style={
-              Object {
-                "alignSelf": "flex-start",
-                "marginTop": 0,
-              }
-            }
-          >
-            <div
-              className="box2_vertical box2_fullWidth"
-              style={
-                Object {
-                  "backgroundColor": "#FFFFFF",
-                  "borderRadius": 3,
-                  "flexShrink": 1,
-                  "paddingBottom": 8,
-                  "paddingLeft": 16,
-                  "paddingRight": 16,
-                  "paddingTop": 8,
-                }
-              }
-            >
-              <span
-                className="text_BodySmall"
-              >
-                Some very very long text that goes on forever and ever. Some very very long text that goes on forever and ever. Some very very long text that goes on forever and ever. Some very very long text that goes on forever and ever. Some very very long text that goes on forever and ever.
-              </span>
-              <div
-                className="box2_vertical box2_centered"
-                style={
-                  Object {
-                    "marginTop": 8,
-                  }
-                }
-              >
-                <img
-                  draggable={false}
-                  srcSet="releases/release-4.7.0-dark-mode.png 1x, releases/release-4.7.0-dark-mode@2x.png 2x, releases/release-4.7.0-dark-mode@3x.png 3x"
-                  style={
-                    Object {
-                      "alignSelf": "center",
-                      "borderColor": "#e6e6e6",
-                      "borderRadius": "100%",
-                      "borderStyle": "solid",
-                      "borderWidth": 2,
-                      "maxHeight": 150,
-                      "maxWidth": 300,
-                      "userSelect": "none",
-                    }
-                  }
-                />
-              </div>
-              <div
-                className="box2_horizontal box2_centered"
-                style={
-                  Object {
-                    "alignSelf": "flex-start",
-                    "flexWrap": "wrap",
-                    "justifyContent": "space-between",
-                  }
-                }
-              />
-            </div>
-          </div>
-        </div>
-        <div
-          className="box2_vertical box2_centered box2_alignItems_flex-start"
-          style={
-            Object {
-              "backgroundColor": "#F2F4F7",
-              "borderRadius": 3,
-              "flexWrap": "wrap",
-              "marginTop": 16,
-              "maxHeight": 424,
-              "maxWidth": 284,
-              "paddingBottom": 8,
-              "paddingLeft": 8,
-              "paddingRight": 8,
-              "paddingTop": 8,
-            }
-          }
-        >
-          <div
-            className="box2_horizontal box2_fullWidth"
-            style={
-              Object {
-                "alignSelf": "flex-start",
-                "marginTop": 0,
-              }
-            }
-          >
-            <div
-              className="box2_vertical box2_fullWidth"
-              style={
-                Object {
-                  "backgroundColor": "#FFFFFF",
-                  "borderRadius": 3,
-                  "flexShrink": 1,
-                  "paddingBottom": 8,
-                  "paddingLeft": 16,
-                  "paddingRight": 16,
-                  "paddingTop": 8,
-                }
-              }
-            >
-              <span
-                className="text_BodySmall"
-              >
-                Some very very long text that goes on forever and ever. Some very very long text that goes on forever and ever. Some very very long text that goes on forever and ever. Some very very long text that goes on forever and ever. Some very very long text that goes on forever and ever.
-              </span>
-              <div
-                className="box2_vertical box2_centered"
-                style={
-                  Object {
-                    "marginTop": 8,
-                  }
-                }
-              >
-                <img
-                  draggable={false}
-                  srcSet="releases/release-4.7.0-dark-mode.png 1x, releases/release-4.7.0-dark-mode@2x.png 2x, releases/release-4.7.0-dark-mode@3x.png 3x"
-                  style={
-                    Object {
-                      "alignSelf": "center",
-                      "borderColor": "#e6e6e6",
-                      "borderRadius": "100%",
-                      "borderStyle": "solid",
-                      "borderWidth": 2,
-                      "maxHeight": 150,
-                      "maxWidth": 300,
-                      "userSelect": "none",
-                    }
-                  }
-                />
-              </div>
-              <div
-                className="box2_horizontal box2_centered"
-                style={
-                  Object {
-                    "alignSelf": "flex-start",
-                    "flexWrap": "wrap",
-                    "justifyContent": "space-between",
-                  }
-                }
-              >
-                <div
-                  className=""
-                  onClick={[Function]}
-                  onMouseDown={[Function]}
-                  onMouseEnter={[Function]}
-                  onMouseLeave={[Function]}
-                  onMouseUp={[Function]}
-                  style={
-                    Object {
-                      "alignItems": "center",
-                      "backgroundColor": "#4C8EFF",
-                      "borderRadius": 4,
-                      "cursor": "pointer",
-                      "display": "inline-block",
-                      "flexDirection": "column",
-                      "height": 28,
-                      "justifyContent": "center",
-                      "lineHeight": "inherit",
-                      "marginTop": 12,
-                      "minWidth": undefined,
-                      "paddingLeft": 12,
-                      "paddingRight": 12,
-                      "position": "relative",
-                      "textAlign": "left",
-                      "transform": "none",
-                      "transition": "none",
-                    }
-                  }
-                >
-                  <div
-                    className="button__underlay button__underlay_black10"
-                  />
-                  <div
-                    style={
-                      Object {
-                        "alignItems": "center",
-                        "display": "flex",
-                        "flexDirection": "row",
-                        "height": "100%",
-                        "justifyContent": "center",
-                        "pointerEvents": "none",
-                        "position": "relative",
-                      }
-                    }
-                  >
-                    <div
-                      className="box2_vertical box2_centered box2_centeredChildren"
-                    >
-                      <span
-                        className="text_BodySemibold"
-                        style={
-                          Object {
-                            "color": "#FFFFFF",
-                            "textAlign": "center",
-                            "whiteSpace": "pre",
-                          }
-                        }
-                      >
-                        Try it out
-                      </span>
-                    </div>
-                  </div>
-                </div>
-                <div
-                  className="box2_gap_horizontal_xtiny"
-                />
-                <div
-                  className="button__border button__border_blue"
-                  onClick={[Function]}
-                  onMouseDown={[Function]}
-                  onMouseEnter={[Function]}
-                  onMouseLeave={[Function]}
-                  onMouseUp={[Function]}
-                  style={
-                    Object {
-                      "alignItems": "center",
-                      "backgroundColor": "#FFFFFF",
-                      "borderRadius": 4,
-                      "cursor": "pointer",
-                      "display": "inline-block",
-                      "flexDirection": "column",
-                      "height": 28,
-                      "justifyContent": "center",
-                      "lineHeight": "inherit",
-                      "marginTop": 12,
-                      "minWidth": undefined,
-                      "paddingLeft": 12,
-                      "paddingRight": 12,
-                      "position": "relative",
-                      "textAlign": "left",
-                      "transform": "none",
-                      "transition": "border 0.3s ease-out",
-                    }
-                  }
-                >
-                  <div
-                    className="button__underlay button__underlay_blue"
-                  />
-                  <div
-                    style={
-                      Object {
-                        "alignItems": "center",
-                        "display": "flex",
-                        "flexDirection": "row",
-                        "height": "100%",
-                        "justifyContent": "center",
-                        "pointerEvents": "none",
-                        "position": "relative",
-                      }
-                    }
-                  >
-                    <div
-                      className="box2_vertical box2_centered box2_centeredChildren"
-                    >
-                      <span
-                        className="text_BodySemibold"
-                        style={
-                          Object {
-                            "color": "#3663EA",
-                            "textAlign": "center",
-                            "whiteSpace": "pre",
-                          }
-                        }
-                      >
-                        Read the docs
-                      </span>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-        <div
-          className="box2_vertical box2_centered box2_alignItems_flex-start"
-          style={
-            Object {
-              "backgroundColor": "#F2F4F7",
-              "borderRadius": 3,
-              "flexWrap": "wrap",
-              "marginTop": 16,
-              "maxHeight": 424,
-              "maxWidth": 284,
-              "paddingBottom": 8,
-              "paddingLeft": 8,
-              "paddingRight": 8,
-              "paddingTop": 8,
-            }
-          }
-        >
-          <div
-            className="box2_horizontal box2_fullWidth"
-            style={
-              Object {
-                "alignSelf": "flex-start",
-                "marginTop": 0,
-              }
-            }
-          >
-            <div
-              className="box2_vertical box2_fullWidth"
-              style={
-                Object {
-                  "backgroundColor": "#FFFFFF",
-                  "borderRadius": 3,
-                  "flexShrink": 1,
-                  "paddingBottom": 8,
-                  "paddingLeft": 16,
-                  "paddingRight": 16,
-                  "paddingTop": 8,
-                }
-              }
-            >
-              <span
-                className="text_BodySmall"
-              >
-                Short text but long button text
-              </span>
-              <div
-                className="box2_vertical box2_centered"
-                style={
-                  Object {
-                    "marginTop": 8,
-                  }
-                }
-              >
-                <img
-                  draggable={false}
-                  srcSet="releases/release-4.7.0-dark-mode.png 1x, releases/release-4.7.0-dark-mode@2x.png 2x, releases/release-4.7.0-dark-mode@3x.png 3x"
-                  style={
-                    Object {
-                      "alignSelf": "center",
-                      "borderColor": "#e6e6e6",
-                      "borderRadius": "100%",
-                      "borderStyle": "solid",
-                      "borderWidth": 2,
                       "maxHeight": 150,
                       "maxWidth": 300,
                       "userSelect": "none",
@@ -755742,620 +755046,6 @@ Array [
 ]
 `;
 
-exports[`Storyshots What's New/New Feature Row Square Image 1`] = `
-Array [
-  <div
-    style={
-      Object {
-        "height": "100%",
-        "width": "100%",
-      }
-    }
-  >
-    <div
-      className=""
-      style={
-        Object {
-          "height": "100%",
-          "overflow": "auto",
-          "width": "100%",
-        }
-      }
-    >
-      <div>
-        <div
-          className="box2_vertical box2_centered box2_alignItems_flex-start"
-          style={
-            Object {
-              "backgroundColor": "#F2F4F7",
-              "borderRadius": 3,
-              "flexWrap": "wrap",
-              "marginTop": 16,
-              "maxHeight": 424,
-              "maxWidth": 284,
-              "paddingBottom": 8,
-              "paddingLeft": 8,
-              "paddingRight": 8,
-              "paddingTop": 8,
-            }
-          }
-        >
-          <div
-            className="box2_horizontal box2_fullWidth"
-            style={
-              Object {
-                "alignSelf": "flex-start",
-                "marginTop": 0,
-              }
-            }
-          >
-            <div
-              className="box2_vertical box2_fullWidth"
-              style={
-                Object {
-                  "backgroundColor": "#FFFFFF",
-                  "borderRadius": 3,
-                  "flexShrink": 1,
-                  "paddingBottom": 8,
-                  "paddingLeft": 16,
-                  "paddingRight": 16,
-                  "paddingTop": 8,
-                }
-              }
-            >
-              <span
-                className="text_BodySmall"
-              >
-                Some short text
-              </span>
-              <div
-                className="box2_vertical box2_centered"
-                style={
-                  Object {
-                    "marginTop": 8,
-                  }
-                }
-              >
-                <img
-                  draggable={false}
-                  srcSet="releases/release-4.7.0-keybase-fm.png 1x, releases/release-4.7.0-keybase-fm@2x.png 2x, releases/release-4.7.0-keybase-fm@3x.png 3x"
-                  style={
-                    Object {
-                      "alignSelf": "center",
-                      "maxHeight": 150,
-                      "maxWidth": 300,
-                      "userSelect": "none",
-                    }
-                  }
-                />
-              </div>
-              <div
-                className="box2_horizontal box2_centered"
-                style={
-                  Object {
-                    "alignSelf": "flex-start",
-                    "flexWrap": "wrap",
-                    "justifyContent": "space-between",
-                  }
-                }
-              />
-            </div>
-          </div>
-        </div>
-        <div
-          className="box2_vertical box2_centered box2_alignItems_flex-start"
-          style={
-            Object {
-              "backgroundColor": "#F2F4F7",
-              "borderRadius": 3,
-              "flexWrap": "wrap",
-              "marginTop": 16,
-              "maxHeight": 424,
-              "maxWidth": 284,
-              "paddingBottom": 8,
-              "paddingLeft": 8,
-              "paddingRight": 8,
-              "paddingTop": 8,
-            }
-          }
-        >
-          <div
-            className="box2_horizontal box2_fullWidth"
-            style={
-              Object {
-                "alignSelf": "flex-start",
-                "marginTop": 0,
-              }
-            }
-          >
-            <div
-              className="box2_vertical box2_fullWidth"
-              style={
-                Object {
-                  "backgroundColor": "#FFFFFF",
-                  "borderRadius": 3,
-                  "flexShrink": 1,
-                  "paddingBottom": 8,
-                  "paddingLeft": 16,
-                  "paddingRight": 16,
-                  "paddingTop": 8,
-                }
-              }
-            >
-              <span
-                className="text_BodySmall"
-              >
-                Some very very long text that goes on forever and ever. Some very very long text that goes on forever and ever. Some very very long text that goes on forever and ever. Some very very long text that goes on forever and ever. Some very very long text that goes on forever and ever.
-              </span>
-              <div
-                className="box2_vertical box2_centered"
-                style={
-                  Object {
-                    "marginTop": 8,
-                  }
-                }
-              >
-                <img
-                  draggable={false}
-                  srcSet="releases/release-4.7.0-keybase-fm.png 1x, releases/release-4.7.0-keybase-fm@2x.png 2x, releases/release-4.7.0-keybase-fm@3x.png 3x"
-                  style={
-                    Object {
-                      "alignSelf": "center",
-                      "maxHeight": 150,
-                      "maxWidth": 300,
-                      "userSelect": "none",
-                    }
-                  }
-                />
-              </div>
-              <div
-                className="box2_horizontal box2_centered"
-                style={
-                  Object {
-                    "alignSelf": "flex-start",
-                    "flexWrap": "wrap",
-                    "justifyContent": "space-between",
-                  }
-                }
-              />
-            </div>
-          </div>
-        </div>
-        <div
-          className="box2_vertical box2_centered box2_alignItems_flex-start"
-          style={
-            Object {
-              "backgroundColor": "#F2F4F7",
-              "borderRadius": 3,
-              "flexWrap": "wrap",
-              "marginTop": 16,
-              "maxHeight": 424,
-              "maxWidth": 284,
-              "paddingBottom": 8,
-              "paddingLeft": 8,
-              "paddingRight": 8,
-              "paddingTop": 8,
-            }
-          }
-        >
-          <div
-            className="box2_horizontal box2_fullWidth"
-            style={
-              Object {
-                "alignSelf": "flex-start",
-                "marginTop": 0,
-              }
-            }
-          >
-            <div
-              className="box2_vertical box2_fullWidth"
-              style={
-                Object {
-                  "backgroundColor": "#FFFFFF",
-                  "borderRadius": 3,
-                  "flexShrink": 1,
-                  "paddingBottom": 8,
-                  "paddingLeft": 16,
-                  "paddingRight": 16,
-                  "paddingTop": 8,
-                }
-              }
-            >
-              <span
-                className="text_BodySmall"
-              >
-                Some very very long text that goes on forever and ever. Some very very long text that goes on forever and ever. Some very very long text that goes on forever and ever. Some very very long text that goes on forever and ever. Some very very long text that goes on forever and ever.
-              </span>
-              <div
-                className="box2_vertical box2_centered"
-                style={
-                  Object {
-                    "marginTop": 8,
-                  }
-                }
-              >
-                <img
-                  draggable={false}
-                  srcSet="releases/release-4.7.0-keybase-fm.png 1x, releases/release-4.7.0-keybase-fm@2x.png 2x, releases/release-4.7.0-keybase-fm@3x.png 3x"
-                  style={
-                    Object {
-                      "alignSelf": "center",
-                      "maxHeight": 150,
-                      "maxWidth": 300,
-                      "userSelect": "none",
-                    }
-                  }
-                />
-              </div>
-              <div
-                className="box2_horizontal box2_centered"
-                style={
-                  Object {
-                    "alignSelf": "flex-start",
-                    "flexWrap": "wrap",
-                    "justifyContent": "space-between",
-                  }
-                }
-              >
-                <div
-                  className=""
-                  onClick={[Function]}
-                  onMouseDown={[Function]}
-                  onMouseEnter={[Function]}
-                  onMouseLeave={[Function]}
-                  onMouseUp={[Function]}
-                  style={
-                    Object {
-                      "alignItems": "center",
-                      "backgroundColor": "#4C8EFF",
-                      "borderRadius": 4,
-                      "cursor": "pointer",
-                      "display": "inline-block",
-                      "flexDirection": "column",
-                      "height": 28,
-                      "justifyContent": "center",
-                      "lineHeight": "inherit",
-                      "marginTop": 12,
-                      "minWidth": undefined,
-                      "paddingLeft": 12,
-                      "paddingRight": 12,
-                      "position": "relative",
-                      "textAlign": "left",
-                      "transform": "none",
-                      "transition": "none",
-                    }
-                  }
-                >
-                  <div
-                    className="button__underlay button__underlay_black10"
-                  />
-                  <div
-                    style={
-                      Object {
-                        "alignItems": "center",
-                        "display": "flex",
-                        "flexDirection": "row",
-                        "height": "100%",
-                        "justifyContent": "center",
-                        "pointerEvents": "none",
-                        "position": "relative",
-                      }
-                    }
-                  >
-                    <div
-                      className="box2_vertical box2_centered box2_centeredChildren"
-                    >
-                      <span
-                        className="text_BodySemibold"
-                        style={
-                          Object {
-                            "color": "#FFFFFF",
-                            "textAlign": "center",
-                            "whiteSpace": "pre",
-                          }
-                        }
-                      >
-                        Try it out
-                      </span>
-                    </div>
-                  </div>
-                </div>
-                <div
-                  className="box2_gap_horizontal_xtiny"
-                />
-                <div
-                  className="button__border button__border_blue"
-                  onClick={[Function]}
-                  onMouseDown={[Function]}
-                  onMouseEnter={[Function]}
-                  onMouseLeave={[Function]}
-                  onMouseUp={[Function]}
-                  style={
-                    Object {
-                      "alignItems": "center",
-                      "backgroundColor": "#FFFFFF",
-                      "borderRadius": 4,
-                      "cursor": "pointer",
-                      "display": "inline-block",
-                      "flexDirection": "column",
-                      "height": 28,
-                      "justifyContent": "center",
-                      "lineHeight": "inherit",
-                      "marginTop": 12,
-                      "minWidth": undefined,
-                      "paddingLeft": 12,
-                      "paddingRight": 12,
-                      "position": "relative",
-                      "textAlign": "left",
-                      "transform": "none",
-                      "transition": "border 0.3s ease-out",
-                    }
-                  }
-                >
-                  <div
-                    className="button__underlay button__underlay_blue"
-                  />
-                  <div
-                    style={
-                      Object {
-                        "alignItems": "center",
-                        "display": "flex",
-                        "flexDirection": "row",
-                        "height": "100%",
-                        "justifyContent": "center",
-                        "pointerEvents": "none",
-                        "position": "relative",
-                      }
-                    }
-                  >
-                    <div
-                      className="box2_vertical box2_centered box2_centeredChildren"
-                    >
-                      <span
-                        className="text_BodySemibold"
-                        style={
-                          Object {
-                            "color": "#3663EA",
-                            "textAlign": "center",
-                            "whiteSpace": "pre",
-                          }
-                        }
-                      >
-                        Read the docs
-                      </span>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-        <div
-          className="box2_vertical box2_centered box2_alignItems_flex-start"
-          style={
-            Object {
-              "backgroundColor": "#F2F4F7",
-              "borderRadius": 3,
-              "flexWrap": "wrap",
-              "marginTop": 16,
-              "maxHeight": 424,
-              "maxWidth": 284,
-              "paddingBottom": 8,
-              "paddingLeft": 8,
-              "paddingRight": 8,
-              "paddingTop": 8,
-            }
-          }
-        >
-          <div
-            className="box2_horizontal box2_fullWidth"
-            style={
-              Object {
-                "alignSelf": "flex-start",
-                "marginTop": 0,
-              }
-            }
-          >
-            <div
-              className="box2_vertical box2_fullWidth"
-              style={
-                Object {
-                  "backgroundColor": "#FFFFFF",
-                  "borderRadius": 3,
-                  "flexShrink": 1,
-                  "paddingBottom": 8,
-                  "paddingLeft": 16,
-                  "paddingRight": 16,
-                  "paddingTop": 8,
-                }
-              }
-            >
-              <span
-                className="text_BodySmall"
-              >
-                Short text but long button text
-              </span>
-              <div
-                className="box2_vertical box2_centered"
-                style={
-                  Object {
-                    "marginTop": 8,
-                  }
-                }
-              >
-                <img
-                  draggable={false}
-                  srcSet="releases/release-4.7.0-keybase-fm.png 1x, releases/release-4.7.0-keybase-fm@2x.png 2x, releases/release-4.7.0-keybase-fm@3x.png 3x"
-                  style={
-                    Object {
-                      "alignSelf": "center",
-                      "maxHeight": 150,
-                      "maxWidth": 300,
-                      "userSelect": "none",
-                    }
-                  }
-                />
-              </div>
-              <div
-                className="box2_horizontal box2_centered"
-                style={
-                  Object {
-                    "alignSelf": "flex-start",
-                    "flexWrap": "wrap",
-                    "justifyContent": "space-between",
-                  }
-                }
-              >
-                <div
-                  className=""
-                  onClick={[Function]}
-                  onMouseDown={[Function]}
-                  onMouseEnter={[Function]}
-                  onMouseLeave={[Function]}
-                  onMouseUp={[Function]}
-                  style={
-                    Object {
-                      "alignItems": "center",
-                      "backgroundColor": "#4C8EFF",
-                      "borderRadius": 4,
-                      "cursor": "pointer",
-                      "display": "inline-block",
-                      "flexDirection": "column",
-                      "height": 28,
-                      "justifyContent": "center",
-                      "lineHeight": "inherit",
-                      "marginTop": 12,
-                      "minWidth": undefined,
-                      "paddingLeft": 12,
-                      "paddingRight": 12,
-                      "position": "relative",
-                      "textAlign": "left",
-                      "transform": "none",
-                      "transition": "none",
-                    }
-                  }
-                >
-                  <div
-                    className="button__underlay button__underlay_black10"
-                  />
-                  <div
-                    style={
-                      Object {
-                        "alignItems": "center",
-                        "display": "flex",
-                        "flexDirection": "row",
-                        "height": "100%",
-                        "justifyContent": "center",
-                        "pointerEvents": "none",
-                        "position": "relative",
-                      }
-                    }
-                  >
-                    <div
-                      className="box2_vertical box2_centered box2_centeredChildren"
-                    >
-                      <span
-                        className="text_BodySemibold"
-                        style={
-                          Object {
-                            "color": "#FFFFFF",
-                            "textAlign": "center",
-                            "whiteSpace": "pre",
-                          }
-                        }
-                      >
-                        Lots to do on this button
-                      </span>
-                    </div>
-                  </div>
-                </div>
-                <div
-                  className="box2_gap_horizontal_xtiny"
-                />
-                <div
-                  className="button__border button__border_blue"
-                  onClick={[Function]}
-                  onMouseDown={[Function]}
-                  onMouseEnter={[Function]}
-                  onMouseLeave={[Function]}
-                  onMouseUp={[Function]}
-                  style={
-                    Object {
-                      "alignItems": "center",
-                      "backgroundColor": "#FFFFFF",
-                      "borderRadius": 4,
-                      "cursor": "pointer",
-                      "display": "inline-block",
-                      "flexDirection": "column",
-                      "height": 28,
-                      "justifyContent": "center",
-                      "lineHeight": "inherit",
-                      "marginTop": 12,
-                      "minWidth": undefined,
-                      "paddingLeft": 12,
-                      "paddingRight": 12,
-                      "position": "relative",
-                      "textAlign": "left",
-                      "transform": "none",
-                      "transition": "border 0.3s ease-out",
-                    }
-                  }
-                >
-                  <div
-                    className="button__underlay button__underlay_blue"
-                  />
-                  <div
-                    style={
-                      Object {
-                        "alignItems": "center",
-                        "display": "flex",
-                        "flexDirection": "row",
-                        "height": "100%",
-                        "justifyContent": "center",
-                        "pointerEvents": "none",
-                        "position": "relative",
-                      }
-                    }
-                  >
-                    <div
-                      className="box2_vertical box2_centered box2_centeredChildren"
-                    >
-                      <span
-                        className="text_BodySemibold"
-                        style={
-                          Object {
-                            "color": "#3663EA",
-                            "textAlign": "center",
-                            "whiteSpace": "pre",
-                          }
-                        }
-                      >
-                        Lots here as well
-                      </span>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-    <div
-      id="modal-root"
-    />
-  </div>,
-  <div
-    pointerEvents="box-none"
-    style={
-      Object {
-        "position": "absolute",
-      }
-    }
-  />,
-]
-`;
-
 exports[`Storyshots What's New/New Feature Row Unseen 1`] = `
 Array [
   <div
@@ -756400,7 +755090,6 @@ Array [
               Object {
                 "alignSelf": "flex-start",
                 "marginTop": 0,
-                "width": "100%",
               }
             }
           >
@@ -756428,6 +755117,7 @@ Array [
                 Object {
                   "backgroundColor": "#FFFFFF",
                   "borderRadius": 3,
+                  "flexShrink": 1,
                   "paddingBottom": 8,
                   "paddingLeft": 16,
                   "paddingRight": 16,
@@ -756437,7 +755127,6 @@ Array [
             >
               <span
                 className="text_BodySmall"
-                style={Object {}}
               >
                 Some short text
               </span>
@@ -756477,7 +755166,6 @@ Array [
               Object {
                 "alignSelf": "flex-start",
                 "marginTop": 0,
-                "width": "100%",
               }
             }
           >
@@ -756505,6 +755193,7 @@ Array [
                 Object {
                   "backgroundColor": "#FFFFFF",
                   "borderRadius": 3,
+                  "flexShrink": 1,
                   "paddingBottom": 8,
                   "paddingLeft": 16,
                   "paddingRight": 16,
@@ -756514,7 +755203,6 @@ Array [
             >
               <span
                 className="text_BodySmall"
-                style={Object {}}
               >
                 Some very very long text that goes on forever and ever. Some very very long text that goes on forever and ever. Some very very long text that goes on forever and ever. Some very very long text that goes on forever and ever. Some very very long text that goes on forever and ever.
               </span>
@@ -756554,7 +755242,6 @@ Array [
               Object {
                 "alignSelf": "flex-start",
                 "marginTop": 0,
-                "width": "100%",
               }
             }
           >
@@ -756582,6 +755269,7 @@ Array [
                 Object {
                   "backgroundColor": "#FFFFFF",
                   "borderRadius": 3,
+                  "flexShrink": 1,
                   "paddingBottom": 8,
                   "paddingLeft": 16,
                   "paddingRight": 16,
@@ -756591,7 +755279,6 @@ Array [
             >
               <span
                 className="text_BodySmall"
-                style={Object {}}
               >
                 Some very very long text that goes on forever and ever. Some very very long text that goes on forever and ever. Some very very long text that goes on forever and ever. Some very very long text that goes on forever and ever. Some very very long text that goes on forever and ever.
               </span>
@@ -756761,7 +755448,6 @@ Array [
               Object {
                 "alignSelf": "flex-start",
                 "marginTop": 0,
-                "width": "100%",
               }
             }
           >
@@ -756789,6 +755475,7 @@ Array [
                 Object {
                   "backgroundColor": "#FFFFFF",
                   "borderRadius": 3,
+                  "flexShrink": 1,
                   "paddingBottom": 8,
                   "paddingLeft": 16,
                   "paddingRight": 16,
@@ -756798,7 +755485,6 @@ Array [
             >
               <span
                 className="text_BodySmall"
-                style={Object {}}
               >
                 Short text but long button text
               </span>
@@ -757153,8 +755839,8 @@ Array [
             className="box2_vertical box2_fullHeight box2_alignSelf_flex-start box2_alignItems_flex-start"
             style={
               Object {
-                "height": 424,
-                "maxHeight": 424,
+                "height": 500,
+                "maxHeight": 500,
                 "maxWidth": 288,
                 "width": 288,
               }
@@ -757193,7 +755879,6 @@ Array [
                         Object {
                           "alignSelf": "flex-start",
                           "marginTop": 8,
-                          "width": "100%",
                         }
                       }
                     >
@@ -757221,6 +755906,7 @@ Array [
                           Object {
                             "backgroundColor": "#FFFFFF",
                             "borderRadius": 3,
+                            "flexShrink": 1,
                             "paddingBottom": 8,
                             "paddingLeft": 16,
                             "paddingRight": 16,
@@ -757230,7 +755916,6 @@ Array [
                       >
                         <span
                           className="text_BodySmall"
-                          style={Object {}}
                         >
                           Current
                         </span>
@@ -757272,7 +755957,6 @@ Array [
                         Object {
                           "alignSelf": "flex-start",
                           "marginTop": 8,
-                          "width": "100%",
                         }
                       }
                     >
@@ -757300,6 +755984,7 @@ Array [
                           Object {
                             "backgroundColor": "#FFFFFF",
                             "borderRadius": 3,
+                            "flexShrink": 1,
                             "paddingBottom": 8,
                             "paddingLeft": 16,
                             "paddingRight": 16,
@@ -757309,7 +755994,6 @@ Array [
                       >
                         <span
                           className="text_BodySmall"
-                          style={Object {}}
                         >
                           Last
                         </span>
@@ -757351,7 +756035,6 @@ Array [
                         Object {
                           "alignSelf": "flex-start",
                           "marginTop": 8,
-                          "width": "100%",
                         }
                       }
                     >
@@ -757379,6 +756062,7 @@ Array [
                           Object {
                             "backgroundColor": "#FFFFFF",
                             "borderRadius": 3,
+                            "flexShrink": 1,
                             "paddingBottom": 8,
                             "paddingLeft": 16,
                             "paddingRight": 16,
@@ -757388,7 +756072,6 @@ Array [
                       >
                         <span
                           className="text_BodySmall"
-                          style={Object {}}
                         >
                           Last Last
                         </span>
@@ -757592,8 +756275,8 @@ Array [
             className="box2_vertical box2_fullHeight box2_alignSelf_flex-start box2_alignItems_flex-start"
             style={
               Object {
-                "height": 424,
-                "maxHeight": 424,
+                "height": 500,
+                "maxHeight": 500,
                 "maxWidth": 288,
                 "width": 288,
               }
@@ -757632,7 +756315,6 @@ Array [
                         Object {
                           "alignSelf": "flex-start",
                           "marginTop": 8,
-                          "width": "100%",
                         }
                       }
                     >
@@ -757642,6 +756324,7 @@ Array [
                           Object {
                             "backgroundColor": "#FFFFFF",
                             "borderRadius": 3,
+                            "flexShrink": 1,
                             "paddingBottom": 8,
                             "paddingLeft": 16,
                             "paddingRight": 16,
@@ -757651,7 +756334,6 @@ Array [
                       >
                         <span
                           className="text_BodySmall"
-                          style={Object {}}
                         >
                           Current
                         </span>
@@ -757693,7 +756375,6 @@ Array [
                         Object {
                           "alignSelf": "flex-start",
                           "marginTop": 8,
-                          "width": "100%",
                         }
                       }
                     >
@@ -757703,6 +756384,7 @@ Array [
                           Object {
                             "backgroundColor": "#FFFFFF",
                             "borderRadius": 3,
+                            "flexShrink": 1,
                             "paddingBottom": 8,
                             "paddingLeft": 16,
                             "paddingRight": 16,
@@ -757712,7 +756394,6 @@ Array [
                       >
                         <span
                           className="text_BodySmall"
-                          style={Object {}}
                         >
                           Last
                         </span>
@@ -757754,7 +756435,6 @@ Array [
                         Object {
                           "alignSelf": "flex-start",
                           "marginTop": 8,
-                          "width": "100%",
                         }
                       }
                     >
@@ -757764,6 +756444,7 @@ Array [
                           Object {
                             "backgroundColor": "#FFFFFF",
                             "borderRadius": 3,
+                            "flexShrink": 1,
                             "paddingBottom": 8,
                             "paddingLeft": 16,
                             "paddingRight": 16,
@@ -757773,7 +756454,6 @@ Array [
                       >
                         <span
                           className="text_BodySmall"
-                          style={Object {}}
                         >
                           Last Last
                         </span>
@@ -757870,81 +756550,85 @@ Array [
           }
         >
           <div
-            className="box2_vertical box2_fullHeight box2_alignSelf_flex-start box2_alignItems_flex-start"
-            style={
-              Object {
-                "height": 500,
-                "maxHeight": 500,
-                "maxWidth": 288,
-                "width": 288,
-              }
-            }
+            className="box2_vertical box2_centered"
           >
             <div
-              className="box2_vertical box2_fullHeight box2_fullWidth box2_alignSelf_flex-start box2_alignItems_flex-start"
+              className="box2_vertical box2_fullHeight box2_alignSelf_flex-start box2_alignItems_flex-start"
               style={
                 Object {
-                  "backgroundColor": "#F2F4F7",
-                  "borderRadius": 3,
-                  "marginRight": 4,
+                  "height": 500,
+                  "maxHeight": 500,
+                  "maxWidth": 288,
+                  "width": 288,
                 }
               }
             >
               <div
-                className=""
+                className="box2_vertical box2_fullHeight box2_fullWidth box2_alignSelf_flex-start box2_alignItems_flex-start"
                 style={
                   Object {
-                    "overflow": "auto",
-                    "paddingBottom": 8,
-                    "paddingLeft": 8,
-                    "paddingRight": 8,
-                    "paddingTop": 8,
-                    "width": "100%",
+                    "backgroundColor": "#F2F4F7",
+                    "borderRadius": 3,
+                    "marginRight": 4,
                   }
                 }
               >
-                <div>
-                  <div
-                    className="box2_vertical box2_fullWidth box2_alignItems_flex-start"
-                  >
+                <div
+                  className=""
+                  style={
+                    Object {
+                      "overflow": "auto",
+                      "paddingBottom": 8,
+                      "paddingLeft": 8,
+                      "paddingRight": 8,
+                      "paddingTop": 8,
+                      "width": "100%",
+                    }
+                  }
+                >
+                  <div>
                     <div
-                      className="box2_horizontal box2_fullWidth"
-                      style={
-                        Object {
-                          "alignSelf": "flex-start",
-                          "marginTop": 8,
-                        }
-                      }
+                      className="box2_vertical box2_fullWidth box2_alignItems_flex-start"
                     >
                       <div
-                        className="box2_vertical box2_fullWidth"
+                        className="box2_horizontal box2_fullWidth"
                         style={
                           Object {
-                            "backgroundColor": "#FFFFFF",
-                            "borderRadius": 3,
-                            "flexShrink": 1,
-                            "paddingBottom": 8,
-                            "paddingLeft": 16,
-                            "paddingRight": 16,
-                            "paddingTop": 8,
+                            "alignSelf": "flex-start",
+                            "marginTop": 8,
                           }
                         }
                       >
-                        <span
-                          className="text_BodySmall"
-                        >
-                          Current
-                        </span>
                         <div
-                          className="box2_horizontal box2_centered"
+                          className="box2_vertical box2_fullWidth"
                           style={
                             Object {
-                              "alignSelf": "flex-start",
-                              "flexWrap": "wrap",
-                              "justifyContent": "space-between",
+                              "backgroundColor": "#FFFFFF",
+                              "borderRadius": 3,
+                              "flexShrink": 1,
+                              "paddingBottom": 8,
+                              "paddingLeft": 16,
+                              "paddingRight": 16,
+                              "paddingTop": 8,
                             }
                           }
-                        />
+                        >
+                          <span
+                            className="text_BodySmall"
+                          >
+                            Current
+                          </span>
+                          <div
+                            className="box2_horizontal box2_centered"
+                            style={
+                              Object {
+                                "alignSelf": "flex-start",
+                                "flexWrap": "wrap",
+                                "justifyContent": "space-between",
+                              }
+                            }
+                          />
+                        </div>
                       </div>
                     </div>
                   </div>
@@ -758003,99 +756687,103 @@ Array [
           }
         >
           <div
-            className="box2_vertical box2_fullHeight box2_alignSelf_flex-start box2_alignItems_flex-start"
-            style={
-              Object {
-                "height": 500,
-                "maxHeight": 500,
-                "maxWidth": 288,
-                "width": 288,
-              }
-            }
+            className="box2_vertical box2_centered"
           >
             <div
-              className="box2_vertical box2_fullHeight box2_fullWidth box2_alignSelf_flex-start box2_alignItems_flex-start"
+              className="box2_vertical box2_fullHeight box2_alignSelf_flex-start box2_alignItems_flex-start"
               style={
                 Object {
-                  "backgroundColor": "#F2F4F7",
-                  "borderRadius": 3,
-                  "marginRight": 4,
+                  "height": 500,
+                  "maxHeight": 500,
+                  "maxWidth": 288,
+                  "width": 288,
                 }
               }
             >
               <div
-                className=""
+                className="box2_vertical box2_fullHeight box2_fullWidth box2_alignSelf_flex-start box2_alignItems_flex-start"
                 style={
                   Object {
-                    "overflow": "auto",
-                    "paddingBottom": 8,
-                    "paddingLeft": 8,
-                    "paddingRight": 8,
-                    "paddingTop": 8,
-                    "width": "100%",
+                    "backgroundColor": "#F2F4F7",
+                    "borderRadius": 3,
+                    "marginRight": 4,
                   }
                 }
               >
-                <div>
-                  <div
-                    className="box2_vertical box2_fullWidth box2_alignItems_flex-start"
-                  >
+                <div
+                  className=""
+                  style={
+                    Object {
+                      "overflow": "auto",
+                      "paddingBottom": 8,
+                      "paddingLeft": 8,
+                      "paddingRight": 8,
+                      "paddingTop": 8,
+                      "width": "100%",
+                    }
+                  }
+                >
+                  <div>
                     <div
-                      className="box2_horizontal box2_fullWidth"
-                      style={
-                        Object {
-                          "alignSelf": "flex-start",
-                          "marginTop": 8,
-                        }
-                      }
+                      className="box2_vertical box2_fullWidth box2_alignItems_flex-start"
                     >
                       <div
+                        className="box2_horizontal box2_fullWidth"
                         style={
                           Object {
-                            "alignItems": "center",
-                            "backgroundColor": "#4C8EFF",
-                            "borderRadius": 8,
-                            "display": "flex",
-                            "flexDirection": "row",
-                            "height": 8,
-                            "justifyContent": "center",
-                            "marginRight": 12,
-                            "marginTop": 13,
-                            "minWidth": 8,
-                            "paddingLeft": 4,
-                            "paddingRight": 4,
-                          }
-                        }
-                      />
-                      <div
-                        className="box2_vertical box2_fullWidth"
-                        style={
-                          Object {
-                            "backgroundColor": "#FFFFFF",
-                            "borderRadius": 3,
-                            "flexShrink": 1,
-                            "paddingBottom": 8,
-                            "paddingLeft": 16,
-                            "paddingRight": 16,
-                            "paddingTop": 8,
+                            "alignSelf": "flex-start",
+                            "marginTop": 8,
                           }
                         }
                       >
-                        <span
-                          className="text_BodySmall"
-                        >
-                          Current
-                        </span>
                         <div
-                          className="box2_horizontal box2_centered"
                           style={
                             Object {
-                              "alignSelf": "flex-start",
-                              "flexWrap": "wrap",
-                              "justifyContent": "space-between",
+                              "alignItems": "center",
+                              "backgroundColor": "#4C8EFF",
+                              "borderRadius": 8,
+                              "display": "flex",
+                              "flexDirection": "row",
+                              "height": 8,
+                              "justifyContent": "center",
+                              "marginRight": 12,
+                              "marginTop": 13,
+                              "minWidth": 8,
+                              "paddingLeft": 4,
+                              "paddingRight": 4,
                             }
                           }
                         />
+                        <div
+                          className="box2_vertical box2_fullWidth"
+                          style={
+                            Object {
+                              "backgroundColor": "#FFFFFF",
+                              "borderRadius": 3,
+                              "flexShrink": 1,
+                              "paddingBottom": 8,
+                              "paddingLeft": 16,
+                              "paddingRight": 16,
+                              "paddingTop": 8,
+                            }
+                          }
+                        >
+                          <span
+                            className="text_BodySmall"
+                          >
+                            Current
+                          </span>
+                          <div
+                            className="box2_horizontal box2_centered"
+                            style={
+                              Object {
+                                "alignSelf": "flex-start",
+                                "flexWrap": "wrap",
+                                "justifyContent": "space-between",
+                              }
+                            }
+                          />
+                        </div>
                       </div>
                     </div>
                   </div>
@@ -758154,201 +756842,205 @@ Array [
           }
         >
           <div
-            className="box2_vertical box2_fullHeight box2_alignSelf_flex-start box2_alignItems_flex-start"
-            style={
-              Object {
-                "height": 500,
-                "maxHeight": 500,
-                "maxWidth": 288,
-                "width": 288,
-              }
-            }
+            className="box2_vertical box2_centered"
           >
             <div
-              className="box2_vertical box2_fullHeight box2_fullWidth box2_alignSelf_flex-start box2_alignItems_flex-start"
+              className="box2_vertical box2_fullHeight box2_alignSelf_flex-start box2_alignItems_flex-start"
               style={
                 Object {
-                  "backgroundColor": "#F2F4F7",
-                  "borderRadius": 3,
-                  "marginRight": 4,
+                  "height": 500,
+                  "maxHeight": 500,
+                  "maxWidth": 288,
+                  "width": 288,
                 }
               }
             >
               <div
-                className=""
+                className="box2_vertical box2_fullHeight box2_fullWidth box2_alignSelf_flex-start box2_alignItems_flex-start"
                 style={
                   Object {
-                    "overflow": "auto",
-                    "paddingBottom": 8,
-                    "paddingLeft": 8,
-                    "paddingRight": 8,
-                    "paddingTop": 8,
-                    "width": "100%",
+                    "backgroundColor": "#F2F4F7",
+                    "borderRadius": 3,
+                    "marginRight": 4,
                   }
                 }
               >
-                <div>
-                  <div
-                    className="box2_vertical box2_fullWidth box2_alignItems_flex-start"
-                  >
-                    <div
-                      className="box2_horizontal box2_fullWidth"
-                      style={
-                        Object {
-                          "alignSelf": "flex-start",
-                          "marginTop": 8,
-                        }
-                      }
-                    >
-                      <div
-                        className="box2_vertical box2_fullWidth"
-                        style={
-                          Object {
-                            "backgroundColor": "#FFFFFF",
-                            "borderRadius": 3,
-                            "flexShrink": 1,
-                            "paddingBottom": 8,
-                            "paddingLeft": 16,
-                            "paddingRight": 16,
-                            "paddingTop": 8,
-                          }
-                        }
-                      >
-                        <span
-                          className="text_BodySmall"
-                        >
-                          Current
-                        </span>
-                        <div
-                          className="box2_horizontal box2_centered"
-                          style={
-                            Object {
-                              "alignSelf": "flex-start",
-                              "flexWrap": "wrap",
-                              "justifyContent": "space-between",
-                            }
-                          }
-                        />
-                      </div>
-                    </div>
-                  </div>
-                  <div
-                    className="box2_vertical box2_fullWidth box2_alignItems_flex-start"
-                  >
+                <div
+                  className=""
+                  style={
+                    Object {
+                      "overflow": "auto",
+                      "paddingBottom": 8,
+                      "paddingLeft": 8,
+                      "paddingRight": 8,
+                      "paddingTop": 8,
+                      "width": "100%",
+                    }
+                  }
+                >
+                  <div>
                     <div
                       className="box2_vertical box2_fullWidth box2_alignItems_flex-start"
                     >
-                      <span
-                        className="text_BodySemibold"
-                        style={
-                          Object {
-                            "color": "rgba(0, 0, 0, 0.50)",
-                            "marginBottom": 8,
-                            "marginTop": 12,
-                          }
-                        }
-                      >
-                        Last Release
-                      </span>
-                    </div>
-                    <div
-                      className="box2_horizontal box2_fullWidth"
-                      style={
-                        Object {
-                          "alignSelf": "flex-start",
-                          "marginTop": 8,
-                        }
-                      }
-                    >
                       <div
-                        className="box2_vertical box2_fullWidth"
+                        className="box2_horizontal box2_fullWidth"
                         style={
                           Object {
-                            "backgroundColor": "#FFFFFF",
-                            "borderRadius": 3,
-                            "flexShrink": 1,
-                            "paddingBottom": 8,
-                            "paddingLeft": 16,
-                            "paddingRight": 16,
-                            "paddingTop": 8,
+                            "alignSelf": "flex-start",
+                            "marginTop": 8,
                           }
                         }
                       >
-                        <span
-                          className="text_BodySmall"
-                        >
-                          Last
-                        </span>
                         <div
-                          className="box2_horizontal box2_centered"
+                          className="box2_vertical box2_fullWidth"
                           style={
                             Object {
-                              "alignSelf": "flex-start",
-                              "flexWrap": "wrap",
-                              "justifyContent": "space-between",
+                              "backgroundColor": "#FFFFFF",
+                              "borderRadius": 3,
+                              "flexShrink": 1,
+                              "paddingBottom": 8,
+                              "paddingLeft": 16,
+                              "paddingRight": 16,
+                              "paddingTop": 8,
                             }
                           }
-                        />
+                        >
+                          <span
+                            className="text_BodySmall"
+                          >
+                            Current
+                          </span>
+                          <div
+                            className="box2_horizontal box2_centered"
+                            style={
+                              Object {
+                                "alignSelf": "flex-start",
+                                "flexWrap": "wrap",
+                                "justifyContent": "space-between",
+                              }
+                            }
+                          />
+                        </div>
                       </div>
                     </div>
-                  </div>
-                  <div
-                    className="box2_vertical box2_fullWidth box2_alignItems_flex-start"
-                  >
                     <div
                       className="box2_vertical box2_fullWidth box2_alignItems_flex-start"
                     >
-                      <span
-                        className="text_BodySemibold"
-                        style={
-                          Object {
-                            "color": "rgba(0, 0, 0, 0.50)",
-                            "marginBottom": 8,
-                            "marginTop": 12,
-                          }
-                        }
-                      >
-                        Last Last Release
-                      </span>
-                    </div>
-                    <div
-                      className="box2_horizontal box2_fullWidth"
-                      style={
-                        Object {
-                          "alignSelf": "flex-start",
-                          "marginTop": 8,
-                        }
-                      }
-                    >
                       <div
-                        className="box2_vertical box2_fullWidth"
-                        style={
-                          Object {
-                            "backgroundColor": "#FFFFFF",
-                            "borderRadius": 3,
-                            "flexShrink": 1,
-                            "paddingBottom": 8,
-                            "paddingLeft": 16,
-                            "paddingRight": 16,
-                            "paddingTop": 8,
-                          }
-                        }
+                        className="box2_vertical box2_fullWidth box2_alignItems_flex-start"
                       >
                         <span
-                          className="text_BodySmall"
-                        >
-                          Last Last
-                        </span>
-                        <div
-                          className="box2_horizontal box2_centered"
+                          className="text_BodySemibold"
                           style={
                             Object {
-                              "alignSelf": "flex-start",
-                              "flexWrap": "wrap",
-                              "justifyContent": "space-between",
+                              "color": "rgba(0, 0, 0, 0.50)",
+                              "marginBottom": 8,
+                              "marginTop": 12,
                             }
                           }
-                        />
+                        >
+                          Last Release
+                        </span>
+                      </div>
+                      <div
+                        className="box2_horizontal box2_fullWidth"
+                        style={
+                          Object {
+                            "alignSelf": "flex-start",
+                            "marginTop": 8,
+                          }
+                        }
+                      >
+                        <div
+                          className="box2_vertical box2_fullWidth"
+                          style={
+                            Object {
+                              "backgroundColor": "#FFFFFF",
+                              "borderRadius": 3,
+                              "flexShrink": 1,
+                              "paddingBottom": 8,
+                              "paddingLeft": 16,
+                              "paddingRight": 16,
+                              "paddingTop": 8,
+                            }
+                          }
+                        >
+                          <span
+                            className="text_BodySmall"
+                          >
+                            Last
+                          </span>
+                          <div
+                            className="box2_horizontal box2_centered"
+                            style={
+                              Object {
+                                "alignSelf": "flex-start",
+                                "flexWrap": "wrap",
+                                "justifyContent": "space-between",
+                              }
+                            }
+                          />
+                        </div>
+                      </div>
+                    </div>
+                    <div
+                      className="box2_vertical box2_fullWidth box2_alignItems_flex-start"
+                    >
+                      <div
+                        className="box2_vertical box2_fullWidth box2_alignItems_flex-start"
+                      >
+                        <span
+                          className="text_BodySemibold"
+                          style={
+                            Object {
+                              "color": "rgba(0, 0, 0, 0.50)",
+                              "marginBottom": 8,
+                              "marginTop": 12,
+                            }
+                          }
+                        >
+                          Last Last Release
+                        </span>
+                      </div>
+                      <div
+                        className="box2_horizontal box2_fullWidth"
+                        style={
+                          Object {
+                            "alignSelf": "flex-start",
+                            "marginTop": 8,
+                          }
+                        }
+                      >
+                        <div
+                          className="box2_vertical box2_fullWidth"
+                          style={
+                            Object {
+                              "backgroundColor": "#FFFFFF",
+                              "borderRadius": 3,
+                              "flexShrink": 1,
+                              "paddingBottom": 8,
+                              "paddingLeft": 16,
+                              "paddingRight": 16,
+                              "paddingTop": 8,
+                            }
+                          }
+                        >
+                          <span
+                            className="text_BodySmall"
+                          >
+                            Last Last
+                          </span>
+                          <div
+                            className="box2_horizontal box2_centered"
+                            style={
+                              Object {
+                                "alignSelf": "flex-start",
+                                "flexWrap": "wrap",
+                                "justifyContent": "space-between",
+                              }
+                            }
+                          />
+                        </div>
                       </div>
                     </div>
                   </div>
@@ -758407,255 +757099,259 @@ Array [
           }
         >
           <div
-            className="box2_vertical box2_fullHeight box2_alignSelf_flex-start box2_alignItems_flex-start"
-            style={
-              Object {
-                "height": 500,
-                "maxHeight": 500,
-                "maxWidth": 288,
-                "width": 288,
-              }
-            }
+            className="box2_vertical box2_centered"
           >
             <div
-              className="box2_vertical box2_fullHeight box2_fullWidth box2_alignSelf_flex-start box2_alignItems_flex-start"
+              className="box2_vertical box2_fullHeight box2_alignSelf_flex-start box2_alignItems_flex-start"
               style={
                 Object {
-                  "backgroundColor": "#F2F4F7",
-                  "borderRadius": 3,
-                  "marginRight": 4,
+                  "height": 500,
+                  "maxHeight": 500,
+                  "maxWidth": 288,
+                  "width": 288,
                 }
               }
             >
               <div
-                className=""
+                className="box2_vertical box2_fullHeight box2_fullWidth box2_alignSelf_flex-start box2_alignItems_flex-start"
                 style={
                   Object {
-                    "overflow": "auto",
-                    "paddingBottom": 8,
-                    "paddingLeft": 8,
-                    "paddingRight": 8,
-                    "paddingTop": 8,
-                    "width": "100%",
+                    "backgroundColor": "#F2F4F7",
+                    "borderRadius": 3,
+                    "marginRight": 4,
                   }
                 }
               >
-                <div>
-                  <div
-                    className="box2_vertical box2_fullWidth box2_alignItems_flex-start"
-                  >
-                    <div
-                      className="box2_horizontal box2_fullWidth"
-                      style={
-                        Object {
-                          "alignSelf": "flex-start",
-                          "marginTop": 8,
-                        }
-                      }
-                    >
-                      <div
-                        style={
-                          Object {
-                            "alignItems": "center",
-                            "backgroundColor": "#4C8EFF",
-                            "borderRadius": 8,
-                            "display": "flex",
-                            "flexDirection": "row",
-                            "height": 8,
-                            "justifyContent": "center",
-                            "marginRight": 12,
-                            "marginTop": 13,
-                            "minWidth": 8,
-                            "paddingLeft": 4,
-                            "paddingRight": 4,
-                          }
-                        }
-                      />
-                      <div
-                        className="box2_vertical box2_fullWidth"
-                        style={
-                          Object {
-                            "backgroundColor": "#FFFFFF",
-                            "borderRadius": 3,
-                            "flexShrink": 1,
-                            "paddingBottom": 8,
-                            "paddingLeft": 16,
-                            "paddingRight": 16,
-                            "paddingTop": 8,
-                          }
-                        }
-                      >
-                        <span
-                          className="text_BodySmall"
-                        >
-                          Current
-                        </span>
-                        <div
-                          className="box2_horizontal box2_centered"
-                          style={
-                            Object {
-                              "alignSelf": "flex-start",
-                              "flexWrap": "wrap",
-                              "justifyContent": "space-between",
-                            }
-                          }
-                        />
-                      </div>
-                    </div>
-                  </div>
-                  <div
-                    className="box2_vertical box2_fullWidth box2_alignItems_flex-start"
-                  >
+                <div
+                  className=""
+                  style={
+                    Object {
+                      "overflow": "auto",
+                      "paddingBottom": 8,
+                      "paddingLeft": 8,
+                      "paddingRight": 8,
+                      "paddingTop": 8,
+                      "width": "100%",
+                    }
+                  }
+                >
+                  <div>
                     <div
                       className="box2_vertical box2_fullWidth box2_alignItems_flex-start"
                     >
-                      <span
-                        className="text_BodySemibold"
+                      <div
+                        className="box2_horizontal box2_fullWidth"
                         style={
                           Object {
-                            "color": "rgba(0, 0, 0, 0.50)",
-                            "marginBottom": 8,
-                            "marginTop": 12,
+                            "alignSelf": "flex-start",
+                            "marginTop": 8,
                           }
                         }
                       >
-                        Last Release
-                      </span>
-                    </div>
-                    <div
-                      className="box2_horizontal box2_fullWidth"
-                      style={
-                        Object {
-                          "alignSelf": "flex-start",
-                          "marginTop": 8,
-                        }
-                      }
-                    >
-                      <div
-                        style={
-                          Object {
-                            "alignItems": "center",
-                            "backgroundColor": "#4C8EFF",
-                            "borderRadius": 8,
-                            "display": "flex",
-                            "flexDirection": "row",
-                            "height": 8,
-                            "justifyContent": "center",
-                            "marginRight": 12,
-                            "marginTop": 13,
-                            "minWidth": 8,
-                            "paddingLeft": 4,
-                            "paddingRight": 4,
-                          }
-                        }
-                      />
-                      <div
-                        className="box2_vertical box2_fullWidth"
-                        style={
-                          Object {
-                            "backgroundColor": "#FFFFFF",
-                            "borderRadius": 3,
-                            "flexShrink": 1,
-                            "paddingBottom": 8,
-                            "paddingLeft": 16,
-                            "paddingRight": 16,
-                            "paddingTop": 8,
-                          }
-                        }
-                      >
-                        <span
-                          className="text_BodySmall"
-                        >
-                          Last
-                        </span>
                         <div
-                          className="box2_horizontal box2_centered"
                           style={
                             Object {
-                              "alignSelf": "flex-start",
-                              "flexWrap": "wrap",
-                              "justifyContent": "space-between",
+                              "alignItems": "center",
+                              "backgroundColor": "#4C8EFF",
+                              "borderRadius": 8,
+                              "display": "flex",
+                              "flexDirection": "row",
+                              "height": 8,
+                              "justifyContent": "center",
+                              "marginRight": 12,
+                              "marginTop": 13,
+                              "minWidth": 8,
+                              "paddingLeft": 4,
+                              "paddingRight": 4,
                             }
                           }
                         />
+                        <div
+                          className="box2_vertical box2_fullWidth"
+                          style={
+                            Object {
+                              "backgroundColor": "#FFFFFF",
+                              "borderRadius": 3,
+                              "flexShrink": 1,
+                              "paddingBottom": 8,
+                              "paddingLeft": 16,
+                              "paddingRight": 16,
+                              "paddingTop": 8,
+                            }
+                          }
+                        >
+                          <span
+                            className="text_BodySmall"
+                          >
+                            Current
+                          </span>
+                          <div
+                            className="box2_horizontal box2_centered"
+                            style={
+                              Object {
+                                "alignSelf": "flex-start",
+                                "flexWrap": "wrap",
+                                "justifyContent": "space-between",
+                              }
+                            }
+                          />
+                        </div>
                       </div>
                     </div>
-                  </div>
-                  <div
-                    className="box2_vertical box2_fullWidth box2_alignItems_flex-start"
-                  >
                     <div
                       className="box2_vertical box2_fullWidth box2_alignItems_flex-start"
                     >
-                      <span
-                        className="text_BodySemibold"
-                        style={
-                          Object {
-                            "color": "rgba(0, 0, 0, 0.50)",
-                            "marginBottom": 8,
-                            "marginTop": 12,
-                          }
-                        }
-                      >
-                        Last Last Release
-                      </span>
-                    </div>
-                    <div
-                      className="box2_horizontal box2_fullWidth"
-                      style={
-                        Object {
-                          "alignSelf": "flex-start",
-                          "marginTop": 8,
-                        }
-                      }
-                    >
                       <div
-                        style={
-                          Object {
-                            "alignItems": "center",
-                            "backgroundColor": "#4C8EFF",
-                            "borderRadius": 8,
-                            "display": "flex",
-                            "flexDirection": "row",
-                            "height": 8,
-                            "justifyContent": "center",
-                            "marginRight": 12,
-                            "marginTop": 13,
-                            "minWidth": 8,
-                            "paddingLeft": 4,
-                            "paddingRight": 4,
-                          }
-                        }
-                      />
-                      <div
-                        className="box2_vertical box2_fullWidth"
-                        style={
-                          Object {
-                            "backgroundColor": "#FFFFFF",
-                            "borderRadius": 3,
-                            "flexShrink": 1,
-                            "paddingBottom": 8,
-                            "paddingLeft": 16,
-                            "paddingRight": 16,
-                            "paddingTop": 8,
-                          }
-                        }
+                        className="box2_vertical box2_fullWidth box2_alignItems_flex-start"
                       >
                         <span
-                          className="text_BodySmall"
-                        >
-                          Last Last
-                        </span>
-                        <div
-                          className="box2_horizontal box2_centered"
+                          className="text_BodySemibold"
                           style={
                             Object {
-                              "alignSelf": "flex-start",
-                              "flexWrap": "wrap",
-                              "justifyContent": "space-between",
+                              "color": "rgba(0, 0, 0, 0.50)",
+                              "marginBottom": 8,
+                              "marginTop": 12,
+                            }
+                          }
+                        >
+                          Last Release
+                        </span>
+                      </div>
+                      <div
+                        className="box2_horizontal box2_fullWidth"
+                        style={
+                          Object {
+                            "alignSelf": "flex-start",
+                            "marginTop": 8,
+                          }
+                        }
+                      >
+                        <div
+                          style={
+                            Object {
+                              "alignItems": "center",
+                              "backgroundColor": "#4C8EFF",
+                              "borderRadius": 8,
+                              "display": "flex",
+                              "flexDirection": "row",
+                              "height": 8,
+                              "justifyContent": "center",
+                              "marginRight": 12,
+                              "marginTop": 13,
+                              "minWidth": 8,
+                              "paddingLeft": 4,
+                              "paddingRight": 4,
                             }
                           }
                         />
+                        <div
+                          className="box2_vertical box2_fullWidth"
+                          style={
+                            Object {
+                              "backgroundColor": "#FFFFFF",
+                              "borderRadius": 3,
+                              "flexShrink": 1,
+                              "paddingBottom": 8,
+                              "paddingLeft": 16,
+                              "paddingRight": 16,
+                              "paddingTop": 8,
+                            }
+                          }
+                        >
+                          <span
+                            className="text_BodySmall"
+                          >
+                            Last
+                          </span>
+                          <div
+                            className="box2_horizontal box2_centered"
+                            style={
+                              Object {
+                                "alignSelf": "flex-start",
+                                "flexWrap": "wrap",
+                                "justifyContent": "space-between",
+                              }
+                            }
+                          />
+                        </div>
+                      </div>
+                    </div>
+                    <div
+                      className="box2_vertical box2_fullWidth box2_alignItems_flex-start"
+                    >
+                      <div
+                        className="box2_vertical box2_fullWidth box2_alignItems_flex-start"
+                      >
+                        <span
+                          className="text_BodySemibold"
+                          style={
+                            Object {
+                              "color": "rgba(0, 0, 0, 0.50)",
+                              "marginBottom": 8,
+                              "marginTop": 12,
+                            }
+                          }
+                        >
+                          Last Last Release
+                        </span>
+                      </div>
+                      <div
+                        className="box2_horizontal box2_fullWidth"
+                        style={
+                          Object {
+                            "alignSelf": "flex-start",
+                            "marginTop": 8,
+                          }
+                        }
+                      >
+                        <div
+                          style={
+                            Object {
+                              "alignItems": "center",
+                              "backgroundColor": "#4C8EFF",
+                              "borderRadius": 8,
+                              "display": "flex",
+                              "flexDirection": "row",
+                              "height": 8,
+                              "justifyContent": "center",
+                              "marginRight": 12,
+                              "marginTop": 13,
+                              "minWidth": 8,
+                              "paddingLeft": 4,
+                              "paddingRight": 4,
+                            }
+                          }
+                        />
+                        <div
+                          className="box2_vertical box2_fullWidth"
+                          style={
+                            Object {
+                              "backgroundColor": "#FFFFFF",
+                              "borderRadius": 3,
+                              "flexShrink": 1,
+                              "paddingBottom": 8,
+                              "paddingLeft": 16,
+                              "paddingRight": 16,
+                              "paddingTop": 8,
+                            }
+                          }
+                        >
+                          <span
+                            className="text_BodySmall"
+                          >
+                            Last Last
+                          </span>
+                          <div
+                            className="box2_horizontal box2_centered"
+                            style={
+                              Object {
+                                "alignSelf": "flex-start",
+                                "flexWrap": "wrap",
+                                "justifyContent": "space-between",
+                              }
+                            }
+                          />
+                        </div>
                       </div>
                     </div>
                   </div>
@@ -758714,219 +757410,223 @@ Array [
           }
         >
           <div
-            className="box2_vertical box2_fullHeight box2_alignSelf_flex-start box2_alignItems_flex-start"
-            style={
-              Object {
-                "height": 500,
-                "maxHeight": 500,
-                "maxWidth": 288,
-                "width": 288,
-              }
-            }
+            className="box2_vertical box2_centered"
           >
             <div
-              className="box2_vertical box2_fullHeight box2_fullWidth box2_alignSelf_flex-start box2_alignItems_flex-start"
+              className="box2_vertical box2_fullHeight box2_alignSelf_flex-start box2_alignItems_flex-start"
               style={
                 Object {
-                  "backgroundColor": "#F2F4F7",
-                  "borderRadius": 3,
-                  "marginRight": 4,
+                  "height": 500,
+                  "maxHeight": 500,
+                  "maxWidth": 288,
+                  "width": 288,
                 }
               }
             >
               <div
-                className=""
+                className="box2_vertical box2_fullHeight box2_fullWidth box2_alignSelf_flex-start box2_alignItems_flex-start"
                 style={
                   Object {
-                    "overflow": "auto",
-                    "paddingBottom": 8,
-                    "paddingLeft": 8,
-                    "paddingRight": 8,
-                    "paddingTop": 8,
-                    "width": "100%",
+                    "backgroundColor": "#F2F4F7",
+                    "borderRadius": 3,
+                    "marginRight": 4,
                   }
                 }
               >
-                <div>
-                  <div
-                    className="box2_vertical box2_fullWidth box2_alignItems_flex-start"
-                  >
-                    <div
-                      className="box2_horizontal box2_fullWidth"
-                      style={
-                        Object {
-                          "alignSelf": "flex-start",
-                          "marginTop": 8,
-                        }
-                      }
-                    >
-                      <div
-                        style={
-                          Object {
-                            "alignItems": "center",
-                            "backgroundColor": "#4C8EFF",
-                            "borderRadius": 8,
-                            "display": "flex",
-                            "flexDirection": "row",
-                            "height": 8,
-                            "justifyContent": "center",
-                            "marginRight": 12,
-                            "marginTop": 13,
-                            "minWidth": 8,
-                            "paddingLeft": 4,
-                            "paddingRight": 4,
-                          }
-                        }
-                      />
-                      <div
-                        className="box2_vertical box2_fullWidth"
-                        style={
-                          Object {
-                            "backgroundColor": "#FFFFFF",
-                            "borderRadius": 3,
-                            "flexShrink": 1,
-                            "paddingBottom": 8,
-                            "paddingLeft": 16,
-                            "paddingRight": 16,
-                            "paddingTop": 8,
-                          }
-                        }
-                      >
-                        <span
-                          className="text_BodySmall"
-                        >
-                          Current
-                        </span>
-                        <div
-                          className="box2_horizontal box2_centered"
-                          style={
-                            Object {
-                              "alignSelf": "flex-start",
-                              "flexWrap": "wrap",
-                              "justifyContent": "space-between",
-                            }
-                          }
-                        />
-                      </div>
-                    </div>
-                  </div>
-                  <div
-                    className="box2_vertical box2_fullWidth box2_alignItems_flex-start"
-                  >
+                <div
+                  className=""
+                  style={
+                    Object {
+                      "overflow": "auto",
+                      "paddingBottom": 8,
+                      "paddingLeft": 8,
+                      "paddingRight": 8,
+                      "paddingTop": 8,
+                      "width": "100%",
+                    }
+                  }
+                >
+                  <div>
                     <div
                       className="box2_vertical box2_fullWidth box2_alignItems_flex-start"
                     >
-                      <span
-                        className="text_BodySemibold"
-                        style={
-                          Object {
-                            "color": "rgba(0, 0, 0, 0.50)",
-                            "marginBottom": 8,
-                            "marginTop": 12,
-                          }
-                        }
-                      >
-                        Last Release
-                      </span>
-                    </div>
-                    <div
-                      className="box2_horizontal box2_fullWidth"
-                      style={
-                        Object {
-                          "alignSelf": "flex-start",
-                          "marginTop": 8,
-                        }
-                      }
-                    >
                       <div
-                        className="box2_vertical box2_fullWidth"
+                        className="box2_horizontal box2_fullWidth"
                         style={
                           Object {
-                            "backgroundColor": "#FFFFFF",
-                            "borderRadius": 3,
-                            "flexShrink": 1,
-                            "paddingBottom": 8,
-                            "paddingLeft": 16,
-                            "paddingRight": 16,
-                            "paddingTop": 8,
+                            "alignSelf": "flex-start",
+                            "marginTop": 8,
                           }
                         }
                       >
-                        <span
-                          className="text_BodySmall"
-                        >
-                          Last
-                        </span>
                         <div
-                          className="box2_horizontal box2_centered"
                           style={
                             Object {
-                              "alignSelf": "flex-start",
-                              "flexWrap": "wrap",
-                              "justifyContent": "space-between",
+                              "alignItems": "center",
+                              "backgroundColor": "#4C8EFF",
+                              "borderRadius": 8,
+                              "display": "flex",
+                              "flexDirection": "row",
+                              "height": 8,
+                              "justifyContent": "center",
+                              "marginRight": 12,
+                              "marginTop": 13,
+                              "minWidth": 8,
+                              "paddingLeft": 4,
+                              "paddingRight": 4,
                             }
                           }
                         />
+                        <div
+                          className="box2_vertical box2_fullWidth"
+                          style={
+                            Object {
+                              "backgroundColor": "#FFFFFF",
+                              "borderRadius": 3,
+                              "flexShrink": 1,
+                              "paddingBottom": 8,
+                              "paddingLeft": 16,
+                              "paddingRight": 16,
+                              "paddingTop": 8,
+                            }
+                          }
+                        >
+                          <span
+                            className="text_BodySmall"
+                          >
+                            Current
+                          </span>
+                          <div
+                            className="box2_horizontal box2_centered"
+                            style={
+                              Object {
+                                "alignSelf": "flex-start",
+                                "flexWrap": "wrap",
+                                "justifyContent": "space-between",
+                              }
+                            }
+                          />
+                        </div>
                       </div>
                     </div>
-                  </div>
-                  <div
-                    className="box2_vertical box2_fullWidth box2_alignItems_flex-start"
-                  >
                     <div
                       className="box2_vertical box2_fullWidth box2_alignItems_flex-start"
                     >
-                      <span
-                        className="text_BodySemibold"
-                        style={
-                          Object {
-                            "color": "rgba(0, 0, 0, 0.50)",
-                            "marginBottom": 8,
-                            "marginTop": 12,
-                          }
-                        }
-                      >
-                        Last Last Release
-                      </span>
-                    </div>
-                    <div
-                      className="box2_horizontal box2_fullWidth"
-                      style={
-                        Object {
-                          "alignSelf": "flex-start",
-                          "marginTop": 8,
-                        }
-                      }
-                    >
                       <div
-                        className="box2_vertical box2_fullWidth"
-                        style={
-                          Object {
-                            "backgroundColor": "#FFFFFF",
-                            "borderRadius": 3,
-                            "flexShrink": 1,
-                            "paddingBottom": 8,
-                            "paddingLeft": 16,
-                            "paddingRight": 16,
-                            "paddingTop": 8,
-                          }
-                        }
+                        className="box2_vertical box2_fullWidth box2_alignItems_flex-start"
                       >
                         <span
-                          className="text_BodySmall"
-                        >
-                          Last Last
-                        </span>
-                        <div
-                          className="box2_horizontal box2_centered"
+                          className="text_BodySemibold"
                           style={
                             Object {
-                              "alignSelf": "flex-start",
-                              "flexWrap": "wrap",
-                              "justifyContent": "space-between",
+                              "color": "rgba(0, 0, 0, 0.50)",
+                              "marginBottom": 8,
+                              "marginTop": 12,
                             }
                           }
-                        />
+                        >
+                          Last Release
+                        </span>
+                      </div>
+                      <div
+                        className="box2_horizontal box2_fullWidth"
+                        style={
+                          Object {
+                            "alignSelf": "flex-start",
+                            "marginTop": 8,
+                          }
+                        }
+                      >
+                        <div
+                          className="box2_vertical box2_fullWidth"
+                          style={
+                            Object {
+                              "backgroundColor": "#FFFFFF",
+                              "borderRadius": 3,
+                              "flexShrink": 1,
+                              "paddingBottom": 8,
+                              "paddingLeft": 16,
+                              "paddingRight": 16,
+                              "paddingTop": 8,
+                            }
+                          }
+                        >
+                          <span
+                            className="text_BodySmall"
+                          >
+                            Last
+                          </span>
+                          <div
+                            className="box2_horizontal box2_centered"
+                            style={
+                              Object {
+                                "alignSelf": "flex-start",
+                                "flexWrap": "wrap",
+                                "justifyContent": "space-between",
+                              }
+                            }
+                          />
+                        </div>
+                      </div>
+                    </div>
+                    <div
+                      className="box2_vertical box2_fullWidth box2_alignItems_flex-start"
+                    >
+                      <div
+                        className="box2_vertical box2_fullWidth box2_alignItems_flex-start"
+                      >
+                        <span
+                          className="text_BodySemibold"
+                          style={
+                            Object {
+                              "color": "rgba(0, 0, 0, 0.50)",
+                              "marginBottom": 8,
+                              "marginTop": 12,
+                            }
+                          }
+                        >
+                          Last Last Release
+                        </span>
+                      </div>
+                      <div
+                        className="box2_horizontal box2_fullWidth"
+                        style={
+                          Object {
+                            "alignSelf": "flex-start",
+                            "marginTop": 8,
+                          }
+                        }
+                      >
+                        <div
+                          className="box2_vertical box2_fullWidth"
+                          style={
+                            Object {
+                              "backgroundColor": "#FFFFFF",
+                              "borderRadius": 3,
+                              "flexShrink": 1,
+                              "paddingBottom": 8,
+                              "paddingLeft": 16,
+                              "paddingRight": 16,
+                              "paddingTop": 8,
+                            }
+                          }
+                        >
+                          <span
+                            className="text_BodySmall"
+                          >
+                            Last Last
+                          </span>
+                          <div
+                            className="box2_horizontal box2_centered"
+                            style={
+                              Object {
+                                "alignSelf": "flex-start",
+                                "flexWrap": "wrap",
+                                "justifyContent": "space-between",
+                              }
+                            }
+                          />
+                        </div>
                       </div>
                     </div>
                   </div>
@@ -758985,237 +757685,241 @@ Array [
           }
         >
           <div
-            className="box2_vertical box2_fullHeight box2_alignSelf_flex-start box2_alignItems_flex-start"
-            style={
-              Object {
-                "height": 500,
-                "maxHeight": 500,
-                "maxWidth": 288,
-                "width": 288,
-              }
-            }
+            className="box2_vertical box2_centered"
           >
             <div
-              className="box2_vertical box2_fullHeight box2_fullWidth box2_alignSelf_flex-start box2_alignItems_flex-start"
+              className="box2_vertical box2_fullHeight box2_alignSelf_flex-start box2_alignItems_flex-start"
               style={
                 Object {
-                  "backgroundColor": "#F2F4F7",
-                  "borderRadius": 3,
-                  "marginRight": 4,
+                  "height": 500,
+                  "maxHeight": 500,
+                  "maxWidth": 288,
+                  "width": 288,
                 }
               }
             >
               <div
-                className=""
+                className="box2_vertical box2_fullHeight box2_fullWidth box2_alignSelf_flex-start box2_alignItems_flex-start"
                 style={
                   Object {
-                    "overflow": "auto",
-                    "paddingBottom": 8,
-                    "paddingLeft": 8,
-                    "paddingRight": 8,
-                    "paddingTop": 8,
-                    "width": "100%",
+                    "backgroundColor": "#F2F4F7",
+                    "borderRadius": 3,
+                    "marginRight": 4,
                   }
                 }
               >
-                <div>
-                  <div
-                    className="box2_vertical box2_fullWidth box2_alignItems_flex-start"
-                  >
-                    <div
-                      className="box2_horizontal box2_fullWidth"
-                      style={
-                        Object {
-                          "alignSelf": "flex-start",
-                          "marginTop": 8,
-                        }
-                      }
-                    >
-                      <div
-                        style={
-                          Object {
-                            "alignItems": "center",
-                            "backgroundColor": "#4C8EFF",
-                            "borderRadius": 8,
-                            "display": "flex",
-                            "flexDirection": "row",
-                            "height": 8,
-                            "justifyContent": "center",
-                            "marginRight": 12,
-                            "marginTop": 13,
-                            "minWidth": 8,
-                            "paddingLeft": 4,
-                            "paddingRight": 4,
-                          }
-                        }
-                      />
-                      <div
-                        className="box2_vertical box2_fullWidth"
-                        style={
-                          Object {
-                            "backgroundColor": "#FFFFFF",
-                            "borderRadius": 3,
-                            "flexShrink": 1,
-                            "paddingBottom": 8,
-                            "paddingLeft": 16,
-                            "paddingRight": 16,
-                            "paddingTop": 8,
-                          }
-                        }
-                      >
-                        <span
-                          className="text_BodySmall"
-                        >
-                          Current
-                        </span>
-                        <div
-                          className="box2_horizontal box2_centered"
-                          style={
-                            Object {
-                              "alignSelf": "flex-start",
-                              "flexWrap": "wrap",
-                              "justifyContent": "space-between",
-                            }
-                          }
-                        />
-                      </div>
-                    </div>
-                  </div>
-                  <div
-                    className="box2_vertical box2_fullWidth box2_alignItems_flex-start"
-                  >
+                <div
+                  className=""
+                  style={
+                    Object {
+                      "overflow": "auto",
+                      "paddingBottom": 8,
+                      "paddingLeft": 8,
+                      "paddingRight": 8,
+                      "paddingTop": 8,
+                      "width": "100%",
+                    }
+                  }
+                >
+                  <div>
                     <div
                       className="box2_vertical box2_fullWidth box2_alignItems_flex-start"
                     >
-                      <span
-                        className="text_BodySemibold"
+                      <div
+                        className="box2_horizontal box2_fullWidth"
                         style={
                           Object {
-                            "color": "rgba(0, 0, 0, 0.50)",
-                            "marginBottom": 8,
-                            "marginTop": 12,
+                            "alignSelf": "flex-start",
+                            "marginTop": 8,
                           }
                         }
                       >
-                        Last Release
-                      </span>
-                    </div>
-                    <div
-                      className="box2_horizontal box2_fullWidth"
-                      style={
-                        Object {
-                          "alignSelf": "flex-start",
-                          "marginTop": 8,
-                        }
-                      }
-                    >
-                      <div
-                        style={
-                          Object {
-                            "alignItems": "center",
-                            "backgroundColor": "#4C8EFF",
-                            "borderRadius": 8,
-                            "display": "flex",
-                            "flexDirection": "row",
-                            "height": 8,
-                            "justifyContent": "center",
-                            "marginRight": 12,
-                            "marginTop": 13,
-                            "minWidth": 8,
-                            "paddingLeft": 4,
-                            "paddingRight": 4,
-                          }
-                        }
-                      />
-                      <div
-                        className="box2_vertical box2_fullWidth"
-                        style={
-                          Object {
-                            "backgroundColor": "#FFFFFF",
-                            "borderRadius": 3,
-                            "flexShrink": 1,
-                            "paddingBottom": 8,
-                            "paddingLeft": 16,
-                            "paddingRight": 16,
-                            "paddingTop": 8,
-                          }
-                        }
-                      >
-                        <span
-                          className="text_BodySmall"
-                        >
-                          Last
-                        </span>
                         <div
-                          className="box2_horizontal box2_centered"
                           style={
                             Object {
-                              "alignSelf": "flex-start",
-                              "flexWrap": "wrap",
-                              "justifyContent": "space-between",
+                              "alignItems": "center",
+                              "backgroundColor": "#4C8EFF",
+                              "borderRadius": 8,
+                              "display": "flex",
+                              "flexDirection": "row",
+                              "height": 8,
+                              "justifyContent": "center",
+                              "marginRight": 12,
+                              "marginTop": 13,
+                              "minWidth": 8,
+                              "paddingLeft": 4,
+                              "paddingRight": 4,
                             }
                           }
                         />
+                        <div
+                          className="box2_vertical box2_fullWidth"
+                          style={
+                            Object {
+                              "backgroundColor": "#FFFFFF",
+                              "borderRadius": 3,
+                              "flexShrink": 1,
+                              "paddingBottom": 8,
+                              "paddingLeft": 16,
+                              "paddingRight": 16,
+                              "paddingTop": 8,
+                            }
+                          }
+                        >
+                          <span
+                            className="text_BodySmall"
+                          >
+                            Current
+                          </span>
+                          <div
+                            className="box2_horizontal box2_centered"
+                            style={
+                              Object {
+                                "alignSelf": "flex-start",
+                                "flexWrap": "wrap",
+                                "justifyContent": "space-between",
+                              }
+                            }
+                          />
+                        </div>
                       </div>
                     </div>
-                  </div>
-                  <div
-                    className="box2_vertical box2_fullWidth box2_alignItems_flex-start"
-                  >
                     <div
                       className="box2_vertical box2_fullWidth box2_alignItems_flex-start"
                     >
-                      <span
-                        className="text_BodySemibold"
-                        style={
-                          Object {
-                            "color": "rgba(0, 0, 0, 0.50)",
-                            "marginBottom": 8,
-                            "marginTop": 12,
-                          }
-                        }
-                      >
-                        Last Last Release
-                      </span>
-                    </div>
-                    <div
-                      className="box2_horizontal box2_fullWidth"
-                      style={
-                        Object {
-                          "alignSelf": "flex-start",
-                          "marginTop": 8,
-                        }
-                      }
-                    >
                       <div
-                        className="box2_vertical box2_fullWidth"
-                        style={
-                          Object {
-                            "backgroundColor": "#FFFFFF",
-                            "borderRadius": 3,
-                            "flexShrink": 1,
-                            "paddingBottom": 8,
-                            "paddingLeft": 16,
-                            "paddingRight": 16,
-                            "paddingTop": 8,
-                          }
-                        }
+                        className="box2_vertical box2_fullWidth box2_alignItems_flex-start"
                       >
                         <span
-                          className="text_BodySmall"
-                        >
-                          Last Last
-                        </span>
-                        <div
-                          className="box2_horizontal box2_centered"
+                          className="text_BodySemibold"
                           style={
                             Object {
-                              "alignSelf": "flex-start",
-                              "flexWrap": "wrap",
-                              "justifyContent": "space-between",
+                              "color": "rgba(0, 0, 0, 0.50)",
+                              "marginBottom": 8,
+                              "marginTop": 12,
+                            }
+                          }
+                        >
+                          Last Release
+                        </span>
+                      </div>
+                      <div
+                        className="box2_horizontal box2_fullWidth"
+                        style={
+                          Object {
+                            "alignSelf": "flex-start",
+                            "marginTop": 8,
+                          }
+                        }
+                      >
+                        <div
+                          style={
+                            Object {
+                              "alignItems": "center",
+                              "backgroundColor": "#4C8EFF",
+                              "borderRadius": 8,
+                              "display": "flex",
+                              "flexDirection": "row",
+                              "height": 8,
+                              "justifyContent": "center",
+                              "marginRight": 12,
+                              "marginTop": 13,
+                              "minWidth": 8,
+                              "paddingLeft": 4,
+                              "paddingRight": 4,
                             }
                           }
                         />
+                        <div
+                          className="box2_vertical box2_fullWidth"
+                          style={
+                            Object {
+                              "backgroundColor": "#FFFFFF",
+                              "borderRadius": 3,
+                              "flexShrink": 1,
+                              "paddingBottom": 8,
+                              "paddingLeft": 16,
+                              "paddingRight": 16,
+                              "paddingTop": 8,
+                            }
+                          }
+                        >
+                          <span
+                            className="text_BodySmall"
+                          >
+                            Last
+                          </span>
+                          <div
+                            className="box2_horizontal box2_centered"
+                            style={
+                              Object {
+                                "alignSelf": "flex-start",
+                                "flexWrap": "wrap",
+                                "justifyContent": "space-between",
+                              }
+                            }
+                          />
+                        </div>
+                      </div>
+                    </div>
+                    <div
+                      className="box2_vertical box2_fullWidth box2_alignItems_flex-start"
+                    >
+                      <div
+                        className="box2_vertical box2_fullWidth box2_alignItems_flex-start"
+                      >
+                        <span
+                          className="text_BodySemibold"
+                          style={
+                            Object {
+                              "color": "rgba(0, 0, 0, 0.50)",
+                              "marginBottom": 8,
+                              "marginTop": 12,
+                            }
+                          }
+                        >
+                          Last Last Release
+                        </span>
+                      </div>
+                      <div
+                        className="box2_horizontal box2_fullWidth"
+                        style={
+                          Object {
+                            "alignSelf": "flex-start",
+                            "marginTop": 8,
+                          }
+                        }
+                      >
+                        <div
+                          className="box2_vertical box2_fullWidth"
+                          style={
+                            Object {
+                              "backgroundColor": "#FFFFFF",
+                              "borderRadius": 3,
+                              "flexShrink": 1,
+                              "paddingBottom": 8,
+                              "paddingLeft": 16,
+                              "paddingRight": 16,
+                              "paddingTop": 8,
+                            }
+                          }
+                        >
+                          <span
+                            className="text_BodySmall"
+                          >
+                            Last Last
+                          </span>
+                          <div
+                            className="box2_horizontal box2_centered"
+                            style={
+                              Object {
+                                "alignSelf": "flex-start",
+                                "flexWrap": "wrap",
+                                "justifyContent": "space-between",
+                              }
+                            }
+                          />
+                        </div>
                       </div>
                     </div>
                   </div>
@@ -759274,141 +757978,145 @@ Array [
           }
         >
           <div
-            className="box2_vertical box2_fullHeight box2_alignSelf_flex-start box2_alignItems_flex-start"
-            style={
-              Object {
-                "height": 500,
-                "maxHeight": 500,
-                "maxWidth": 288,
-                "width": 288,
-              }
-            }
+            className="box2_vertical box2_centered"
           >
             <div
-              className="box2_vertical box2_fullHeight box2_fullWidth box2_alignSelf_flex-start box2_alignItems_flex-start"
+              className="box2_vertical box2_fullHeight box2_alignSelf_flex-start box2_alignItems_flex-start"
               style={
                 Object {
-                  "backgroundColor": "#F2F4F7",
-                  "borderRadius": 3,
-                  "marginRight": 4,
+                  "height": 500,
+                  "maxHeight": 500,
+                  "maxWidth": 288,
+                  "width": 288,
                 }
               }
             >
               <div
-                className=""
+                className="box2_vertical box2_fullHeight box2_fullWidth box2_alignSelf_flex-start box2_alignItems_flex-start"
                 style={
                   Object {
-                    "overflow": "auto",
-                    "paddingBottom": 8,
-                    "paddingLeft": 8,
-                    "paddingRight": 8,
-                    "paddingTop": 8,
-                    "width": "100%",
+                    "backgroundColor": "#F2F4F7",
+                    "borderRadius": 3,
+                    "marginRight": 4,
                   }
                 }
               >
-                <div>
-                  <div
-                    className="box2_vertical box2_fullWidth box2_alignItems_flex-start"
-                  >
-                    <div
-                      className="box2_horizontal box2_fullWidth"
-                      style={
-                        Object {
-                          "alignSelf": "flex-start",
-                          "marginTop": 8,
-                        }
-                      }
-                    >
-                      <div
-                        className="box2_vertical box2_fullWidth"
-                        style={
-                          Object {
-                            "backgroundColor": "#FFFFFF",
-                            "borderRadius": 3,
-                            "flexShrink": 1,
-                            "paddingBottom": 8,
-                            "paddingLeft": 16,
-                            "paddingRight": 16,
-                            "paddingTop": 8,
-                          }
-                        }
-                      >
-                        <span
-                          className="text_BodySmall"
-                        >
-                          Current
-                        </span>
-                        <div
-                          className="box2_horizontal box2_centered"
-                          style={
-                            Object {
-                              "alignSelf": "flex-start",
-                              "flexWrap": "wrap",
-                              "justifyContent": "space-between",
-                            }
-                          }
-                        />
-                      </div>
-                    </div>
-                  </div>
-                  <div
-                    className="box2_vertical box2_fullWidth box2_alignItems_flex-start"
-                  >
+                <div
+                  className=""
+                  style={
+                    Object {
+                      "overflow": "auto",
+                      "paddingBottom": 8,
+                      "paddingLeft": 8,
+                      "paddingRight": 8,
+                      "paddingTop": 8,
+                      "width": "100%",
+                    }
+                  }
+                >
+                  <div>
                     <div
                       className="box2_vertical box2_fullWidth box2_alignItems_flex-start"
                     >
-                      <span
-                        className="text_BodySemibold"
-                        style={
-                          Object {
-                            "color": "rgba(0, 0, 0, 0.50)",
-                            "marginBottom": 8,
-                            "marginTop": 12,
-                          }
-                        }
-                      >
-                        Last Release
-                      </span>
-                    </div>
-                    <div
-                      className="box2_horizontal box2_fullWidth"
-                      style={
-                        Object {
-                          "alignSelf": "flex-start",
-                          "marginTop": 8,
-                        }
-                      }
-                    >
                       <div
-                        className="box2_vertical box2_fullWidth"
+                        className="box2_horizontal box2_fullWidth"
                         style={
                           Object {
-                            "backgroundColor": "#FFFFFF",
-                            "borderRadius": 3,
-                            "flexShrink": 1,
-                            "paddingBottom": 8,
-                            "paddingLeft": 16,
-                            "paddingRight": 16,
-                            "paddingTop": 8,
+                            "alignSelf": "flex-start",
+                            "marginTop": 8,
                           }
                         }
                       >
-                        <span
-                          className="text_BodySmall"
-                        >
-                          Last
-                        </span>
                         <div
-                          className="box2_horizontal box2_centered"
+                          className="box2_vertical box2_fullWidth"
                           style={
                             Object {
-                              "alignSelf": "flex-start",
-                              "flexWrap": "wrap",
-                              "justifyContent": "space-between",
+                              "backgroundColor": "#FFFFFF",
+                              "borderRadius": 3,
+                              "flexShrink": 1,
+                              "paddingBottom": 8,
+                              "paddingLeft": 16,
+                              "paddingRight": 16,
+                              "paddingTop": 8,
                             }
                           }
-                        />
+                        >
+                          <span
+                            className="text_BodySmall"
+                          >
+                            Current
+                          </span>
+                          <div
+                            className="box2_horizontal box2_centered"
+                            style={
+                              Object {
+                                "alignSelf": "flex-start",
+                                "flexWrap": "wrap",
+                                "justifyContent": "space-between",
+                              }
+                            }
+                          />
+                        </div>
+                      </div>
+                    </div>
+                    <div
+                      className="box2_vertical box2_fullWidth box2_alignItems_flex-start"
+                    >
+                      <div
+                        className="box2_vertical box2_fullWidth box2_alignItems_flex-start"
+                      >
+                        <span
+                          className="text_BodySemibold"
+                          style={
+                            Object {
+                              "color": "rgba(0, 0, 0, 0.50)",
+                              "marginBottom": 8,
+                              "marginTop": 12,
+                            }
+                          }
+                        >
+                          Last Release
+                        </span>
+                      </div>
+                      <div
+                        className="box2_horizontal box2_fullWidth"
+                        style={
+                          Object {
+                            "alignSelf": "flex-start",
+                            "marginTop": 8,
+                          }
+                        }
+                      >
+                        <div
+                          className="box2_vertical box2_fullWidth"
+                          style={
+                            Object {
+                              "backgroundColor": "#FFFFFF",
+                              "borderRadius": 3,
+                              "flexShrink": 1,
+                              "paddingBottom": 8,
+                              "paddingLeft": 16,
+                              "paddingRight": 16,
+                              "paddingTop": 8,
+                            }
+                          }
+                        >
+                          <span
+                            className="text_BodySmall"
+                          >
+                            Last
+                          </span>
+                          <div
+                            className="box2_horizontal box2_centered"
+                            style={
+                              Object {
+                                "alignSelf": "flex-start",
+                                "flexWrap": "wrap",
+                                "justifyContent": "space-between",
+                              }
+                            }
+                          />
+                        </div>
                       </div>
                     </div>
                   </div>
@@ -759467,177 +758175,181 @@ Array [
           }
         >
           <div
-            className="box2_vertical box2_fullHeight box2_alignSelf_flex-start box2_alignItems_flex-start"
-            style={
-              Object {
-                "height": 500,
-                "maxHeight": 500,
-                "maxWidth": 288,
-                "width": 288,
-              }
-            }
+            className="box2_vertical box2_centered"
           >
             <div
-              className="box2_vertical box2_fullHeight box2_fullWidth box2_alignSelf_flex-start box2_alignItems_flex-start"
+              className="box2_vertical box2_fullHeight box2_alignSelf_flex-start box2_alignItems_flex-start"
               style={
                 Object {
-                  "backgroundColor": "#F2F4F7",
-                  "borderRadius": 3,
-                  "marginRight": 4,
+                  "height": 500,
+                  "maxHeight": 500,
+                  "maxWidth": 288,
+                  "width": 288,
                 }
               }
             >
               <div
-                className=""
+                className="box2_vertical box2_fullHeight box2_fullWidth box2_alignSelf_flex-start box2_alignItems_flex-start"
                 style={
                   Object {
-                    "overflow": "auto",
-                    "paddingBottom": 8,
-                    "paddingLeft": 8,
-                    "paddingRight": 8,
-                    "paddingTop": 8,
-                    "width": "100%",
+                    "backgroundColor": "#F2F4F7",
+                    "borderRadius": 3,
+                    "marginRight": 4,
                   }
                 }
               >
-                <div>
-                  <div
-                    className="box2_vertical box2_fullWidth box2_alignItems_flex-start"
-                  >
-                    <div
-                      className="box2_horizontal box2_fullWidth"
-                      style={
-                        Object {
-                          "alignSelf": "flex-start",
-                          "marginTop": 8,
-                        }
-                      }
-                    >
-                      <div
-                        style={
-                          Object {
-                            "alignItems": "center",
-                            "backgroundColor": "#4C8EFF",
-                            "borderRadius": 8,
-                            "display": "flex",
-                            "flexDirection": "row",
-                            "height": 8,
-                            "justifyContent": "center",
-                            "marginRight": 12,
-                            "marginTop": 13,
-                            "minWidth": 8,
-                            "paddingLeft": 4,
-                            "paddingRight": 4,
-                          }
-                        }
-                      />
-                      <div
-                        className="box2_vertical box2_fullWidth"
-                        style={
-                          Object {
-                            "backgroundColor": "#FFFFFF",
-                            "borderRadius": 3,
-                            "flexShrink": 1,
-                            "paddingBottom": 8,
-                            "paddingLeft": 16,
-                            "paddingRight": 16,
-                            "paddingTop": 8,
-                          }
-                        }
-                      >
-                        <span
-                          className="text_BodySmall"
-                        >
-                          Current
-                        </span>
-                        <div
-                          className="box2_horizontal box2_centered"
-                          style={
-                            Object {
-                              "alignSelf": "flex-start",
-                              "flexWrap": "wrap",
-                              "justifyContent": "space-between",
-                            }
-                          }
-                        />
-                      </div>
-                    </div>
-                  </div>
-                  <div
-                    className="box2_vertical box2_fullWidth box2_alignItems_flex-start"
-                  >
+                <div
+                  className=""
+                  style={
+                    Object {
+                      "overflow": "auto",
+                      "paddingBottom": 8,
+                      "paddingLeft": 8,
+                      "paddingRight": 8,
+                      "paddingTop": 8,
+                      "width": "100%",
+                    }
+                  }
+                >
+                  <div>
                     <div
                       className="box2_vertical box2_fullWidth box2_alignItems_flex-start"
                     >
-                      <span
-                        className="text_BodySemibold"
+                      <div
+                        className="box2_horizontal box2_fullWidth"
                         style={
                           Object {
-                            "color": "rgba(0, 0, 0, 0.50)",
-                            "marginBottom": 8,
-                            "marginTop": 12,
+                            "alignSelf": "flex-start",
+                            "marginTop": 8,
                           }
                         }
                       >
-                        Last Release
-                      </span>
-                    </div>
-                    <div
-                      className="box2_horizontal box2_fullWidth"
-                      style={
-                        Object {
-                          "alignSelf": "flex-start",
-                          "marginTop": 8,
-                        }
-                      }
-                    >
-                      <div
-                        style={
-                          Object {
-                            "alignItems": "center",
-                            "backgroundColor": "#4C8EFF",
-                            "borderRadius": 8,
-                            "display": "flex",
-                            "flexDirection": "row",
-                            "height": 8,
-                            "justifyContent": "center",
-                            "marginRight": 12,
-                            "marginTop": 13,
-                            "minWidth": 8,
-                            "paddingLeft": 4,
-                            "paddingRight": 4,
-                          }
-                        }
-                      />
-                      <div
-                        className="box2_vertical box2_fullWidth"
-                        style={
-                          Object {
-                            "backgroundColor": "#FFFFFF",
-                            "borderRadius": 3,
-                            "flexShrink": 1,
-                            "paddingBottom": 8,
-                            "paddingLeft": 16,
-                            "paddingRight": 16,
-                            "paddingTop": 8,
-                          }
-                        }
-                      >
-                        <span
-                          className="text_BodySmall"
-                        >
-                          Last
-                        </span>
                         <div
-                          className="box2_horizontal box2_centered"
                           style={
                             Object {
-                              "alignSelf": "flex-start",
-                              "flexWrap": "wrap",
-                              "justifyContent": "space-between",
+                              "alignItems": "center",
+                              "backgroundColor": "#4C8EFF",
+                              "borderRadius": 8,
+                              "display": "flex",
+                              "flexDirection": "row",
+                              "height": 8,
+                              "justifyContent": "center",
+                              "marginRight": 12,
+                              "marginTop": 13,
+                              "minWidth": 8,
+                              "paddingLeft": 4,
+                              "paddingRight": 4,
                             }
                           }
                         />
+                        <div
+                          className="box2_vertical box2_fullWidth"
+                          style={
+                            Object {
+                              "backgroundColor": "#FFFFFF",
+                              "borderRadius": 3,
+                              "flexShrink": 1,
+                              "paddingBottom": 8,
+                              "paddingLeft": 16,
+                              "paddingRight": 16,
+                              "paddingTop": 8,
+                            }
+                          }
+                        >
+                          <span
+                            className="text_BodySmall"
+                          >
+                            Current
+                          </span>
+                          <div
+                            className="box2_horizontal box2_centered"
+                            style={
+                              Object {
+                                "alignSelf": "flex-start",
+                                "flexWrap": "wrap",
+                                "justifyContent": "space-between",
+                              }
+                            }
+                          />
+                        </div>
+                      </div>
+                    </div>
+                    <div
+                      className="box2_vertical box2_fullWidth box2_alignItems_flex-start"
+                    >
+                      <div
+                        className="box2_vertical box2_fullWidth box2_alignItems_flex-start"
+                      >
+                        <span
+                          className="text_BodySemibold"
+                          style={
+                            Object {
+                              "color": "rgba(0, 0, 0, 0.50)",
+                              "marginBottom": 8,
+                              "marginTop": 12,
+                            }
+                          }
+                        >
+                          Last Release
+                        </span>
+                      </div>
+                      <div
+                        className="box2_horizontal box2_fullWidth"
+                        style={
+                          Object {
+                            "alignSelf": "flex-start",
+                            "marginTop": 8,
+                          }
+                        }
+                      >
+                        <div
+                          style={
+                            Object {
+                              "alignItems": "center",
+                              "backgroundColor": "#4C8EFF",
+                              "borderRadius": 8,
+                              "display": "flex",
+                              "flexDirection": "row",
+                              "height": 8,
+                              "justifyContent": "center",
+                              "marginRight": 12,
+                              "marginTop": 13,
+                              "minWidth": 8,
+                              "paddingLeft": 4,
+                              "paddingRight": 4,
+                            }
+                          }
+                        />
+                        <div
+                          className="box2_vertical box2_fullWidth"
+                          style={
+                            Object {
+                              "backgroundColor": "#FFFFFF",
+                              "borderRadius": 3,
+                              "flexShrink": 1,
+                              "paddingBottom": 8,
+                              "paddingLeft": 16,
+                              "paddingRight": 16,
+                              "paddingTop": 8,
+                            }
+                          }
+                        >
+                          <span
+                            className="text_BodySmall"
+                          >
+                            Last
+                          </span>
+                          <div
+                            className="box2_horizontal box2_centered"
+                            style={
+                              Object {
+                                "alignSelf": "flex-start",
+                                "flexWrap": "wrap",
+                                "justifyContent": "space-between",
+                              }
+                            }
+                          />
+                        </div>
                       </div>
                     </div>
                   </div>
@@ -759696,159 +758408,163 @@ Array [
           }
         >
           <div
-            className="box2_vertical box2_fullHeight box2_alignSelf_flex-start box2_alignItems_flex-start"
-            style={
-              Object {
-                "height": 500,
-                "maxHeight": 500,
-                "maxWidth": 288,
-                "width": 288,
-              }
-            }
+            className="box2_vertical box2_centered"
           >
             <div
-              className="box2_vertical box2_fullHeight box2_fullWidth box2_alignSelf_flex-start box2_alignItems_flex-start"
+              className="box2_vertical box2_fullHeight box2_alignSelf_flex-start box2_alignItems_flex-start"
               style={
                 Object {
-                  "backgroundColor": "#F2F4F7",
-                  "borderRadius": 3,
-                  "marginRight": 4,
+                  "height": 500,
+                  "maxHeight": 500,
+                  "maxWidth": 288,
+                  "width": 288,
                 }
               }
             >
               <div
-                className=""
+                className="box2_vertical box2_fullHeight box2_fullWidth box2_alignSelf_flex-start box2_alignItems_flex-start"
                 style={
                   Object {
-                    "overflow": "auto",
-                    "paddingBottom": 8,
-                    "paddingLeft": 8,
-                    "paddingRight": 8,
-                    "paddingTop": 8,
-                    "width": "100%",
+                    "backgroundColor": "#F2F4F7",
+                    "borderRadius": 3,
+                    "marginRight": 4,
                   }
                 }
               >
-                <div>
-                  <div
-                    className="box2_vertical box2_fullWidth box2_alignItems_flex-start"
-                  >
-                    <div
-                      className="box2_horizontal box2_fullWidth"
-                      style={
-                        Object {
-                          "alignSelf": "flex-start",
-                          "marginTop": 8,
-                        }
-                      }
-                    >
-                      <div
-                        style={
-                          Object {
-                            "alignItems": "center",
-                            "backgroundColor": "#4C8EFF",
-                            "borderRadius": 8,
-                            "display": "flex",
-                            "flexDirection": "row",
-                            "height": 8,
-                            "justifyContent": "center",
-                            "marginRight": 12,
-                            "marginTop": 13,
-                            "minWidth": 8,
-                            "paddingLeft": 4,
-                            "paddingRight": 4,
-                          }
-                        }
-                      />
-                      <div
-                        className="box2_vertical box2_fullWidth"
-                        style={
-                          Object {
-                            "backgroundColor": "#FFFFFF",
-                            "borderRadius": 3,
-                            "flexShrink": 1,
-                            "paddingBottom": 8,
-                            "paddingLeft": 16,
-                            "paddingRight": 16,
-                            "paddingTop": 8,
-                          }
-                        }
-                      >
-                        <span
-                          className="text_BodySmall"
-                        >
-                          Current
-                        </span>
-                        <div
-                          className="box2_horizontal box2_centered"
-                          style={
-                            Object {
-                              "alignSelf": "flex-start",
-                              "flexWrap": "wrap",
-                              "justifyContent": "space-between",
-                            }
-                          }
-                        />
-                      </div>
-                    </div>
-                  </div>
-                  <div
-                    className="box2_vertical box2_fullWidth box2_alignItems_flex-start"
-                  >
+                <div
+                  className=""
+                  style={
+                    Object {
+                      "overflow": "auto",
+                      "paddingBottom": 8,
+                      "paddingLeft": 8,
+                      "paddingRight": 8,
+                      "paddingTop": 8,
+                      "width": "100%",
+                    }
+                  }
+                >
+                  <div>
                     <div
                       className="box2_vertical box2_fullWidth box2_alignItems_flex-start"
                     >
-                      <span
-                        className="text_BodySemibold"
-                        style={
-                          Object {
-                            "color": "rgba(0, 0, 0, 0.50)",
-                            "marginBottom": 8,
-                            "marginTop": 12,
-                          }
-                        }
-                      >
-                        Last Release
-                      </span>
-                    </div>
-                    <div
-                      className="box2_horizontal box2_fullWidth"
-                      style={
-                        Object {
-                          "alignSelf": "flex-start",
-                          "marginTop": 8,
-                        }
-                      }
-                    >
                       <div
-                        className="box2_vertical box2_fullWidth"
+                        className="box2_horizontal box2_fullWidth"
                         style={
                           Object {
-                            "backgroundColor": "#FFFFFF",
-                            "borderRadius": 3,
-                            "flexShrink": 1,
-                            "paddingBottom": 8,
-                            "paddingLeft": 16,
-                            "paddingRight": 16,
-                            "paddingTop": 8,
+                            "alignSelf": "flex-start",
+                            "marginTop": 8,
                           }
                         }
                       >
-                        <span
-                          className="text_BodySmall"
-                        >
-                          Last
-                        </span>
                         <div
-                          className="box2_horizontal box2_centered"
                           style={
                             Object {
-                              "alignSelf": "flex-start",
-                              "flexWrap": "wrap",
-                              "justifyContent": "space-between",
+                              "alignItems": "center",
+                              "backgroundColor": "#4C8EFF",
+                              "borderRadius": 8,
+                              "display": "flex",
+                              "flexDirection": "row",
+                              "height": 8,
+                              "justifyContent": "center",
+                              "marginRight": 12,
+                              "marginTop": 13,
+                              "minWidth": 8,
+                              "paddingLeft": 4,
+                              "paddingRight": 4,
                             }
                           }
                         />
+                        <div
+                          className="box2_vertical box2_fullWidth"
+                          style={
+                            Object {
+                              "backgroundColor": "#FFFFFF",
+                              "borderRadius": 3,
+                              "flexShrink": 1,
+                              "paddingBottom": 8,
+                              "paddingLeft": 16,
+                              "paddingRight": 16,
+                              "paddingTop": 8,
+                            }
+                          }
+                        >
+                          <span
+                            className="text_BodySmall"
+                          >
+                            Current
+                          </span>
+                          <div
+                            className="box2_horizontal box2_centered"
+                            style={
+                              Object {
+                                "alignSelf": "flex-start",
+                                "flexWrap": "wrap",
+                                "justifyContent": "space-between",
+                              }
+                            }
+                          />
+                        </div>
+                      </div>
+                    </div>
+                    <div
+                      className="box2_vertical box2_fullWidth box2_alignItems_flex-start"
+                    >
+                      <div
+                        className="box2_vertical box2_fullWidth box2_alignItems_flex-start"
+                      >
+                        <span
+                          className="text_BodySemibold"
+                          style={
+                            Object {
+                              "color": "rgba(0, 0, 0, 0.50)",
+                              "marginBottom": 8,
+                              "marginTop": 12,
+                            }
+                          }
+                        >
+                          Last Release
+                        </span>
+                      </div>
+                      <div
+                        className="box2_horizontal box2_fullWidth"
+                        style={
+                          Object {
+                            "alignSelf": "flex-start",
+                            "marginTop": 8,
+                          }
+                        }
+                      >
+                        <div
+                          className="box2_vertical box2_fullWidth"
+                          style={
+                            Object {
+                              "backgroundColor": "#FFFFFF",
+                              "borderRadius": 3,
+                              "flexShrink": 1,
+                              "paddingBottom": 8,
+                              "paddingLeft": 16,
+                              "paddingRight": 16,
+                              "paddingTop": 8,
+                            }
+                          }
+                        >
+                          <span
+                            className="text_BodySmall"
+                          >
+                            Last
+                          </span>
+                          <div
+                            className="box2_horizontal box2_centered"
+                            style={
+                              Object {
+                                "alignSelf": "flex-start",
+                                "flexWrap": "wrap",
+                                "justifyContent": "space-between",
+                              }
+                            }
+                          />
+                        </div>
                       </div>
                     </div>
                   </div>

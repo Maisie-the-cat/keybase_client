@@ -231603,50 +231603,6 @@ Array [
     <div
       className="box2_vertical box2_centered"
     >
-      <span
-        className="text_Body"
-        style={Object {}}
-      >
-        disabled
-      </span>
-      <div
-        className="box2_gap_vertical_small"
-      />
-      <div
-        onMouseLeave={[Function]}
-        onMouseOver={[Function]}
-      >
-        <div
-          style={
-            Object {
-              "display": "flex",
-            }
-          }
-        >
-          <span
-            className="icon color_black_50OrWhite_75 hover_color_blackOrWhite icon-gen-iconfont-finder"
-            onClick={[Function]}
-            style={
-              Object {
-                "cursor": "pointer",
-                "padding": 8,
-              }
-            }
-          />
-        </div>
-      </div>
-      <div
-        className="box2_gap_vertical_small"
-      />
-      <span
-        className="text_Body"
-        style={Object {}}
-      >
-        enabled
-      </span>
-      <div
-        className="box2_gap_vertical_small"
-      />
       <div
         onMouseLeave={[Function]}
         onMouseOver={[Function]}
@@ -243970,9 +243926,9 @@ Array [
           style={
             Object {
               "backgroundColor": "#4C8EFF",
-              "height": 176,
-              "maxHeight": 176,
-              "minHeight": 176,
+              "height": 224,
+              "maxHeight": 224,
+              "minHeight": 224,
             }
           }
         >
@@ -243988,10 +243944,10 @@ Array [
             }
           />
           <div
-            className="box2_vertical box2_fullHeight box2_centeredChildren"
+            className="box2_vertical box2_fullHeight"
             style={
               Object {
-                "maxWidth": 464,
+                "maxWidth": 624,
                 "padding": 32,
               }
             }
@@ -244035,11 +243991,82 @@ Array [
               className="box2_gap_vertical_small"
             />
             <div
-              className="box2_horizontal box2_fullWidth"
+              onClick={[Function]}
+              style={
+                Object {
+                  "alignItems": "flex-start",
+                  "cursor": "pointer",
+                  "display": "flex",
+                  "flexDirection": "row",
+                  "paddingBottom": 2,
+                  "paddingTop": 2,
+                }
+              }
+            >
+              <div
+                style={
+                  Object {
+                    "backgroundColor": "#4C8EFF",
+                    "borderColor": "#FFFFFF",
+                    "borderRadius": 2,
+                    "borderStyle": "solid",
+                    "borderWidth": 1,
+                    "display": "flex",
+                    "flexDirection": "column",
+                    "flexShrink": 0,
+                    "height": 13,
+                    "justifyContent": "center",
+                    "marginRight": 8,
+                    "marginTop": 2,
+                    "position": "relative",
+                    "transition": "background 0.1s ease-out",
+                    "width": 13,
+                  }
+                }
+              >
+                <span
+                  className="icon color_white_90_on_white icon-gen-iconfont-check"
+                  style={
+                    Object {
+                      "alignSelf": "center",
+                      "color": "#4C8EFF",
+                      "fontSize": 9,
+                      "opacity": 0,
+                      "transition": "opacity 0.1s ease-out",
+                    }
+                  }
+                />
+              </div>
+              <div
+                className="box2_vertical box2_centered"
+              >
+                <span
+                  className="text_Body"
+                  style={Object {}}
+                >
+                  <span
+                    className="text_BodySmall"
+                    onClick={[Function]}
+                    style={
+                      Object {
+                        "color": "#FFFFFF",
+                        "cursor": "pointer",
+                      }
+                    }
+                  >
+                    I understand that a closed-source kernel extension (FUSE for macOS) will be installed.
+                  </span>
+                </span>
+              </div>
+            </div>
+            <div
+              className="box2_gap_vertical_small"
+            />
+            <div
+              className="box2_horizontal box2_fullWidth box2_alignItems_center"
             >
               <div
                 className=""
-                onClick={[Function]}
                 onMouseDown={[Function]}
                 onMouseEnter={[Function]}
                 onMouseLeave={[Function]}
@@ -244049,13 +244076,13 @@ Array [
                     "alignItems": "center",
                     "backgroundColor": "#FFFFFF",
                     "borderRadius": 4,
-                    "cursor": "pointer",
                     "display": "inline-block",
                     "flexDirection": "column",
                     "height": 32,
                     "justifyContent": "center",
                     "lineHeight": "inherit",
                     "minWidth": 100,
+                    "opacity": 0.3,
                     "paddingLeft": 24,
                     "paddingRight": 24,
                     "position": "relative",
@@ -244065,9 +244092,6 @@ Array [
                   }
                 }
               >
-                <div
-                  className="button__underlay button__underlay_blue"
-                />
                 <div
                   style={
                     Object {
@@ -244177,9 +244201,9 @@ Array [
           style={
             Object {
               "backgroundColor": "#4C8EFF",
-              "height": 176,
-              "maxHeight": 176,
-              "minHeight": 176,
+              "height": 224,
+              "maxHeight": 224,
+              "minHeight": 224,
             }
           }
         >
@@ -244195,10 +244219,10 @@ Array [
             }
           />
           <div
-            className="box2_vertical box2_fullHeight box2_centeredChildren"
+            className="box2_vertical box2_fullHeight"
             style={
               Object {
-                "maxWidth": 464,
+                "maxWidth": 624,
                 "padding": 32,
               }
             }
@@ -244242,7 +244266,83 @@ Array [
               className="box2_gap_vertical_small"
             />
             <div
-              className="box2_horizontal box2_fullWidth"
+              onClick={[Function]}
+              style={
+                Object {
+                  "alignItems": "flex-start",
+                  "display": "flex",
+                  "flexDirection": "row",
+                  "paddingBottom": 2,
+                  "paddingTop": 2,
+                }
+              }
+            >
+              <div
+                style={
+                  Object {
+                    "backgroundColor": "#4C8EFF",
+                    "borderColor": "rgba(0, 0, 0, 0.10)",
+                    "borderRadius": 2,
+                    "borderStyle": "solid",
+                    "borderWidth": 1,
+                    "display": "flex",
+                    "flexDirection": "column",
+                    "flexShrink": 0,
+                    "height": 13,
+                    "justifyContent": "center",
+                    "marginRight": 8,
+                    "marginTop": 2,
+                    "position": "relative",
+                    "transition": "background 0.1s ease-out",
+                    "width": 13,
+                  }
+                }
+              >
+                <span
+                  className="icon color_white_90_on_white icon-gen-iconfont-check"
+                  style={
+                    Object {
+                      "alignSelf": "center",
+                      "color": "#4C8EFF",
+                      "fontSize": 9,
+                      "opacity": 0,
+                      "transition": "opacity 0.1s ease-out",
+                    }
+                  }
+                />
+              </div>
+              <div
+                className="box2_vertical box2_centered"
+                style={
+                  Object {
+                    "opacity": 0.3,
+                  }
+                }
+              >
+                <span
+                  className="text_Body"
+                  style={Object {}}
+                >
+                  <span
+                    className="text_BodySmall"
+                    onClick={[Function]}
+                    style={
+                      Object {
+                        "color": "#FFFFFF",
+                        "cursor": "pointer",
+                      }
+                    }
+                  >
+                    I understand that a closed-source kernel extension (FUSE for macOS) will be installed.
+                  </span>
+                </span>
+              </div>
+            </div>
+            <div
+              className="box2_gap_vertical_small"
+            />
+            <div
+              className="box2_horizontal box2_fullWidth box2_alignItems_center"
             >
               <div
                 className=""
@@ -244399,9 +244499,9 @@ Array [
           style={
             Object {
               "backgroundColor": "#4C8EFF",
-              "height": 176,
-              "maxHeight": 176,
-              "minHeight": 176,
+              "height": 224,
+              "maxHeight": 224,
+              "minHeight": 224,
             }
           }
         >
@@ -244417,10 +244517,10 @@ Array [
             }
           />
           <div
-            className="box2_vertical box2_fullHeight box2_centeredChildren"
+            className="box2_vertical box2_fullHeight"
             style={
               Object {
-                "maxWidth": 464,
+                "maxWidth": 624,
                 "padding": 32,
               }
             }
@@ -244499,9 +244599,9 @@ Array [
           style={
             Object {
               "backgroundColor": "#FFF75A",
-              "height": 176,
-              "maxHeight": 176,
-              "minHeight": 176,
+              "height": 224,
+              "maxHeight": 224,
+              "minHeight": 224,
             }
           }
         >
@@ -244517,10 +244617,10 @@ Array [
             }
           />
           <div
-            className="box2_vertical box2_fullHeight box2_centeredChildren"
+            className="box2_vertical box2_fullHeight"
             style={
               Object {
-                "maxWidth": 464,
+                "maxWidth": 624,
                 "padding": 32,
               }
             }
@@ -244564,7 +244664,7 @@ Array [
               className="box2_gap_vertical_small"
             />
             <div
-              className="box2_horizontal box2_fullWidth"
+              className="box2_horizontal box2_fullWidth box2_alignItems_center"
             >
               <div
                 className=""
@@ -244689,9 +244789,9 @@ Array [
           style={
             Object {
               "backgroundColor": "#FFF75A",
-              "height": 176,
-              "maxHeight": 176,
-              "minHeight": 176,
+              "height": 224,
+              "maxHeight": 224,
+              "minHeight": 224,
             }
           }
         >
@@ -244707,10 +244807,10 @@ Array [
             }
           />
           <div
-            className="box2_vertical box2_fullHeight box2_centeredChildren"
+            className="box2_vertical box2_fullHeight"
             style={
               Object {
-                "maxWidth": 464,
+                "maxWidth": 624,
                 "padding": 32,
               }
             }
@@ -244754,7 +244854,7 @@ Array [
               className="box2_gap_vertical_small"
             />
             <div
-              className="box2_horizontal box2_fullWidth"
+              className="box2_horizontal box2_fullWidth box2_alignItems_center"
             >
               <div
                 className=""
@@ -244894,9 +244994,9 @@ Array [
           style={
             Object {
               "backgroundColor": "#37BD99",
-              "height": 176,
-              "maxHeight": 176,
-              "minHeight": 176,
+              "height": 224,
+              "maxHeight": 224,
+              "minHeight": 224,
             }
           }
         >
@@ -244912,10 +245012,10 @@ Array [
             }
           />
           <div
-            className="box2_vertical box2_fullHeight box2_centeredChildren"
+            className="box2_vertical box2_fullHeight"
             style={
               Object {
-                "maxWidth": 464,
+                "maxWidth": 624,
                 "padding": 32,
               }
             }
@@ -244959,7 +245059,7 @@ Array [
               className="box2_gap_vertical_small"
             />
             <div
-              className="box2_horizontal box2_fullWidth"
+              className="box2_horizontal box2_fullWidth box2_alignItems_center"
             >
               <div
                 className=""
@@ -246067,62 +246167,7 @@ Array [
                         "flexShrink": 0,
                       }
                     }
-                  >
-                    <div
-                      className="box2_horizontal box2_fullWidth box2_centeredChildren"
-                      style={
-                        Object {
-                          "backgroundColor": "rgba(0, 0, 0, 0.85)",
-                          "height": 176,
-                          "maxHeight": 176,
-                          "minHeight": 176,
-                        }
-                      }
-                    >
-                      <img
-                        draggable={false}
-                        srcSet="icons/icon-fancy-finder-132-96.png 1x, icons/icon-fancy-finder-132-96@2x.png 2x, icons/icon-fancy-finder-132-96@3x.png 3x"
-                        style={
-                          Object {
-                            "paddingLeft": 48,
-                            "paddingRight": 16,
-                            "userSelect": "none",
-                          }
-                        }
-                      />
-                      <div
-                        className="box2_vertical box2_fullHeight box2_centeredChildren"
-                        style={
-                          Object {
-                            "maxWidth": 464,
-                            "padding": 32,
-                          }
-                        }
-                      >
-                        <div
-                          className="box2_vertical box2_fullWidth"
-                        >
-                          <span
-                            className="text_Header"
-                            style={
-                              Object {
-                                "color": "#FFFFFF",
-                              }
-                            }
-                          >
-                            This should not happen.
-                          </span>
-                        </div>
-                      </div>
-                      <div
-                        style={
-                          Object {
-                            "flexGrow": 1,
-                          }
-                        }
-                      />
-                    </div>
-                  </div>
+                  />
                   <div
                     className="box2_vertical box2_fullWidth"
                     style={
@@ -246899,6 +246944,23 @@ Array [
                 <div
                   className="ReactListMock"
                 >
+                  <div
+                    className="box2_vertical box2_fullWidth"
+                    style={
+                      Object {
+                        "alignSelf": "stretch",
+                        "flexShrink": 0,
+                      }
+                    }
+                  />
+                  <div
+                    className="box2_vertical box2_fullWidth"
+                    style={
+                      Object {
+                        "height": 1,
+                      }
+                    }
+                  />
                   <div
                     className="box2_vertical box2_fullWidth"
                     style={
@@ -352907,85 +352969,10 @@ Array [
       className="box2_vertical box2_fullHeight box2_fullWidth"
     >
       <div
-        className="box2_horizontal box2_fullWidth box2_centeredChildren"
-        style={
-          Object {
-            "backgroundColor": "#4C8EFF",
-            "height": 176,
-            "maxHeight": 176,
-            "minHeight": 176,
-          }
-        }
-      >
-        <img
-          draggable={false}
-          srcSet="icons/icon-fancy-finder-132-96.png 1x, icons/icon-fancy-finder-132-96@2x.png 2x, icons/icon-fancy-finder-132-96@3x.png 3x"
-          style={
-            Object {
-              "paddingLeft": 48,
-              "paddingRight": 16,
-              "userSelect": "none",
-            }
-          }
-        />
-        <div
-          className="box2_vertical box2_fullHeight box2_centeredChildren"
-          style={
-            Object {
-              "maxWidth": 464,
-              "padding": 32,
-            }
-          }
-        >
-          <div
-            className="box2_vertical box2_fullWidth"
-          >
-            <span
-              className="text_Header"
-              style={
-                Object {
-                  "color": "#FFFFFF",
-                }
-              }
-            >
-              Loading
-            </span>
-            <div
-              className="box2_gap_vertical_xtiny"
-            />
-            <div
-              style={
-                Object {
-                  "flexGrow": 1,
-                }
-              }
-            >
-              <span
-                className="text_Body"
-                style={
-                  Object {
-                    "color": "#FFFFFF",
-                  }
-                }
-              >
-                Trying to find out if Keybase is enabled in Finder ...
-              </span>
-            </div>
-          </div>
-        </div>
-        <div
-          style={
-            Object {
-              "flexGrow": 1,
-            }
-          }
-        />
-      </div>
-      <div
         className="box2_vertical box2_fullWidth"
         style={
           Object {
-            "paddingLeft": 12,
+            "paddingLeft": 16,
             "paddingTop": 24,
           }
         }
@@ -353014,86 +353001,22 @@ Array [
             </div>
           </div>
           <div
-            onClick={[Function]}
-            style={
-              Object {
-                "alignItems": "flex-start",
-                "display": "flex",
-                "flexDirection": "row",
-                "paddingBottom": 2,
-                "paddingTop": 2,
-              }
-            }
+            className="box2_vertical box2_fullWidth"
           >
+            <span
+              className="text_BodySmall"
+              style={Object {}}
+            >
+              Get access to your files and folders just like you normally do with your local files. It's encrypted and secure.
+            </span>
             <div
+              className="box2_horizontal box2_fullWidth"
               style={
                 Object {
-                  "backgroundColor": "#FFFFFF",
-                  "borderColor": "rgba(0, 0, 0, 0.10)",
-                  "borderRadius": 2,
-                  "borderStyle": "solid",
-                  "borderWidth": 1,
-                  "display": "flex",
-                  "flexDirection": "column",
-                  "flexShrink": 0,
-                  "height": 13,
-                  "justifyContent": "center",
-                  "marginRight": 8,
-                  "marginTop": 2,
-                  "position": "relative",
-                  "transition": "background 0.1s ease-out",
-                  "width": 13,
+                  "paddingTop": 8,
                 }
               }
-            >
-              <span
-                className="icon color_white_90_on_white icon-gen-iconfont-check"
-                style={
-                  Object {
-                    "alignSelf": "center",
-                    "fontSize": 9,
-                    "opacity": 0,
-                    "transition": "opacity 0.1s ease-out",
-                  }
-                }
-              />
-            </div>
-            <div
-              className="box2_vertical box2_centered"
-              style={
-                Object {
-                  "opacity": 0.3,
-                }
-              }
-            >
-              <span
-                className="text_Body"
-                style={Object {}}
-              >
-                <div
-                  style={
-                    Object {
-                      "display": "flex",
-                      "flexDirection": "column",
-                    }
-                  }
-                >
-                  <span
-                    className="text_Body"
-                    style={Object {}}
-                  >
-                    Enable Keybase in 
-                    Finder
-                  </span>
-                  <span
-                    className="text_BodySmall"
-                    style={Object {}}
-                  >
-                    Access your Keybase files just like you normally do with your local files.
-                  </span>
-                </div>
-              </span>
-            </div>
+            />
           </div>
         </div>
       </div>
@@ -353112,7 +353035,7 @@ Array [
         className="box2_vertical box2_fullWidth"
         style={
           Object {
-            "paddingLeft": 12,
+            "paddingLeft": 16,
             "paddingTop": 24,
           }
         }
@@ -353337,85 +353260,10 @@ Array [
       className="box2_vertical box2_fullHeight box2_fullWidth"
     >
       <div
-        className="box2_horizontal box2_fullWidth box2_centeredChildren"
-        style={
-          Object {
-            "backgroundColor": "#4C8EFF",
-            "height": 176,
-            "maxHeight": 176,
-            "minHeight": 176,
-          }
-        }
-      >
-        <img
-          draggable={false}
-          srcSet="icons/icon-fancy-finder-132-96.png 1x, icons/icon-fancy-finder-132-96@2x.png 2x, icons/icon-fancy-finder-132-96@3x.png 3x"
-          style={
-            Object {
-              "paddingLeft": 48,
-              "paddingRight": 16,
-              "userSelect": "none",
-            }
-          }
-        />
-        <div
-          className="box2_vertical box2_fullHeight box2_centeredChildren"
-          style={
-            Object {
-              "maxWidth": 464,
-              "padding": 32,
-            }
-          }
-        >
-          <div
-            className="box2_vertical box2_fullWidth"
-          >
-            <span
-              className="text_Header"
-              style={
-                Object {
-                  "color": "#FFFFFF",
-                }
-              }
-            >
-              Loading
-            </span>
-            <div
-              className="box2_gap_vertical_xtiny"
-            />
-            <div
-              style={
-                Object {
-                  "flexGrow": 1,
-                }
-              }
-            >
-              <span
-                className="text_Body"
-                style={
-                  Object {
-                    "color": "#FFFFFF",
-                  }
-                }
-              >
-                Trying to find out if Keybase is enabled in Finder ...
-              </span>
-            </div>
-          </div>
-        </div>
-        <div
-          style={
-            Object {
-              "flexGrow": 1,
-            }
-          }
-        />
-      </div>
-      <div
         className="box2_vertical box2_fullWidth"
         style={
           Object {
-            "paddingLeft": 12,
+            "paddingLeft": 16,
             "paddingTop": 24,
           }
         }
@@ -353474,82 +353322,22 @@ Array [
             </div>
           </div>
           <div
-            onClick={[Function]}
-            style={
-              Object {
-                "alignItems": "flex-start",
-                "cursor": "pointer",
-                "display": "flex",
-                "flexDirection": "row",
-                "paddingBottom": 2,
-                "paddingTop": 2,
-              }
-            }
+            className="box2_vertical box2_fullWidth"
           >
+            <span
+              className="text_BodySmall"
+              style={Object {}}
+            >
+              Get access to your files and folders just like you normally do with your local files. It's encrypted and secure.
+            </span>
             <div
+              className="box2_horizontal box2_fullWidth"
               style={
                 Object {
-                  "backgroundColor": "#FFFFFF",
-                  "borderColor": "rgba(0, 0, 0, 0.20)",
-                  "borderRadius": 2,
-                  "borderStyle": "solid",
-                  "borderWidth": 1,
-                  "display": "flex",
-                  "flexDirection": "column",
-                  "flexShrink": 0,
-                  "height": 13,
-                  "justifyContent": "center",
-                  "marginRight": 8,
-                  "marginTop": 2,
-                  "position": "relative",
-                  "transition": "background 0.1s ease-out",
-                  "width": 13,
+                  "paddingTop": 8,
                 }
               }
-            >
-              <span
-                className="icon color_white_90_on_white icon-gen-iconfont-check"
-                style={
-                  Object {
-                    "alignSelf": "center",
-                    "fontSize": 9,
-                    "opacity": 0,
-                    "transition": "opacity 0.1s ease-out",
-                  }
-                }
-              />
-            </div>
-            <div
-              className="box2_vertical box2_centered"
-            >
-              <span
-                className="text_Body"
-                style={Object {}}
-              >
-                <div
-                  style={
-                    Object {
-                      "display": "flex",
-                      "flexDirection": "column",
-                    }
-                  }
-                >
-                  <span
-                    className="text_Body"
-                    style={Object {}}
-                  >
-                    Enable Keybase in 
-                    Finder
-                  </span>
-                  <span
-                    className="text_BodySmall"
-                    style={Object {}}
-                  >
-                    Access your Keybase files just like you normally do with your local files.
-                  </span>
-                </div>
-              </span>
-            </div>
+            />
           </div>
         </div>
       </div>
@@ -353568,7 +353356,7 @@ Array [
         className="box2_vertical box2_fullWidth"
         style={
           Object {
-            "paddingLeft": 12,
+            "paddingLeft": 16,
             "paddingTop": 24,
           }
         }
@@ -353793,85 +353581,10 @@ Array [
       className="box2_vertical box2_fullHeight box2_fullWidth"
     >
       <div
-        className="box2_horizontal box2_fullWidth box2_centeredChildren"
-        style={
-          Object {
-            "backgroundColor": "#4C8EFF",
-            "height": 176,
-            "maxHeight": 176,
-            "minHeight": 176,
-          }
-        }
-      >
-        <img
-          draggable={false}
-          srcSet="icons/icon-fancy-finder-132-96.png 1x, icons/icon-fancy-finder-132-96@2x.png 2x, icons/icon-fancy-finder-132-96@3x.png 3x"
-          style={
-            Object {
-              "paddingLeft": 48,
-              "paddingRight": 16,
-              "userSelect": "none",
-            }
-          }
-        />
-        <div
-          className="box2_vertical box2_fullHeight box2_centeredChildren"
-          style={
-            Object {
-              "maxWidth": 464,
-              "padding": 32,
-            }
-          }
-        >
-          <div
-            className="box2_vertical box2_fullWidth"
-          >
-            <span
-              className="text_Header"
-              style={
-                Object {
-                  "color": "#FFFFFF",
-                }
-              }
-            >
-              Loading
-            </span>
-            <div
-              className="box2_gap_vertical_xtiny"
-            />
-            <div
-              style={
-                Object {
-                  "flexGrow": 1,
-                }
-              }
-            >
-              <span
-                className="text_Body"
-                style={
-                  Object {
-                    "color": "#FFFFFF",
-                  }
-                }
-              >
-                Trying to find out if Keybase is enabled in Finder ...
-              </span>
-            </div>
-          </div>
-        </div>
-        <div
-          style={
-            Object {
-              "flexGrow": 1,
-            }
-          }
-        />
-      </div>
-      <div
         className="box2_vertical box2_fullWidth"
         style={
           Object {
-            "paddingLeft": 12,
+            "paddingLeft": 16,
             "paddingTop": 24,
           }
         }
@@ -353894,82 +353607,22 @@ Array [
             </span>
           </div>
           <div
-            onClick={[Function]}
-            style={
-              Object {
-                "alignItems": "flex-start",
-                "cursor": "pointer",
-                "display": "flex",
-                "flexDirection": "row",
-                "paddingBottom": 2,
-                "paddingTop": 2,
-              }
-            }
+            className="box2_vertical box2_fullWidth"
           >
+            <span
+              className="text_BodySmall"
+              style={Object {}}
+            >
+              Get access to your files and folders just like you normally do with your local files. It's encrypted and secure.
+            </span>
             <div
+              className="box2_horizontal box2_fullWidth"
               style={
                 Object {
-                  "backgroundColor": "#FFFFFF",
-                  "borderColor": "rgba(0, 0, 0, 0.20)",
-                  "borderRadius": 2,
-                  "borderStyle": "solid",
-                  "borderWidth": 1,
-                  "display": "flex",
-                  "flexDirection": "column",
-                  "flexShrink": 0,
-                  "height": 13,
-                  "justifyContent": "center",
-                  "marginRight": 8,
-                  "marginTop": 2,
-                  "position": "relative",
-                  "transition": "background 0.1s ease-out",
-                  "width": 13,
+                  "paddingTop": 8,
                 }
               }
-            >
-              <span
-                className="icon color_white_90_on_white icon-gen-iconfont-check"
-                style={
-                  Object {
-                    "alignSelf": "center",
-                    "fontSize": 9,
-                    "opacity": 0,
-                    "transition": "opacity 0.1s ease-out",
-                  }
-                }
-              />
-            </div>
-            <div
-              className="box2_vertical box2_centered"
-            >
-              <span
-                className="text_Body"
-                style={Object {}}
-              >
-                <div
-                  style={
-                    Object {
-                      "display": "flex",
-                      "flexDirection": "column",
-                    }
-                  }
-                >
-                  <span
-                    className="text_Body"
-                    style={Object {}}
-                  >
-                    Enable Keybase in 
-                    Finder
-                  </span>
-                  <span
-                    className="text_BodySmall"
-                    style={Object {}}
-                  >
-                    Access your Keybase files just like you normally do with your local files.
-                  </span>
-                </div>
-              </span>
-            </div>
+            />
           </div>
         </div>
       </div>
@@ -353988,7 +353641,7 @@ Array [
         className="box2_vertical box2_fullWidth"
         style={
           Object {
-            "paddingLeft": 12,
+            "paddingLeft": 16,
             "paddingTop": 24,
           }
         }
@@ -354213,85 +353866,10 @@ Array [
       className="box2_vertical box2_fullHeight box2_fullWidth"
     >
       <div
-        className="box2_horizontal box2_fullWidth box2_centeredChildren"
-        style={
-          Object {
-            "backgroundColor": "#4C8EFF",
-            "height": 176,
-            "maxHeight": 176,
-            "minHeight": 176,
-          }
-        }
-      >
-        <img
-          draggable={false}
-          srcSet="icons/icon-fancy-finder-132-96.png 1x, icons/icon-fancy-finder-132-96@2x.png 2x, icons/icon-fancy-finder-132-96@3x.png 3x"
-          style={
-            Object {
-              "paddingLeft": 48,
-              "paddingRight": 16,
-              "userSelect": "none",
-            }
-          }
-        />
-        <div
-          className="box2_vertical box2_fullHeight box2_centeredChildren"
-          style={
-            Object {
-              "maxWidth": 464,
-              "padding": 32,
-            }
-          }
-        >
-          <div
-            className="box2_vertical box2_fullWidth"
-          >
-            <span
-              className="text_Header"
-              style={
-                Object {
-                  "color": "#FFFFFF",
-                }
-              }
-            >
-              Loading
-            </span>
-            <div
-              className="box2_gap_vertical_xtiny"
-            />
-            <div
-              style={
-                Object {
-                  "flexGrow": 1,
-                }
-              }
-            >
-              <span
-                className="text_Body"
-                style={
-                  Object {
-                    "color": "#FFFFFF",
-                  }
-                }
-              >
-                Trying to find out if Keybase is enabled in Finder ...
-              </span>
-            </div>
-          </div>
-        </div>
-        <div
-          style={
-            Object {
-              "flexGrow": 1,
-            }
-          }
-        />
-      </div>
-      <div
         className="box2_vertical box2_fullWidth"
         style={
           Object {
-            "paddingLeft": 12,
+            "paddingLeft": 16,
             "paddingTop": 24,
           }
         }
@@ -354314,80 +353892,105 @@ Array [
             </span>
           </div>
           <div
-            onClick={[Function]}
-            style={
-              Object {
-                "alignItems": "flex-start",
-                "cursor": "pointer",
-                "display": "flex",
-                "flexDirection": "row",
-                "paddingBottom": 2,
-                "paddingTop": 2,
-              }
-            }
+            className="box2_vertical box2_fullWidth"
           >
-            <div
-              style={
-                Object {
-                  "backgroundColor": "#4C8EFF",
-                  "borderColor": "#4C8EFF",
-                  "borderRadius": 2,
-                  "borderStyle": "solid",
-                  "borderWidth": 1,
-                  "display": "flex",
-                  "flexDirection": "column",
-                  "flexShrink": 0,
-                  "height": 13,
-                  "justifyContent": "center",
-                  "marginRight": 8,
-                  "marginTop": 2,
-                  "position": "relative",
-                  "transition": "background 0.1s ease-out",
-                  "width": 13,
-                }
-              }
+            <span
+              className="text_Body"
+              style={Object {}}
             >
+              Keybase is enabled in 
+              Finder
+              .
+            </span>
+            <span
+              className="text_Body"
+              style={Object {}}
+            >
+              Your files are accessible at
+               
               <span
-                className="icon color_white_90_on_white icon-gen-iconfont-check"
+                className="text_BodyPrimaryLink hover-underline"
+                onClick={[Function]}
                 style={
                   Object {
-                    "alignSelf": "center",
-                    "fontSize": 9,
-                    "transition": "opacity 0.1s ease-out",
+                    "cursor": "pointer",
                   }
                 }
-              />
-            </div>
-            <div
-              className="box2_vertical box2_centered"
-            >
-              <span
-                className="text_Body"
-                style={Object {}}
               >
+                /Volumes/Keybase
+              </span>
+              .
+            </span>
+            <div
+              className="box2_horizontal box2_fullWidth"
+              style={
+                Object {
+                  "paddingTop": 8,
+                }
+              }
+            >
+              <div
+                className="button__border button__border_red"
+                onClick={[Function]}
+                onMouseDown={[Function]}
+                onMouseEnter={[Function]}
+                onMouseLeave={[Function]}
+                onMouseUp={[Function]}
+                style={
+                  Object {
+                    "alignItems": "center",
+                    "backgroundColor": "#FFFFFF",
+                    "borderRadius": 4,
+                    "cursor": "pointer",
+                    "display": "inline-block",
+                    "flexDirection": "column",
+                    "height": 28,
+                    "justifyContent": "center",
+                    "lineHeight": "inherit",
+                    "minWidth": undefined,
+                    "paddingLeft": 12,
+                    "paddingRight": 12,
+                    "position": "relative",
+                    "textAlign": "left",
+                    "transform": "none",
+                    "transition": "border 0.3s ease-out",
+                  }
+                }
+              >
+                <div
+                  className="button__underlay button__underlay_red"
+                />
                 <div
                   style={
                     Object {
+                      "alignItems": "center",
                       "display": "flex",
-                      "flexDirection": "column",
+                      "flexDirection": "row",
+                      "height": "100%",
+                      "justifyContent": "center",
+                      "pointerEvents": "none",
+                      "position": "relative",
                     }
                   }
                 >
-                  <span
-                    className="text_Body"
-                    style={Object {}}
+                  <div
+                    className="box2_vertical box2_centered box2_centeredChildren"
                   >
-                    Enable Keybase in 
-                    Finder
-                  </span>
-                  <span
-                    className="text_BodySmall"
-                    style={Object {}}
-                  >
-                    Access your Keybase files just like you normally do with your local files.
-                  </span>
+                    <span
+                      className="text_BodySemibold"
+                      style={
+                        Object {
+                          "color": "#eb253b",
+                          "textAlign": "center",
+                          "whiteSpace": "pre",
+                        }
+                      }
+                    >
+                      Disable Finder integration
+                    </span>
+                  </div>
                 </div>
-              </span>
+              </div>
             </div>
           </div>
         </div>
@@ -354407,7 +354010,7 @@ Array [
         className="box2_vertical box2_fullWidth"
         style={
           Object {
-            "paddingLeft": 12,
+            "paddingLeft": 16,
             "paddingTop": 24,
           }
         }
@@ -354632,85 +354235,10 @@ Array [
       className="box2_vertical box2_fullHeight box2_fullWidth"
     >
       <div
-        className="box2_horizontal box2_fullWidth box2_centeredChildren"
-        style={
-          Object {
-            "backgroundColor": "#4C8EFF",
-            "height": 176,
-            "maxHeight": 176,
-            "minHeight": 176,
-          }
-        }
-      >
-        <img
-          draggable={false}
-          srcSet="icons/icon-fancy-finder-132-96.png 1x, icons/icon-fancy-finder-132-96@2x.png 2x, icons/icon-fancy-finder-132-96@3x.png 3x"
-          style={
-            Object {
-              "paddingLeft": 48,
-              "paddingRight": 16,
-              "userSelect": "none",
-            }
-          }
-        />
-        <div
-          className="box2_vertical box2_fullHeight box2_centeredChildren"
-          style={
-            Object {
-              "maxWidth": 464,
-              "padding": 32,
-            }
-          }
-        >
-          <div
-            className="box2_vertical box2_fullWidth"
-          >
-            <span
-              className="text_Header"
-              style={
-                Object {
-                  "color": "#FFFFFF",
-                }
-              }
-            >
-              Loading
-            </span>
-            <div
-              className="box2_gap_vertical_xtiny"
-            />
-            <div
-              style={
-                Object {
-                  "flexGrow": 1,
-                }
-              }
-            >
-              <span
-                className="text_Body"
-                style={
-                  Object {
-                    "color": "#FFFFFF",
-                  }
-                }
-              >
-                Trying to find out if Keybase is enabled in Finder ...
-              </span>
-            </div>
-          </div>
-        </div>
-        <div
-          style={
-            Object {
-              "flexGrow": 1,
-            }
-          }
-        />
-      </div>
-      <div
         className="box2_vertical box2_fullWidth"
         style={
           Object {
-            "paddingLeft": 12,
+            "paddingLeft": 16,
             "paddingTop": 24,
           }
         }
@@ -354739,86 +354267,22 @@ Array [
             </div>
           </div>
           <div
-            onClick={[Function]}
-            style={
-              Object {
-                "alignItems": "flex-start",
-                "display": "flex",
-                "flexDirection": "row",
-                "paddingBottom": 2,
-                "paddingTop": 2,
-              }
-            }
+            className="box2_vertical box2_fullWidth"
           >
+            <span
+              className="text_BodySmall"
+              style={Object {}}
+            >
+              Get access to your files and folders just like you normally do with your local files. It's encrypted and secure.
+            </span>
             <div
+              className="box2_horizontal box2_fullWidth"
               style={
                 Object {
-                  "backgroundColor": "#FFFFFF",
-                  "borderColor": "rgba(0, 0, 0, 0.10)",
-                  "borderRadius": 2,
-                  "borderStyle": "solid",
-                  "borderWidth": 1,
-                  "display": "flex",
-                  "flexDirection": "column",
-                  "flexShrink": 0,
-                  "height": 13,
-                  "justifyContent": "center",
-                  "marginRight": 8,
-                  "marginTop": 2,
-                  "position": "relative",
-                  "transition": "background 0.1s ease-out",
-                  "width": 13,
+                  "paddingTop": 8,
                 }
               }
-            >
-              <span
-                className="icon color_white_90_on_white icon-gen-iconfont-check"
-                style={
-                  Object {
-                    "alignSelf": "center",
-                    "fontSize": 9,
-                    "opacity": 0,
-                    "transition": "opacity 0.1s ease-out",
-                  }
-                }
-              />
-            </div>
-            <div
-              className="box2_vertical box2_centered"
-              style={
-                Object {
-                  "opacity": 0.3,
-                }
-              }
-            >
-              <span
-                className="text_Body"
-                style={Object {}}
-              >
-                <div
-                  style={
-                    Object {
-                      "display": "flex",
-                      "flexDirection": "column",
-                    }
-                  }
-                >
-                  <span
-                    className="text_Body"
-                    style={Object {}}
-                  >
-                    Enable Keybase in 
-                    Finder
-                  </span>
-                  <span
-                    className="text_BodySmall"
-                    style={Object {}}
-                  >
-                    Access your Keybase files just like you normally do with your local files.
-                  </span>
-                </div>
-              </span>
-            </div>
+            />
           </div>
         </div>
       </div>
@@ -354837,7 +354301,7 @@ Array [
         className="box2_vertical box2_fullWidth"
         style={
           Object {
-            "paddingLeft": 12,
+            "paddingLeft": 16,
             "paddingTop": 24,
           }
         }
@@ -362345,7 +361809,7 @@ Array [
                     style={
                       Object {
                         "backgroundColor": "#FFFFFF",
-                        "borderColor": "rgba(0, 0, 0, 0.20)",
+                        "borderColor": "#FFFFFF",
                         "borderRadius": 2,
                         "borderStyle": "solid",
                         "borderWidth": 1,
@@ -362367,6 +361831,7 @@ Array [
                       style={
                         Object {
                           "alignSelf": "center",
+                          "color": "#FFFFFF",
                           "fontSize": 9,
                           "opacity": 0,
                           "transition": "opacity 0.1s ease-out",
@@ -362867,7 +362332,7 @@ Array [
                     style={
                       Object {
                         "backgroundColor": "#FFFFFF",
-                        "borderColor": "rgba(0, 0, 0, 0.20)",
+                        "borderColor": "#FFFFFF",
                         "borderRadius": 2,
                         "borderStyle": "solid",
                         "borderWidth": 1,
@@ -362889,6 +362354,7 @@ Array [
                       style={
                         Object {
                           "alignSelf": "center",
+                          "color": "#FFFFFF",
                           "fontSize": 9,
                           "opacity": 0,
                           "transition": "opacity 0.1s ease-out",
@@ -363344,7 +362810,7 @@ Array [
                     style={
                       Object {
                         "backgroundColor": "#FFFFFF",
-                        "borderColor": "rgba(0, 0, 0, 0.20)",
+                        "borderColor": "#FFFFFF",
                         "borderRadius": 2,
                         "borderStyle": "solid",
                         "borderWidth": 1,
@@ -363366,6 +362832,7 @@ Array [
                       style={
                         Object {
                           "alignSelf": "center",
+                          "color": "#FFFFFF",
                           "fontSize": 9,
                           "opacity": 0,
                           "transition": "opacity 0.1s ease-out",
@@ -363866,7 +363333,7 @@ Array [
                     style={
                       Object {
                         "backgroundColor": "#FFFFFF",
-                        "borderColor": "rgba(0, 0, 0, 0.20)",
+                        "borderColor": "#FFFFFF",
                         "borderRadius": 2,
                         "borderStyle": "solid",
                         "borderWidth": 1,
@@ -363888,6 +363355,7 @@ Array [
                       style={
                         Object {
                           "alignSelf": "center",
+                          "color": "#FFFFFF",
                           "fontSize": 9,
                           "opacity": 0,
                           "transition": "opacity 0.1s ease-out",
@@ -364342,8 +363810,8 @@ Array [
                   <div
                     style={
                       Object {
-                        "backgroundColor": "#4C8EFF",
-                        "borderColor": "#4C8EFF",
+                        "backgroundColor": "#FFFFFF",
+                        "borderColor": "#FFFFFF",
                         "borderRadius": 2,
                         "borderStyle": "solid",
                         "borderWidth": 1,
@@ -364365,6 +363833,7 @@ Array [
                       style={
                         Object {
                           "alignSelf": "center",
+                          "color": "#FFFFFF",
                           "fontSize": 9,
                           "transition": "opacity 0.1s ease-out",
                         }
@@ -364819,7 +364288,7 @@ Array [
                     style={
                       Object {
                         "backgroundColor": "#FFFFFF",
-                        "borderColor": "rgba(0, 0, 0, 0.20)",
+                        "borderColor": "#FFFFFF",
                         "borderRadius": 2,
                         "borderStyle": "solid",
                         "borderWidth": 1,
@@ -364841,6 +364310,7 @@ Array [
                       style={
                         Object {
                           "alignSelf": "center",
+                          "color": "#FFFFFF",
                           "fontSize": 9,
                           "opacity": 0,
                           "transition": "opacity 0.1s ease-out",

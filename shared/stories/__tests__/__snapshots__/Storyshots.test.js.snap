@@ -294441,7 +294441,7 @@ Array [
               }
             }
           >
-            NEW! Change your photo from within the Keybase app.
+            Change your photo from within the Keybase app.
 
           </span>
         </span>
@@ -294648,7 +294648,7 @@ Array [
               }
             }
           >
-            NEW! Change your team’s avatar from within the Keybase app.
+            Change your team’s avatar from within the Keybase app.
 
           </span>
         </span>
@@ -326591,7 +326591,7 @@ Array [
               className="box2_vertical box2_centered"
             >
               <span
-                className="text_BodySemibold"
+                className="text_BodySemibold text_center"
                 style={
                   Object {
                     "padding": 8,
@@ -327006,7 +327006,7 @@ Array [
               className="box2_vertical box2_centered"
             >
               <span
-                className="text_BodySemibold"
+                className="text_BodySemibold text_center"
                 style={
                   Object {
                     "padding": 8,
@@ -327487,7 +327487,7 @@ Array [
               className="box2_vertical box2_centered"
             >
               <span
-                className="text_BodySemibold"
+                className="text_BodySemibold text_center"
                 style={
                   Object {
                     "padding": 8,
@@ -327888,7 +327888,7 @@ Array [
               className="box2_vertical box2_centered"
             >
               <span
-                className="text_BodySemibold"
+                className="text_BodySemibold text_center"
                 style={
                   Object {
                     "padding": 8,
@@ -328320,7 +328320,7 @@ Array [
               className="box2_vertical box2_centered"
             >
               <span
-                className="text_BodySemibold"
+                className="text_BodySemibold text_center"
                 style={
                   Object {
                     "padding": 8,
@@ -328766,7 +328766,7 @@ Array [
               className="box2_vertical box2_centered"
             >
               <span
-                className="text_BodySemibold"
+                className="text_BodySemibold text_center"
                 style={
                   Object {
                     "padding": 8,
@@ -329290,7 +329290,7 @@ Array [
               className="box2_vertical box2_centered"
             >
               <span
-                className="text_BodySemibold"
+                className="text_BodySemibold text_center"
                 style={
                   Object {
                     "padding": 8,
@@ -329734,7 +329734,7 @@ Array [
               className="box2_vertical box2_centered"
             >
               <span
-                className="text_BodySemibold"
+                className="text_BodySemibold text_center"
                 style={
                   Object {
                     "padding": 8,
@@ -330166,7 +330166,7 @@ Array [
               className="box2_vertical box2_centered"
             >
               <span
-                className="text_BodySemibold"
+                className="text_BodySemibold text_center"
                 style={
                   Object {
                     "padding": 8,
@@ -330612,7 +330612,7 @@ Array [
               className="box2_vertical box2_centered"
             >
               <span
-                className="text_BodySemibold"
+                className="text_BodySemibold text_center"
                 style={
                   Object {
                     "padding": 8,
@@ -331136,7 +331136,7 @@ Array [
               className="box2_vertical box2_centered"
             >
               <span
-                className="text_BodySemibold"
+                className="text_BodySemibold text_center"
                 style={
                   Object {
                     "padding": 8,
@@ -340728,17 +340728,7 @@ Array [
                     ?
                   </span>
                 </div>
-                <span
-                  className="text_Body text_center"
-                  style={
-                    Object {
-                      "color": "rgba(0, 0, 0, 0.85)",
-                      "margin": 16,
-                    }
-                  }
-                >
-                  
-                </span>
+                
               </div>
             </div>
           </div>
@@ -341416,17 +341406,7 @@ Array [
                     ?
                   </span>
                 </div>
-                <span
-                  className="text_Body text_center"
-                  style={
-                    Object {
-                      "color": "rgba(0, 0, 0, 0.85)",
-                      "margin": 16,
-                    }
-                  }
-                >
-                  
-                </span>
+                
               </div>
             </div>
           </div>
@@ -435315,6 +435295,69 @@ Array [
                 >
                   You will lose access to all the keybase chats and folders, and you won’t be able to get back unless an admin invites you.
                 </span>
+                <div
+                  onClick={[Function]}
+                  style={
+                    Object {
+                      "alignItems": "flex-start",
+                      "cursor": "pointer",
+                      "display": "flex",
+                      "flexDirection": "row",
+                      "paddingBottom": 2,
+                      "paddingTop": 2,
+                    }
+                  }
+                >
+                  <div
+                    style={
+                      Object {
+                        "backgroundColor": "#FFFFFF",
+                        "borderColor": "rgba(0, 0, 0, 0.20)",
+                        "borderRadius": 2,
+                        "borderStyle": "solid",
+                        "borderWidth": 1,
+                        "display": "flex",
+                        "flexDirection": "column",
+                        "flexShrink": 0,
+                        "height": 13,
+                        "justifyContent": "center",
+                        "marginRight": 8,
+                        "marginTop": 2,
+                        "position": "relative",
+                        "transition": "background 0.1s ease-out",
+                        "width": 13,
+                      }
+                    }
+                  >
+                    <span
+                      className="icon color_white_90_on_white icon-gen-iconfont-check"
+                      style={
+                        Object {
+                          "alignSelf": "center",
+                          "fontSize": 9,
+                          "opacity": 0,
+                          "transition": "opacity 0.1s ease-out",
+                        }
+                      }
+                    />
+                  </div>
+                  <div
+                    className="box2_vertical box2_centered"
+                  >
+                    <span
+                      className="text_Body"
+                      style={Object {}}
+                    >
+                      Block this team
+                    </span>
+                    <span
+                      className="text_BodySmall"
+                      style={Object {}}
+                    >
+                      Future attempts by admins to add you to the team will be ignored.
+                    </span>
+                  </div>
+                </div>
               </div>
             </div>
           </div>
@@ -436043,6 +436086,69 @@ Array [
                 >
                   You will lose access to all the keybase chats and folders.
                 </span>
+                <div
+                  onClick={[Function]}
+                  style={
+                    Object {
+                      "alignItems": "flex-start",
+                      "cursor": "pointer",
+                      "display": "flex",
+                      "flexDirection": "row",
+                      "paddingBottom": 2,
+                      "paddingTop": 2,
+                    }
+                  }
+                >
+                  <div
+                    style={
+                      Object {
+                        "backgroundColor": "#FFFFFF",
+                        "borderColor": "rgba(0, 0, 0, 0.20)",
+                        "borderRadius": 2,
+                        "borderStyle": "solid",
+                        "borderWidth": 1,
+                        "display": "flex",
+                        "flexDirection": "column",
+                        "flexShrink": 0,
+                        "height": 13,
+                        "justifyContent": "center",
+                        "marginRight": 8,
+                        "marginTop": 2,
+                        "position": "relative",
+                        "transition": "background 0.1s ease-out",
+                        "width": 13,
+                      }
+                    }
+                  >
+                    <span
+                      className="icon color_white_90_on_white icon-gen-iconfont-check"
+                      style={
+                        Object {
+                          "alignSelf": "center",
+                          "fontSize": 9,
+                          "opacity": 0,
+                          "transition": "opacity 0.1s ease-out",
+                        }
+                      }
+                    />
+                  </div>
+                  <div
+                    className="box2_vertical box2_centered"
+                  >
+                    <span
+                      className="text_Body"
+                      style={Object {}}
+                    >
+                      Block this team
+                    </span>
+                    <span
+                      className="text_BodySmall"
+                      style={Object {}}
+                    >
+                      Future attempts by admins to add you to the team will be ignored.
+                    </span>
+                  </div>
+                </div>
               </div>
             </div>
           </div>
@@ -436413,6 +436519,69 @@ Array [
                 >
                   You will lose access to all the keybase chats and folders, and you won’t be able to get back unless an admin invites you.
                 </span>
+                <div
+                  onClick={[Function]}
+                  style={
+                    Object {
+                      "alignItems": "flex-start",
+                      "cursor": "pointer",
+                      "display": "flex",
+                      "flexDirection": "row",
+                      "paddingBottom": 2,
+                      "paddingTop": 2,
+                    }
+                  }
+                >
+                  <div
+                    style={
+                      Object {
+                        "backgroundColor": "#FFFFFF",
+                        "borderColor": "rgba(0, 0, 0, 0.20)",
+                        "borderRadius": 2,
+                        "borderStyle": "solid",
+                        "borderWidth": 1,
+                        "display": "flex",
+                        "flexDirection": "column",
+                        "flexShrink": 0,
+                        "height": 13,
+                        "justifyContent": "center",
+                        "marginRight": 8,
+                        "marginTop": 2,
+                        "position": "relative",
+                        "transition": "background 0.1s ease-out",
+                        "width": 13,
+                      }
+                    }
+                  >
+                    <span
+                      className="icon color_white_90_on_white icon-gen-iconfont-check"
+                      style={
+                        Object {
+                          "alignSelf": "center",
+                          "fontSize": 9,
+                          "opacity": 0,
+                          "transition": "opacity 0.1s ease-out",
+                        }
+                      }
+                    />
+                  </div>
+                  <div
+                    className="box2_vertical box2_centered"
+                  >
+                    <span
+                      className="text_Body"
+                      style={Object {}}
+                    >
+                      Block this team
+                    </span>
+                    <span
+                      className="text_BodySmall"
+                      style={Object {}}
+                    >
+                      Future attempts by admins to add you to the team will be ignored.
+                    </span>
+                  </div>
+                </div>
               </div>
             </div>
           </div>

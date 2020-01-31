@@ -78963,10 +78963,9 @@ Array [
               }
             >
               <span
-                className="icon color_black_50OrWhite_75 icon-gen-iconfont-success"
+                className="icon color_purpleDarkOrWhite icon-gen-iconfont-success"
                 style={
                   Object {
-                    "color": "#6d3fd1",
                     "fontSize": 12,
                   }
                 }
@@ -79013,7 +79012,6 @@ Array [
                 className="icon color_black_50OrWhite_75 icon-gen-iconfont-time"
                 style={
                   Object {
-                    "color": "rgba(0, 0, 0, 0.50)",
                     "fontSize": 12,
                   }
                 }
@@ -79056,10 +79054,9 @@ Array [
               }
             >
               <span
-                className="icon color_black_50OrWhite_75 icon-gen-iconfont-remove"
+                className="icon color_redDarkOrWhite icon-gen-iconfont-remove"
                 style={
                   Object {
-                    "color": "#eb253b",
                     "fontSize": 12,
                   }
                 }
@@ -492088,94 +492085,98 @@ Array [
                               "color": "#FFFFFF",
                               "marginTop": 12,
                               "textAlign": "left",
-                              "whiteSpace": "pre",
                             }
                           }
                         >
-                          <span
-                            className="text_Body"
-                            style={
-                              Object {
-                                "color": "#FFFFFF",
-                                "display": "block",
-                                "fontSize": 13,
-                                "fontWeight": "inherit",
-                                "marginBottom": 12,
-                                "marginTop": 8,
-                                "textAlign": "left",
-                                "whiteSpace": "pre-wrap",
-                                "wordBreak": "break-word",
-                              }
-                            }
-                          >
-                            We believe Keybase can help make cryptocurrency usable for 2 reasons:
-
-                          </span>
+                          1. WHAT IS STELLAR? Stellar is an open financial network. Anyone can use Stellar to send payments, issue tokens, create smart contracts, store value, and other activities on the Stellar network. Stellar is powered by free, open-source software and is hosted by independent computers across the globe. No one entity can control the Stellar network.
                         </span>
                         <span
                           className="text_Body"
                           style={
                             Object {
                               "color": "#FFFFFF",
-                              "marginLeft": 8,
-                              "marginTop": 0,
+                              "marginTop": 12,
                               "textAlign": "left",
-                              "whiteSpace": "pre",
                             }
                           }
                         >
+                          2. WHAT IS A LUMEN? Lumens (also referred to as "XLM") are cryptocurrency that are the native asset of the Stellar network. Lumens are required to use the Stellar network: they’re needed for transaction fees, account maintenance fees, and more. Read more about how you can use Lumens here:
+                           
                           <span
-                            className="text_Body"
+                            className="text_BodyPrimaryLink hover-underline"
+                            onClick={[Function]}
                             style={
                               Object {
                                 "color": "#FFFFFF",
-                                "display": "block",
-                                "fontSize": 13,
-                                "fontWeight": "inherit",
-                                "marginBottom": 8,
-                                "marginLeft": 8,
-                                "marginTop": undefined,
+                                "cursor": "pointer",
+                                "marginTop": 12,
                                 "textAlign": "left",
-                                "whiteSpace": "pre-wrap",
-                                "wordBreak": "break-word",
                               }
                             }
                           >
-                            • we can make your Stellar private key sync with encryption across your devices, without exposing it to our servers. cool!
-
+                            https://www.stellar.org/lumens/
                           </span>
+                          . Note that Lumens can always be used for the Stellar network, but their fiat value could be highly volatile.
                         </span>
                         <span
                           className="text_Body"
                           style={
                             Object {
                               "color": "#FFFFFF",
-                              "marginLeft": 8,
-                              "marginTop": 0,
+                              "marginTop": 12,
                               "textAlign": "left",
-                              "whiteSpace": "pre",
                             }
                           }
                         >
+                          3. BY DESIGN, WE CAN'T RECOVER YOUR PRIVATE KEY. We don't actually hold your funds, we simply help you encrypt your keys. If you lose all your Keybase installs and paper keys, and if you haven't backed up your Stellar private key, you'll lose your Stellar account. Knowing your Keybase password is not enough info. Similarly, knowing your PGP private key isn't enough info. You must have access to a Keybase install (logged in as you) or Keybase paper key to recover your Stellar private key.
+                        </span>
+                        <span
+                          className="text_Body"
+                          style={
+                            Object {
+                              "color": "#FFFFFF",
+                              "marginTop": 12,
+                              "textAlign": "left",
+                            }
+                          }
+                        >
+                          4. CRYPTOCURRENCY ISN'T REALLY ANONYMOUS. When you sign your first or "default" Stellar address into your signature chain on Keybase, you are announcing it publicly as a known address for you. Assume that all your transactions from that account are public. You can have as many Stellar accounts as you like in Keybase, but whenever you make one your default, that one is then announced as yours. Consider that data permanent.
+                        </span>
+                        <span
+                          className="text_Body"
+                          style={
+                            Object {
+                              "color": "#FFFFFF",
+                              "marginTop": 12,
+                              "textAlign": "left",
+                            }
+                          }
+                        >
+                          5. DON'T "RESET" YOUR KEYBASE ACCOUNT. If you reset your Keybase account, that will let you recover your Keybase username, by killing all your keys. You'll lose your Stellar account in Keybase. So don't do a Keybase account reset unless you've backed up your Stellar private key(s).
+                        </span>
+                        <span
+                          className="text_Body"
+                          style={
+                            Object {
+                              "color": "#FFFFFF",
+                              "marginTop": 12,
+                              "textAlign": "left",
+                            }
+                          }
+                        >
+                          6. AVOID SOCIAL ATTACKS. People may beg of thee for thine cryptocurrency. Pay attention to usernames, not photos and full names. Follow people on Keybase, so they turn green, which is a cryptographically signed action. And don't ever install software that other people send you, even if you trust those people. That software may be some kind of social worm. Keybase cannot be responsible for lost tokens due to bugs, hacks, or social attacks. Or anything else for that matter.
+                           
                           <span
-                            className="text_Body"
+                            className="text_BodyExtrabold"
                             style={
                               Object {
                                 "color": "#FFFFFF",
-                                "display": "block",
-                                "fontSize": 13,
-                                "fontWeight": "inherit",
-                                "marginBottom": 8,
-                                "marginLeft": 8,
-                                "marginTop": undefined,
+                                "marginTop": 12,
                                 "textAlign": "left",
-                                "whiteSpace": "pre-wrap",
-                                "wordBreak": "break-word",
                               }
                             }
                           >
-                            • we can help you send and receive crypto just by knowing usernames. You can say goodbye to ugly "addresses" you have to pass around insecurely.
-
+                            Keybase will not reimburse for any lost cryptocurrency due to user error or Keybase error of any kind.
                           </span>
                         </span>
                         <span
@@ -492185,209 +492186,27 @@ Array [
                               "color": "#FFFFFF",
                               "marginTop": 12,
                               "textAlign": "left",
-                              "whiteSpace": "pre",
                             }
                           }
                         >
+                          7. YOU AGREE TO LEARN MORE ABOUT STELLAR. You agree to learn about Stellar by visiting
+                           
                           <span
-                            className="text_Body"
+                            className="text_BodyPrimaryLink hover-underline"
+                            onClick={[Function]}
                             style={
                               Object {
                                 "color": "#FFFFFF",
-                                "display": "block",
-                                "fontSize": 13,
-                                "fontWeight": "inherit",
-                                "marginBottom": 12,
-                                "marginTop": 8,
+                                "cursor": "pointer",
+                                "marginTop": 12,
                                 "textAlign": "left",
-                                "whiteSpace": "pre-wrap",
-                                "wordBreak": "break-word",
                               }
                             }
                           >
-                            And we believe Stellar is in 
-                            <span
-                              className="text_Body"
-                              style={
-                                Object {
-                                  "color": "inherit",
-                                  "fontStyle": "italic",
-                                  "fontWeight": "inherit",
-                                  "whiteSpace": "pre-wrap",
-                                  "wordBreak": "break-word",
-                                }
-                              }
-                            >
-                              a unique position
-                            </span>
-                             to solve payments because:
-
+                            https://www.stellar.org
                           </span>
-                        </span>
-                        <span
-                          className="text_Body"
-                          style={
-                            Object {
-                              "color": "#FFFFFF",
-                              "marginLeft": 8,
-                              "marginTop": 0,
-                              "textAlign": "left",
-                              "whiteSpace": "pre",
-                            }
-                          }
-                        >
-                          <span
-                            className="text_Body"
-                            style={
-                              Object {
-                                "color": "#FFFFFF",
-                                "display": "block",
-                                "fontSize": 13,
-                                "fontWeight": "inherit",
-                                "marginBottom": 8,
-                                "marginLeft": 8,
-                                "marginTop": undefined,
-                                "textAlign": "left",
-                                "whiteSpace": "pre-wrap",
-                                "wordBreak": "break-word",
-                              }
-                            }
-                          >
-                            • it's ultra fast and ultra cheap
-
-                          </span>
-                        </span>
-                        <span
-                          className="text_Body"
-                          style={
-                            Object {
-                              "color": "#FFFFFF",
-                              "marginLeft": 8,
-                              "marginTop": 0,
-                              "textAlign": "left",
-                              "whiteSpace": "pre",
-                            }
-                          }
-                        >
-                          <span
-                            className="text_Body"
-                            style={
-                              Object {
-                                "color": "#FFFFFF",
-                                "display": "block",
-                                "fontSize": 13,
-                                "fontWeight": "inherit",
-                                "marginBottom": 8,
-                                "marginLeft": 8,
-                                "marginTop": undefined,
-                                "textAlign": "left",
-                                "whiteSpace": "pre-wrap",
-                                "wordBreak": "break-word",
-                              }
-                            }
-                          >
-                            • it natively understands currencies and tokens
-
-                          </span>
-                        </span>
-                        <span
-                          className="text_Body"
-                          style={
-                            Object {
-                              "color": "#FFFFFF",
-                              "marginLeft": 8,
-                              "marginTop": 0,
-                              "textAlign": "left",
-                              "whiteSpace": "pre",
-                            }
-                          }
-                        >
-                          <span
-                            className="text_Body"
-                            style={
-                              Object {
-                                "color": "#FFFFFF",
-                                "display": "block",
-                                "fontSize": 13,
-                                "fontWeight": "inherit",
-                                "marginBottom": 8,
-                                "marginLeft": 8,
-                                "marginTop": undefined,
-                                "textAlign": "left",
-                                "whiteSpace": "pre-wrap",
-                                "wordBreak": "break-word",
-                              }
-                            }
-                          >
-                            • it's ultra fast and ultra cheap
-
-                          </span>
-                        </span>
-                        <span
-                          className="text_Body"
-                          style={
-                            Object {
-                              "color": "#FFFFFF",
-                              "marginLeft": 8,
-                              "marginTop": 0,
-                              "textAlign": "left",
-                              "whiteSpace": "pre",
-                            }
-                          }
-                        >
-                          <span
-                            className="text_Body"
-                            style={
-                              Object {
-                                "color": "#FFFFFF",
-                                "display": "block",
-                                "fontSize": 13,
-                                "fontWeight": "inherit",
-                                "marginBottom": 8,
-                                "marginLeft": 8,
-                                "marginTop": undefined,
-                                "textAlign": "left",
-                                "whiteSpace": "pre-wrap",
-                                "wordBreak": "break-word",
-                              }
-                            }
-                          >
-                            • the network itself has a decentralized exchange built into it
-
-                          </span>
-                        </span>
-                        <span
-                          className="text_Body"
-                          style={
-                            Object {
-                              "color": "#FFFFFF",
-                              "marginLeft": 8,
-                              "marginTop": 0,
-                              "textAlign": "left",
-                              "whiteSpace": "pre",
-                            }
-                          }
-                        >
-                          <span
-                            className="text_Body"
-                            style={
-                              Object {
-                                "color": "#FFFFFF",
-                                "display": "block",
-                                "fontSize": 13,
-                                "fontWeight": "inherit",
-                                "marginBottom": 8,
-                                "marginLeft": 8,
-                                "marginTop": undefined,
-                                "textAlign": "left",
-                                "whiteSpace": "pre-wrap",
-                                "wordBreak": "break-word",
-                              }
-                            }
-                          >
-                            • it doesn't burn more electricity than small nations
-
-                          </span>
+                           
+                          and by testing Stellar-in-Keybase, simply by sending Lumens to people you care about, or at least your enemies' enemies.
                         </span>
                         <span
                           className="text_Body"
@@ -492396,29 +492215,10 @@ Array [
                               "color": "#FFFFFF",
                               "marginTop": 12,
                               "textAlign": "left",
-                              "whiteSpace": "pre",
                             }
                           }
                         >
-                          <span
-                            className="text_Body"
-                            style={
-                              Object {
-                                "color": "#FFFFFF",
-                                "display": "block",
-                                "fontSize": 13,
-                                "fontWeight": "inherit",
-                                "marginBottom": 12,
-                                "marginTop": 8,
-                                "textAlign": "left",
-                                "whiteSpace": "pre-wrap",
-                                "wordBreak": "break-word",
-                              }
-                            }
-                          >
-                            But there are a few things you must agree to understand before using Stellar on Keybase:
-
-                          </span>
+                          8. FINALLY HAVE FUN WHILE YOU CAN. Something is coming.
                         </span>
                         <span
                           className="text_Body"
@@ -492427,201 +492227,10 @@ Array [
                               "color": "#FFFFFF",
                               "marginTop": 12,
                               "textAlign": "left",
-                              "whiteSpace": "pre",
                             }
                           }
                         >
-                          <span
-                            className="text_Body"
-                            style={
-                              Object {
-                                "color": "#FFFFFF",
-                                "display": "block",
-                                "fontSize": 13,
-                                "fontWeight": "inherit",
-                                "marginBottom": 12,
-                                "marginTop": 8,
-                                "textAlign": "left",
-                                "whiteSpace": "pre-wrap",
-                                "wordBreak": "break-word",
-                              }
-                            }
-                          >
-                            1. IT'S BRAND NEW AND YOU ARE AMONG ITS FIRST TESTERS. Seriously, don't race off and buy more cryptocurrency than you're willing to lose. And don't manage tokens in Keybase that you're not willing to lose. We could have an exploitable bug in an early release. You're using this app at your own risk. 
-                            <span
-                              className="text_BodySemibold"
-                              style={
-                                Object {
-                                  "WebkitFontSmoothing": "antialiased",
-                                  "color": "inherit",
-                                  "fontFamily": "Keybase",
-                                  "fontWeight": 800,
-                                  "textRendering": "optimizeLegibility",
-                                  "whiteSpace": "pre-wrap",
-                                  "wordBreak": "break-word",
-                                }
-                              }
-                            >
-                              Keybase will not reimburse for any lost cryptocurrency due to user error or Keybase error of any kind.
-                            </span>
-                            
-
-                          </span>
-                        </span>
-                        <span
-                          className="text_Body"
-                          style={
-                            Object {
-                              "color": "#FFFFFF",
-                              "marginTop": 12,
-                              "textAlign": "left",
-                              "whiteSpace": "pre",
-                            }
-                          }
-                        >
-                          <span
-                            className="text_Body"
-                            style={
-                              Object {
-                                "color": "#FFFFFF",
-                                "display": "block",
-                                "fontSize": 13,
-                                "fontWeight": "inherit",
-                                "marginBottom": 12,
-                                "marginTop": 8,
-                                "textAlign": "left",
-                                "whiteSpace": "pre-wrap",
-                                "wordBreak": "break-word",
-                              }
-                            }
-                          >
-                            2. BY DESIGN, WE CAN'T RECOVER YOUR PRIVATE KEY. We don't actually hold your funds, we simply help you encrypt your keys. If you lose all your Keybase installs and paper keys, and if you haven't backed up your Stellar private key, you'll lose your Stellar account. Knowing your Keybase password is not enough info. Similarly, knowing your PGP private key isn't enough info. You must have access to a Keybase install (logged in as you) or Keybase paper key to recover your Stellar private key.
-
-                          </span>
-                        </span>
-                        <span
-                          className="text_Body"
-                          style={
-                            Object {
-                              "color": "#FFFFFF",
-                              "marginTop": 12,
-                              "textAlign": "left",
-                              "whiteSpace": "pre",
-                            }
-                          }
-                        >
-                          <span
-                            className="text_Body"
-                            style={
-                              Object {
-                                "color": "#FFFFFF",
-                                "display": "block",
-                                "fontSize": 13,
-                                "fontWeight": "inherit",
-                                "marginBottom": 12,
-                                "marginTop": 8,
-                                "textAlign": "left",
-                                "whiteSpace": "pre-wrap",
-                                "wordBreak": "break-word",
-                              }
-                            }
-                          >
-                            3. CRYPTOCURRENCY ISN'T REALLY ANONYMOUS. When you sign your first or "default" Stellar address into your signature chain on Keybase, you are announcing it publicly as a known address for you. Assume that all your transactions from that account are public. You can have as many Stellar accounts as you like in Keybase, but whenever you make one your default, that one is then announced as yours. Consider that data permanent.
-
-                          </span>
-                        </span>
-                        <span
-                          className="text_Body"
-                          style={
-                            Object {
-                              "color": "#FFFFFF",
-                              "marginTop": 12,
-                              "textAlign": "left",
-                              "whiteSpace": "pre",
-                            }
-                          }
-                        >
-                          <span
-                            className="text_Body"
-                            style={
-                              Object {
-                                "color": "#FFFFFF",
-                                "display": "block",
-                                "fontSize": 13,
-                                "fontWeight": "inherit",
-                                "marginBottom": 12,
-                                "marginTop": 8,
-                                "textAlign": "left",
-                                "whiteSpace": "pre-wrap",
-                                "wordBreak": "break-word",
-                              }
-                            }
-                          >
-                            4. DON'T "RESET" YOUR KEYBASE ACCOUNT. If you reset your Keybase account, that will let you recover your Keybase username, by killing all your keys. You'll lose your Stellar account in Keybase. So don't do a Keybase account reset unless you've backed up your Stellar private key(s).
-
-                          </span>
-                        </span>
-                        <span
-                          className="text_Body"
-                          style={
-                            Object {
-                              "color": "#FFFFFF",
-                              "marginTop": 12,
-                              "textAlign": "left",
-                              "whiteSpace": "pre",
-                            }
-                          }
-                        >
-                          <span
-                            className="text_Body"
-                            style={
-                              Object {
-                                "color": "#FFFFFF",
-                                "display": "block",
-                                "fontSize": 13,
-                                "fontWeight": "inherit",
-                                "marginBottom": 12,
-                                "marginTop": 8,
-                                "textAlign": "left",
-                                "whiteSpace": "pre-wrap",
-                                "wordBreak": "break-word",
-                              }
-                            }
-                          >
-                            5. AVOID SOCIAL ATTACKS. People may beg of thee for thine cryptocurrency. Pay attention to usernames, not photos and full names. Follow people on Keybase, so they turn green, which is a cryptographically signed action. And don't ever install software that other people send you, even if you trust those people. That software may be some kind of social worm. Keybase cannot be responsible for lost tokens due to bugs, hacks, or social attacks. Or anything else for that matter.
-
-                          </span>
-                        </span>
-                        <span
-                          className="text_Body"
-                          style={
-                            Object {
-                              "color": "#FFFFFF",
-                              "marginTop": 12,
-                              "textAlign": "left",
-                              "whiteSpace": "pre",
-                            }
-                          }
-                        >
-                          <span
-                            className="text_Body"
-                            style={
-                              Object {
-                                "color": "#FFFFFF",
-                                "display": "block",
-                                "fontSize": 13,
-                                "fontWeight": "inherit",
-                                "marginBottom": 12,
-                                "marginTop": 8,
-                                "textAlign": "left",
-                                "whiteSpace": "pre-wrap",
-                                "wordBreak": "break-word",
-                              }
-                            }
-                          >
-                            6. FINALLY HAVE FUN WHILE YOU CAN. Something is coming.
-
-                          </span>
+                          <br />
                         </span>
                       </div>
                     </div>
@@ -493017,94 +492626,98 @@ Array [
                               "color": "#FFFFFF",
                               "marginTop": 12,
                               "textAlign": "left",
-                              "whiteSpace": "pre",
                             }
                           }
                         >
-                          <span
-                            className="text_Body"
-                            style={
-                              Object {
-                                "color": "#FFFFFF",
-                                "display": "block",
-                                "fontSize": 13,
-                                "fontWeight": "inherit",
-                                "marginBottom": 12,
-                                "marginTop": 8,
-                                "textAlign": "left",
-                                "whiteSpace": "pre-wrap",
-                                "wordBreak": "break-word",
-                              }
-                            }
-                          >
-                            We believe Keybase can help make cryptocurrency usable for 2 reasons:
-
-                          </span>
+                          1. WHAT IS STELLAR? Stellar is an open financial network. Anyone can use Stellar to send payments, issue tokens, create smart contracts, store value, and other activities on the Stellar network. Stellar is powered by free, open-source software and is hosted by independent computers across the globe. No one entity can control the Stellar network.
                         </span>
                         <span
                           className="text_Body"
                           style={
                             Object {
                               "color": "#FFFFFF",
-                              "marginLeft": 8,
-                              "marginTop": 0,
+                              "marginTop": 12,
                               "textAlign": "left",
-                              "whiteSpace": "pre",
                             }
                           }
                         >
+                          2. WHAT IS A LUMEN? Lumens (also referred to as "XLM") are cryptocurrency that are the native asset of the Stellar network. Lumens are required to use the Stellar network: they’re needed for transaction fees, account maintenance fees, and more. Read more about how you can use Lumens here:
+                           
                           <span
-                            className="text_Body"
+                            className="text_BodyPrimaryLink hover-underline"
+                            onClick={[Function]}
                             style={
                               Object {
                                 "color": "#FFFFFF",
-                                "display": "block",
-                                "fontSize": 13,
-                                "fontWeight": "inherit",
-                                "marginBottom": 8,
-                                "marginLeft": 8,
-                                "marginTop": undefined,
+                                "cursor": "pointer",
+                                "marginTop": 12,
                                 "textAlign": "left",
-                                "whiteSpace": "pre-wrap",
-                                "wordBreak": "break-word",
                               }
                             }
                           >
-                            • we can make your Stellar private key sync with encryption across your devices, without exposing it to our servers. cool!
-
+                            https://www.stellar.org/lumens/
                           </span>
+                          . Note that Lumens can always be used for the Stellar network, but their fiat value could be highly volatile.
                         </span>
                         <span
                           className="text_Body"
                           style={
                             Object {
                               "color": "#FFFFFF",
-                              "marginLeft": 8,
-                              "marginTop": 0,
+                              "marginTop": 12,
                               "textAlign": "left",
-                              "whiteSpace": "pre",
                             }
                           }
                         >
+                          3. BY DESIGN, WE CAN'T RECOVER YOUR PRIVATE KEY. We don't actually hold your funds, we simply help you encrypt your keys. If you lose all your Keybase installs and paper keys, and if you haven't backed up your Stellar private key, you'll lose your Stellar account. Knowing your Keybase password is not enough info. Similarly, knowing your PGP private key isn't enough info. You must have access to a Keybase install (logged in as you) or Keybase paper key to recover your Stellar private key.
+                        </span>
+                        <span
+                          className="text_Body"
+                          style={
+                            Object {
+                              "color": "#FFFFFF",
+                              "marginTop": 12,
+                              "textAlign": "left",
+                            }
+                          }
+                        >
+                          4. CRYPTOCURRENCY ISN'T REALLY ANONYMOUS. When you sign your first or "default" Stellar address into your signature chain on Keybase, you are announcing it publicly as a known address for you. Assume that all your transactions from that account are public. You can have as many Stellar accounts as you like in Keybase, but whenever you make one your default, that one is then announced as yours. Consider that data permanent.
+                        </span>
+                        <span
+                          className="text_Body"
+                          style={
+                            Object {
+                              "color": "#FFFFFF",
+                              "marginTop": 12,
+                              "textAlign": "left",
+                            }
+                          }
+                        >
+                          5. DON'T "RESET" YOUR KEYBASE ACCOUNT. If you reset your Keybase account, that will let you recover your Keybase username, by killing all your keys. You'll lose your Stellar account in Keybase. So don't do a Keybase account reset unless you've backed up your Stellar private key(s).
+                        </span>
+                        <span
+                          className="text_Body"
+                          style={
+                            Object {
+                              "color": "#FFFFFF",
+                              "marginTop": 12,
+                              "textAlign": "left",
+                            }
+                          }
+                        >
+                          6. AVOID SOCIAL ATTACKS. People may beg of thee for thine cryptocurrency. Pay attention to usernames, not photos and full names. Follow people on Keybase, so they turn green, which is a cryptographically signed action. And don't ever install software that other people send you, even if you trust those people. That software may be some kind of social worm. Keybase cannot be responsible for lost tokens due to bugs, hacks, or social attacks. Or anything else for that matter.
+                           
                           <span
-                            className="text_Body"
+                            className="text_BodyExtrabold"
                             style={
                               Object {
                                 "color": "#FFFFFF",
-                                "display": "block",
-                                "fontSize": 13,
-                                "fontWeight": "inherit",
-                                "marginBottom": 8,
-                                "marginLeft": 8,
-                                "marginTop": undefined,
+                                "marginTop": 12,
                                 "textAlign": "left",
-                                "whiteSpace": "pre-wrap",
-                                "wordBreak": "break-word",
                               }
                             }
                           >
-                            • we can help you send and receive crypto just by knowing usernames. You can say goodbye to ugly "addresses" you have to pass around insecurely.
-
+                            Keybase will not reimburse for any lost cryptocurrency due to user error or Keybase error of any kind.
                           </span>
                         </span>
                         <span
@@ -493114,209 +492727,27 @@ Array [
                               "color": "#FFFFFF",
                               "marginTop": 12,
                               "textAlign": "left",
-                              "whiteSpace": "pre",
                             }
                           }
                         >
+                          7. YOU AGREE TO LEARN MORE ABOUT STELLAR. You agree to learn about Stellar by visiting
+                           
                           <span
-                            className="text_Body"
+                            className="text_BodyPrimaryLink hover-underline"
+                            onClick={[Function]}
                             style={
                               Object {
                                 "color": "#FFFFFF",
-                                "display": "block",
-                                "fontSize": 13,
-                                "fontWeight": "inherit",
-                                "marginBottom": 12,
-                                "marginTop": 8,
+                                "cursor": "pointer",
+                                "marginTop": 12,
                                 "textAlign": "left",
-                                "whiteSpace": "pre-wrap",
-                                "wordBreak": "break-word",
                               }
                             }
                           >
-                            And we believe Stellar is in 
-                            <span
-                              className="text_Body"
-                              style={
-                                Object {
-                                  "color": "inherit",
-                                  "fontStyle": "italic",
-                                  "fontWeight": "inherit",
-                                  "whiteSpace": "pre-wrap",
-                                  "wordBreak": "break-word",
-                                }
-                              }
-                            >
-                              a unique position
-                            </span>
-                             to solve payments because:
-
+                            https://www.stellar.org
                           </span>
-                        </span>
-                        <span
-                          className="text_Body"
-                          style={
-                            Object {
-                              "color": "#FFFFFF",
-                              "marginLeft": 8,
-                              "marginTop": 0,
-                              "textAlign": "left",
-                              "whiteSpace": "pre",
-                            }
-                          }
-                        >
-                          <span
-                            className="text_Body"
-                            style={
-                              Object {
-                                "color": "#FFFFFF",
-                                "display": "block",
-                                "fontSize": 13,
-                                "fontWeight": "inherit",
-                                "marginBottom": 8,
-                                "marginLeft": 8,
-                                "marginTop": undefined,
-                                "textAlign": "left",
-                                "whiteSpace": "pre-wrap",
-                                "wordBreak": "break-word",
-                              }
-                            }
-                          >
-                            • it's ultra fast and ultra cheap
-
-                          </span>
-                        </span>
-                        <span
-                          className="text_Body"
-                          style={
-                            Object {
-                              "color": "#FFFFFF",
-                              "marginLeft": 8,
-                              "marginTop": 0,
-                              "textAlign": "left",
-                              "whiteSpace": "pre",
-                            }
-                          }
-                        >
-                          <span
-                            className="text_Body"
-                            style={
-                              Object {
-                                "color": "#FFFFFF",
-                                "display": "block",
-                                "fontSize": 13,
-                                "fontWeight": "inherit",
-                                "marginBottom": 8,
-                                "marginLeft": 8,
-                                "marginTop": undefined,
-                                "textAlign": "left",
-                                "whiteSpace": "pre-wrap",
-                                "wordBreak": "break-word",
-                              }
-                            }
-                          >
-                            • it natively understands currencies and tokens
-
-                          </span>
-                        </span>
-                        <span
-                          className="text_Body"
-                          style={
-                            Object {
-                              "color": "#FFFFFF",
-                              "marginLeft": 8,
-                              "marginTop": 0,
-                              "textAlign": "left",
-                              "whiteSpace": "pre",
-                            }
-                          }
-                        >
-                          <span
-                            className="text_Body"
-                            style={
-                              Object {
-                                "color": "#FFFFFF",
-                                "display": "block",
-                                "fontSize": 13,
-                                "fontWeight": "inherit",
-                                "marginBottom": 8,
-                                "marginLeft": 8,
-                                "marginTop": undefined,
-                                "textAlign": "left",
-                                "whiteSpace": "pre-wrap",
-                                "wordBreak": "break-word",
-                              }
-                            }
-                          >
-                            • it's ultra fast and ultra cheap
-
-                          </span>
-                        </span>
-                        <span
-                          className="text_Body"
-                          style={
-                            Object {
-                              "color": "#FFFFFF",
-                              "marginLeft": 8,
-                              "marginTop": 0,
-                              "textAlign": "left",
-                              "whiteSpace": "pre",
-                            }
-                          }
-                        >
-                          <span
-                            className="text_Body"
-                            style={
-                              Object {
-                                "color": "#FFFFFF",
-                                "display": "block",
-                                "fontSize": 13,
-                                "fontWeight": "inherit",
-                                "marginBottom": 8,
-                                "marginLeft": 8,
-                                "marginTop": undefined,
-                                "textAlign": "left",
-                                "whiteSpace": "pre-wrap",
-                                "wordBreak": "break-word",
-                              }
-                            }
-                          >
-                            • the network itself has a decentralized exchange built into it
-
-                          </span>
-                        </span>
-                        <span
-                          className="text_Body"
-                          style={
-                            Object {
-                              "color": "#FFFFFF",
-                              "marginLeft": 8,
-                              "marginTop": 0,
-                              "textAlign": "left",
-                              "whiteSpace": "pre",
-                            }
-                          }
-                        >
-                          <span
-                            className="text_Body"
-                            style={
-                              Object {
-                                "color": "#FFFFFF",
-                                "display": "block",
-                                "fontSize": 13,
-                                "fontWeight": "inherit",
-                                "marginBottom": 8,
-                                "marginLeft": 8,
-                                "marginTop": undefined,
-                                "textAlign": "left",
-                                "whiteSpace": "pre-wrap",
-                                "wordBreak": "break-word",
-                              }
-                            }
-                          >
-                            • it doesn't burn more electricity than small nations
-
-                          </span>
+                           
+                          and by testing Stellar-in-Keybase, simply by sending Lumens to people you care about, or at least your enemies' enemies.
                         </span>
                         <span
                           className="text_Body"
@@ -493325,29 +492756,10 @@ Array [
                               "color": "#FFFFFF",
                               "marginTop": 12,
                               "textAlign": "left",
-                              "whiteSpace": "pre",
                             }
                           }
                         >
-                          <span
-                            className="text_Body"
-                            style={
-                              Object {
-                                "color": "#FFFFFF",
-                                "display": "block",
-                                "fontSize": 13,
-                                "fontWeight": "inherit",
-                                "marginBottom": 12,
-                                "marginTop": 8,
-                                "textAlign": "left",
-                                "whiteSpace": "pre-wrap",
-                                "wordBreak": "break-word",
-                              }
-                            }
-                          >
-                            But there are a few things you must agree to understand before using Stellar on Keybase:
-
-                          </span>
+                          8. FINALLY HAVE FUN WHILE YOU CAN. Something is coming.
                         </span>
                         <span
                           className="text_Body"
@@ -493356,201 +492768,10 @@ Array [
                               "color": "#FFFFFF",
                               "marginTop": 12,
                               "textAlign": "left",
-                              "whiteSpace": "pre",
                             }
                           }
                         >
-                          <span
-                            className="text_Body"
-                            style={
-                              Object {
-                                "color": "#FFFFFF",
-                                "display": "block",
-                                "fontSize": 13,
-                                "fontWeight": "inherit",
-                                "marginBottom": 12,
-                                "marginTop": 8,
-                                "textAlign": "left",
-                                "whiteSpace": "pre-wrap",
-                                "wordBreak": "break-word",
-                              }
-                            }
-                          >
-                            1. IT'S BRAND NEW AND YOU ARE AMONG ITS FIRST TESTERS. Seriously, don't race off and buy more cryptocurrency than you're willing to lose. And don't manage tokens in Keybase that you're not willing to lose. We could have an exploitable bug in an early release. You're using this app at your own risk. 
-                            <span
-                              className="text_BodySemibold"
-                              style={
-                                Object {
-                                  "WebkitFontSmoothing": "antialiased",
-                                  "color": "inherit",
-                                  "fontFamily": "Keybase",
-                                  "fontWeight": 800,
-                                  "textRendering": "optimizeLegibility",
-                                  "whiteSpace": "pre-wrap",
-                                  "wordBreak": "break-word",
-                                }
-                              }
-                            >
-                              Keybase will not reimburse for any lost cryptocurrency due to user error or Keybase error of any kind.
-                            </span>
-                            
-
-                          </span>
-                        </span>
-                        <span
-                          className="text_Body"
-                          style={
-                            Object {
-                              "color": "#FFFFFF",
-                              "marginTop": 12,
-                              "textAlign": "left",
-                              "whiteSpace": "pre",
-                            }
-                          }
-                        >
-                          <span
-                            className="text_Body"
-                            style={
-                              Object {
-                                "color": "#FFFFFF",
-                                "display": "block",
-                                "fontSize": 13,
-                                "fontWeight": "inherit",
-                                "marginBottom": 12,
-                                "marginTop": 8,
-                                "textAlign": "left",
-                                "whiteSpace": "pre-wrap",
-                                "wordBreak": "break-word",
-                              }
-                            }
-                          >
-                            2. BY DESIGN, WE CAN'T RECOVER YOUR PRIVATE KEY. We don't actually hold your funds, we simply help you encrypt your keys. If you lose all your Keybase installs and paper keys, and if you haven't backed up your Stellar private key, you'll lose your Stellar account. Knowing your Keybase password is not enough info. Similarly, knowing your PGP private key isn't enough info. You must have access to a Keybase install (logged in as you) or Keybase paper key to recover your Stellar private key.
-
-                          </span>
-                        </span>
-                        <span
-                          className="text_Body"
-                          style={
-                            Object {
-                              "color": "#FFFFFF",
-                              "marginTop": 12,
-                              "textAlign": "left",
-                              "whiteSpace": "pre",
-                            }
-                          }
-                        >
-                          <span
-                            className="text_Body"
-                            style={
-                              Object {
-                                "color": "#FFFFFF",
-                                "display": "block",
-                                "fontSize": 13,
-                                "fontWeight": "inherit",
-                                "marginBottom": 12,
-                                "marginTop": 8,
-                                "textAlign": "left",
-                                "whiteSpace": "pre-wrap",
-                                "wordBreak": "break-word",
-                              }
-                            }
-                          >
-                            3. CRYPTOCURRENCY ISN'T REALLY ANONYMOUS. When you sign your first or "default" Stellar address into your signature chain on Keybase, you are announcing it publicly as a known address for you. Assume that all your transactions from that account are public. You can have as many Stellar accounts as you like in Keybase, but whenever you make one your default, that one is then announced as yours. Consider that data permanent.
-
-                          </span>
-                        </span>
-                        <span
-                          className="text_Body"
-                          style={
-                            Object {
-                              "color": "#FFFFFF",
-                              "marginTop": 12,
-                              "textAlign": "left",
-                              "whiteSpace": "pre",
-                            }
-                          }
-                        >
-                          <span
-                            className="text_Body"
-                            style={
-                              Object {
-                                "color": "#FFFFFF",
-                                "display": "block",
-                                "fontSize": 13,
-                                "fontWeight": "inherit",
-                                "marginBottom": 12,
-                                "marginTop": 8,
-                                "textAlign": "left",
-                                "whiteSpace": "pre-wrap",
-                                "wordBreak": "break-word",
-                              }
-                            }
-                          >
-                            4. DON'T "RESET" YOUR KEYBASE ACCOUNT. If you reset your Keybase account, that will let you recover your Keybase username, by killing all your keys. You'll lose your Stellar account in Keybase. So don't do a Keybase account reset unless you've backed up your Stellar private key(s).
-
-                          </span>
-                        </span>
-                        <span
-                          className="text_Body"
-                          style={
-                            Object {
-                              "color": "#FFFFFF",
-                              "marginTop": 12,
-                              "textAlign": "left",
-                              "whiteSpace": "pre",
-                            }
-                          }
-                        >
-                          <span
-                            className="text_Body"
-                            style={
-                              Object {
-                                "color": "#FFFFFF",
-                                "display": "block",
-                                "fontSize": 13,
-                                "fontWeight": "inherit",
-                                "marginBottom": 12,
-                                "marginTop": 8,
-                                "textAlign": "left",
-                                "whiteSpace": "pre-wrap",
-                                "wordBreak": "break-word",
-                              }
-                            }
-                          >
-                            5. AVOID SOCIAL ATTACKS. People may beg of thee for thine cryptocurrency. Pay attention to usernames, not photos and full names. Follow people on Keybase, so they turn green, which is a cryptographically signed action. And don't ever install software that other people send you, even if you trust those people. That software may be some kind of social worm. Keybase cannot be responsible for lost tokens due to bugs, hacks, or social attacks. Or anything else for that matter.
-
-                          </span>
-                        </span>
-                        <span
-                          className="text_Body"
-                          style={
-                            Object {
-                              "color": "#FFFFFF",
-                              "marginTop": 12,
-                              "textAlign": "left",
-                              "whiteSpace": "pre",
-                            }
-                          }
-                        >
-                          <span
-                            className="text_Body"
-                            style={
-                              Object {
-                                "color": "#FFFFFF",
-                                "display": "block",
-                                "fontSize": 13,
-                                "fontWeight": "inherit",
-                                "marginBottom": 12,
-                                "marginTop": 8,
-                                "textAlign": "left",
-                                "whiteSpace": "pre-wrap",
-                                "wordBreak": "break-word",
-                              }
-                            }
-                          >
-                            6. FINALLY HAVE FUN WHILE YOU CAN. Something is coming.
-
-                          </span>
+                          <br />
                         </span>
                       </div>
                     </div>
@@ -493949,7 +493170,7 @@ Array [
                       }
                     }
                   >
-                    Keybase supports Stellar wallets.
+                    Keybase now supports Stellar.
                   </span>
                   <span
                     className="text_Body"
@@ -493976,41 +493197,7 @@ Array [
                         }
                       }
                     >
-                      You can now send or request Stellar Lumens to any Keybase user on 
-                      <span
-                        className="text_BodySemibold"
-                        style={
-                          Object {
-                            "WebkitFontSmoothing": "antialiased",
-                            "color": "inherit",
-                            "fontFamily": "Keybase",
-                            "fontWeight": 800,
-                            "textRendering": "optimizeLegibility",
-                            "whiteSpace": "pre-wrap",
-                            "wordBreak": "break-word",
-                          }
-                        }
-                      >
-                        Earth
-                      </span>
-                      . Transactions settle in seconds, and cost a fraction of a penny.\\n\\nWhen sending and receiving Lumens, we automatically do the conversion in your favorite currency. We went ahead and set it to 
-                      <span
-                        className="text_BodySemibold"
-                        style={
-                          Object {
-                            "WebkitFontSmoothing": "antialiased",
-                            "color": "inherit",
-                            "fontFamily": "Keybase",
-                            "fontWeight": 800,
-                            "textRendering": "optimizeLegibility",
-                            "whiteSpace": "pre-wrap",
-                            "wordBreak": "break-word",
-                          }
-                        }
-                      >
-                        USD
-                      </span>
-                      .
+                      Stellar is built right into Keybase as a cryptographically-secure wallet. On Stellar, transactions settle in seconds, and they cost a fraction of a penny.
 
                     </span>
                   </span>
@@ -494342,10 +493529,9 @@ Array [
                         >
                           <div>
                             <span
-                              className="icon color_black_50OrWhite_75 icon-gen-iconfont-success"
+                              className="icon color_green icon-gen-iconfont-success"
                               style={
                                 Object {
-                                  "color": "#37BD99",
                                   "fontSize": 12,
                                 }
                               }
@@ -494918,10 +494104,9 @@ Array [
                         >
                           <div>
                             <span
-                              className="icon color_black_50OrWhite_75 icon-gen-iconfont-success"
+                              className="icon color_green icon-gen-iconfont-success"
                               style={
                                 Object {
-                                  "color": "#37BD99",
                                   "fontSize": 12,
                                 }
                               }
@@ -495435,10 +494620,9 @@ Array [
                         >
                           <div>
                             <span
-                              className="icon color_black_50OrWhite_75 icon-gen-iconfont-success"
+                              className="icon color_green icon-gen-iconfont-success"
                               style={
                                 Object {
-                                  "color": "#37BD99",
                                   "fontSize": 12,
                                 }
                               }

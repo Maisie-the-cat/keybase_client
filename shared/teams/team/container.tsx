@@ -8,6 +8,8 @@ import * as Constants from '../../constants/teams'
 import * as Types from '../../constants/types/teams'
 import Team, {Sections} from '.'
 import makeRows from './rows'
+import flags from '../../util/feature-flags'
+import TabsStateNew from './container.new'
 
 type TabsStateOwnProps = Container.RouteProps<{teamID: Types.TeamID}>
 type OwnProps = TabsStateOwnProps & {
@@ -101,4 +103,5 @@ class TabsState extends React.PureComponent<TabsStateOwnProps, {selectedTab: Typ
   }
 }
 
-export default TabsState
+export default flags.teamsRedesign ? TabsStateNew : TabsState
+export type TeamScreenType = React.ComponentType<TabsStateOwnProps>

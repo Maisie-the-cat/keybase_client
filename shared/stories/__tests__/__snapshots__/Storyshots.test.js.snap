@@ -263580,6 +263580,11 @@ Array [
     >
       <div
         className="box2_vertical box2_fullHeight box2_fullWidth"
+        style={
+          Object {
+            "flex": 1,
+          }
+        }
       >
         <div
           className="box2_horizontal box2_fullWidth box2_centeredChildren"
@@ -263712,220 +263717,98 @@ Array [
           </div>
         </div>
         <div
-          className="AutoSizerMock"
+          className="box2_vertical box2_fullHeight box2_fullWidth"
           style={
             Object {
-              "height": 300,
-              "overflow": "visible",
-              "width": 300,
+              "flex": 1,
             }
           }
         >
           <div
-            onScroll={[Function]}
+            className="AutoSizerMock"
             style={
               Object {
-                "WebkitOverflowScrolling": "touch",
-                "direction": "ltr",
                 "height": 300,
-                "overflow": "auto",
-                "position": "relative",
+                "overflow": "visible",
                 "width": 300,
-                "willChange": "transform",
               }
             }
           >
             <div
+              onScroll={[Function]}
               style={
                 Object {
-                  "height": 260,
-                  "pointerEvents": undefined,
-                  "width": "100%",
+                  "WebkitOverflowScrolling": "touch",
+                  "direction": "ltr",
+                  "height": 300,
+                  "overflow": "auto",
+                  "position": "relative",
+                  "width": 300,
+                  "willChange": "transform",
                 }
               }
             >
               <div
                 style={
                   Object {
-                    "height": 65,
-                    "left": 0,
-                    "position": "absolute",
-                    "top": 0,
+                    "height": 260,
+                    "pointerEvents": undefined,
                     "width": "100%",
                   }
                 }
               >
                 <div
-                  onClick={[Function]}
-                  onMouseDown={[Function]}
-                  onMouseUp={[Function]}
                   style={
                     Object {
-                      "alignItems": "stretch",
-                      "borderRadius": 0,
-                      "cursor": "pointer",
-                      "display": "flex",
-                      "flexDirection": "column",
-                      "height": undefined,
-                      "lineHeight": 0,
-                      "minWidth": undefined,
-                      "position": "relative",
-                      "textAlign": "left",
-                      "transform": "none",
-                      "transition": "none",
+                      "height": 65,
+                      "left": 0,
+                      "position": "absolute",
+                      "top": 0,
+                      "width": "100%",
                     }
                   }
                 >
                   <div
-                    className="box2_horizontal box2_fullWidth"
+                    onClick={[Function]}
+                    onMouseDown={[Function]}
+                    onMouseUp={[Function]}
                     style={
                       Object {
-                        "backgroundColor": "#FFFFFF",
-                        "padding": 8,
+                        "alignItems": "stretch",
+                        "borderRadius": 0,
+                        "cursor": "pointer",
+                        "display": "flex",
+                        "flexDirection": "column",
+                        "height": undefined,
+                        "lineHeight": 0,
+                        "minWidth": undefined,
+                        "position": "relative",
+                        "textAlign": "left",
+                        "transform": "none",
+                        "transition": "none",
                       }
                     }
                   >
                     <div
+                      className="box2_horizontal box2_fullWidth"
                       style={
                         Object {
-                          "alignItems": "center",
-                          "display": "flex",
-                          "flexDirection": "row",
-                          "flexShrink": 0,
-                          "height": 48,
-                          "justifyContent": "flex-start",
-                          "marginLeft": 8,
-                          "marginRight": 8,
-                          "maxWidth": 48,
-                          "minWidth": 48,
-                          "position": "relative",
+                          "backgroundColor": "#FFFFFF",
+                          "padding": 8,
                         }
                       }
                     >
                       <div
                         style={
                           Object {
+                            "alignItems": "center",
+                            "display": "flex",
+                            "flexDirection": "row",
+                            "flexShrink": 0,
                             "height": 48,
-                            "maxWidth": 48,
-                            "minWidth": 48,
-                            "position": "relative",
-                          }
-                        }
-                      >
-                        <div
-                          style={
-                            Object {
-                              "alignItems": "center",
-                              "display": "flex",
-                              "height": "100%",
-                              "justifyContent": "center",
-                              "width": "100%",
-                            }
-                          }
-                        >
-                          <div
-                            className="avatar avatar-user-size-48"
-                          >
-                            <div
-                              className="avatar-background avatar-user-size-48"
-                            />
-                            <div
-                              className="avatar-user-image avatar-user-size-48"
-                              style={
-                                Object {
-                                  "backgroundImage": "-webkit-image-set(url('icons/icon-placeholder-avatar-192.png') 1x, url('icons/icon-placeholder-avatar-192.png') 2x, url('icons/icon-placeholder-avatar-192.png') 3x)",
-                                  "opacity": undefined,
-                                }
-                              }
-                            />
-                          </div>
-                        </div>
-                      </div>
-                    </div>
-                    <div
-                      className="box2_gap_horizontal_tiny"
-                    />
-                    <span
-                      className="text_Body"
-                      style={
-                        Object {
-                          "WebkitBoxOrient": "vertical",
-                          "WebkitLineClamp": 1,
-                          "alignSelf": "center",
-                          "display": "-webkit-box",
-                          "overflow": "hidden",
-                          "textOverflow": "ellipsis",
-                          "wordBreak": "break-word",
-                        }
-                      }
-                    >
-                      mikem
-                    </span>
-                  </div>
-                </div>
-              </div>
-              <div
-                style={
-                  Object {
-                    "height": 65,
-                    "left": 0,
-                    "position": "absolute",
-                    "top": 65,
-                    "width": "100%",
-                  }
-                }
-              >
-                <div
-                  onClick={[Function]}
-                  onMouseDown={[Function]}
-                  onMouseUp={[Function]}
-                  style={
-                    Object {
-                      "alignItems": "stretch",
-                      "borderRadius": 0,
-                      "cursor": "pointer",
-                      "display": "flex",
-                      "flexDirection": "column",
-                      "height": undefined,
-                      "lineHeight": 0,
-                      "minWidth": undefined,
-                      "position": "relative",
-                      "textAlign": "left",
-                      "transform": "none",
-                      "transition": "none",
-                    }
-                  }
-                >
-                  <div
-                    className="box2_horizontal box2_fullWidth"
-                    style={
-                      Object {
-                        "backgroundColor": "#4C8EFF",
-                        "padding": 8,
-                      }
-                    }
-                  >
-                    <div
-                      style={
-                        Object {
-                          "alignItems": "center",
-                          "display": "flex",
-                          "flexDirection": "row",
-                          "flexShrink": 0,
-                          "height": 48,
-                          "justifyContent": "flex-start",
-                          "marginLeft": 8,
-                          "marginRight": 8,
-                          "maxWidth": 48,
-                          "minWidth": 48,
-                          "position": "relative",
-                        }
-                      }
-                    >
-                      <div
-                        style={
-                          Object {
-                            "height": 48,
+                            "justifyContent": "flex-start",
+                            "marginLeft": 8,
+                            "marginRight": 8,
                             "maxWidth": 48,
                             "minWidth": 48,
                             "position": "relative",
@@ -263936,289 +263819,420 @@ Array [
                           style={
                             Object {
                               "height": 48,
+                              "maxWidth": 48,
+                              "minWidth": 48,
                               "position": "relative",
-                              "width": 48,
                             }
                           }
                         >
                           <div
-                            className="avatar avatar-user-size-32"
                             style={
                               Object {
-                                "left": 0,
-                                "position": "absolute",
-                                "top": 0,
+                                "alignItems": "center",
+                                "display": "flex",
+                                "height": "100%",
+                                "justifyContent": "center",
+                                "width": "100%",
                               }
                             }
                           >
                             <div
-                              className="avatar-background avatar-user-size-32"
-                            />
-                            <div
-                              className="avatar-user-image avatar-user-size-32"
-                              style={
-                                Object {
-                                  "backgroundImage": "-webkit-image-set(url('icons/icon-placeholder-avatar-192.png') 1x, url('icons/icon-placeholder-avatar-192.png') 2x, url('icons/icon-placeholder-avatar-192.png') 3x)",
-                                  "opacity": undefined,
+                              className="avatar avatar-user-size-48"
+                            >
+                              <div
+                                className="avatar-background avatar-user-size-48"
+                              />
+                              <div
+                                className="avatar-user-image avatar-user-size-48"
+                                style={
+                                  Object {
+                                    "backgroundImage": "-webkit-image-set(url('icons/icon-placeholder-avatar-192.png') 1x, url('icons/icon-placeholder-avatar-192.png') 2x, url('icons/icon-placeholder-avatar-192.png') 3x)",
+                                    "opacity": undefined,
+                                  }
                                 }
-                              }
-                            />
-                          </div>
-                          <div
-                            className="avatar avatar-user-size-32"
-                            style={
-                              Object {
-                                "bottom": 0,
-                                "position": "absolute",
-                                "right": 0,
-                              }
-                            }
-                          >
-                            <div
-                              className="avatar-background avatar-user-size-32"
-                            />
-                            <div
-                              className="avatar-user-image avatar-user-size-32"
-                              style={
-                                Object {
-                                  "backgroundImage": "-webkit-image-set(url('icons/icon-placeholder-avatar-192.png') 1x, url('icons/icon-placeholder-avatar-192.png') 2x, url('icons/icon-placeholder-avatar-192.png') 3x)",
-                                  "opacity": undefined,
-                                }
-                              }
-                            />
+                              />
+                            </div>
                           </div>
                         </div>
                       </div>
-                    </div>
-                    <div
-                      className="box2_gap_horizontal_tiny"
-                    />
-                    <span
-                      className="text_Body"
-                      style={
-                        Object {
-                          "WebkitBoxOrient": "vertical",
-                          "WebkitLineClamp": 1,
-                          "alignSelf": "center",
-                          "display": "-webkit-box",
-                          "overflow": "hidden",
-                          "textOverflow": "ellipsis",
-                          "wordBreak": "break-word",
+                      <div
+                        className="box2_gap_horizontal_tiny"
+                      />
+                      <span
+                        className="text_Body"
+                        style={
+                          Object {
+                            "WebkitBoxOrient": "vertical",
+                            "WebkitLineClamp": 1,
+                            "alignSelf": "center",
+                            "display": "-webkit-box",
+                            "overflow": "hidden",
+                            "textOverflow": "ellipsis",
+                            "wordBreak": "break-word",
+                          }
                         }
-                      }
-                    >
-                      karenm,chris
-                    </span>
+                      >
+                        mikem
+                      </span>
+                    </div>
                   </div>
                 </div>
-              </div>
-              <div
-                style={
-                  Object {
-                    "height": 65,
-                    "left": 0,
-                    "position": "absolute",
-                    "top": 130,
-                    "width": "100%",
-                  }
-                }
-              >
                 <div
-                  onClick={[Function]}
-                  onMouseDown={[Function]}
-                  onMouseUp={[Function]}
                   style={
                     Object {
-                      "alignItems": "stretch",
-                      "borderRadius": 0,
-                      "cursor": "pointer",
-                      "display": "flex",
-                      "flexDirection": "column",
-                      "height": undefined,
-                      "lineHeight": 0,
-                      "minWidth": undefined,
-                      "position": "relative",
-                      "textAlign": "left",
-                      "transform": "none",
-                      "transition": "none",
+                      "height": 65,
+                      "left": 0,
+                      "position": "absolute",
+                      "top": 65,
+                      "width": "100%",
                     }
                   }
                 >
                   <div
-                    className="box2_horizontal box2_fullWidth"
+                    onClick={[Function]}
+                    onMouseDown={[Function]}
+                    onMouseUp={[Function]}
                     style={
                       Object {
-                        "backgroundColor": "#FFFFFF",
-                        "padding": 8,
+                        "alignItems": "stretch",
+                        "borderRadius": 0,
+                        "cursor": "pointer",
+                        "display": "flex",
+                        "flexDirection": "column",
+                        "height": undefined,
+                        "lineHeight": 0,
+                        "minWidth": undefined,
+                        "position": "relative",
+                        "textAlign": "left",
+                        "transform": "none",
+                        "transition": "none",
                       }
                     }
                   >
                     <div
+                      className="box2_horizontal box2_fullWidth"
                       style={
                         Object {
-                          "alignItems": "center",
-                          "display": "flex",
-                          "flexDirection": "row",
-                          "flexShrink": 0,
-                          "height": 48,
-                          "justifyContent": "flex-start",
-                          "marginLeft": 8,
-                          "marginRight": 8,
-                          "maxWidth": 48,
-                          "minWidth": 48,
-                          "position": "relative",
+                          "backgroundColor": "#4C8EFF",
+                          "padding": 8,
                         }
                       }
                     >
                       <div
-                        className="avatar avatar-team-size-48"
+                        style={
+                          Object {
+                            "alignItems": "center",
+                            "display": "flex",
+                            "flexDirection": "row",
+                            "flexShrink": 0,
+                            "height": 48,
+                            "justifyContent": "flex-start",
+                            "marginLeft": 8,
+                            "marginRight": 8,
+                            "maxWidth": 48,
+                            "minWidth": 48,
+                            "position": "relative",
+                          }
+                        }
                       >
                         <div
-                          className="avatar-background avatar-team-size-48"
-                        />
-                        <div
-                          className="avatar-user-image avatar-team-size-48"
                           style={
                             Object {
-                              "backgroundImage": "-webkit-image-set(url('icons/icon-team-placeholder-avatar-192.png') 1x, url('icons/icon-team-placeholder-avatar-192.png') 2x, url('icons/icon-team-placeholder-avatar-192.png') 3x)",
-                              "opacity": undefined,
+                              "height": 48,
+                              "maxWidth": 48,
+                              "minWidth": 48,
+                              "position": "relative",
                             }
                           }
-                        />
-                        <div
-                          className="avatar-border-team avatar-team-size-48"
-                          style={
-                            Object {
-                              "boxShadow": "0px 0px 0px 1px rgba(0, 0, 0, 0.10) inset",
+                        >
+                          <div
+                            style={
+                              Object {
+                                "height": 48,
+                                "position": "relative",
+                                "width": 48,
+                              }
                             }
-                          }
-                        />
+                          >
+                            <div
+                              className="avatar avatar-user-size-32"
+                              style={
+                                Object {
+                                  "left": 0,
+                                  "position": "absolute",
+                                  "top": 0,
+                                }
+                              }
+                            >
+                              <div
+                                className="avatar-background avatar-user-size-32"
+                              />
+                              <div
+                                className="avatar-user-image avatar-user-size-32"
+                                style={
+                                  Object {
+                                    "backgroundImage": "-webkit-image-set(url('icons/icon-placeholder-avatar-192.png') 1x, url('icons/icon-placeholder-avatar-192.png') 2x, url('icons/icon-placeholder-avatar-192.png') 3x)",
+                                    "opacity": undefined,
+                                  }
+                                }
+                              />
+                            </div>
+                            <div
+                              className="avatar avatar-user-size-32"
+                              style={
+                                Object {
+                                  "bottom": 0,
+                                  "position": "absolute",
+                                  "right": 0,
+                                }
+                              }
+                            >
+                              <div
+                                className="avatar-background avatar-user-size-32"
+                              />
+                              <div
+                                className="avatar-user-image avatar-user-size-32"
+                                style={
+                                  Object {
+                                    "backgroundImage": "-webkit-image-set(url('icons/icon-placeholder-avatar-192.png') 1x, url('icons/icon-placeholder-avatar-192.png') 2x, url('icons/icon-placeholder-avatar-192.png') 3x)",
+                                    "opacity": undefined,
+                                  }
+                                }
+                              />
+                            </div>
+                          </div>
+                        </div>
                       </div>
-                    </div>
-                    <div
-                      className="box2_gap_horizontal_tiny"
-                    />
-                    <span
-                      className="text_Body"
-                      style={
-                        Object {
-                          "WebkitBoxOrient": "vertical",
-                          "WebkitLineClamp": 1,
-                          "alignSelf": "center",
-                          "display": "-webkit-box",
-                          "overflow": "hidden",
-                          "textOverflow": "ellipsis",
-                          "wordBreak": "break-word",
+                      <div
+                        className="box2_gap_horizontal_tiny"
+                      />
+                      <span
+                        className="text_Body"
+                        style={
+                          Object {
+                            "WebkitBoxOrient": "vertical",
+                            "WebkitLineClamp": 1,
+                            "alignSelf": "center",
+                            "display": "-webkit-box",
+                            "overflow": "hidden",
+                            "textOverflow": "ellipsis",
+                            "wordBreak": "break-word",
+                          }
                         }
-                      }
-                    >
-                      keybase#core
-                    </span>
+                      >
+                        karenm,chris
+                      </span>
+                    </div>
                   </div>
                 </div>
-              </div>
-              <div
-                style={
-                  Object {
-                    "height": 65,
-                    "left": 0,
-                    "position": "absolute",
-                    "top": 195,
-                    "width": "100%",
-                  }
-                }
-              >
                 <div
-                  onClick={[Function]}
-                  onMouseDown={[Function]}
-                  onMouseUp={[Function]}
                   style={
                     Object {
-                      "alignItems": "stretch",
-                      "borderRadius": 0,
-                      "cursor": "pointer",
-                      "display": "flex",
-                      "flexDirection": "column",
-                      "height": undefined,
-                      "lineHeight": 0,
-                      "minWidth": undefined,
-                      "position": "relative",
-                      "textAlign": "left",
-                      "transform": "none",
-                      "transition": "none",
+                      "height": 65,
+                      "left": 0,
+                      "position": "absolute",
+                      "top": 130,
+                      "width": "100%",
                     }
                   }
                 >
                   <div
-                    className="box2_horizontal box2_fullWidth"
+                    onClick={[Function]}
+                    onMouseDown={[Function]}
+                    onMouseUp={[Function]}
                     style={
                       Object {
-                        "backgroundColor": "#FFFFFF",
-                        "padding": 8,
+                        "alignItems": "stretch",
+                        "borderRadius": 0,
+                        "cursor": "pointer",
+                        "display": "flex",
+                        "flexDirection": "column",
+                        "height": undefined,
+                        "lineHeight": 0,
+                        "minWidth": undefined,
+                        "position": "relative",
+                        "textAlign": "left",
+                        "transform": "none",
+                        "transition": "none",
                       }
                     }
                   >
                     <div
+                      className="box2_horizontal box2_fullWidth"
                       style={
                         Object {
-                          "alignItems": "center",
-                          "display": "flex",
-                          "flexDirection": "row",
-                          "flexShrink": 0,
-                          "height": 48,
-                          "justifyContent": "flex-start",
-                          "marginLeft": 8,
-                          "marginRight": 8,
-                          "maxWidth": 48,
-                          "minWidth": 48,
-                          "position": "relative",
+                          "backgroundColor": "#FFFFFF",
+                          "padding": 8,
                         }
                       }
                     >
                       <div
-                        className="avatar avatar-team-size-48"
+                        style={
+                          Object {
+                            "alignItems": "center",
+                            "display": "flex",
+                            "flexDirection": "row",
+                            "flexShrink": 0,
+                            "height": 48,
+                            "justifyContent": "flex-start",
+                            "marginLeft": 8,
+                            "marginRight": 8,
+                            "maxWidth": 48,
+                            "minWidth": 48,
+                            "position": "relative",
+                          }
+                        }
                       >
                         <div
-                          className="avatar-background avatar-team-size-48"
-                        />
-                        <div
-                          className="avatar-user-image avatar-team-size-48"
-                          style={
-                            Object {
-                              "backgroundImage": "-webkit-image-set(url('icons/icon-team-placeholder-avatar-192.png') 1x, url('icons/icon-team-placeholder-avatar-192.png') 2x, url('icons/icon-team-placeholder-avatar-192.png') 3x)",
-                              "opacity": undefined,
+                          className="avatar avatar-team-size-48"
+                        >
+                          <div
+                            className="avatar-background avatar-team-size-48"
+                          />
+                          <div
+                            className="avatar-user-image avatar-team-size-48"
+                            style={
+                              Object {
+                                "backgroundImage": "-webkit-image-set(url('icons/icon-team-placeholder-avatar-192.png') 1x, url('icons/icon-team-placeholder-avatar-192.png') 2x, url('icons/icon-team-placeholder-avatar-192.png') 3x)",
+                                "opacity": undefined,
+                              }
                             }
-                          }
-                        />
-                        <div
-                          className="avatar-border-team avatar-team-size-48"
-                          style={
-                            Object {
-                              "boxShadow": "0px 0px 0px 1px rgba(0, 0, 0, 0.10) inset",
+                          />
+                          <div
+                            className="avatar-border-team avatar-team-size-48"
+                            style={
+                              Object {
+                                "boxShadow": "0px 0px 0px 1px rgba(0, 0, 0, 0.10) inset",
+                              }
                             }
-                          }
-                        />
+                          />
+                        </div>
                       </div>
+                      <div
+                        className="box2_gap_horizontal_tiny"
+                      />
+                      <span
+                        className="text_Body"
+                        style={
+                          Object {
+                            "WebkitBoxOrient": "vertical",
+                            "WebkitLineClamp": 1,
+                            "alignSelf": "center",
+                            "display": "-webkit-box",
+                            "overflow": "hidden",
+                            "textOverflow": "ellipsis",
+                            "wordBreak": "break-word",
+                          }
+                        }
+                      >
+                        keybase#core
+                      </span>
                     </div>
+                  </div>
+                </div>
+                <div
+                  style={
+                    Object {
+                      "height": 65,
+                      "left": 0,
+                      "position": "absolute",
+                      "top": 195,
+                      "width": "100%",
+                    }
+                  }
+                >
+                  <div
+                    onClick={[Function]}
+                    onMouseDown={[Function]}
+                    onMouseUp={[Function]}
+                    style={
+                      Object {
+                        "alignItems": "stretch",
+                        "borderRadius": 0,
+                        "cursor": "pointer",
+                        "display": "flex",
+                        "flexDirection": "column",
+                        "height": undefined,
+                        "lineHeight": 0,
+                        "minWidth": undefined,
+                        "position": "relative",
+                        "textAlign": "left",
+                        "transform": "none",
+                        "transition": "none",
+                      }
+                    }
+                  >
                     <div
-                      className="box2_gap_horizontal_tiny"
-                    />
-                    <span
-                      className="text_Body"
+                      className="box2_horizontal box2_fullWidth"
                       style={
                         Object {
-                          "WebkitBoxOrient": "vertical",
-                          "WebkitLineClamp": 1,
-                          "alignSelf": "center",
-                          "display": "-webkit-box",
-                          "overflow": "hidden",
-                          "textOverflow": "ellipsis",
-                          "wordBreak": "break-word",
+                          "backgroundColor": "#FFFFFF",
+                          "padding": 8,
                         }
                       }
                     >
-                      puzzles
-                    </span>
+                      <div
+                        style={
+                          Object {
+                            "alignItems": "center",
+                            "display": "flex",
+                            "flexDirection": "row",
+                            "flexShrink": 0,
+                            "height": 48,
+                            "justifyContent": "flex-start",
+                            "marginLeft": 8,
+                            "marginRight": 8,
+                            "maxWidth": 48,
+                            "minWidth": 48,
+                            "position": "relative",
+                          }
+                        }
+                      >
+                        <div
+                          className="avatar avatar-team-size-48"
+                        >
+                          <div
+                            className="avatar-background avatar-team-size-48"
+                          />
+                          <div
+                            className="avatar-user-image avatar-team-size-48"
+                            style={
+                              Object {
+                                "backgroundImage": "-webkit-image-set(url('icons/icon-team-placeholder-avatar-192.png') 1x, url('icons/icon-team-placeholder-avatar-192.png') 2x, url('icons/icon-team-placeholder-avatar-192.png') 3x)",
+                                "opacity": undefined,
+                              }
+                            }
+                          />
+                          <div
+                            className="avatar-border-team avatar-team-size-48"
+                            style={
+                              Object {
+                                "boxShadow": "0px 0px 0px 1px rgba(0, 0, 0, 0.10) inset",
+                              }
+                            }
+                          />
+                        </div>
+                      </div>
+                      <div
+                        className="box2_gap_horizontal_tiny"
+                      />
+                      <span
+                        className="text_Body"
+                        style={
+                          Object {
+                            "WebkitBoxOrient": "vertical",
+                            "WebkitLineClamp": 1,
+                            "alignSelf": "center",
+                            "display": "-webkit-box",
+                            "overflow": "hidden",
+                            "textOverflow": "ellipsis",
+                            "wordBreak": "break-word",
+                          }
+                        }
+                      >
+                        puzzles
+                      </span>
+                    </div>
                   </div>
                 </div>
               </div>

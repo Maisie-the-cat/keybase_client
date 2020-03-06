@@ -220253,7 +220253,7 @@ Array [
 ]
 `;
 
-exports[`Storyshots Crypto/Output Progress Progress - None 1`] = `
+exports[`Storyshots Crypto/Output Progress Progress - Hidden 1`] = `
 Array [
   <div
     style={
@@ -220274,6 +220274,83 @@ Array [
         }
       }
     />
+    <div
+      pointerEvents="box-none"
+      style={
+        Object {
+          "position": "absolute",
+        }
+      }
+    />
+    <div
+      id="modal-root"
+    />
+  </div>,
+  <div
+    pointerEvents="box-none"
+    style={
+      Object {
+        "position": "absolute",
+      }
+    }
+  />,
+]
+`;
+
+exports[`Storyshots Crypto/Output Progress Progress - Zero 1`] = `
+Array [
+  <div
+    style={
+      Object {
+        "height": "100%",
+        "width": "100%",
+      }
+    }
+  >
+    <div
+      className="box2_vertical box2_fullHeight box2_fullWidth"
+      style={
+        Object {
+          "alignItems": "center",
+          "backgroundColor": "#F9F9FA",
+          "display": "flex",
+          "justifyContent": "center",
+        }
+      }
+    >
+      <div
+        className="box2_vertical box2_fullWidth box2_alignItems_center"
+      >
+        <div
+          style={
+            Object {
+              "backgroundColor": "#f0f0f0",
+              "borderRadius": 3,
+              "boxShadow": "inset 0 1px 0 0 rgba(0, 0, 0, 0.05)",
+              "height": 4,
+              "width": 200,
+            }
+          }
+        >
+          <div
+            style={
+              Object {
+                "backgroundColor": "#4C8EFF",
+                "borderRadius": 3,
+                "height": "100%",
+                "width": "0%",
+              }
+            }
+          />
+        </div>
+        <span
+          className="text_Body"
+          style={Object {}}
+        >
+          0 bytes / 1.0 GB
+        </span>
+      </div>
+    </div>
     <div
       pointerEvents="box-none"
       style={

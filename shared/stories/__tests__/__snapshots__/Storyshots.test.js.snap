@@ -281566,7 +281566,7 @@ Array [
                     Object {
                       "alignItems": "center",
                       "backgroundColor": "#FFFFFF",
-                      "borderColor": "rgba(0, 0, 0, 0.10)",
+                      "borderColor": "#ff4d61",
                       "borderRadius": 4,
                       "borderStyle": "solid",
                       "borderWidth": 1,
@@ -281607,6 +281607,7 @@ Array [
                   <input
                     autoFocus={true}
                     className="mousetrap emotion-0"
+                    maxLength={64}
                     onBlur={[Function]}
                     onChange={[Function]}
                     onCompositionEnd={[Function]}
@@ -281641,6 +281642,20 @@ Array [
                     value=""
                   />
                 </div>
+                <div
+                  className="box2_gap_vertical_tiny"
+                />
+                <span
+                  className="text_BodySmall"
+                  style={
+                    Object {
+                      "color": "#eb253b",
+                      "marginLeft": 2,
+                    }
+                  }
+                >
+                  Your device name must have 3-64 characters and not end with punctuation.
+                </span>
                 <div
                   className="box2_gap_vertical_tiny"
                 />
@@ -337531,6 +337546,7 @@ Array [
                 <input
                   autoFocus={true}
                   className="mousetrap emotion-0"
+                  maxLength={64}
                   onBlur={[Function]}
                   onChange={[Function]}
                   onCompositionEnd={[Function]}
@@ -337565,7 +337581,7 @@ Array [
               <span
                 className="text_BodySmall"
               >
-                Your device name will be public.
+                Your device name will be public and can not be changed in the future.
               </span>
             </div>
           </div>
@@ -337920,6 +337936,7 @@ Array [
                 <input
                   autoFocus={true}
                   className="mousetrap emotion-0"
+                  maxLength={64}
                   onBlur={[Function]}
                   onChange={[Function]}
                   onCompositionEnd={[Function]}
@@ -337954,7 +337971,7 @@ Array [
               <span
                 className="text_BodySmall"
               >
-                Your device name will be public.
+                Your device name will be public and can not be changed in the future.
               </span>
             </div>
           </div>

@@ -309322,21 +309322,21 @@ Array [
           <div
             className="box2_gap_vertical_small"
           />
-          <span
-            className="text_Body"
+          <div
+            className="box2_vertical box2_centered"
           >
             <span
-              className="text_Body selectable"
+              className="text_Body selectable text_center"
             >
               Unknown error, sorry
             </span>
             <span
-              className="text_BodySmall selectable"
+              className="text_BodySmall selectable text_center"
             >
                
               Error code 0
             </span>
-          </span>
+          </div>
           <div
             className="box2_gap_vertical_small"
           />
@@ -309427,15 +309427,15 @@ Array [
             className="box2_gap_vertical_small"
           />
           <span
-            className="text_Body"
+            className="text_Body text_center"
           >
-            Device authorization failed because this device went offline.
+            The device authorization failed because this device went offline.
           </span>
           <div
             className="box2_gap_vertical_small"
           />
           <span
-            className="text_Body"
+            className="text_Body text_center"
           >
             Please check your network connection and try again.
           </span>
@@ -309529,7 +309529,7 @@ Array [
             className="box2_gap_vertical_small"
           />
           <span
-            className="text_Body"
+            className="text_Body text_center"
           >
             Looks like that's a bad password.
           </span>
@@ -309632,9 +309632,9 @@ Array [
             className="box2_gap_vertical_small"
           />
           <span
-            className="text_Body"
+            className="text_Body text_center"
           >
-            User has been deleted.
+            This user has been deleted.
           </span>
           <div
             className="box2_gap_vertical_small"
@@ -309836,17 +309836,19 @@ Array [
             className="box2_gap_vertical_small"
           />
           <span
-            className="text_Body"
+            className="text_Body text_center"
           >
-            You have already authorized this device. 
+            You have already authorized this device.
+             
           </span>
           <div
             className="box2_gap_vertical_small"
           />
           <span
-            className="text_Body"
+            className="text_Body text_center"
           >
-            Please use 'keybase login [username]' to log in. 
+            Please use 'keybase login [username]' to log in.
+             
           </span>
           <div
             className="box2_gap_vertical_small"
@@ -309938,15 +309940,15 @@ Array [
             className="box2_gap_vertical_small"
           />
           <span
-            className="text_Body"
+            className="text_Body text_center"
           >
-            Device authorization failed because this device went offline.
+            The device authorization failed because this device went offline.
           </span>
           <div
             className="box2_gap_vertical_small"
           />
           <span
-            className="text_Body"
+            className="text_Body text_center"
           >
             Please check your network connection and try again.
           </span>
@@ -310048,12 +310050,7 @@ Array [
             className="box2_gap_vertical_small"
           />
           <span
-            className="text_BodySemibold"
-            style={
-              Object {
-                "textAlign": "left",
-              }
-            }
+            className="text_BodySemibold text_center"
           >
             You have options:
           </span>
@@ -310073,7 +310070,7 @@ Array [
             }
           >
             <span
-              className="text_Body"
+              className="text_Body text_center"
             >
                
               - Run 
@@ -310085,17 +310082,19 @@ Array [
                on the device with the corresponding PGP private key
             </span>
             <span
-              className="text_Body"
+              className="text_Body text_center"
             >
-               - Install GPG, put your PGP private key on this machine and try again
+               
+              - Install GPG, put your PGP private key on this machine and try again
             </span>
             <span
-              className="text_Body"
+              className="text_Body text_center"
             >
-               - Go back and authorize with another device or paper key
+               
+              - Go back and authorize with another device or paper key
             </span>
             <span
-              className="text_Body"
+              className="text_Body text_center"
             >
                
               - Or, if none of the above are possible,
@@ -310198,9 +310197,9 @@ Array [
             className="box2_gap_vertical_small"
           />
           <span
-            className="text_Body"
+            className="text_Body text_center"
           >
-            Login Cancelled
+            Login cancelled.
           </span>
           <div
             className="box2_gap_vertical_small"
@@ -310292,7 +310291,7 @@ Array [
             className="box2_gap_vertical_small"
           />
           <span
-            className="text_Body"
+            className="text_Body text_center"
           >
             ERROR CODE 905 - Unknown RPC Error
           </span>
@@ -310300,7 +310299,7 @@ Array [
             className="box2_gap_vertical_small"
           />
           <span
-            className="text_Body"
+            className="text_Body text_center"
           >
             We were able to generate a PGP signature but it was rejected by the server.
           </span>
@@ -310316,7 +310315,7 @@ Array [
             className="box2_gap_vertical_small"
           />
           <span
-            className="text_Body"
+            className="text_Body text_center"
           >
             You can update your key on
              
@@ -310418,7 +310417,7 @@ Array [
             className="box2_gap_vertical_small"
           />
           <span
-            className="text_Body"
+            className="text_Body text_center"
           >
             You can't authorize using a password, since you've established a PGP key.
           </span>
@@ -310426,7 +310425,7 @@ Array [
             className="box2_gap_vertical_small"
           />
           <span
-            className="text_BodySemibold"
+            className="text_BodySemibold text_center"
             style={
               Object {
                 "textAlign": "left",
@@ -310451,7 +310450,7 @@ Array [
             }
           >
             <span
-              className="text_Body"
+              className="text_Body text_center"
             >
                
               - Use 
@@ -310463,24 +310462,25 @@ Array [
                on the command line to log in
             </span>
             <span
-              className="text_Body"
+              className="text_Body text_center"
             >
                
               - Install GPG on this machine and import your PGP private key into it
             </span>
             <span
-              className="text_Body"
+              className="text_Body text_center"
             >
-               - Install Keybase on a different machine that has your PGP key
+               
+              - Install Keybase on a different machine that has your PGP key
             </span>
             <span
-              className="text_Body"
+              className="text_Body text_center"
             >
                
               - Login to the website and host an encrypted copy of your PGP private key
             </span>
             <span
-              className="text_Body"
+              className="text_Body text_center"
             >
                
               - Or,
@@ -310584,7 +310584,7 @@ Array [
             className="box2_gap_vertical_small"
           />
           <span
-            className="text_Body"
+            className="text_Body text_center"
           >
             You can't authorize using solely a password, since you have active device keys.
           </span>
@@ -310592,7 +310592,7 @@ Array [
             className="box2_gap_vertical_small"
           />
           <span
-            className="text_BodySemibold"
+            className="text_BodySemibold text_center"
           >
             You have options:
           </span>
@@ -310612,23 +310612,25 @@ Array [
             }
           >
             <span
-              className="text_Body"
+              className="text_Body text_center"
             >
-               - Go back and select a device or paper key
+               
+              - Go back and select a device or paper key
             </span>
             <span
-              className="text_Body"
+              className="text_Body text_center"
             >
-               - Install Keybase on a machine that has your PGP private key in it
+               
+              - Install Keybase on a machine that has your PGP private key in it
             </span>
             <span
-              className="text_Body"
+              className="text_Body text_center"
             >
                
               - Login to the website and host an encrypted copy of your PGP private key
             </span>
             <span
-              className="text_Body"
+              className="text_Body text_center"
             >
                
               - or,
@@ -310740,12 +310742,7 @@ Array [
             className="box2_gap_vertical_small"
           />
           <span
-            className="text_BodySemibold"
-            style={
-              Object {
-                "textAlign": "left",
-              }
-            }
+            className="text_BodySemibold text_center"
           >
             You have options:
           </span>
@@ -310765,7 +310762,7 @@ Array [
             }
           >
             <span
-              className="text_Body"
+              className="text_Body text_center"
             >
                
               - Run 
@@ -310777,17 +310774,19 @@ Array [
                on the device with the corresponding PGP private key
             </span>
             <span
-              className="text_Body"
+              className="text_Body text_center"
             >
-               - Install GPG, put your PGP private key on this machine and try again
+               
+              - Install GPG, put your PGP private key on this machine and try again
             </span>
             <span
-              className="text_Body"
+              className="text_Body text_center"
             >
-               - Go back and authorize with another device or paper key
+               
+              - Go back and authorize with another device or paper key
             </span>
             <span
-              className="text_Body"
+              className="text_Body text_center"
             >
                
               - Or, if none of the above are possible,
@@ -311006,12 +311005,7 @@ Array [
             className="box2_gap_vertical_small"
           />
           <span
-            className="text_BodySemibold"
-            style={
-              Object {
-                "textAlign": "left",
-              }
-            }
+            className="text_BodySemibold text_center"
           >
             You have options:
           </span>
@@ -311031,7 +311025,7 @@ Array [
             }
           >
             <span
-              className="text_Body"
+              className="text_Body text_center"
             >
                
               - Run 
@@ -311043,17 +311037,19 @@ Array [
                on the device with the corresponding PGP private key
             </span>
             <span
-              className="text_Body"
+              className="text_Body text_center"
             >
-               - Install GPG, put your PGP private key on this machine and try again
+               
+              - Install GPG, put your PGP private key on this machine and try again
             </span>
             <span
-              className="text_Body"
+              className="text_Body text_center"
             >
-               - Go back and authorize with another device or paper key
+               
+              - Go back and authorize with another device or paper key
             </span>
             <span
-              className="text_Body"
+              className="text_Body text_center"
             >
                
               - Or, if none of the above are possible,
@@ -311155,21 +311151,21 @@ Array [
           <div
             className="box2_gap_vertical_small"
           />
-          <span
-            className="text_Body"
+          <div
+            className="box2_vertical box2_centered"
           >
             <span
-              className="text_Body selectable"
+              className="text_Body selectable text_center"
             >
               
             </span>
             <span
-              className="text_BodySmall selectable"
+              className="text_BodySmall selectable text_center"
             >
                
               Error code 205
             </span>
-          </span>
+          </div>
           <div
             className="box2_gap_vertical_small"
           />

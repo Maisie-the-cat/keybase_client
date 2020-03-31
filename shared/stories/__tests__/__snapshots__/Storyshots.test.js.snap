@@ -345402,6 +345402,11 @@ Array [
     >
       <div
         className="box2_vertical box2_fullWidth"
+        style={
+          Object {
+            "flex": 1,
+          }
+        }
       >
         <div
           className="box2_horizontal box2_centered"
@@ -345454,76 +345459,100 @@ Array [
             value=""
           />
         </div>
+        <div
+          className="box2_gap_vertical_tiny"
+        />
+        <div
+          className="box2_vertical box2_fullWidth box2_centeredChildren box2_alignSelf_center"
+          style={
+            Object {
+              "flex": 1,
+              "maxWidth": 290,
+              "paddingBottom": 40,
+            }
+          }
+        >
+          <div>
+            <span
+              className="icon color_black_20OrBlack icon-gen-iconfont-mention"
+              style={
+                Object {
+                  "fontSize": 48,
+                }
+              }
+            />
+          </div>
+          <div
+            className="box2_gap_vertical_tiny"
+          />
+          <span
+            className="text_BodySmall"
+            style={
+              Object {
+                "textAlign": "center",
+              }
+            }
+          >
+            Start a chat with any email contact, then tell them to install Keybase. Your messages will unlock after they sign up.
+          </span>
+        </div>
       </div>
       <div
-        className="box2_verticalReverse box2_fullWidth"
+        className=""
+        onMouseDown={[Function]}
+        onMouseEnter={[Function]}
+        onMouseLeave={[Function]}
+        onMouseUp={[Function]}
         style={
           Object {
-            "flexGrow": 1,
+            "alignItems": "center",
+            "backgroundColor": "#4C8EFF",
+            "borderRadius": 4,
+            "display": "inline-block",
+            "flexDirection": "column",
+            "flexGrow": 0,
+            "height": 32,
+            "justifyContent": "center",
+            "lineHeight": "inherit",
+            "maxWidth": 460,
+            "minWidth": 100,
+            "opacity": 0.3,
+            "paddingLeft": 24,
+            "paddingRight": 24,
+            "position": "relative",
+            "textAlign": "left",
+            "transform": "none",
+            "transition": "none",
+            "width": "100%",
           }
         }
       >
         <div
-          className="box2_vertical box2_fullWidth box2_centeredChildren"
+          style={
+            Object {
+              "alignItems": "center",
+              "display": "flex",
+              "flexDirection": "row",
+              "height": "100%",
+              "justifyContent": "center",
+              "pointerEvents": "none",
+              "position": "relative",
+            }
+          }
         >
-          <div
-            className=""
-            onMouseDown={[Function]}
-            onMouseEnter={[Function]}
-            onMouseLeave={[Function]}
-            onMouseUp={[Function]}
+          <span
+            className="text_BodyBig"
             style={
               Object {
-                "alignItems": "center",
-                "backgroundColor": "#4C8EFF",
-                "borderRadius": 4,
-                "display": "inline-block",
-                "flexDirection": "column",
-                "flexGrow": 0,
-                "height": 32,
-                "justifyContent": "center",
-                "lineHeight": "inherit",
-                "maxWidth": 460,
-                "minWidth": 100,
-                "opacity": 0.3,
-                "paddingLeft": 24,
-                "paddingRight": 24,
-                "position": "relative",
-                "textAlign": "left",
-                "transform": "none",
-                "transition": "none",
-                "width": "100%",
+                "color": "#FFFFFF",
               }
             }
           >
-            <div
-              style={
-                Object {
-                  "alignItems": "center",
-                  "display": "flex",
-                  "flexDirection": "row",
-                  "height": "100%",
-                  "justifyContent": "center",
-                  "pointerEvents": "none",
-                  "position": "relative",
-                }
-              }
-            >
-              <span
-                className="text_BodyBig"
-                style={
-                  Object {
-                    "color": "#FFFFFF",
-                  }
-                }
-              >
-                Continue
-              </span>
-              <div
-                className="box2_vertical box2_centered box2_centeredChildren"
-              />
-            </div>
-          </div>
+            Continue
+          </span>
+          <div
+            className="box2_vertical box2_centered box2_centeredChildren"
+          />
         </div>
       </div>
     </div>
@@ -360433,6 +360462,9 @@ Array [
               className="box2_horizontal box2_fullWidth"
               style={
                 Object {
+                  "borderBottomColor": "rgba(0, 0, 0, 0.10)",
+                  "borderBottomWidth": 1,
+                  "borderStyle": "solid",
                   "flexShrink": 0,
                   "minHeight": 30,
                 }
@@ -360686,9 +360718,6 @@ Array [
                   className="box2_horizontal box2_fullWidth"
                   style={
                     Object {
-                      "borderBottomWidth": 1,
-                      "borderColor": "rgba(0, 0, 0, 0.10)",
-                      "borderStyle": "solid",
                       "height": 2,
                     }
                   }
@@ -360828,9 +360857,6 @@ Array [
                   className="box2_horizontal box2_fullWidth"
                   style={
                     Object {
-                      "borderBottomWidth": 1,
-                      "borderColor": "rgba(0, 0, 0, 0.10)",
-                      "borderStyle": "solid",
                       "height": 2,
                     }
                   }
@@ -360939,9 +360965,6 @@ Array [
                   className="box2_horizontal box2_fullWidth"
                   style={
                     Object {
-                      "borderBottomWidth": 1,
-                      "borderColor": "rgba(0, 0, 0, 0.10)",
-                      "borderStyle": "solid",
                       "height": 2,
                     }
                   }
@@ -361027,9 +361050,6 @@ Array [
                   className="box2_horizontal box2_fullWidth"
                   style={
                     Object {
-                      "borderBottomWidth": 1,
-                      "borderColor": "rgba(0, 0, 0, 0.10)",
-                      "borderStyle": "solid",
                       "height": 2,
                     }
                   }
@@ -361179,7 +361199,7 @@ Array [
                   style={
                     Object {
                       "color": "#3663ea",
-                      "fontSize": 64,
+                      "fontSize": 48,
                     }
                   }
                 />
@@ -361188,23 +361208,15 @@ Array [
                 className="box2_gap_vertical_tiny"
               />
               <span
-                className="text_BodyBig text_center"
-              >
-                Enter a 
-                Keybase and contacts
-                 username above.
-              </span>
-              <div
-                className="box2_gap_vertical_tiny"
-              />
-              <span
                 className="text_BodySmall text_center"
                 style={Object {}}
               >
-                Start a Keybase chat with
-                 anyone on 
+                Start a chat with anyone on 
                 Keybase and contacts
-                , even if they don’t have a Keybase account.
+                , then tell them to install Keybase. Your messages will unlock after they sign up and prove their
+                 
+                Keybase and contacts
+                 username.
               </span>
             </div>
           </div>
@@ -361968,6 +361980,9 @@ Array [
               className="box2_horizontal box2_fullWidth"
               style={
                 Object {
+                  "borderBottomColor": "rgba(0, 0, 0, 0.10)",
+                  "borderBottomWidth": 1,
+                  "borderStyle": "solid",
                   "flexShrink": 0,
                   "minHeight": 30,
                 }
@@ -362221,9 +362236,6 @@ Array [
                   className="box2_horizontal box2_fullWidth"
                   style={
                     Object {
-                      "borderBottomWidth": 1,
-                      "borderColor": "rgba(0, 0, 0, 0.10)",
-                      "borderStyle": "solid",
                       "height": 2,
                     }
                   }
@@ -362363,9 +362375,6 @@ Array [
                   className="box2_horizontal box2_fullWidth"
                   style={
                     Object {
-                      "borderBottomWidth": 1,
-                      "borderColor": "rgba(0, 0, 0, 0.10)",
-                      "borderStyle": "solid",
                       "height": 2,
                     }
                   }
@@ -362474,9 +362483,6 @@ Array [
                   className="box2_horizontal box2_fullWidth"
                   style={
                     Object {
-                      "borderBottomWidth": 1,
-                      "borderColor": "rgba(0, 0, 0, 0.10)",
-                      "borderStyle": "solid",
                       "height": 2,
                     }
                   }
@@ -362562,9 +362568,6 @@ Array [
                   className="box2_horizontal box2_fullWidth"
                   style={
                     Object {
-                      "borderBottomWidth": 1,
-                      "borderColor": "rgba(0, 0, 0, 0.10)",
-                      "borderStyle": "solid",
                       "height": 2,
                     }
                   }
@@ -362714,7 +362717,7 @@ Array [
                   style={
                     Object {
                       "color": "#3663ea",
-                      "fontSize": 64,
+                      "fontSize": 48,
                     }
                   }
                 />
@@ -362723,23 +362726,15 @@ Array [
                 className="box2_gap_vertical_tiny"
               />
               <span
-                className="text_BodyBig text_center"
-              >
-                Enter a 
-                Keybase and contacts
-                 username above.
-              </span>
-              <div
-                className="box2_gap_vertical_tiny"
-              />
-              <span
                 className="text_BodySmall text_center"
                 style={Object {}}
               >
-                Start a Keybase chat with
-                 anyone on 
+                Start a chat with anyone on 
                 Keybase and contacts
-                , even if they don’t have a Keybase account.
+                , then tell them to install Keybase. Your messages will unlock after they sign up and prove their
+                 
+                Keybase and contacts
+                 username.
               </span>
             </div>
           </div>
@@ -362930,6 +362925,9 @@ Array [
               className="box2_horizontal box2_fullWidth"
               style={
                 Object {
+                  "borderBottomColor": "rgba(0, 0, 0, 0.10)",
+                  "borderBottomWidth": 1,
+                  "borderStyle": "solid",
                   "flexShrink": 0,
                   "minHeight": 30,
                 }
@@ -363183,9 +363181,6 @@ Array [
                   className="box2_horizontal box2_fullWidth"
                   style={
                     Object {
-                      "borderBottomWidth": 1,
-                      "borderColor": "rgba(0, 0, 0, 0.10)",
-                      "borderStyle": "solid",
                       "height": 2,
                     }
                   }
@@ -363325,9 +363320,6 @@ Array [
                   className="box2_horizontal box2_fullWidth"
                   style={
                     Object {
-                      "borderBottomWidth": 1,
-                      "borderColor": "rgba(0, 0, 0, 0.10)",
-                      "borderStyle": "solid",
                       "height": 2,
                     }
                   }
@@ -363436,9 +363428,6 @@ Array [
                   className="box2_horizontal box2_fullWidth"
                   style={
                     Object {
-                      "borderBottomWidth": 1,
-                      "borderColor": "rgba(0, 0, 0, 0.10)",
-                      "borderStyle": "solid",
                       "height": 2,
                     }
                   }
@@ -363524,9 +363513,6 @@ Array [
                   className="box2_horizontal box2_fullWidth"
                   style={
                     Object {
-                      "borderBottomWidth": 1,
-                      "borderColor": "rgba(0, 0, 0, 0.10)",
-                      "borderStyle": "solid",
                       "height": 2,
                     }
                   }
@@ -363676,7 +363662,7 @@ Array [
                   style={
                     Object {
                       "color": "#3663ea",
-                      "fontSize": 64,
+                      "fontSize": 48,
                     }
                   }
                 />
@@ -363685,23 +363671,15 @@ Array [
                 className="box2_gap_vertical_tiny"
               />
               <span
-                className="text_BodyBig text_center"
-              >
-                Enter a 
-                Keybase and contacts
-                 username above.
-              </span>
-              <div
-                className="box2_gap_vertical_tiny"
-              />
-              <span
                 className="text_BodySmall text_center"
                 style={Object {}}
               >
-                Start a Keybase chat with
-                 anyone on 
+                Start a chat with anyone on 
                 Keybase and contacts
-                , even if they don’t have a Keybase account.
+                , then tell them to install Keybase. Your messages will unlock after they sign up and prove their
+                 
+                Keybase and contacts
+                 username.
               </span>
             </div>
           </div>
@@ -365455,6 +365433,9 @@ Array [
               className="box2_horizontal box2_fullWidth"
               style={
                 Object {
+                  "borderBottomColor": "rgba(0, 0, 0, 0.10)",
+                  "borderBottomWidth": 1,
+                  "borderStyle": "solid",
                   "flexShrink": 0,
                   "minHeight": 30,
                 }
@@ -365708,9 +365689,6 @@ Array [
                   className="box2_horizontal box2_fullWidth"
                   style={
                     Object {
-                      "borderBottomWidth": 1,
-                      "borderColor": "rgba(0, 0, 0, 0.10)",
-                      "borderStyle": "solid",
                       "height": 2,
                     }
                   }
@@ -365850,9 +365828,6 @@ Array [
                   className="box2_horizontal box2_fullWidth"
                   style={
                     Object {
-                      "borderBottomWidth": 1,
-                      "borderColor": "rgba(0, 0, 0, 0.10)",
-                      "borderStyle": "solid",
                       "height": 2,
                     }
                   }
@@ -365961,9 +365936,6 @@ Array [
                   className="box2_horizontal box2_fullWidth"
                   style={
                     Object {
-                      "borderBottomWidth": 1,
-                      "borderColor": "rgba(0, 0, 0, 0.10)",
-                      "borderStyle": "solid",
                       "height": 2,
                     }
                   }
@@ -366049,9 +366021,6 @@ Array [
                   className="box2_horizontal box2_fullWidth"
                   style={
                     Object {
-                      "borderBottomWidth": 1,
-                      "borderColor": "rgba(0, 0, 0, 0.10)",
-                      "borderStyle": "solid",
                       "height": 2,
                     }
                   }
@@ -366201,7 +366170,7 @@ Array [
                   style={
                     Object {
                       "color": "#3663ea",
-                      "fontSize": 64,
+                      "fontSize": 48,
                     }
                   }
                 />
@@ -366210,23 +366179,15 @@ Array [
                 className="box2_gap_vertical_tiny"
               />
               <span
-                className="text_BodyBig text_center"
-              >
-                Enter a 
-                Keybase and contacts
-                 username above.
-              </span>
-              <div
-                className="box2_gap_vertical_tiny"
-              />
-              <span
                 className="text_BodySmall text_center"
                 style={Object {}}
               >
-                Start a Keybase chat with
-                 anyone on 
+                Start a chat with anyone on 
                 Keybase and contacts
-                , even if they don’t have a Keybase account.
+                , then tell them to install Keybase. Your messages will unlock after they sign up and prove their
+                 
+                Keybase and contacts
+                 username.
               </span>
             </div>
           </div>
@@ -367810,6 +367771,9 @@ Array [
               className="box2_horizontal box2_fullWidth"
               style={
                 Object {
+                  "borderBottomColor": "rgba(0, 0, 0, 0.10)",
+                  "borderBottomWidth": 1,
+                  "borderStyle": "solid",
                   "flexShrink": 0,
                   "minHeight": 30,
                 }
@@ -368063,9 +368027,6 @@ Array [
                   className="box2_horizontal box2_fullWidth"
                   style={
                     Object {
-                      "borderBottomWidth": 1,
-                      "borderColor": "rgba(0, 0, 0, 0.10)",
-                      "borderStyle": "solid",
                       "height": 2,
                     }
                   }
@@ -368205,9 +368166,6 @@ Array [
                   className="box2_horizontal box2_fullWidth"
                   style={
                     Object {
-                      "borderBottomWidth": 1,
-                      "borderColor": "rgba(0, 0, 0, 0.10)",
-                      "borderStyle": "solid",
                       "height": 2,
                     }
                   }
@@ -368316,9 +368274,6 @@ Array [
                   className="box2_horizontal box2_fullWidth"
                   style={
                     Object {
-                      "borderBottomWidth": 1,
-                      "borderColor": "rgba(0, 0, 0, 0.10)",
-                      "borderStyle": "solid",
                       "height": 2,
                     }
                   }
@@ -368404,9 +368359,6 @@ Array [
                   className="box2_horizontal box2_fullWidth"
                   style={
                     Object {
-                      "borderBottomWidth": 1,
-                      "borderColor": "rgba(0, 0, 0, 0.10)",
-                      "borderStyle": "solid",
                       "height": 2,
                     }
                   }
@@ -368556,7 +368508,7 @@ Array [
                   style={
                     Object {
                       "color": "#3663ea",
-                      "fontSize": 64,
+                      "fontSize": 48,
                     }
                   }
                 />
@@ -368565,23 +368517,15 @@ Array [
                 className="box2_gap_vertical_tiny"
               />
               <span
-                className="text_BodyBig text_center"
-              >
-                Enter a 
-                Keybase and contacts
-                 username above.
-              </span>
-              <div
-                className="box2_gap_vertical_tiny"
-              />
-              <span
                 className="text_BodySmall text_center"
                 style={Object {}}
               >
-                Start a Keybase chat with
-                 anyone on 
+                Start a chat with anyone on 
                 Keybase and contacts
-                , even if they don’t have a Keybase account.
+                , then tell them to install Keybase. Your messages will unlock after they sign up and prove their
+                 
+                Keybase and contacts
+                 username.
               </span>
             </div>
           </div>
@@ -369057,6 +369001,9 @@ Array [
               className="box2_horizontal box2_fullWidth"
               style={
                 Object {
+                  "borderBottomColor": "rgba(0, 0, 0, 0.10)",
+                  "borderBottomWidth": 1,
+                  "borderStyle": "solid",
                   "flexShrink": 0,
                   "minHeight": 30,
                 }
@@ -369310,9 +369257,6 @@ Array [
                   className="box2_horizontal box2_fullWidth"
                   style={
                     Object {
-                      "borderBottomWidth": 1,
-                      "borderColor": "rgba(0, 0, 0, 0.10)",
-                      "borderStyle": "solid",
                       "height": 2,
                     }
                   }
@@ -369452,9 +369396,6 @@ Array [
                   className="box2_horizontal box2_fullWidth"
                   style={
                     Object {
-                      "borderBottomWidth": 1,
-                      "borderColor": "rgba(0, 0, 0, 0.10)",
-                      "borderStyle": "solid",
                       "height": 2,
                     }
                   }
@@ -369563,9 +369504,6 @@ Array [
                   className="box2_horizontal box2_fullWidth"
                   style={
                     Object {
-                      "borderBottomWidth": 1,
-                      "borderColor": "rgba(0, 0, 0, 0.10)",
-                      "borderStyle": "solid",
                       "height": 2,
                     }
                   }
@@ -369651,9 +369589,6 @@ Array [
                   className="box2_horizontal box2_fullWidth"
                   style={
                     Object {
-                      "borderBottomWidth": 1,
-                      "borderColor": "rgba(0, 0, 0, 0.10)",
-                      "borderStyle": "solid",
                       "height": 2,
                     }
                   }
@@ -369803,7 +369738,7 @@ Array [
                   style={
                     Object {
                       "color": "#3663ea",
-                      "fontSize": 64,
+                      "fontSize": 48,
                     }
                   }
                 />
@@ -369812,23 +369747,15 @@ Array [
                 className="box2_gap_vertical_tiny"
               />
               <span
-                className="text_BodyBig text_center"
-              >
-                Enter a 
-                Keybase and contacts
-                 username above.
-              </span>
-              <div
-                className="box2_gap_vertical_tiny"
-              />
-              <span
                 className="text_BodySmall text_center"
                 style={Object {}}
               >
-                Start a Keybase chat with
-                 anyone on 
+                Start a chat with anyone on 
                 Keybase and contacts
-                , even if they don’t have a Keybase account.
+                , then tell them to install Keybase. Your messages will unlock after they sign up and prove their
+                 
+                Keybase and contacts
+                 username.
               </span>
             </div>
           </div>
@@ -370592,6 +370519,9 @@ Array [
               className="box2_horizontal box2_fullWidth"
               style={
                 Object {
+                  "borderBottomColor": "rgba(0, 0, 0, 0.10)",
+                  "borderBottomWidth": 1,
+                  "borderStyle": "solid",
                   "flexShrink": 0,
                   "minHeight": 30,
                 }
@@ -370845,9 +370775,6 @@ Array [
                   className="box2_horizontal box2_fullWidth"
                   style={
                     Object {
-                      "borderBottomWidth": 1,
-                      "borderColor": "rgba(0, 0, 0, 0.10)",
-                      "borderStyle": "solid",
                       "height": 2,
                     }
                   }
@@ -370987,9 +370914,6 @@ Array [
                   className="box2_horizontal box2_fullWidth"
                   style={
                     Object {
-                      "borderBottomWidth": 1,
-                      "borderColor": "rgba(0, 0, 0, 0.10)",
-                      "borderStyle": "solid",
                       "height": 2,
                     }
                   }
@@ -371098,9 +371022,6 @@ Array [
                   className="box2_horizontal box2_fullWidth"
                   style={
                     Object {
-                      "borderBottomWidth": 1,
-                      "borderColor": "rgba(0, 0, 0, 0.10)",
-                      "borderStyle": "solid",
                       "height": 2,
                     }
                   }
@@ -371186,9 +371107,6 @@ Array [
                   className="box2_horizontal box2_fullWidth"
                   style={
                     Object {
-                      "borderBottomWidth": 1,
-                      "borderColor": "rgba(0, 0, 0, 0.10)",
-                      "borderStyle": "solid",
                       "height": 2,
                     }
                   }
@@ -371338,7 +371256,7 @@ Array [
                   style={
                     Object {
                       "color": "#3663ea",
-                      "fontSize": 64,
+                      "fontSize": 48,
                     }
                   }
                 />
@@ -371347,23 +371265,15 @@ Array [
                 className="box2_gap_vertical_tiny"
               />
               <span
-                className="text_BodyBig text_center"
-              >
-                Enter a 
-                Keybase and contacts
-                 username above.
-              </span>
-              <div
-                className="box2_gap_vertical_tiny"
-              />
-              <span
                 className="text_BodySmall text_center"
                 style={Object {}}
               >
-                Start a Keybase chat with
-                 anyone on 
+                Start a chat with anyone on 
                 Keybase and contacts
-                , even if they don’t have a Keybase account.
+                , then tell them to install Keybase. Your messages will unlock after they sign up and prove their
+                 
+                Keybase and contacts
+                 username.
               </span>
             </div>
           </div>
@@ -371757,7 +371667,7 @@ Array [
                   style={
                     Object {
                       "color": "#3663ea",
-                      "fontSize": 64,
+                      "fontSize": 48,
                     }
                   }
                 />
@@ -371766,23 +371676,15 @@ Array [
                 className="box2_gap_vertical_tiny"
               />
               <span
-                className="text_BodyBig text_center"
-              >
-                Enter a 
-                Keybase and contacts
-                 username above.
-              </span>
-              <div
-                className="box2_gap_vertical_tiny"
-              />
-              <span
                 className="text_BodySmall text_center"
                 style={Object {}}
               >
-                Start a Keybase chat with
-                 anyone on 
+                Add anyone from 
                 Keybase and contacts
-                , even if they don’t have a Keybase account.
+                , then tell them to install Keybase. They will automatically join the team once they sign up and prove their
+                 
+                Keybase and contacts
+                 username.
               </span>
             </div>
           </div>
@@ -387804,6 +387706,11 @@ Array [
     >
       <div
         className="box2_vertical box2_fullWidth"
+        style={
+          Object {
+            "flex": 1,
+          }
+        }
       >
         <div
           className="box2_horizontal box2_centered"
@@ -387826,17 +387733,44 @@ Array [
             {"height":16,"options":{"animationData":{"v":"5.1.1","fr":30,"ip":1,"op":39,"w":48,"h":48,"nm":"setting_loading 100px","ddd":0,"assets":[],"layers":[{"ddd":0,"ind":1,"ty":4,"nm":"loading","sr":1,"ks":{"o":{"a":0,"k":100,"ix":11},"r":{"a":0,"k":0,"ix":10},"p":{"a":0,"k":[24,24,0],"ix":2},"a":{"a":0,"k":[17,17,0],"ix":1},"s":{"a":0,"k":[100,100,100],"ix":6}},"ao":0,"shapes":[{"ty":"gr","it":[{"ind":0,"ty":"sh","ix":1,"ks":{"a":0,"k":{"i":[[-6.627,0],[0,0],[0,-6.627],[6.627,0],[0,6.627]],"o":[[0,0],[6.627,0],[0,6.627],[-6.627,0],[0,-6.627]],"v":[[0,-12],[0,-12],[12,0],[0,12],[-12,0]],"c":true},"ix":2},"nm":"Path 1","mn":"ADBE Vector Shape - Group","hd":false},{"ty":"st","c":{"a":0,"k":[0.298,0.557,1,1],"ix":3},"o":{"a":0,"k":100,"ix":4},"w":{"a":0,"k":4,"ix":5},"lc":2,"lj":2,"nm":"Stroke 1","mn":"ADBE Vector Graphic - Stroke","hd":false},{"ty":"tr","p":{"a":0,"k":[17,17],"ix":2},"a":{"a":0,"k":[0,0],"ix":1},"s":{"a":0,"k":[100,100],"ix":3},"r":{"a":0,"k":0,"ix":6},"o":{"a":0,"k":100,"ix":7},"sk":{"a":0,"k":0,"ix":4},"sa":{"a":0,"k":0,"ix":5},"nm":"Transform"}],"nm":"Group 1","np":2,"cix":2,"ix":1,"mn":"ADBE Vector Group","hd":false},{"ty":"tm","s":{"a":1,"k":[{"i":{"x":[0.75],"y":[1]},"o":{"x":[0.25],"y":[0]},"n":["0p75_1_0p25_0"],"t":0,"s":[0],"e":[100]},{"t":23}],"ix":1},"e":{"a":1,"k":[{"i":{"x":[0.75],"y":[1]},"o":{"x":[0.25],"y":[0]},"n":["0p75_1_0p25_0"],"t":17,"s":[0],"e":[100]},{"t":40}],"ix":2},"o":{"a":1,"k":[{"i":{"x":[0.833],"y":[0.833]},"o":{"x":[0.167],"y":[0.167]},"n":["0p833_0p833_0p167_0p167"],"t":0,"s":[0],"e":[382]},{"t":40}],"ix":3},"m":1,"ix":2,"nm":"Trim Paths 1","mn":"ADBE Vector Filter - Trim","hd":false}],"ip":0,"op":260,"st":0,"bm":0}],"markers":[]}},"style":{"height":24,"width":24},"width":16}
           </div>
         </div>
-      </div>
-      <div
-        className="box2_gap_vertical_tiny"
-      />
-      <div
-        style={
-          Object {
-            "flexGrow": 1,
+        <div
+          className="box2_gap_vertical_tiny"
+        />
+        <div
+          className="box2_vertical box2_fullWidth box2_centeredChildren box2_alignSelf_center"
+          style={
+            Object {
+              "flex": 1,
+              "maxWidth": 290,
+              "paddingBottom": 40,
+            }
           }
-        }
-      />
+        >
+          <div>
+            <span
+              className="icon color_black_20OrBlack icon-gen-iconfont-number-pad"
+              style={
+                Object {
+                  "fontSize": 48,
+                }
+              }
+            />
+          </div>
+          <div
+            className="box2_gap_vertical_tiny"
+          />
+          <span
+            className="text_BodySmall"
+            style={
+              Object {
+                "textAlign": "center",
+              }
+            }
+          >
+            Start a chat with any phone contact, then tell them to install Keybase. Your messages will unlock after they sign up.
+          </span>
+        </div>
+      </div>
       <div
         className="box2_gap_vertical_tiny"
       />
@@ -387928,6 +387862,9 @@ Array [
       className="box2_horizontal box2_fullWidth"
       style={
         Object {
+          "borderBottomColor": "rgba(0, 0, 0, 0.10)",
+          "borderBottomWidth": 1,
+          "borderStyle": "solid",
           "flexShrink": 0,
           "minHeight": 30,
         }
@@ -388187,9 +388124,6 @@ Array [
           className="box2_horizontal box2_fullWidth"
           style={
             Object {
-              "borderBottomWidth": 1,
-              "borderColor": "rgba(0, 0, 0, 0.10)",
-              "borderStyle": "solid",
               "height": 2,
             }
           }
@@ -388332,9 +388266,6 @@ Array [
           className="box2_horizontal box2_fullWidth"
           style={
             Object {
-              "borderBottomWidth": 1,
-              "borderColor": "rgba(0, 0, 0, 0.10)",
-              "borderStyle": "solid",
               "height": 2,
             }
           }
@@ -388446,9 +388377,6 @@ Array [
           className="box2_horizontal box2_fullWidth"
           style={
             Object {
-              "borderBottomWidth": 1,
-              "borderColor": "rgba(0, 0, 0, 0.10)",
-              "borderStyle": "solid",
               "height": 2,
             }
           }
@@ -388534,9 +388462,6 @@ Array [
           className="box2_horizontal box2_fullWidth"
           style={
             Object {
-              "borderBottomWidth": 1,
-              "borderColor": "rgba(0, 0, 0, 0.10)",
-              "borderStyle": "solid",
               "height": 2,
             }
           }
@@ -388572,6 +388497,9 @@ Array [
       className="box2_horizontal box2_fullWidth"
       style={
         Object {
+          "borderBottomColor": "rgba(0, 0, 0, 0.10)",
+          "borderBottomWidth": 1,
+          "borderStyle": "solid",
           "flexShrink": 0,
           "minHeight": 30,
         }
@@ -388833,9 +388761,6 @@ Array [
           className="box2_horizontal box2_fullWidth"
           style={
             Object {
-              "borderBottomWidth": 1,
-              "borderColor": "rgba(0, 0, 0, 0.10)",
-              "borderStyle": "solid",
               "height": 2,
             }
           }
@@ -388978,9 +388903,6 @@ Array [
           className="box2_horizontal box2_fullWidth"
           style={
             Object {
-              "borderBottomWidth": 1,
-              "borderColor": "rgba(0, 0, 0, 0.10)",
-              "borderStyle": "solid",
               "height": 2,
             }
           }
@@ -389092,9 +389014,6 @@ Array [
           className="box2_horizontal box2_fullWidth"
           style={
             Object {
-              "borderBottomWidth": 1,
-              "borderColor": "rgba(0, 0, 0, 0.10)",
-              "borderStyle": "solid",
               "height": 2,
             }
           }
@@ -389180,9 +389099,6 @@ Array [
           className="box2_horizontal box2_fullWidth"
           style={
             Object {
-              "borderBottomWidth": 1,
-              "borderColor": "rgba(0, 0, 0, 0.10)",
-              "borderStyle": "solid",
               "height": 2,
             }
           }
@@ -389218,6 +389134,9 @@ Array [
       className="box2_horizontal box2_fullWidth"
       style={
         Object {
+          "borderBottomColor": "rgba(0, 0, 0, 0.10)",
+          "borderBottomWidth": 1,
+          "borderStyle": "solid",
           "flexShrink": 0,
           "minHeight": 30,
         }
@@ -389326,9 +389245,6 @@ Array [
           className="box2_horizontal box2_fullWidth"
           style={
             Object {
-              "borderBottomWidth": 1,
-              "borderColor": "rgba(0, 0, 0, 0.10)",
-              "borderStyle": "solid",
               "height": 2,
             }
           }
@@ -389468,9 +389384,6 @@ Array [
           className="box2_horizontal box2_fullWidth"
           style={
             Object {
-              "borderBottomWidth": 1,
-              "borderColor": "rgba(0, 0, 0, 0.10)",
-              "borderStyle": "solid",
               "height": 2,
             }
           }
@@ -389610,9 +389523,6 @@ Array [
           className="box2_horizontal box2_fullWidth"
           style={
             Object {
-              "borderBottomWidth": 1,
-              "borderColor": "rgba(0, 0, 0, 0.10)",
-              "borderStyle": "solid",
               "height": 2,
             }
           }
@@ -389812,9 +389722,6 @@ Array [
           className="box2_horizontal box2_fullWidth"
           style={
             Object {
-              "borderBottomWidth": 1,
-              "borderColor": "rgba(0, 0, 0, 0.10)",
-              "borderStyle": "solid",
               "height": 2,
             }
           }
@@ -389850,6 +389757,9 @@ Array [
       className="box2_horizontal box2_fullWidth"
       style={
         Object {
+          "borderBottomColor": "rgba(0, 0, 0, 0.10)",
+          "borderBottomWidth": 1,
+          "borderStyle": "solid",
           "flexShrink": 0,
           "minHeight": 30,
         }
@@ -389958,9 +389868,6 @@ Array [
           className="box2_horizontal box2_fullWidth"
           style={
             Object {
-              "borderBottomWidth": 1,
-              "borderColor": "rgba(0, 0, 0, 0.10)",
-              "borderStyle": "solid",
               "height": 2,
             }
           }
@@ -390100,9 +390007,6 @@ Array [
           className="box2_horizontal box2_fullWidth"
           style={
             Object {
-              "borderBottomWidth": 1,
-              "borderColor": "rgba(0, 0, 0, 0.10)",
-              "borderStyle": "solid",
               "height": 2,
             }
           }
@@ -390242,9 +390146,6 @@ Array [
           className="box2_horizontal box2_fullWidth"
           style={
             Object {
-              "borderBottomWidth": 1,
-              "borderColor": "rgba(0, 0, 0, 0.10)",
-              "borderStyle": "solid",
               "height": 2,
             }
           }
@@ -390444,9 +390345,6 @@ Array [
           className="box2_horizontal box2_fullWidth"
           style={
             Object {
-              "borderBottomWidth": 1,
-              "borderColor": "rgba(0, 0, 0, 0.10)",
-              "borderStyle": "solid",
               "height": 2,
             }
           }
@@ -390482,6 +390380,9 @@ Array [
       className="box2_horizontal box2_fullWidth"
       style={
         Object {
+          "borderBottomColor": "rgba(0, 0, 0, 0.10)",
+          "borderBottomWidth": 1,
+          "borderStyle": "solid",
           "flexShrink": 0,
           "minHeight": 30,
         }
@@ -390590,9 +390491,6 @@ Array [
           className="box2_horizontal box2_fullWidth"
           style={
             Object {
-              "borderBottomWidth": 1,
-              "borderColor": "rgba(0, 0, 0, 0.10)",
-              "borderStyle": "solid",
               "height": 2,
             }
           }
@@ -390732,9 +390630,6 @@ Array [
           className="box2_horizontal box2_fullWidth"
           style={
             Object {
-              "borderBottomWidth": 1,
-              "borderColor": "rgba(0, 0, 0, 0.10)",
-              "borderStyle": "solid",
               "height": 2,
             }
           }
@@ -390874,9 +390769,6 @@ Array [
           className="box2_horizontal box2_fullWidth"
           style={
             Object {
-              "borderBottomWidth": 1,
-              "borderColor": "rgba(0, 0, 0, 0.10)",
-              "borderStyle": "solid",
               "height": 2,
             }
           }
@@ -391076,9 +390968,6 @@ Array [
           className="box2_horizontal box2_fullWidth"
           style={
             Object {
-              "borderBottomWidth": 1,
-              "borderColor": "rgba(0, 0, 0, 0.10)",
-              "borderStyle": "solid",
               "height": 2,
             }
           }
@@ -391114,6 +391003,9 @@ Array [
       className="box2_horizontal box2_fullWidth"
       style={
         Object {
+          "borderBottomColor": "rgba(0, 0, 0, 0.10)",
+          "borderBottomWidth": 1,
+          "borderStyle": "solid",
           "flexShrink": 0,
           "minHeight": 30,
         }
@@ -391367,9 +391259,6 @@ Array [
           className="box2_horizontal box2_fullWidth"
           style={
             Object {
-              "borderBottomWidth": 1,
-              "borderColor": "rgba(0, 0, 0, 0.10)",
-              "borderStyle": "solid",
               "height": 2,
             }
           }
@@ -391509,9 +391398,6 @@ Array [
           className="box2_horizontal box2_fullWidth"
           style={
             Object {
-              "borderBottomWidth": 1,
-              "borderColor": "rgba(0, 0, 0, 0.10)",
-              "borderStyle": "solid",
               "height": 2,
             }
           }
@@ -391620,9 +391506,6 @@ Array [
           className="box2_horizontal box2_fullWidth"
           style={
             Object {
-              "borderBottomWidth": 1,
-              "borderColor": "rgba(0, 0, 0, 0.10)",
-              "borderStyle": "solid",
               "height": 2,
             }
           }
@@ -391708,9 +391591,6 @@ Array [
           className="box2_horizontal box2_fullWidth"
           style={
             Object {
-              "borderBottomWidth": 1,
-              "borderColor": "rgba(0, 0, 0, 0.10)",
-              "borderStyle": "solid",
               "height": 2,
             }
           }
@@ -391746,6 +391626,9 @@ Array [
       className="box2_horizontal box2_fullWidth"
       style={
         Object {
+          "borderBottomColor": "rgba(0, 0, 0, 0.10)",
+          "borderBottomWidth": 1,
+          "borderStyle": "solid",
           "flexShrink": 0,
           "minHeight": 30,
         }
@@ -391854,9 +391737,6 @@ Array [
           className="box2_horizontal box2_fullWidth"
           style={
             Object {
-              "borderBottomWidth": 1,
-              "borderColor": "rgba(0, 0, 0, 0.10)",
-              "borderStyle": "solid",
               "height": 2,
             }
           }
@@ -392141,9 +392021,6 @@ Array [
           className="box2_horizontal box2_fullWidth"
           style={
             Object {
-              "borderBottomWidth": 1,
-              "borderColor": "rgba(0, 0, 0, 0.10)",
-              "borderStyle": "solid",
               "height": 2,
             }
           }
@@ -392252,9 +392129,6 @@ Array [
           className="box2_horizontal box2_fullWidth"
           style={
             Object {
-              "borderBottomWidth": 1,
-              "borderColor": "rgba(0, 0, 0, 0.10)",
-              "borderStyle": "solid",
               "height": 2,
             }
           }
@@ -392340,9 +392214,6 @@ Array [
           className="box2_horizontal box2_fullWidth"
           style={
             Object {
-              "borderBottomWidth": 1,
-              "borderColor": "rgba(0, 0, 0, 0.10)",
-              "borderStyle": "solid",
               "height": 2,
             }
           }
@@ -392378,6 +392249,9 @@ Array [
       className="box2_horizontal box2_fullWidth"
       style={
         Object {
+          "borderBottomColor": "rgba(0, 0, 0, 0.10)",
+          "borderBottomWidth": 1,
+          "borderStyle": "solid",
           "flexShrink": 0,
           "minHeight": 30,
         }
@@ -392486,9 +392360,6 @@ Array [
           className="box2_horizontal box2_fullWidth"
           style={
             Object {
-              "borderBottomWidth": 1,
-              "borderColor": "rgba(0, 0, 0, 0.10)",
-              "borderStyle": "solid",
               "height": 2,
             }
           }
@@ -392628,9 +392499,6 @@ Array [
           className="box2_horizontal box2_fullWidth"
           style={
             Object {
-              "borderBottomWidth": 1,
-              "borderColor": "rgba(0, 0, 0, 0.10)",
-              "borderStyle": "solid",
               "height": 2,
             }
           }
@@ -392770,9 +392638,6 @@ Array [
           className="box2_horizontal box2_fullWidth"
           style={
             Object {
-              "borderBottomWidth": 1,
-              "borderColor": "rgba(0, 0, 0, 0.10)",
-              "borderStyle": "solid",
               "height": 2,
             }
           }
@@ -392972,9 +392837,6 @@ Array [
           className="box2_horizontal box2_fullWidth"
           style={
             Object {
-              "borderBottomWidth": 1,
-              "borderColor": "rgba(0, 0, 0, 0.10)",
-              "borderStyle": "solid",
               "height": 2,
             }
           }
@@ -393010,6 +392872,9 @@ Array [
       className="box2_horizontal box2_fullWidth"
       style={
         Object {
+          "borderBottomColor": "rgba(0, 0, 0, 0.10)",
+          "borderBottomWidth": 1,
+          "borderStyle": "solid",
           "flexShrink": 0,
           "minHeight": 30,
         }
@@ -393118,9 +392983,6 @@ Array [
           className="box2_horizontal box2_fullWidth"
           style={
             Object {
-              "borderBottomWidth": 1,
-              "borderColor": "rgba(0, 0, 0, 0.10)",
-              "borderStyle": "solid",
               "height": 2,
             }
           }
@@ -393260,9 +393122,6 @@ Array [
           className="box2_horizontal box2_fullWidth"
           style={
             Object {
-              "borderBottomWidth": 1,
-              "borderColor": "rgba(0, 0, 0, 0.10)",
-              "borderStyle": "solid",
               "height": 2,
             }
           }
@@ -393402,9 +393261,6 @@ Array [
           className="box2_horizontal box2_fullWidth"
           style={
             Object {
-              "borderBottomWidth": 1,
-              "borderColor": "rgba(0, 0, 0, 0.10)",
-              "borderStyle": "solid",
               "height": 2,
             }
           }
@@ -393604,9 +393460,6 @@ Array [
           className="box2_horizontal box2_fullWidth"
           style={
             Object {
-              "borderBottomWidth": 1,
-              "borderColor": "rgba(0, 0, 0, 0.10)",
-              "borderStyle": "solid",
               "height": 2,
             }
           }

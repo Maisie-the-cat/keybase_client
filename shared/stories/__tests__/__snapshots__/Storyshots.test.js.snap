@@ -17212,6 +17212,7 @@ Array [
                 "flexDirection": "row",
                 "marginLeft": 16,
                 "marginRight": 16,
+                "paddingRight": 4,
               }
             }
           >
@@ -17412,37 +17413,72 @@ Array [
                 "flexDirection": "row",
                 "marginLeft": 16,
                 "marginRight": 16,
+                "paddingRight": 4,
               }
             }
           >
             <div
+              className=""
               onClick={[Function]}
+              onMouseDown={[Function]}
+              onMouseEnter={[Function]}
+              onMouseLeave={[Function]}
+              onMouseUp={[Function]}
               style={
                 Object {
-                  "alignSelf": "stretch",
-                  "backgroundColor": "rgba(0, 0, 0, 0.85)",
-                  "borderRadius": 2,
+                  "alignItems": "center",
+                  "backgroundColor": "#e6e6e6",
+                  "borderRadius": 4,
                   "cursor": "pointer",
-                  "display": "flex",
+                  "display": "inline-block",
                   "flexDirection": "column",
+                  "height": 28,
                   "justifyContent": "center",
-                  "margin": 2,
-                  "marginRight": 0,
-                  "paddingLeft": 8,
-                  "paddingRight": 8,
+                  "lineHeight": "inherit",
+                  "margin": 4,
+                  "minWidth": undefined,
+                  "paddingLeft": 12,
+                  "paddingRight": 12,
+                  "position": "relative",
+                  "textAlign": "left",
+                  "transform": "none",
+                  "transition": "none",
                 }
               }
             >
-              <span
-                className="text_BodySmallSemibold"
+              <div
+                className="button__underlay button__underlay_black10"
+              />
+              <div
                 style={
                   Object {
-                    "color": "#FFFFFF",
+                    "alignItems": "center",
+                    "display": "flex",
+                    "flexDirection": "row",
+                    "height": "100%",
+                    "justifyContent": "center",
+                    "pointerEvents": "none",
+                    "position": "relative",
                   }
                 }
               >
-                Cancel
-              </span>
+                <div
+                  className="box2_vertical box2_centered box2_centeredChildren"
+                >
+                  <span
+                    className="text_BodySemibold"
+                    style={
+                      Object {
+                        "color": "rgba(0, 0, 0, 0.85)",
+                        "textAlign": "center",
+                        "whiteSpace": "pre",
+                      }
+                    }
+                  >
+                    Cancel
+                  </span>
+                </div>
+              </div>
             </div>
             <input
               multiple={true}
@@ -17502,47 +17538,86 @@ Array [
                 }
               />
             </div>
-            <div>
-              <span
-                className="icon color_black_50OrWhite_75 hover_color_blackOrWhite icon-gen-iconfont-gif"
-                onClick={[Function]}
+            <div
+              onMouseLeave={[Function]}
+              onMouseOver={[Function]}
+            >
+              <div
                 style={
                   Object {
-                    "bottom": 6,
-                    "cursor": "pointer",
-                    "marginRight": 8,
-                    "position": "relative",
+                    "alignSelf": "flex-end",
+                    "marginBottom": 2,
+                    "marginRight": 4,
+                    "padding": 4,
                   }
                 }
-              />
+              >
+                <div>
+                  <span
+                    className="icon color_black_50OrWhite_75 hover_color_blackOrWhite icon-gen-iconfont-gif"
+                    onClick={[Function]}
+                    style={
+                      Object {
+                        "cursor": "pointer",
+                      }
+                    }
+                  />
+                </div>
+              </div>
             </div>
-            <div>
-              <span
-                className="icon color_black_50OrWhite_75 hover_color_blackOrWhite icon-gen-iconfont-emoji"
-                onClick={[Function]}
+            <div
+              onMouseLeave={[Function]}
+              onMouseOver={[Function]}
+            >
+              <div
                 style={
                   Object {
-                    "bottom": 6,
-                    "cursor": "pointer",
-                    "marginRight": 8,
-                    "position": "relative",
+                    "alignSelf": "flex-end",
+                    "marginBottom": 2,
+                    "marginRight": 4,
+                    "padding": 4,
                   }
                 }
-              />
+              >
+                <div>
+                  <span
+                    className="icon color_black_50OrWhite_75 hover_color_blackOrWhite icon-gen-iconfont-emoji"
+                    onClick={[Function]}
+                    style={
+                      Object {
+                        "cursor": "pointer",
+                      }
+                    }
+                  />
+                </div>
+              </div>
             </div>
-            <div>
-              <span
-                className="icon color_black_50OrWhite_75 hover_color_blackOrWhite icon-gen-iconfont-attachment"
-                onClick={[Function]}
+            <div
+              onMouseLeave={[Function]}
+              onMouseOver={[Function]}
+            >
+              <div
                 style={
                   Object {
-                    "bottom": 6,
-                    "cursor": "pointer",
-                    "marginRight": 8,
-                    "position": "relative",
+                    "alignSelf": "flex-end",
+                    "marginBottom": 2,
+                    "marginRight": 4,
+                    "padding": 4,
                   }
                 }
-              />
+              >
+                <div>
+                  <span
+                    className="icon color_black_50OrWhite_75 hover_color_blackOrWhite icon-gen-iconfont-attachment"
+                    onClick={[Function]}
+                    style={
+                      Object {
+                        "cursor": "pointer",
+                      }
+                    }
+                  />
+                </div>
+              </div>
             </div>
           </div>
           <div
@@ -17687,6 +17762,7 @@ Array [
                 "flexDirection": "row",
                 "marginLeft": 16,
                 "marginRight": 16,
+                "paddingRight": 4,
               }
             }
           >
@@ -17710,22 +17786,27 @@ Array [
               }
             >
               <div
-                style={
-                  Object {
-                    "display": "flex",
-                  }
-                }
+                onMouseLeave={[Function]}
+                onMouseOver={[Function]}
               >
-                <span
-                  className="icon color_black_50OrWhite_75 hover_color_blackOrWhite icon-gen-iconfont-timer timer"
-                  onClick={[Function]}
+                <div
                   style={
                     Object {
-                      "cursor": "pointer",
-                      "padding": 4,
+                      "display": "flex",
                     }
                   }
-                />
+                >
+                  <span
+                    className="icon color_black_50OrWhite_75 hover_color_blackOrWhite icon-gen-iconfont-timer timer"
+                    onClick={[Function]}
+                    style={
+                      Object {
+                        "cursor": "pointer",
+                        "padding": 4,
+                      }
+                    }
+                  />
+                </div>
               </div>
             </div>
             <input
@@ -17787,69 +17868,114 @@ Array [
               />
             </div>
             <div
-              className="box2_horizontal box2_centered"
-              style={
-                Object {
-                  "alignSelf": "flex-end",
-                  "marginBottom": 6,
-                  "marginRight": 8,
-                  "position": "relative",
-                }
-              }
+              onMouseLeave={[Function]}
+              onMouseOver={[Function]}
             >
-              <div>
-                <span
-                  className="icon color_black_50OrWhite_75 hover_color_blackOrWhite icon-gen-iconfont-dollar-sign"
-                  onClick={[Function]}
-                  style={
-                    Object {
-                      "cursor": "pointer",
-                    }
+              <div
+                className="box2_horizontal box2_centered"
+                style={
+                  Object {
+                    "alignSelf": "flex-end",
+                    "marginBottom": 2,
+                    "marginRight": 4,
+                    "padding": 4,
+                    "position": "relative",
                   }
-                />
+                }
+              >
+                <div>
+                  <span
+                    className="icon color_black_50OrWhite_75 hover_color_blackOrWhite icon-gen-iconfont-dollar-sign"
+                    onClick={[Function]}
+                    style={
+                      Object {
+                        "cursor": "pointer",
+                      }
+                    }
+                  />
+                </div>
               </div>
             </div>
-            <div>
-              <span
-                className="icon color_black_50OrWhite_75 hover_color_blackOrWhite icon-gen-iconfont-gif"
-                onClick={[Function]}
+            <div
+              onMouseLeave={[Function]}
+              onMouseOver={[Function]}
+            >
+              <div
                 style={
                   Object {
-                    "bottom": 6,
-                    "cursor": "pointer",
-                    "marginRight": 8,
-                    "position": "relative",
+                    "alignSelf": "flex-end",
+                    "marginBottom": 2,
+                    "marginRight": 4,
+                    "padding": 4,
                   }
                 }
-              />
+              >
+                <div>
+                  <span
+                    className="icon color_black_50OrWhite_75 hover_color_blackOrWhite icon-gen-iconfont-gif"
+                    onClick={[Function]}
+                    style={
+                      Object {
+                        "cursor": "pointer",
+                      }
+                    }
+                  />
+                </div>
+              </div>
             </div>
-            <div>
-              <span
-                className="icon color_black_50OrWhite_75 hover_color_blackOrWhite icon-gen-iconfont-emoji"
-                onClick={[Function]}
+            <div
+              onMouseLeave={[Function]}
+              onMouseOver={[Function]}
+            >
+              <div
                 style={
                   Object {
-                    "bottom": 6,
-                    "cursor": "pointer",
-                    "marginRight": 8,
-                    "position": "relative",
+                    "alignSelf": "flex-end",
+                    "marginBottom": 2,
+                    "marginRight": 4,
+                    "padding": 4,
                   }
                 }
-              />
+              >
+                <div>
+                  <span
+                    className="icon color_black_50OrWhite_75 hover_color_blackOrWhite icon-gen-iconfont-emoji"
+                    onClick={[Function]}
+                    style={
+                      Object {
+                        "cursor": "pointer",
+                      }
+                    }
+                  />
+                </div>
+              </div>
             </div>
-            <div>
-              <span
-                className="icon color_black_50OrWhite_75 hover_color_blackOrWhite icon-gen-iconfont-attachment"
-                onClick={[Function]}
+            <div
+              onMouseLeave={[Function]}
+              onMouseOver={[Function]}
+            >
+              <div
                 style={
                   Object {
-                    "bottom": 6,
-                    "cursor": "pointer",
-                    "marginRight": 8,
-                    "position": "relative",
+                    "alignSelf": "flex-end",
+                    "marginBottom": 2,
+                    "marginRight": 4,
+                    "padding": 4,
                   }
                 }
-              />
+              >
+                <div>
+                  <span
+                    className="icon color_black_50OrWhite_75 hover_color_blackOrWhite icon-gen-iconfont-attachment"
+                    onClick={[Function]}
+                    style={
+                      Object {
+                        "cursor": "pointer",
+                      }
+                    }
+                  />
+                </div>
+              </div>
             </div>
           </div>
           <div
@@ -17994,6 +18120,7 @@ Array [
                 "flexDirection": "row",
                 "marginLeft": 16,
                 "marginRight": 16,
+                "paddingRight": 4,
               }
             }
           >
@@ -18017,22 +18144,27 @@ Array [
               }
             >
               <div
-                style={
-                  Object {
-                    "display": "flex",
-                  }
-                }
+                onMouseLeave={[Function]}
+                onMouseOver={[Function]}
               >
-                <span
-                  className="icon color_black_50OrWhite_75 hover_color_blackOrWhite icon-gen-iconfont-timer timer"
-                  onClick={[Function]}
+                <div
                   style={
                     Object {
-                      "cursor": "pointer",
-                      "padding": 4,
+                      "display": "flex",
                     }
                   }
-                />
+                >
+                  <span
+                    className="icon color_black_50OrWhite_75 hover_color_blackOrWhite icon-gen-iconfont-timer timer"
+                    onClick={[Function]}
+                    style={
+                      Object {
+                        "cursor": "pointer",
+                        "padding": 4,
+                      }
+                    }
+                  />
+                </div>
               </div>
             </div>
             <input
@@ -18094,69 +18226,114 @@ Array [
               />
             </div>
             <div
-              className="box2_horizontal box2_centered"
-              style={
-                Object {
-                  "alignSelf": "flex-end",
-                  "marginBottom": 6,
-                  "marginRight": 8,
-                  "position": "relative",
-                }
-              }
+              onMouseLeave={[Function]}
+              onMouseOver={[Function]}
             >
-              <div>
-                <span
-                  className="icon color_black_50OrWhite_75 hover_color_blackOrWhite icon-gen-iconfont-dollar-sign"
-                  onClick={[Function]}
-                  style={
-                    Object {
-                      "cursor": "pointer",
-                    }
+              <div
+                className="box2_horizontal box2_centered"
+                style={
+                  Object {
+                    "alignSelf": "flex-end",
+                    "marginBottom": 2,
+                    "marginRight": 4,
+                    "padding": 4,
+                    "position": "relative",
                   }
-                />
+                }
+              >
+                <div>
+                  <span
+                    className="icon color_black_50OrWhite_75 hover_color_blackOrWhite icon-gen-iconfont-dollar-sign"
+                    onClick={[Function]}
+                    style={
+                      Object {
+                        "cursor": "pointer",
+                      }
+                    }
+                  />
+                </div>
               </div>
             </div>
-            <div>
-              <span
-                className="icon color_black_50OrWhite_75 hover_color_blackOrWhite icon-gen-iconfont-gif"
-                onClick={[Function]}
+            <div
+              onMouseLeave={[Function]}
+              onMouseOver={[Function]}
+            >
+              <div
                 style={
                   Object {
-                    "bottom": 6,
-                    "cursor": "pointer",
-                    "marginRight": 8,
-                    "position": "relative",
+                    "alignSelf": "flex-end",
+                    "marginBottom": 2,
+                    "marginRight": 4,
+                    "padding": 4,
                   }
                 }
-              />
+              >
+                <div>
+                  <span
+                    className="icon color_black_50OrWhite_75 hover_color_blackOrWhite icon-gen-iconfont-gif"
+                    onClick={[Function]}
+                    style={
+                      Object {
+                        "cursor": "pointer",
+                      }
+                    }
+                  />
+                </div>
+              </div>
             </div>
-            <div>
-              <span
-                className="icon color_black_50OrWhite_75 hover_color_blackOrWhite icon-gen-iconfont-emoji"
-                onClick={[Function]}
+            <div
+              onMouseLeave={[Function]}
+              onMouseOver={[Function]}
+            >
+              <div
                 style={
                   Object {
-                    "bottom": 6,
-                    "cursor": "pointer",
-                    "marginRight": 8,
-                    "position": "relative",
+                    "alignSelf": "flex-end",
+                    "marginBottom": 2,
+                    "marginRight": 4,
+                    "padding": 4,
                   }
                 }
-              />
+              >
+                <div>
+                  <span
+                    className="icon color_black_50OrWhite_75 hover_color_blackOrWhite icon-gen-iconfont-emoji"
+                    onClick={[Function]}
+                    style={
+                      Object {
+                        "cursor": "pointer",
+                      }
+                    }
+                  />
+                </div>
+              </div>
             </div>
-            <div>
-              <span
-                className="icon color_black_50OrWhite_75 hover_color_blackOrWhite icon-gen-iconfont-attachment"
-                onClick={[Function]}
+            <div
+              onMouseLeave={[Function]}
+              onMouseOver={[Function]}
+            >
+              <div
                 style={
                   Object {
-                    "bottom": 6,
-                    "cursor": "pointer",
-                    "marginRight": 8,
-                    "position": "relative",
+                    "alignSelf": "flex-end",
+                    "marginBottom": 2,
+                    "marginRight": 4,
+                    "padding": 4,
                   }
                 }
-              />
+              >
+                <div>
+                  <span
+                    className="icon color_black_50OrWhite_75 hover_color_blackOrWhite icon-gen-iconfont-attachment"
+                    onClick={[Function]}
+                    style={
+                      Object {
+                        "cursor": "pointer",
+                      }
+                    }
+                  />
+                </div>
+              </div>
             </div>
           </div>
           <div
@@ -18301,6 +18478,7 @@ Array [
                 "flexDirection": "row",
                 "marginLeft": 16,
                 "marginRight": 16,
+                "paddingRight": 4,
               }
             }
           >
@@ -18324,22 +18502,27 @@ Array [
               }
             >
               <div
-                style={
-                  Object {
-                    "display": "flex",
-                  }
-                }
+                onMouseLeave={[Function]}
+                onMouseOver={[Function]}
               >
-                <span
-                  className="icon color_black_50OrWhite_75 hover_color_blackOrWhite icon-gen-iconfont-timer timer"
-                  onClick={[Function]}
+                <div
                   style={
                     Object {
-                      "cursor": "pointer",
-                      "padding": 4,
+                      "display": "flex",
                     }
                   }
-                />
+                >
+                  <span
+                    className="icon color_black_50OrWhite_75 hover_color_blackOrWhite icon-gen-iconfont-timer timer"
+                    onClick={[Function]}
+                    style={
+                      Object {
+                        "cursor": "pointer",
+                        "padding": 4,
+                      }
+                    }
+                  />
+                </div>
               </div>
             </div>
             <input
@@ -18401,69 +18584,114 @@ Array [
               />
             </div>
             <div
-              className="box2_horizontal box2_centered"
-              style={
-                Object {
-                  "alignSelf": "flex-end",
-                  "marginBottom": 6,
-                  "marginRight": 8,
-                  "position": "relative",
-                }
-              }
+              onMouseLeave={[Function]}
+              onMouseOver={[Function]}
             >
-              <div>
-                <span
-                  className="icon color_black_50OrWhite_75 hover_color_blackOrWhite icon-gen-iconfont-dollar-sign"
-                  onClick={[Function]}
-                  style={
-                    Object {
-                      "cursor": "pointer",
-                    }
+              <div
+                className="box2_horizontal box2_centered"
+                style={
+                  Object {
+                    "alignSelf": "flex-end",
+                    "marginBottom": 2,
+                    "marginRight": 4,
+                    "padding": 4,
+                    "position": "relative",
                   }
-                />
+                }
+              >
+                <div>
+                  <span
+                    className="icon color_black_50OrWhite_75 hover_color_blackOrWhite icon-gen-iconfont-dollar-sign"
+                    onClick={[Function]}
+                    style={
+                      Object {
+                        "cursor": "pointer",
+                      }
+                    }
+                  />
+                </div>
               </div>
             </div>
-            <div>
-              <span
-                className="icon color_black_50OrWhite_75 hover_color_blackOrWhite icon-gen-iconfont-gif"
-                onClick={[Function]}
+            <div
+              onMouseLeave={[Function]}
+              onMouseOver={[Function]}
+            >
+              <div
                 style={
                   Object {
-                    "bottom": 6,
-                    "cursor": "pointer",
-                    "marginRight": 8,
-                    "position": "relative",
+                    "alignSelf": "flex-end",
+                    "marginBottom": 2,
+                    "marginRight": 4,
+                    "padding": 4,
                   }
                 }
-              />
+              >
+                <div>
+                  <span
+                    className="icon color_black_50OrWhite_75 hover_color_blackOrWhite icon-gen-iconfont-gif"
+                    onClick={[Function]}
+                    style={
+                      Object {
+                        "cursor": "pointer",
+                      }
+                    }
+                  />
+                </div>
+              </div>
             </div>
-            <div>
-              <span
-                className="icon color_black_50OrWhite_75 hover_color_blackOrWhite icon-gen-iconfont-emoji"
-                onClick={[Function]}
+            <div
+              onMouseLeave={[Function]}
+              onMouseOver={[Function]}
+            >
+              <div
                 style={
                   Object {
-                    "bottom": 6,
-                    "cursor": "pointer",
-                    "marginRight": 8,
-                    "position": "relative",
+                    "alignSelf": "flex-end",
+                    "marginBottom": 2,
+                    "marginRight": 4,
+                    "padding": 4,
                   }
                 }
-              />
+              >
+                <div>
+                  <span
+                    className="icon color_black_50OrWhite_75 hover_color_blackOrWhite icon-gen-iconfont-emoji"
+                    onClick={[Function]}
+                    style={
+                      Object {
+                        "cursor": "pointer",
+                      }
+                    }
+                  />
+                </div>
+              </div>
             </div>
-            <div>
-              <span
-                className="icon color_black_50OrWhite_75 hover_color_blackOrWhite icon-gen-iconfont-attachment"
-                onClick={[Function]}
+            <div
+              onMouseLeave={[Function]}
+              onMouseOver={[Function]}
+            >
+              <div
                 style={
                   Object {
-                    "bottom": 6,
-                    "cursor": "pointer",
-                    "marginRight": 8,
-                    "position": "relative",
+                    "alignSelf": "flex-end",
+                    "marginBottom": 2,
+                    "marginRight": 4,
+                    "padding": 4,
                   }
                 }
-              />
+              >
+                <div>
+                  <span
+                    className="icon color_black_50OrWhite_75 hover_color_blackOrWhite icon-gen-iconfont-attachment"
+                    onClick={[Function]}
+                    style={
+                      Object {
+                        "cursor": "pointer",
+                      }
+                    }
+                  />
+                </div>
+              </div>
             </div>
           </div>
           <div

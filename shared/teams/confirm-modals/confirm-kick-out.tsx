@@ -9,21 +9,6 @@ import {memoize} from '../../util/memoize'
 
 type Props = Container.RouteProps<{members: string[]; teamID: Types.TeamID}>
 
-const membersStr = (members: string[]): string => {
-  switch (members.length) {
-    case 0:
-      return 'nobody'
-    case 1:
-      return members[0]
-    case 2:
-      return `${members[0]} and ${members[1]}`
-    case 3:
-      return `${members[0]}, ${members[1]} and ${members[2]}`
-    default:
-      return `${members[0]}, ${members[1]}, and ${members.length - 2} others`
-  }
-}
-
 const getSubteamNames = memoize((state: Container.TypedState, teamID: Types.TeamID): [
   string[],
   Types.TeamID[]
@@ -84,7 +69,7 @@ const ConfirmKickOut = (props: Props) => {
     }
   }, [waiting, wasWaiting, onCancel])
 
-  const prompt = `Kick ${membersStr(members)} out of ${teamname}?`
+  const prompt = `Kick ${Constants.stringifyPeople(members)} out of ${teamname}?`
   const header = (
     <Kb.Box style={styles.positionRelative}>
       <Kb.AvatarLine usernames={members} size={64} layout="horizontal" maxShown={5} />

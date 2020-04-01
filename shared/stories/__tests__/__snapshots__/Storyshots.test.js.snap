@@ -430516,21 +430516,24 @@ Array [
                         "marginRight": -60,
                         "marginTop": -20,
                         "userSelect": "none",
-                        "zIndex": 1,
                       }
                     }
                   />
                 </div>
                 <span
-                  className="text_HeaderBig lineClamp2 text_center"
+                  className="text_Header text_center"
                   style={
                     Object {
-                      "color": "rgba(0, 0, 0, 0.85)",
-                      "margin": 16,
+                      "paddingBottom": 0,
+                      "paddingLeft": 16,
+                      "paddingRight": 16,
+                      "paddingTop": 0,
                     }
                   }
                 >
-                  Delete #random and #hellos?
+                  Delete 
+                  #random and #hellos
+                  ?
                 </span>
                 <span
                   className="text_Body text_center"
@@ -430929,41 +430932,51 @@ Array [
                     />
                   </div>
                   <div
+                    className="box2_horizontal box2_centered box2_centeredChildren"
                     style={
                       Object {
+                        "backgroundColor": "#ff4d61",
+                        "borderColor": "#FFFFFF",
+                        "borderRadius": 12,
+                        "borderStyle": "solid",
+                        "borderWidth": 3,
+                        "height": 24,
                         "marginRight": -46,
                         "marginTop": -20,
+                        "overflow": "hidden",
+                        "width": 24,
                         "zIndex": 1,
                       }
                     }
                   >
-                    <span
-                      className="icon color_black_50OrWhite_75 icon-gen-iconfont-leave"
-                      style={
-                        Object {
-                          "backgroundClip": "padding-box",
-                          "backgroundColor": "#ff4d61",
-                          "borderColor": "#FFFFFF",
-                          "borderRadius": 50,
-                          "borderStyle": "solid",
-                          "borderWidth": 3,
-                          "color": "#FFFFFF",
-                          "padding": 4,
+                    <div>
+                      <span
+                        className="icon color_white_90_on_white icon-gen-iconfont-leave"
+                        style={
+                          Object {
+                            "fontSize": 14,
+                            "position": "relative",
+                            "top": 1,
+                          }
                         }
-                      }
-                    />
+                      />
+                    </div>
                   </div>
                 </div>
                 <span
-                  className="text_HeaderBig lineClamp2 text_center"
+                  className="text_Header text_center"
                   style={
                     Object {
-                      "color": "rgba(0, 0, 0, 0.85)",
-                      "margin": 16,
+                      "paddingBottom": 0,
+                      "paddingLeft": 16,
+                      "paddingRight": 16,
+                      "paddingTop": 0,
                     }
                   }
                 >
-                  Leave keybase?
+                  Leave 
+                  keybase
+                  ?
                 </span>
                 <span
                   className="text_Body text_center"
@@ -430974,7 +430987,7 @@ Array [
                     }
                   }
                 >
-                  You will lose access to all the keybase chats and folders, and you won’t be able to get back unless an admin invites you.
+                  You will lose access to all the team chats and folders, and you won’t be able to get back unless an admin invites you.
                 </span>
                 <div
                   onClick={[Function]}
@@ -430984,6 +430997,7 @@ Array [
                       "cursor": "pointer",
                       "display": "flex",
                       "flexDirection": "row",
+                      "marginBottom": 16,
                       "marginLeft": 48,
                       "marginRight": 48,
                       "paddingBottom": 2,
@@ -431536,53 +431550,70 @@ Array [
                       </div>
                     </div>
                     <div
+                      className="box2_horizontal box2_centered box2_centeredChildren"
                       style={
                         Object {
+                          "backgroundColor": "#ff4d61",
+                          "borderColor": "#FFFFFF",
+                          "borderRadius": 12,
+                          "borderStyle": "solid",
+                          "borderWidth": 3,
                           "bottom": -3,
+                          "height": 24,
+                          "overflow": "hidden",
                           "position": "absolute",
                           "right": 20,
+                          "width": 24,
                         }
                       }
                     >
-                      <span
-                        className="icon color_black_50OrWhite_75 icon-gen-iconfont-block"
-                        style={
-                          Object {
-                            "backgroundClip": "padding-box",
-                            "backgroundColor": "#ff4d61",
-                            "borderColor": "#FFFFFF",
-                            "borderRadius": 50,
-                            "borderStyle": "solid",
-                            "borderWidth": 3,
-                            "color": "#FFFFFF",
-                            "fontSize": 12,
-                            "padding": 3,
+                      <div>
+                        <span
+                          className="icon color_white_90_on_white icon-gen-iconfont-block"
+                          style={
+                            Object {
+                              "fontSize": 14,
+                              "position": "relative",
+                              "top": 1,
+                            }
                           }
-                        }
-                      />
+                        />
+                      </div>
                     </div>
                   </div>
                 </div>
                 <span
-                  className="text_HeaderBig lineClamp2 text_center"
+                  className="text_Header text_center"
                   style={
                     Object {
-                      "color": "rgba(0, 0, 0, 0.85)",
-                      "margin": 16,
+                      "paddingBottom": 8,
+                      "paddingLeft": 16,
+                      "paddingRight": 16,
+                      "paddingTop": 0,
                     }
                   }
                 >
-                  Kick chris, adamjspooner, and 4 others out of keybase_storybook?
+                  Kick 
+                  chris, adamjspooner, and 4 others
+                   out of 
+                  keybase_storybook
+                  ?
                 </span>
                 <div
-                  className="box2_vertical box2_centered"
+                  className="box2_vertical box2_fullWidth"
+                  style={
+                    Object {
+                      "paddingBottom": 0,
+                      "paddingLeft": 16,
+                      "paddingRight": 16,
+                      "paddingTop": 0,
+                    }
+                  }
                 >
                   <span
-                    className="text_Body"
+                    className="text_Body text_center"
                   >
-                    They will lose access to all the 
-                    keybase_storybook
-                     chats and folders, and they won’t be able to get back unless an admin invites them.
+                    They will lose access to all the team chats and folders, and they won’t be able to get back unless an admin invites them.
                   </span>
                   <div
                     className="box2_gap_vertical_small"
@@ -431597,6 +431628,7 @@ Array [
                         "flexDirection": "row",
                         "paddingBottom": 2,
                         "paddingTop": 2,
+                        "width": "100%",
                       }
                     }
                   >
@@ -431641,11 +431673,13 @@ Array [
                       >
                         <span
                           className="text_Body"
+                          style={
+                            Object {
+                              "flex": 1,
+                            }
+                          }
                         >
-                          Also kick them out of all 
-                          keybase_storybook
-                           subteams:
-                           
+                          Also kick them out of all subteams: 
                           <span
                             className="text_BodyBold"
                           >
@@ -432019,53 +432053,70 @@ Array [
                       </div>
                     </div>
                     <div
+                      className="box2_horizontal box2_centered box2_centeredChildren"
                       style={
                         Object {
+                          "backgroundColor": "#ff4d61",
+                          "borderColor": "#FFFFFF",
+                          "borderRadius": 12,
+                          "borderStyle": "solid",
+                          "borderWidth": 3,
                           "bottom": -3,
+                          "height": 24,
+                          "overflow": "hidden",
                           "position": "absolute",
                           "right": 0,
+                          "width": 24,
                         }
                       }
                     >
-                      <span
-                        className="icon color_black_50OrWhite_75 icon-gen-iconfont-block"
-                        style={
-                          Object {
-                            "backgroundClip": "padding-box",
-                            "backgroundColor": "#ff4d61",
-                            "borderColor": "#FFFFFF",
-                            "borderRadius": 50,
-                            "borderStyle": "solid",
-                            "borderWidth": 3,
-                            "color": "#FFFFFF",
-                            "fontSize": 12,
-                            "padding": 3,
+                      <div>
+                        <span
+                          className="icon color_white_90_on_white icon-gen-iconfont-block"
+                          style={
+                            Object {
+                              "fontSize": 14,
+                              "position": "relative",
+                              "top": 1,
+                            }
                           }
-                        }
-                      />
+                        />
+                      </div>
                     </div>
                   </div>
                 </div>
                 <span
-                  className="text_HeaderBig lineClamp2 text_center"
+                  className="text_Header text_center"
                   style={
                     Object {
-                      "color": "rgba(0, 0, 0, 0.85)",
-                      "margin": 16,
+                      "paddingBottom": 8,
+                      "paddingLeft": 16,
+                      "paddingRight": 16,
+                      "paddingTop": 0,
                     }
                   }
                 >
-                  Kick chris out of keybase_storybook?
+                  Kick 
+                  chris
+                   out of 
+                  keybase_storybook
+                  ?
                 </span>
                 <div
-                  className="box2_vertical box2_centered"
+                  className="box2_vertical box2_fullWidth"
+                  style={
+                    Object {
+                      "paddingBottom": 0,
+                      "paddingLeft": 16,
+                      "paddingRight": 16,
+                      "paddingTop": 0,
+                    }
+                  }
                 >
                   <span
-                    className="text_Body"
+                    className="text_Body text_center"
                   >
-                    They will lose access to all the 
-                    keybase_storybook
-                     chats and folders, and they won’t be able to get back unless an admin invites them.
+                    They will lose access to all the team chats and folders, and they won’t be able to get back unless an admin invites them.
                   </span>
                   <div
                     className="box2_gap_vertical_small"
@@ -432080,6 +432131,7 @@ Array [
                         "flexDirection": "row",
                         "paddingBottom": 2,
                         "paddingTop": 2,
+                        "width": "100%",
                       }
                     }
                   >
@@ -432124,11 +432176,13 @@ Array [
                       >
                         <span
                           className="text_Body"
+                          style={
+                            Object {
+                              "flex": 1,
+                            }
+                          }
                         >
-                          Also kick them out of all 
-                          keybase_storybook
-                           subteams:
-                           
+                          Also kick them out of all subteams: 
                           <span
                             className="text_BodyBold"
                           >
@@ -432833,41 +432887,51 @@ Array [
                     />
                   </div>
                   <div
+                    className="box2_horizontal box2_centered box2_centeredChildren"
                     style={
                       Object {
+                        "backgroundColor": "#ff4d61",
+                        "borderColor": "#FFFFFF",
+                        "borderRadius": 12,
+                        "borderStyle": "solid",
+                        "borderWidth": 3,
+                        "height": 24,
                         "marginRight": -46,
                         "marginTop": -20,
+                        "overflow": "hidden",
+                        "width": 24,
                         "zIndex": 1,
                       }
                     }
                   >
-                    <span
-                      className="icon color_black_50OrWhite_75 icon-gen-iconfont-leave"
-                      style={
-                        Object {
-                          "backgroundClip": "padding-box",
-                          "backgroundColor": "#ff4d61",
-                          "borderColor": "#FFFFFF",
-                          "borderRadius": 50,
-                          "borderStyle": "solid",
-                          "borderWidth": 3,
-                          "color": "#FFFFFF",
-                          "padding": 4,
+                    <div>
+                      <span
+                        className="icon color_white_90_on_white icon-gen-iconfont-leave"
+                        style={
+                          Object {
+                            "fontSize": 14,
+                            "position": "relative",
+                            "top": 1,
+                          }
                         }
-                      }
-                    />
+                      />
+                    </div>
                   </div>
                 </div>
                 <span
-                  className="text_HeaderBig lineClamp2 text_center"
+                  className="text_Header text_center"
                   style={
                     Object {
-                      "color": "rgba(0, 0, 0, 0.85)",
-                      "margin": 16,
+                      "paddingBottom": 0,
+                      "paddingLeft": 16,
+                      "paddingRight": 16,
+                      "paddingTop": 0,
                     }
                   }
                 >
-                  Leave keybase?
+                  Leave 
+                  keybase
+                  ?
                 </span>
                 <span
                   className="text_Body text_center"
@@ -432878,7 +432942,7 @@ Array [
                     }
                   }
                 >
-                  You will lose access to all the keybase chats and folders.
+                  You will lose access to all the team chats and folders.
                 </span>
                 <div
                   onClick={[Function]}
@@ -432888,6 +432952,7 @@ Array [
                       "cursor": "pointer",
                       "display": "flex",
                       "flexDirection": "row",
+                      "marginBottom": 16,
                       "marginLeft": 48,
                       "marginRight": 48,
                       "paddingBottom": 2,
@@ -433276,41 +433341,51 @@ Array [
                     />
                   </div>
                   <div
+                    className="box2_horizontal box2_centered box2_centeredChildren"
                     style={
                       Object {
+                        "backgroundColor": "#ff4d61",
+                        "borderColor": "#FFFFFF",
+                        "borderRadius": 12,
+                        "borderStyle": "solid",
+                        "borderWidth": 3,
+                        "height": 24,
                         "marginRight": -46,
                         "marginTop": -20,
+                        "overflow": "hidden",
+                        "width": 24,
                         "zIndex": 1,
                       }
                     }
                   >
-                    <span
-                      className="icon color_black_50OrWhite_75 icon-gen-iconfont-leave"
-                      style={
-                        Object {
-                          "backgroundClip": "padding-box",
-                          "backgroundColor": "#ff4d61",
-                          "borderColor": "#FFFFFF",
-                          "borderRadius": 50,
-                          "borderStyle": "solid",
-                          "borderWidth": 3,
-                          "color": "#FFFFFF",
-                          "padding": 4,
+                    <div>
+                      <span
+                        className="icon color_white_90_on_white icon-gen-iconfont-leave"
+                        style={
+                          Object {
+                            "fontSize": 14,
+                            "position": "relative",
+                            "top": 1,
+                          }
                         }
-                      }
-                    />
+                      />
+                    </div>
                   </div>
                 </div>
                 <span
-                  className="text_HeaderBig lineClamp2 text_center"
+                  className="text_Header text_center"
                   style={
                     Object {
-                      "color": "rgba(0, 0, 0, 0.85)",
-                      "margin": 16,
+                      "paddingBottom": 0,
+                      "paddingLeft": 16,
+                      "paddingRight": 16,
+                      "paddingTop": 0,
                     }
                   }
                 >
-                  Leave keybase?
+                  Leave 
+                  keybase
+                  ?
                 </span>
                 <span
                   className="text_Body text_center"
@@ -433321,7 +433396,7 @@ Array [
                     }
                   }
                 >
-                  You will lose access to all the keybase chats and folders, and you won’t be able to get back unless an admin invites you.
+                  You will lose access to all the team chats and folders, and you won’t be able to get back unless an admin invites you.
                 </span>
                 <div
                   onClick={[Function]}
@@ -433331,6 +433406,7 @@ Array [
                       "cursor": "pointer",
                       "display": "flex",
                       "flexDirection": "row",
+                      "marginBottom": 16,
                       "marginLeft": 48,
                       "marginRight": 48,
                       "paddingBottom": 2,

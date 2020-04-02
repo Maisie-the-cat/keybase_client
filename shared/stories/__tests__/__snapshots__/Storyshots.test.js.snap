@@ -325307,7 +325307,7 @@ Array [
 
 exports[`Storyshots Profile/WotAuthor Question1 1`] = `
 Array [
-  .emotion-0 {
+  .emotion-1 {
   -webkit-transition: background 0.1s ease-out;
   transition: background 0.1s ease-out;
   border-radius: 100%;
@@ -325319,6 +325319,26 @@ Array [
   position: relative;
   width: 14px;
   background-color: inherit;
+  border: solid 1px rgba(0,0,0,0.20);
+  opacity: 1;
+}
+
+.emotion-1:hover {
+  border: solid 1px #4C8EFF;
+}
+
+.emotion-0 {
+  -webkit-transition: background 0.1s ease-out;
+  transition: background 0.1s ease-out;
+  border-radius: 100%;
+  -webkit-flex: none;
+  -ms-flex: none;
+  flex: none;
+  height: 14px;
+  margin-right: 8px;
+  position: relative;
+  width: 14px;
+  background-color: #4C8EFF;
   border: solid 1px rgba(0,0,0,0.20);
   opacity: 1;
 }
@@ -325370,6 +325390,20 @@ Array [
           }
         }
       >
+        <div>
+          <span
+            className="icon color_white_90_on_white hover_color_white_40OrWhite_40 icon-gen-iconfont-close"
+            onClick={[Function]}
+            style={
+              Object {
+                "cursor": "pointer",
+                "padding": 8,
+                "position": "absolute",
+                "right": -32,
+              }
+            }
+          />
+        </div>
         <div
           onClick={[Function]}
           style={
@@ -325469,10 +325503,11 @@ Array [
               }
             >
               <div
-                className="box2_vertical box2_centered box2_alignSelf_stretch box2_alignItems_stretch"
+                className="box2_vertical box2_centered box2_alignSelf_stretch box2_alignItems_center"
                 style={
                   Object {
                     "backgroundColor": "#37BD99",
+                    "overflow": "hidden",
                   }
                 }
               >
@@ -325588,64 +325623,77 @@ Array [
                   }
                 />
                 <div
-                  onClick={[Function]}
+                  className="box2_vertical box2_centered box2_alignSelf_stretch"
                   style={
                     Object {
-                      "alignItems": "center",
-                      "cursor": "pointer",
-                      "display": "flex",
                       "flex": 1,
-                      "flexDirection": "row",
-                      "paddingBottom": 8,
-                      "paddingLeft": 16,
-                      "paddingTop": 8,
                     }
                   }
                 >
                   <div
-                    className="emotion-0"
-                    selected={false}
+                    className="box2_horizontal box2_centered box2_alignSelf_stretch box2_alignItems_center"
                   >
                     <div
+                      onClick={[Function]}
                       style={
                         Object {
-                          "border": "solid 3px #FFFFFF",
-                          "borderRadius": 100,
-                          "color": "#FFFFFF",
-                          "hoverColor": "#FFFFFF",
-                          "left": 3,
-                          "position": "absolute",
-                          "top": 3,
-                          "transition": "opacity 0.1s ease-out",
-                        }
-                      }
-                    />
-                  </div>
-                  <span
-                    className="text_Body"
-                    style={
-                      Object {
-                        "color": "rgba(0, 0, 0, 0.85)",
-                      }
-                    }
-                  >
-                    <span
-                      className="text_Body"
-                      style={
-                        Object {
+                          "alignItems": "center",
+                          "cursor": "pointer",
+                          "display": "flex",
                           "flex": 1,
+                          "flexDirection": "row",
+                          "paddingBottom": 8,
+                          "paddingLeft": 16,
+                          "paddingTop": 8,
                         }
                       }
                     >
-                      weijiekohyalenus
-                       told me their username 
-                      <span
-                        className="text_BodyBold"
+                      <div
+                        className="emotion-0"
+                        selected={true}
                       >
-                        in person
+                        <div
+                          style={
+                            Object {
+                              "border": "solid 3px #FFFFFF",
+                              "borderRadius": 100,
+                              "color": "#FFFFFF",
+                              "hoverColor": "#FFFFFF",
+                              "left": 3,
+                              "position": "absolute",
+                              "top": 3,
+                              "transition": "opacity 0.1s ease-out",
+                            }
+                          }
+                        />
+                      </div>
+                      <span
+                        className="text_Body"
+                        style={
+                          Object {
+                            "color": "rgba(0, 0, 0, 0.85)",
+                          }
+                        }
+                      >
+                        <span
+                          className="text_Body"
+                          style={
+                            Object {
+                              "flex": 1,
+                            }
+                          }
+                        >
+                          weijiekohyalenus
+                           told me their username 
+                          <span
+                            className="text_BodyBold"
+                          >
+                            in person
+                          </span>
+                        </span>
                       </span>
-                    </span>
-                  </span>
+                    </div>
+                  </div>
                 </div>
               </div>
               <div
@@ -325662,58 +325710,71 @@ Array [
                   }
                 />
                 <div
-                  onClick={[Function]}
+                  className="box2_vertical box2_centered box2_alignSelf_stretch"
                   style={
                     Object {
-                      "alignItems": "center",
-                      "cursor": "pointer",
-                      "display": "flex",
                       "flex": 1,
-                      "flexDirection": "row",
-                      "paddingBottom": 8,
-                      "paddingLeft": 16,
-                      "paddingTop": 8,
                     }
                   }
                 >
                   <div
-                    className="emotion-0"
-                    selected={false}
+                    className="box2_horizontal box2_centered box2_alignSelf_stretch box2_alignItems_center"
                   >
                     <div
+                      onClick={[Function]}
                       style={
                         Object {
-                          "border": "solid 3px #FFFFFF",
-                          "borderRadius": 100,
-                          "color": "#FFFFFF",
-                          "hoverColor": "#FFFFFF",
-                          "left": 3,
-                          "position": "absolute",
-                          "top": 3,
-                          "transition": "opacity 0.1s ease-out",
-                        }
-                      }
-                    />
-                  </div>
-                  <span
-                    className="text_Body"
-                    style={
-                      Object {
-                        "color": "rgba(0, 0, 0, 0.85)",
-                      }
-                    }
-                  >
-                    <span
-                      className="text_Body"
-                      style={
-                        Object {
+                          "alignItems": "center",
+                          "cursor": "pointer",
+                          "display": "flex",
                           "flex": 1,
+                          "flexDirection": "row",
+                          "paddingBottom": 8,
+                          "paddingLeft": 16,
+                          "paddingTop": 8,
                         }
                       }
                     >
-                      weijiekohyalenus told me their username over video
-                    </span>
-                  </span>
+                      <div
+                        className="emotion-1"
+                        selected={false}
+                      >
+                        <div
+                          style={
+                            Object {
+                              "border": "solid 3px #FFFFFF",
+                              "borderRadius": 100,
+                              "color": "#FFFFFF",
+                              "hoverColor": "#FFFFFF",
+                              "left": 3,
+                              "position": "absolute",
+                              "top": 3,
+                              "transition": "opacity 0.1s ease-out",
+                            }
+                          }
+                        />
+                      </div>
+                      <span
+                        className="text_Body"
+                        style={
+                          Object {
+                            "color": "rgba(0, 0, 0, 0.85)",
+                          }
+                        }
+                      >
+                        <span
+                          className="text_Body"
+                          style={
+                            Object {
+                              "flex": 1,
+                            }
+                          }
+                        >
+                          weijiekohyalenus told me their username over video
+                        </span>
+                      </span>
+                    </div>
+                  </div>
                 </div>
               </div>
               <div
@@ -325730,58 +325791,71 @@ Array [
                   }
                 />
                 <div
-                  onClick={[Function]}
+                  className="box2_vertical box2_centered box2_alignSelf_stretch"
                   style={
                     Object {
-                      "alignItems": "center",
-                      "cursor": "pointer",
-                      "display": "flex",
                       "flex": 1,
-                      "flexDirection": "row",
-                      "paddingBottom": 8,
-                      "paddingLeft": 16,
-                      "paddingTop": 8,
                     }
                   }
                 >
                   <div
-                    className="emotion-0"
-                    selected={false}
+                    className="box2_horizontal box2_centered box2_alignSelf_stretch box2_alignItems_center"
                   >
                     <div
+                      onClick={[Function]}
                       style={
                         Object {
-                          "border": "solid 3px #FFFFFF",
-                          "borderRadius": 100,
-                          "color": "#FFFFFF",
-                          "hoverColor": "#FFFFFF",
-                          "left": 3,
-                          "position": "absolute",
-                          "top": 3,
-                          "transition": "opacity 0.1s ease-out",
-                        }
-                      }
-                    />
-                  </div>
-                  <span
-                    className="text_Body"
-                    style={
-                      Object {
-                        "color": "rgba(0, 0, 0, 0.85)",
-                      }
-                    }
-                  >
-                    <span
-                      className="text_Body"
-                      style={
-                        Object {
+                          "alignItems": "center",
+                          "cursor": "pointer",
+                          "display": "flex",
                           "flex": 1,
+                          "flexDirection": "row",
+                          "paddingBottom": 8,
+                          "paddingLeft": 16,
+                          "paddingTop": 8,
                         }
                       }
                     >
-                      weijiekohyalenus told me their username over audio
-                    </span>
-                  </span>
+                      <div
+                        className="emotion-1"
+                        selected={false}
+                      >
+                        <div
+                          style={
+                            Object {
+                              "border": "solid 3px #FFFFFF",
+                              "borderRadius": 100,
+                              "color": "#FFFFFF",
+                              "hoverColor": "#FFFFFF",
+                              "left": 3,
+                              "position": "absolute",
+                              "top": 3,
+                              "transition": "opacity 0.1s ease-out",
+                            }
+                          }
+                        />
+                      </div>
+                      <span
+                        className="text_Body"
+                        style={
+                          Object {
+                            "color": "rgba(0, 0, 0, 0.85)",
+                          }
+                        }
+                      >
+                        <span
+                          className="text_Body"
+                          style={
+                            Object {
+                              "flex": 1,
+                            }
+                          }
+                        >
+                          weijiekohyalenus told me their username over audio
+                        </span>
+                      </span>
+                    </div>
+                  </div>
                 </div>
               </div>
               <div
@@ -325798,58 +325872,355 @@ Array [
                   }
                 />
                 <div
-                  onClick={[Function]}
+                  className="box2_vertical box2_centered box2_alignSelf_stretch"
                   style={
                     Object {
-                      "alignItems": "center",
-                      "cursor": "pointer",
-                      "display": "flex",
                       "flex": 1,
-                      "flexDirection": "row",
-                      "paddingBottom": 8,
-                      "paddingLeft": 16,
-                      "paddingTop": 8,
                     }
                   }
                 >
                   <div
-                    className="emotion-0"
-                    selected={false}
+                    className="box2_horizontal box2_centered box2_alignSelf_stretch box2_alignItems_center"
                   >
                     <div
+                      onClick={[Function]}
                       style={
                         Object {
-                          "border": "solid 3px #FFFFFF",
-                          "borderRadius": 100,
-                          "color": "#FFFFFF",
-                          "hoverColor": "#FFFFFF",
-                          "left": 3,
-                          "position": "absolute",
-                          "top": 3,
-                          "transition": "opacity 0.1s ease-out",
-                        }
-                      }
-                    />
-                  </div>
-                  <span
-                    className="text_Body"
-                    style={
-                      Object {
-                        "color": "rgba(0, 0, 0, 0.85)",
-                      }
-                    }
-                  >
-                    <span
-                      className="text_Body"
-                      style={
-                        Object {
+                          "alignItems": "center",
+                          "cursor": "pointer",
+                          "display": "flex",
                           "flex": 1,
+                          "flexDirection": "row",
+                          "paddingBottom": 8,
+                          "paddingLeft": 16,
+                          "paddingTop": 8,
                         }
                       }
                     >
-                      I know one of weijiekohyalenus's proofs
-                    </span>
-                  </span>
+                      <div
+                        className="emotion-1"
+                        selected={false}
+                      >
+                        <div
+                          style={
+                            Object {
+                              "border": "solid 3px #FFFFFF",
+                              "borderRadius": 100,
+                              "color": "#FFFFFF",
+                              "hoverColor": "#FFFFFF",
+                              "left": 3,
+                              "position": "absolute",
+                              "top": 3,
+                              "transition": "opacity 0.1s ease-out",
+                            }
+                          }
+                        />
+                      </div>
+                      <span
+                        className="text_Body"
+                        style={
+                          Object {
+                            "color": "rgba(0, 0, 0, 0.85)",
+                          }
+                        }
+                      >
+                        <span
+                          className="text_Body"
+                          style={
+                            Object {
+                              "flex": 1,
+                            }
+                          }
+                        >
+                          I know one of weijiekohyalenus's proofs
+                        </span>
+                      </span>
+                    </div>
+                  </div>
+                  <div
+                    className="box2_horizontal box2_centered box2_alignSelf_stretch box2_alignItems_center"
+                    style={
+                      Object {
+                        "marginLeft": 38,
+                        "marginRight": 16,
+                      }
+                    }
+                  >
+                    <div
+                      onClick={[Function]}
+                      style={
+                        Object {
+                          "alignItems": "flex-start",
+                          "display": "flex",
+                          "flexDirection": "row",
+                          "paddingBottom": 2,
+                          "paddingTop": 2,
+                        }
+                      }
+                    >
+                      <div
+                        style={
+                          Object {
+                            "backgroundColor": "#FFFFFF",
+                            "borderColor": "rgba(0, 0, 0, 0.10)",
+                            "borderRadius": 2,
+                            "borderStyle": "solid",
+                            "borderWidth": 1,
+                            "display": "flex",
+                            "flexDirection": "column",
+                            "flexShrink": 0,
+                            "height": 13,
+                            "justifyContent": "center",
+                            "marginRight": 8,
+                            "marginTop": 2,
+                            "position": "relative",
+                            "transition": "background 0.1s ease-out",
+                            "width": 13,
+                          }
+                        }
+                      >
+                        <span
+                          className="icon color_white_90_on_white icon-gen-iconfont-check"
+                          style={
+                            Object {
+                              "alignSelf": "center",
+                              "fontSize": 9,
+                              "opacity": 0,
+                              "transition": "opacity 0.1s ease-out",
+                            }
+                          }
+                        />
+                      </div>
+                      <div
+                        className="box2_vertical box2_centered"
+                      >
+                        <span
+                          className="text_Body"
+                        >
+                          <span
+                            className="text_Body"
+                          >
+                            cecileboucheron
+                            @
+                            twitter
+                          </span>
+                        </span>
+                      </div>
+                    </div>
+                  </div>
+                  <div
+                    className="box2_horizontal box2_centered box2_alignSelf_stretch box2_alignItems_center"
+                    style={
+                      Object {
+                        "marginLeft": 38,
+                        "marginRight": 16,
+                      }
+                    }
+                  >
+                    <div
+                      onClick={[Function]}
+                      style={
+                        Object {
+                          "alignItems": "flex-start",
+                          "display": "flex",
+                          "flexDirection": "row",
+                          "paddingBottom": 2,
+                          "paddingTop": 2,
+                        }
+                      }
+                    >
+                      <div
+                        style={
+                          Object {
+                            "backgroundColor": "#FFFFFF",
+                            "borderColor": "rgba(0, 0, 0, 0.10)",
+                            "borderRadius": 2,
+                            "borderStyle": "solid",
+                            "borderWidth": 1,
+                            "display": "flex",
+                            "flexDirection": "column",
+                            "flexShrink": 0,
+                            "height": 13,
+                            "justifyContent": "center",
+                            "marginRight": 8,
+                            "marginTop": 2,
+                            "position": "relative",
+                            "transition": "background 0.1s ease-out",
+                            "width": 13,
+                          }
+                        }
+                      >
+                        <span
+                          className="icon color_white_90_on_white icon-gen-iconfont-check"
+                          style={
+                            Object {
+                              "alignSelf": "center",
+                              "fontSize": 9,
+                              "opacity": 0,
+                              "transition": "opacity 0.1s ease-out",
+                            }
+                          }
+                        />
+                      </div>
+                      <div
+                        className="box2_vertical box2_centered"
+                      >
+                        <span
+                          className="text_Body"
+                        >
+                          <span
+                            className="text_Body"
+                          >
+                            cecileboucheron
+                            @
+                            reddit
+                          </span>
+                        </span>
+                      </div>
+                    </div>
+                  </div>
+                  <div
+                    className="box2_horizontal box2_centered box2_alignSelf_stretch box2_alignItems_center"
+                    style={
+                      Object {
+                        "marginLeft": 38,
+                        "marginRight": 16,
+                      }
+                    }
+                  >
+                    <div
+                      onClick={[Function]}
+                      style={
+                        Object {
+                          "alignItems": "flex-start",
+                          "display": "flex",
+                          "flexDirection": "row",
+                          "paddingBottom": 2,
+                          "paddingTop": 2,
+                        }
+                      }
+                    >
+                      <div
+                        style={
+                          Object {
+                            "backgroundColor": "#FFFFFF",
+                            "borderColor": "rgba(0, 0, 0, 0.10)",
+                            "borderRadius": 2,
+                            "borderStyle": "solid",
+                            "borderWidth": 1,
+                            "display": "flex",
+                            "flexDirection": "column",
+                            "flexShrink": 0,
+                            "height": 13,
+                            "justifyContent": "center",
+                            "marginRight": 8,
+                            "marginTop": 2,
+                            "position": "relative",
+                            "transition": "background 0.1s ease-out",
+                            "width": 13,
+                          }
+                        }
+                      >
+                        <span
+                          className="icon color_white_90_on_white icon-gen-iconfont-check"
+                          style={
+                            Object {
+                              "alignSelf": "center",
+                              "fontSize": 9,
+                              "opacity": 0,
+                              "transition": "opacity 0.1s ease-out",
+                            }
+                          }
+                        />
+                      </div>
+                      <div
+                        className="box2_vertical box2_centered"
+                      >
+                        <span
+                          className="text_Body"
+                        >
+                          <span
+                            className="text_Body"
+                          >
+                            75BHEBEGEBES
+                            @
+                            pgp
+                          </span>
+                        </span>
+                      </div>
+                    </div>
+                  </div>
+                  <div
+                    className="box2_horizontal box2_centered box2_alignSelf_stretch box2_alignItems_center"
+                    style={
+                      Object {
+                        "marginLeft": 38,
+                        "marginRight": 16,
+                      }
+                    }
+                  >
+                    <div
+                      onClick={[Function]}
+                      style={
+                        Object {
+                          "alignItems": "flex-start",
+                          "display": "flex",
+                          "flexDirection": "row",
+                          "paddingBottom": 2,
+                          "paddingTop": 2,
+                        }
+                      }
+                    >
+                      <div
+                        style={
+                          Object {
+                            "backgroundColor": "#FFFFFF",
+                            "borderColor": "rgba(0, 0, 0, 0.10)",
+                            "borderRadius": 2,
+                            "borderStyle": "solid",
+                            "borderWidth": 1,
+                            "display": "flex",
+                            "flexDirection": "column",
+                            "flexShrink": 0,
+                            "height": 13,
+                            "justifyContent": "center",
+                            "marginRight": 8,
+                            "marginTop": 2,
+                            "position": "relative",
+                            "transition": "background 0.1s ease-out",
+                            "width": 13,
+                          }
+                        }
+                      >
+                        <span
+                          className="icon color_white_90_on_white icon-gen-iconfont-check"
+                          style={
+                            Object {
+                              "alignSelf": "center",
+                              "fontSize": 9,
+                              "opacity": 0,
+                              "transition": "opacity 0.1s ease-out",
+                            }
+                          }
+                        />
+                      </div>
+                      <div
+                        className="box2_vertical box2_centered"
+                      >
+                        <span
+                          className="text_Body"
+                        >
+                          <span
+                            className="text_Body"
+                          >
+                            web.site
+                            @
+                            web
+                          </span>
+                        </span>
+                      </div>
+                    </div>
+                  </div>
                 </div>
               </div>
               <div
@@ -325866,58 +326237,71 @@ Array [
                   }
                 />
                 <div
-                  onClick={[Function]}
+                  className="box2_vertical box2_centered box2_alignSelf_stretch"
                   style={
                     Object {
-                      "alignItems": "center",
-                      "cursor": "pointer",
-                      "display": "flex",
                       "flex": 1,
-                      "flexDirection": "row",
-                      "paddingBottom": 8,
-                      "paddingLeft": 16,
-                      "paddingTop": 8,
                     }
                   }
                 >
                   <div
-                    className="emotion-0"
-                    selected={false}
+                    className="box2_horizontal box2_centered box2_alignSelf_stretch box2_alignItems_center"
                   >
                     <div
+                      onClick={[Function]}
                       style={
                         Object {
-                          "border": "solid 3px #FFFFFF",
-                          "borderRadius": 100,
-                          "color": "#FFFFFF",
-                          "hoverColor": "#FFFFFF",
-                          "left": 3,
-                          "position": "absolute",
-                          "top": 3,
-                          "transition": "opacity 0.1s ease-out",
-                        }
-                      }
-                    />
-                  </div>
-                  <span
-                    className="text_Body"
-                    style={
-                      Object {
-                        "color": "rgba(0, 0, 0, 0.85)",
-                      }
-                    }
-                  >
-                    <span
-                      className="text_Body"
-                      style={
-                        Object {
+                          "alignItems": "center",
+                          "cursor": "pointer",
+                          "display": "flex",
                           "flex": 1,
+                          "flexDirection": "row",
+                          "paddingBottom": 8,
+                          "paddingLeft": 16,
+                          "paddingTop": 8,
                         }
                       }
                     >
-                      weijiekohyalenus texted me their username
-                    </span>
-                  </span>
+                      <div
+                        className="emotion-1"
+                        selected={false}
+                      >
+                        <div
+                          style={
+                            Object {
+                              "border": "solid 3px #FFFFFF",
+                              "borderRadius": 100,
+                              "color": "#FFFFFF",
+                              "hoverColor": "#FFFFFF",
+                              "left": 3,
+                              "position": "absolute",
+                              "top": 3,
+                              "transition": "opacity 0.1s ease-out",
+                            }
+                          }
+                        />
+                      </div>
+                      <span
+                        className="text_Body"
+                        style={
+                          Object {
+                            "color": "rgba(0, 0, 0, 0.85)",
+                          }
+                        }
+                      >
+                        <span
+                          className="text_Body"
+                          style={
+                            Object {
+                              "flex": 1,
+                            }
+                          }
+                        >
+                          weijiekohyalenus texted me their username
+                        </span>
+                      </span>
+                    </div>
+                  </div>
                 </div>
               </div>
               <div
@@ -325934,58 +326318,71 @@ Array [
                   }
                 />
                 <div
-                  onClick={[Function]}
+                  className="box2_vertical box2_centered box2_alignSelf_stretch"
                   style={
                     Object {
-                      "alignItems": "center",
-                      "cursor": "pointer",
-                      "display": "flex",
                       "flex": 1,
-                      "flexDirection": "row",
-                      "paddingBottom": 8,
-                      "paddingLeft": 16,
-                      "paddingTop": 8,
                     }
                   }
                 >
                   <div
-                    className="emotion-0"
-                    selected={false}
+                    className="box2_horizontal box2_centered box2_alignSelf_stretch box2_alignItems_center"
                   >
                     <div
+                      onClick={[Function]}
                       style={
                         Object {
-                          "border": "solid 3px #FFFFFF",
-                          "borderRadius": 100,
-                          "color": "#FFFFFF",
-                          "hoverColor": "#FFFFFF",
-                          "left": 3,
-                          "position": "absolute",
-                          "top": 3,
-                          "transition": "opacity 0.1s ease-out",
-                        }
-                      }
-                    />
-                  </div>
-                  <span
-                    className="text_Body"
-                    style={
-                      Object {
-                        "color": "rgba(0, 0, 0, 0.85)",
-                      }
-                    }
-                  >
-                    <span
-                      className="text_Body"
-                      style={
-                        Object {
+                          "alignItems": "center",
+                          "cursor": "pointer",
+                          "display": "flex",
                           "flex": 1,
+                          "flexDirection": "row",
+                          "paddingBottom": 8,
+                          "paddingLeft": 16,
+                          "paddingTop": 8,
                         }
                       }
                     >
-                      We are longtime Keybase friends
-                    </span>
-                  </span>
+                      <div
+                        className="emotion-1"
+                        selected={false}
+                      >
+                        <div
+                          style={
+                            Object {
+                              "border": "solid 3px #FFFFFF",
+                              "borderRadius": 100,
+                              "color": "#FFFFFF",
+                              "hoverColor": "#FFFFFF",
+                              "left": 3,
+                              "position": "absolute",
+                              "top": 3,
+                              "transition": "opacity 0.1s ease-out",
+                            }
+                          }
+                        />
+                      </div>
+                      <span
+                        className="text_Body"
+                        style={
+                          Object {
+                            "color": "rgba(0, 0, 0, 0.85)",
+                          }
+                        }
+                      >
+                        <span
+                          className="text_Body"
+                          style={
+                            Object {
+                              "flex": 1,
+                            }
+                          }
+                        >
+                          We are longtime Keybase friends
+                        </span>
+                      </span>
+                    </div>
+                  </div>
                 </div>
               </div>
               <div
@@ -326002,58 +326399,71 @@ Array [
                   }
                 />
                 <div
-                  onClick={[Function]}
+                  className="box2_vertical box2_centered box2_alignSelf_stretch"
                   style={
                     Object {
-                      "alignItems": "center",
-                      "cursor": "pointer",
-                      "display": "flex",
                       "flex": 1,
-                      "flexDirection": "row",
-                      "paddingBottom": 8,
-                      "paddingLeft": 16,
-                      "paddingTop": 8,
                     }
                   }
                 >
                   <div
-                    className="emotion-0"
-                    selected={false}
+                    className="box2_horizontal box2_centered box2_alignSelf_stretch box2_alignItems_center"
                   >
                     <div
+                      onClick={[Function]}
                       style={
                         Object {
-                          "border": "solid 3px #FFFFFF",
-                          "borderRadius": 100,
-                          "color": "#FFFFFF",
-                          "hoverColor": "#FFFFFF",
-                          "left": 3,
-                          "position": "absolute",
-                          "top": 3,
-                          "transition": "opacity 0.1s ease-out",
-                        }
-                      }
-                    />
-                  </div>
-                  <span
-                    className="text_Body"
-                    style={
-                      Object {
-                        "color": "rgba(0, 0, 0, 0.85)",
-                      }
-                    }
-                  >
-                    <span
-                      className="text_Body"
-                      style={
-                        Object {
+                          "alignItems": "center",
+                          "cursor": "pointer",
+                          "display": "flex",
                           "flex": 1,
+                          "flexDirection": "row",
+                          "paddingBottom": 8,
+                          "paddingLeft": 16,
+                          "paddingTop": 8,
                         }
                       }
                     >
-                      Other
-                    </span>
-                  </span>
+                      <div
+                        className="emotion-1"
+                        selected={false}
+                      >
+                        <div
+                          style={
+                            Object {
+                              "border": "solid 3px #FFFFFF",
+                              "borderRadius": 100,
+                              "color": "#FFFFFF",
+                              "hoverColor": "#FFFFFF",
+                              "left": 3,
+                              "position": "absolute",
+                              "top": 3,
+                              "transition": "opacity 0.1s ease-out",
+                            }
+                          }
+                        />
+                      </div>
+                      <span
+                        className="text_Body"
+                        style={
+                          Object {
+                            "color": "rgba(0, 0, 0, 0.85)",
+                          }
+                        }
+                      >
+                        <span
+                          className="text_Body"
+                          style={
+                            Object {
+                              "flex": 1,
+                            }
+                          }
+                        >
+                          Other
+                        </span>
+                      </span>
+                    </div>
+                  </div>
                 </div>
               </div>
             </div>
@@ -326183,7 +326593,7 @@ Array [
 
 exports[`Storyshots Profile/WotAuthor Question1 error 1`] = `
 Array [
-  .emotion-0 {
+  .emotion-1 {
   -webkit-transition: background 0.1s ease-out;
   transition: background 0.1s ease-out;
   border-radius: 100%;
@@ -326195,6 +326605,26 @@ Array [
   position: relative;
   width: 14px;
   background-color: inherit;
+  border: solid 1px rgba(0,0,0,0.20);
+  opacity: 1;
+}
+
+.emotion-1:hover {
+  border: solid 1px #4C8EFF;
+}
+
+.emotion-0 {
+  -webkit-transition: background 0.1s ease-out;
+  transition: background 0.1s ease-out;
+  border-radius: 100%;
+  -webkit-flex: none;
+  -ms-flex: none;
+  flex: none;
+  height: 14px;
+  margin-right: 8px;
+  position: relative;
+  width: 14px;
+  background-color: #4C8EFF;
   border: solid 1px rgba(0,0,0,0.20);
   opacity: 1;
 }
@@ -326246,6 +326676,20 @@ Array [
           }
         }
       >
+        <div>
+          <span
+            className="icon color_white_90_on_white hover_color_white_40OrWhite_40 icon-gen-iconfont-close"
+            onClick={[Function]}
+            style={
+              Object {
+                "cursor": "pointer",
+                "padding": 8,
+                "position": "absolute",
+                "right": -32,
+              }
+            }
+          />
+        </div>
         <div
           onClick={[Function]}
           style={
@@ -326390,10 +326834,11 @@ Array [
               }
             >
               <div
-                className="box2_vertical box2_centered box2_alignSelf_stretch box2_alignItems_stretch"
+                className="box2_vertical box2_centered box2_alignSelf_stretch box2_alignItems_center"
                 style={
                   Object {
                     "backgroundColor": "#37BD99",
+                    "overflow": "hidden",
                   }
                 }
               >
@@ -326509,64 +326954,77 @@ Array [
                   }
                 />
                 <div
-                  onClick={[Function]}
+                  className="box2_vertical box2_centered box2_alignSelf_stretch"
                   style={
                     Object {
-                      "alignItems": "center",
-                      "cursor": "pointer",
-                      "display": "flex",
                       "flex": 1,
-                      "flexDirection": "row",
-                      "paddingBottom": 8,
-                      "paddingLeft": 16,
-                      "paddingTop": 8,
                     }
                   }
                 >
                   <div
-                    className="emotion-0"
-                    selected={false}
+                    className="box2_horizontal box2_centered box2_alignSelf_stretch box2_alignItems_center"
                   >
                     <div
+                      onClick={[Function]}
                       style={
                         Object {
-                          "border": "solid 3px #FFFFFF",
-                          "borderRadius": 100,
-                          "color": "#FFFFFF",
-                          "hoverColor": "#FFFFFF",
-                          "left": 3,
-                          "position": "absolute",
-                          "top": 3,
-                          "transition": "opacity 0.1s ease-out",
-                        }
-                      }
-                    />
-                  </div>
-                  <span
-                    className="text_Body"
-                    style={
-                      Object {
-                        "color": "rgba(0, 0, 0, 0.85)",
-                      }
-                    }
-                  >
-                    <span
-                      className="text_Body"
-                      style={
-                        Object {
+                          "alignItems": "center",
+                          "cursor": "pointer",
+                          "display": "flex",
                           "flex": 1,
+                          "flexDirection": "row",
+                          "paddingBottom": 8,
+                          "paddingLeft": 16,
+                          "paddingTop": 8,
                         }
                       }
                     >
-                      weijiekohyalenus
-                       told me their username 
-                      <span
-                        className="text_BodyBold"
+                      <div
+                        className="emotion-0"
+                        selected={true}
                       >
-                        in person
+                        <div
+                          style={
+                            Object {
+                              "border": "solid 3px #FFFFFF",
+                              "borderRadius": 100,
+                              "color": "#FFFFFF",
+                              "hoverColor": "#FFFFFF",
+                              "left": 3,
+                              "position": "absolute",
+                              "top": 3,
+                              "transition": "opacity 0.1s ease-out",
+                            }
+                          }
+                        />
+                      </div>
+                      <span
+                        className="text_Body"
+                        style={
+                          Object {
+                            "color": "rgba(0, 0, 0, 0.85)",
+                          }
+                        }
+                      >
+                        <span
+                          className="text_Body"
+                          style={
+                            Object {
+                              "flex": 1,
+                            }
+                          }
+                        >
+                          weijiekohyalenus
+                           told me their username 
+                          <span
+                            className="text_BodyBold"
+                          >
+                            in person
+                          </span>
+                        </span>
                       </span>
-                    </span>
-                  </span>
+                    </div>
+                  </div>
                 </div>
               </div>
               <div
@@ -326583,58 +327041,71 @@ Array [
                   }
                 />
                 <div
-                  onClick={[Function]}
+                  className="box2_vertical box2_centered box2_alignSelf_stretch"
                   style={
                     Object {
-                      "alignItems": "center",
-                      "cursor": "pointer",
-                      "display": "flex",
                       "flex": 1,
-                      "flexDirection": "row",
-                      "paddingBottom": 8,
-                      "paddingLeft": 16,
-                      "paddingTop": 8,
                     }
                   }
                 >
                   <div
-                    className="emotion-0"
-                    selected={false}
+                    className="box2_horizontal box2_centered box2_alignSelf_stretch box2_alignItems_center"
                   >
                     <div
+                      onClick={[Function]}
                       style={
                         Object {
-                          "border": "solid 3px #FFFFFF",
-                          "borderRadius": 100,
-                          "color": "#FFFFFF",
-                          "hoverColor": "#FFFFFF",
-                          "left": 3,
-                          "position": "absolute",
-                          "top": 3,
-                          "transition": "opacity 0.1s ease-out",
-                        }
-                      }
-                    />
-                  </div>
-                  <span
-                    className="text_Body"
-                    style={
-                      Object {
-                        "color": "rgba(0, 0, 0, 0.85)",
-                      }
-                    }
-                  >
-                    <span
-                      className="text_Body"
-                      style={
-                        Object {
+                          "alignItems": "center",
+                          "cursor": "pointer",
+                          "display": "flex",
                           "flex": 1,
+                          "flexDirection": "row",
+                          "paddingBottom": 8,
+                          "paddingLeft": 16,
+                          "paddingTop": 8,
                         }
                       }
                     >
-                      weijiekohyalenus told me their username over video
-                    </span>
-                  </span>
+                      <div
+                        className="emotion-1"
+                        selected={false}
+                      >
+                        <div
+                          style={
+                            Object {
+                              "border": "solid 3px #FFFFFF",
+                              "borderRadius": 100,
+                              "color": "#FFFFFF",
+                              "hoverColor": "#FFFFFF",
+                              "left": 3,
+                              "position": "absolute",
+                              "top": 3,
+                              "transition": "opacity 0.1s ease-out",
+                            }
+                          }
+                        />
+                      </div>
+                      <span
+                        className="text_Body"
+                        style={
+                          Object {
+                            "color": "rgba(0, 0, 0, 0.85)",
+                          }
+                        }
+                      >
+                        <span
+                          className="text_Body"
+                          style={
+                            Object {
+                              "flex": 1,
+                            }
+                          }
+                        >
+                          weijiekohyalenus told me their username over video
+                        </span>
+                      </span>
+                    </div>
+                  </div>
                 </div>
               </div>
               <div
@@ -326651,58 +327122,71 @@ Array [
                   }
                 />
                 <div
-                  onClick={[Function]}
+                  className="box2_vertical box2_centered box2_alignSelf_stretch"
                   style={
                     Object {
-                      "alignItems": "center",
-                      "cursor": "pointer",
-                      "display": "flex",
                       "flex": 1,
-                      "flexDirection": "row",
-                      "paddingBottom": 8,
-                      "paddingLeft": 16,
-                      "paddingTop": 8,
                     }
                   }
                 >
                   <div
-                    className="emotion-0"
-                    selected={false}
+                    className="box2_horizontal box2_centered box2_alignSelf_stretch box2_alignItems_center"
                   >
                     <div
+                      onClick={[Function]}
                       style={
                         Object {
-                          "border": "solid 3px #FFFFFF",
-                          "borderRadius": 100,
-                          "color": "#FFFFFF",
-                          "hoverColor": "#FFFFFF",
-                          "left": 3,
-                          "position": "absolute",
-                          "top": 3,
-                          "transition": "opacity 0.1s ease-out",
-                        }
-                      }
-                    />
-                  </div>
-                  <span
-                    className="text_Body"
-                    style={
-                      Object {
-                        "color": "rgba(0, 0, 0, 0.85)",
-                      }
-                    }
-                  >
-                    <span
-                      className="text_Body"
-                      style={
-                        Object {
+                          "alignItems": "center",
+                          "cursor": "pointer",
+                          "display": "flex",
                           "flex": 1,
+                          "flexDirection": "row",
+                          "paddingBottom": 8,
+                          "paddingLeft": 16,
+                          "paddingTop": 8,
                         }
                       }
                     >
-                      weijiekohyalenus told me their username over audio
-                    </span>
-                  </span>
+                      <div
+                        className="emotion-1"
+                        selected={false}
+                      >
+                        <div
+                          style={
+                            Object {
+                              "border": "solid 3px #FFFFFF",
+                              "borderRadius": 100,
+                              "color": "#FFFFFF",
+                              "hoverColor": "#FFFFFF",
+                              "left": 3,
+                              "position": "absolute",
+                              "top": 3,
+                              "transition": "opacity 0.1s ease-out",
+                            }
+                          }
+                        />
+                      </div>
+                      <span
+                        className="text_Body"
+                        style={
+                          Object {
+                            "color": "rgba(0, 0, 0, 0.85)",
+                          }
+                        }
+                      >
+                        <span
+                          className="text_Body"
+                          style={
+                            Object {
+                              "flex": 1,
+                            }
+                          }
+                        >
+                          weijiekohyalenus told me their username over audio
+                        </span>
+                      </span>
+                    </div>
+                  </div>
                 </div>
               </div>
               <div
@@ -326719,58 +327203,355 @@ Array [
                   }
                 />
                 <div
-                  onClick={[Function]}
+                  className="box2_vertical box2_centered box2_alignSelf_stretch"
                   style={
                     Object {
-                      "alignItems": "center",
-                      "cursor": "pointer",
-                      "display": "flex",
                       "flex": 1,
-                      "flexDirection": "row",
-                      "paddingBottom": 8,
-                      "paddingLeft": 16,
-                      "paddingTop": 8,
                     }
                   }
                 >
                   <div
-                    className="emotion-0"
-                    selected={false}
+                    className="box2_horizontal box2_centered box2_alignSelf_stretch box2_alignItems_center"
                   >
                     <div
+                      onClick={[Function]}
                       style={
                         Object {
-                          "border": "solid 3px #FFFFFF",
-                          "borderRadius": 100,
-                          "color": "#FFFFFF",
-                          "hoverColor": "#FFFFFF",
-                          "left": 3,
-                          "position": "absolute",
-                          "top": 3,
-                          "transition": "opacity 0.1s ease-out",
-                        }
-                      }
-                    />
-                  </div>
-                  <span
-                    className="text_Body"
-                    style={
-                      Object {
-                        "color": "rgba(0, 0, 0, 0.85)",
-                      }
-                    }
-                  >
-                    <span
-                      className="text_Body"
-                      style={
-                        Object {
+                          "alignItems": "center",
+                          "cursor": "pointer",
+                          "display": "flex",
                           "flex": 1,
+                          "flexDirection": "row",
+                          "paddingBottom": 8,
+                          "paddingLeft": 16,
+                          "paddingTop": 8,
                         }
                       }
                     >
-                      I know one of weijiekohyalenus's proofs
-                    </span>
-                  </span>
+                      <div
+                        className="emotion-1"
+                        selected={false}
+                      >
+                        <div
+                          style={
+                            Object {
+                              "border": "solid 3px #FFFFFF",
+                              "borderRadius": 100,
+                              "color": "#FFFFFF",
+                              "hoverColor": "#FFFFFF",
+                              "left": 3,
+                              "position": "absolute",
+                              "top": 3,
+                              "transition": "opacity 0.1s ease-out",
+                            }
+                          }
+                        />
+                      </div>
+                      <span
+                        className="text_Body"
+                        style={
+                          Object {
+                            "color": "rgba(0, 0, 0, 0.85)",
+                          }
+                        }
+                      >
+                        <span
+                          className="text_Body"
+                          style={
+                            Object {
+                              "flex": 1,
+                            }
+                          }
+                        >
+                          I know one of weijiekohyalenus's proofs
+                        </span>
+                      </span>
+                    </div>
+                  </div>
+                  <div
+                    className="box2_horizontal box2_centered box2_alignSelf_stretch box2_alignItems_center"
+                    style={
+                      Object {
+                        "marginLeft": 38,
+                        "marginRight": 16,
+                      }
+                    }
+                  >
+                    <div
+                      onClick={[Function]}
+                      style={
+                        Object {
+                          "alignItems": "flex-start",
+                          "display": "flex",
+                          "flexDirection": "row",
+                          "paddingBottom": 2,
+                          "paddingTop": 2,
+                        }
+                      }
+                    >
+                      <div
+                        style={
+                          Object {
+                            "backgroundColor": "#FFFFFF",
+                            "borderColor": "rgba(0, 0, 0, 0.10)",
+                            "borderRadius": 2,
+                            "borderStyle": "solid",
+                            "borderWidth": 1,
+                            "display": "flex",
+                            "flexDirection": "column",
+                            "flexShrink": 0,
+                            "height": 13,
+                            "justifyContent": "center",
+                            "marginRight": 8,
+                            "marginTop": 2,
+                            "position": "relative",
+                            "transition": "background 0.1s ease-out",
+                            "width": 13,
+                          }
+                        }
+                      >
+                        <span
+                          className="icon color_white_90_on_white icon-gen-iconfont-check"
+                          style={
+                            Object {
+                              "alignSelf": "center",
+                              "fontSize": 9,
+                              "opacity": 0,
+                              "transition": "opacity 0.1s ease-out",
+                            }
+                          }
+                        />
+                      </div>
+                      <div
+                        className="box2_vertical box2_centered"
+                      >
+                        <span
+                          className="text_Body"
+                        >
+                          <span
+                            className="text_Body"
+                          >
+                            cecileboucheron
+                            @
+                            twitter
+                          </span>
+                        </span>
+                      </div>
+                    </div>
+                  </div>
+                  <div
+                    className="box2_horizontal box2_centered box2_alignSelf_stretch box2_alignItems_center"
+                    style={
+                      Object {
+                        "marginLeft": 38,
+                        "marginRight": 16,
+                      }
+                    }
+                  >
+                    <div
+                      onClick={[Function]}
+                      style={
+                        Object {
+                          "alignItems": "flex-start",
+                          "display": "flex",
+                          "flexDirection": "row",
+                          "paddingBottom": 2,
+                          "paddingTop": 2,
+                        }
+                      }
+                    >
+                      <div
+                        style={
+                          Object {
+                            "backgroundColor": "#FFFFFF",
+                            "borderColor": "rgba(0, 0, 0, 0.10)",
+                            "borderRadius": 2,
+                            "borderStyle": "solid",
+                            "borderWidth": 1,
+                            "display": "flex",
+                            "flexDirection": "column",
+                            "flexShrink": 0,
+                            "height": 13,
+                            "justifyContent": "center",
+                            "marginRight": 8,
+                            "marginTop": 2,
+                            "position": "relative",
+                            "transition": "background 0.1s ease-out",
+                            "width": 13,
+                          }
+                        }
+                      >
+                        <span
+                          className="icon color_white_90_on_white icon-gen-iconfont-check"
+                          style={
+                            Object {
+                              "alignSelf": "center",
+                              "fontSize": 9,
+                              "opacity": 0,
+                              "transition": "opacity 0.1s ease-out",
+                            }
+                          }
+                        />
+                      </div>
+                      <div
+                        className="box2_vertical box2_centered"
+                      >
+                        <span
+                          className="text_Body"
+                        >
+                          <span
+                            className="text_Body"
+                          >
+                            cecileboucheron
+                            @
+                            reddit
+                          </span>
+                        </span>
+                      </div>
+                    </div>
+                  </div>
+                  <div
+                    className="box2_horizontal box2_centered box2_alignSelf_stretch box2_alignItems_center"
+                    style={
+                      Object {
+                        "marginLeft": 38,
+                        "marginRight": 16,
+                      }
+                    }
+                  >
+                    <div
+                      onClick={[Function]}
+                      style={
+                        Object {
+                          "alignItems": "flex-start",
+                          "display": "flex",
+                          "flexDirection": "row",
+                          "paddingBottom": 2,
+                          "paddingTop": 2,
+                        }
+                      }
+                    >
+                      <div
+                        style={
+                          Object {
+                            "backgroundColor": "#FFFFFF",
+                            "borderColor": "rgba(0, 0, 0, 0.10)",
+                            "borderRadius": 2,
+                            "borderStyle": "solid",
+                            "borderWidth": 1,
+                            "display": "flex",
+                            "flexDirection": "column",
+                            "flexShrink": 0,
+                            "height": 13,
+                            "justifyContent": "center",
+                            "marginRight": 8,
+                            "marginTop": 2,
+                            "position": "relative",
+                            "transition": "background 0.1s ease-out",
+                            "width": 13,
+                          }
+                        }
+                      >
+                        <span
+                          className="icon color_white_90_on_white icon-gen-iconfont-check"
+                          style={
+                            Object {
+                              "alignSelf": "center",
+                              "fontSize": 9,
+                              "opacity": 0,
+                              "transition": "opacity 0.1s ease-out",
+                            }
+                          }
+                        />
+                      </div>
+                      <div
+                        className="box2_vertical box2_centered"
+                      >
+                        <span
+                          className="text_Body"
+                        >
+                          <span
+                            className="text_Body"
+                          >
+                            75BHEBEGEBES
+                            @
+                            pgp
+                          </span>
+                        </span>
+                      </div>
+                    </div>
+                  </div>
+                  <div
+                    className="box2_horizontal box2_centered box2_alignSelf_stretch box2_alignItems_center"
+                    style={
+                      Object {
+                        "marginLeft": 38,
+                        "marginRight": 16,
+                      }
+                    }
+                  >
+                    <div
+                      onClick={[Function]}
+                      style={
+                        Object {
+                          "alignItems": "flex-start",
+                          "display": "flex",
+                          "flexDirection": "row",
+                          "paddingBottom": 2,
+                          "paddingTop": 2,
+                        }
+                      }
+                    >
+                      <div
+                        style={
+                          Object {
+                            "backgroundColor": "#FFFFFF",
+                            "borderColor": "rgba(0, 0, 0, 0.10)",
+                            "borderRadius": 2,
+                            "borderStyle": "solid",
+                            "borderWidth": 1,
+                            "display": "flex",
+                            "flexDirection": "column",
+                            "flexShrink": 0,
+                            "height": 13,
+                            "justifyContent": "center",
+                            "marginRight": 8,
+                            "marginTop": 2,
+                            "position": "relative",
+                            "transition": "background 0.1s ease-out",
+                            "width": 13,
+                          }
+                        }
+                      >
+                        <span
+                          className="icon color_white_90_on_white icon-gen-iconfont-check"
+                          style={
+                            Object {
+                              "alignSelf": "center",
+                              "fontSize": 9,
+                              "opacity": 0,
+                              "transition": "opacity 0.1s ease-out",
+                            }
+                          }
+                        />
+                      </div>
+                      <div
+                        className="box2_vertical box2_centered"
+                      >
+                        <span
+                          className="text_Body"
+                        >
+                          <span
+                            className="text_Body"
+                          >
+                            web.site
+                            @
+                            web
+                          </span>
+                        </span>
+                      </div>
+                    </div>
+                  </div>
                 </div>
               </div>
               <div
@@ -326787,58 +327568,71 @@ Array [
                   }
                 />
                 <div
-                  onClick={[Function]}
+                  className="box2_vertical box2_centered box2_alignSelf_stretch"
                   style={
                     Object {
-                      "alignItems": "center",
-                      "cursor": "pointer",
-                      "display": "flex",
                       "flex": 1,
-                      "flexDirection": "row",
-                      "paddingBottom": 8,
-                      "paddingLeft": 16,
-                      "paddingTop": 8,
                     }
                   }
                 >
                   <div
-                    className="emotion-0"
-                    selected={false}
+                    className="box2_horizontal box2_centered box2_alignSelf_stretch box2_alignItems_center"
                   >
                     <div
+                      onClick={[Function]}
                       style={
                         Object {
-                          "border": "solid 3px #FFFFFF",
-                          "borderRadius": 100,
-                          "color": "#FFFFFF",
-                          "hoverColor": "#FFFFFF",
-                          "left": 3,
-                          "position": "absolute",
-                          "top": 3,
-                          "transition": "opacity 0.1s ease-out",
-                        }
-                      }
-                    />
-                  </div>
-                  <span
-                    className="text_Body"
-                    style={
-                      Object {
-                        "color": "rgba(0, 0, 0, 0.85)",
-                      }
-                    }
-                  >
-                    <span
-                      className="text_Body"
-                      style={
-                        Object {
+                          "alignItems": "center",
+                          "cursor": "pointer",
+                          "display": "flex",
                           "flex": 1,
+                          "flexDirection": "row",
+                          "paddingBottom": 8,
+                          "paddingLeft": 16,
+                          "paddingTop": 8,
                         }
                       }
                     >
-                      weijiekohyalenus texted me their username
-                    </span>
-                  </span>
+                      <div
+                        className="emotion-1"
+                        selected={false}
+                      >
+                        <div
+                          style={
+                            Object {
+                              "border": "solid 3px #FFFFFF",
+                              "borderRadius": 100,
+                              "color": "#FFFFFF",
+                              "hoverColor": "#FFFFFF",
+                              "left": 3,
+                              "position": "absolute",
+                              "top": 3,
+                              "transition": "opacity 0.1s ease-out",
+                            }
+                          }
+                        />
+                      </div>
+                      <span
+                        className="text_Body"
+                        style={
+                          Object {
+                            "color": "rgba(0, 0, 0, 0.85)",
+                          }
+                        }
+                      >
+                        <span
+                          className="text_Body"
+                          style={
+                            Object {
+                              "flex": 1,
+                            }
+                          }
+                        >
+                          weijiekohyalenus texted me their username
+                        </span>
+                      </span>
+                    </div>
+                  </div>
                 </div>
               </div>
               <div
@@ -326855,58 +327649,71 @@ Array [
                   }
                 />
                 <div
-                  onClick={[Function]}
+                  className="box2_vertical box2_centered box2_alignSelf_stretch"
                   style={
                     Object {
-                      "alignItems": "center",
-                      "cursor": "pointer",
-                      "display": "flex",
                       "flex": 1,
-                      "flexDirection": "row",
-                      "paddingBottom": 8,
-                      "paddingLeft": 16,
-                      "paddingTop": 8,
                     }
                   }
                 >
                   <div
-                    className="emotion-0"
-                    selected={false}
+                    className="box2_horizontal box2_centered box2_alignSelf_stretch box2_alignItems_center"
                   >
                     <div
+                      onClick={[Function]}
                       style={
                         Object {
-                          "border": "solid 3px #FFFFFF",
-                          "borderRadius": 100,
-                          "color": "#FFFFFF",
-                          "hoverColor": "#FFFFFF",
-                          "left": 3,
-                          "position": "absolute",
-                          "top": 3,
-                          "transition": "opacity 0.1s ease-out",
-                        }
-                      }
-                    />
-                  </div>
-                  <span
-                    className="text_Body"
-                    style={
-                      Object {
-                        "color": "rgba(0, 0, 0, 0.85)",
-                      }
-                    }
-                  >
-                    <span
-                      className="text_Body"
-                      style={
-                        Object {
+                          "alignItems": "center",
+                          "cursor": "pointer",
+                          "display": "flex",
                           "flex": 1,
+                          "flexDirection": "row",
+                          "paddingBottom": 8,
+                          "paddingLeft": 16,
+                          "paddingTop": 8,
                         }
                       }
                     >
-                      We are longtime Keybase friends
-                    </span>
-                  </span>
+                      <div
+                        className="emotion-1"
+                        selected={false}
+                      >
+                        <div
+                          style={
+                            Object {
+                              "border": "solid 3px #FFFFFF",
+                              "borderRadius": 100,
+                              "color": "#FFFFFF",
+                              "hoverColor": "#FFFFFF",
+                              "left": 3,
+                              "position": "absolute",
+                              "top": 3,
+                              "transition": "opacity 0.1s ease-out",
+                            }
+                          }
+                        />
+                      </div>
+                      <span
+                        className="text_Body"
+                        style={
+                          Object {
+                            "color": "rgba(0, 0, 0, 0.85)",
+                          }
+                        }
+                      >
+                        <span
+                          className="text_Body"
+                          style={
+                            Object {
+                              "flex": 1,
+                            }
+                          }
+                        >
+                          We are longtime Keybase friends
+                        </span>
+                      </span>
+                    </div>
+                  </div>
                 </div>
               </div>
               <div
@@ -326923,58 +327730,71 @@ Array [
                   }
                 />
                 <div
-                  onClick={[Function]}
+                  className="box2_vertical box2_centered box2_alignSelf_stretch"
                   style={
                     Object {
-                      "alignItems": "center",
-                      "cursor": "pointer",
-                      "display": "flex",
                       "flex": 1,
-                      "flexDirection": "row",
-                      "paddingBottom": 8,
-                      "paddingLeft": 16,
-                      "paddingTop": 8,
                     }
                   }
                 >
                   <div
-                    className="emotion-0"
-                    selected={false}
+                    className="box2_horizontal box2_centered box2_alignSelf_stretch box2_alignItems_center"
                   >
                     <div
+                      onClick={[Function]}
                       style={
                         Object {
-                          "border": "solid 3px #FFFFFF",
-                          "borderRadius": 100,
-                          "color": "#FFFFFF",
-                          "hoverColor": "#FFFFFF",
-                          "left": 3,
-                          "position": "absolute",
-                          "top": 3,
-                          "transition": "opacity 0.1s ease-out",
-                        }
-                      }
-                    />
-                  </div>
-                  <span
-                    className="text_Body"
-                    style={
-                      Object {
-                        "color": "rgba(0, 0, 0, 0.85)",
-                      }
-                    }
-                  >
-                    <span
-                      className="text_Body"
-                      style={
-                        Object {
+                          "alignItems": "center",
+                          "cursor": "pointer",
+                          "display": "flex",
                           "flex": 1,
+                          "flexDirection": "row",
+                          "paddingBottom": 8,
+                          "paddingLeft": 16,
+                          "paddingTop": 8,
                         }
                       }
                     >
-                      Other
-                    </span>
-                  </span>
+                      <div
+                        className="emotion-1"
+                        selected={false}
+                      >
+                        <div
+                          style={
+                            Object {
+                              "border": "solid 3px #FFFFFF",
+                              "borderRadius": 100,
+                              "color": "#FFFFFF",
+                              "hoverColor": "#FFFFFF",
+                              "left": 3,
+                              "position": "absolute",
+                              "top": 3,
+                              "transition": "opacity 0.1s ease-out",
+                            }
+                          }
+                        />
+                      </div>
+                      <span
+                        className="text_Body"
+                        style={
+                          Object {
+                            "color": "rgba(0, 0, 0, 0.85)",
+                          }
+                        }
+                      >
+                        <span
+                          className="text_Body"
+                          style={
+                            Object {
+                              "flex": 1,
+                            }
+                          }
+                        >
+                          Other
+                        </span>
+                      </span>
+                    </div>
+                  </div>
                 </div>
               </div>
             </div>
@@ -327161,6 +327981,20 @@ Array [
           }
         }
       >
+        <div>
+          <span
+            className="icon color_white_90_on_white hover_color_white_40OrWhite_40 icon-gen-iconfont-close"
+            onClick={[Function]}
+            style={
+              Object {
+                "cursor": "pointer",
+                "padding": 8,
+                "position": "absolute",
+                "right": -32,
+              }
+            }
+          />
+        </div>
         <div
           onClick={[Function]}
           style={
@@ -327211,7 +328045,14 @@ Array [
               >
                 <div
                   className="box2_horizontal box2_centered"
-                />
+                >
+                  <span
+                    className="text_BodyPrimaryLink clickable hover-underline"
+                    onClick={[Function]}
+                  >
+                    Back
+                  </span>
+                </div>
               </div>
               <div>
                 <span
@@ -327260,10 +328101,11 @@ Array [
               }
             >
               <div
-                className="box2_vertical box2_centered box2_alignSelf_stretch box2_alignItems_stretch"
+                className="box2_vertical box2_centered box2_alignSelf_stretch box2_alignItems_center"
                 style={
                   Object {
                     "backgroundColor": "#37BD99",
+                    "overflow": "hidden",
                   }
                 }
               >
@@ -327458,6 +328300,7 @@ Array [
                         "zIndex": 0,
                       }
                     }
+                    value=""
                   />
                 </div>
                 <span
@@ -327506,7 +328349,6 @@ Array [
             >
               <div
                 className=""
-                onClick={[Function]}
                 onMouseDown={[Function]}
                 onMouseEnter={[Function]}
                 onMouseLeave={[Function]}
@@ -327516,7 +328358,6 @@ Array [
                     "alignItems": "center",
                     "backgroundColor": "#4C8EFF",
                     "borderRadius": 4,
-                    "cursor": "pointer",
                     "display": "inline-block",
                     "flexDirection": "column",
                     "flexGrow": 1,
@@ -327525,6 +328366,7 @@ Array [
                     "lineHeight": "inherit",
                     "maxWidth": 460,
                     "minWidth": 100,
+                    "opacity": 0.3,
                     "paddingLeft": 24,
                     "paddingRight": 24,
                     "position": "relative",
@@ -327535,9 +328377,6 @@ Array [
                   }
                 }
               >
-                <div
-                  className="button__underlay button__underlay_black10"
-                />
                 <div
                   style={
                     Object {
@@ -327656,6 +328495,20 @@ Array [
           }
         }
       >
+        <div>
+          <span
+            className="icon color_white_90_on_white hover_color_white_40OrWhite_40 icon-gen-iconfont-close"
+            onClick={[Function]}
+            style={
+              Object {
+                "cursor": "pointer",
+                "padding": 8,
+                "position": "absolute",
+                "right": -32,
+              }
+            }
+          />
+        </div>
         <div
           onClick={[Function]}
           style={
@@ -327706,7 +328559,14 @@ Array [
               >
                 <div
                   className="box2_horizontal box2_centered"
-                />
+                >
+                  <span
+                    className="text_BodyPrimaryLink clickable hover-underline"
+                    onClick={[Function]}
+                  >
+                    Back
+                  </span>
+                </div>
               </div>
               <div>
                 <span
@@ -327800,10 +328660,11 @@ Array [
               }
             >
               <div
-                className="box2_vertical box2_centered box2_alignSelf_stretch box2_alignItems_stretch"
+                className="box2_vertical box2_centered box2_alignSelf_stretch box2_alignItems_center"
                 style={
                   Object {
                     "backgroundColor": "#37BD99",
+                    "overflow": "hidden",
                   }
                 }
               >
@@ -327998,6 +328859,7 @@ Array [
                         "zIndex": 0,
                       }
                     }
+                    value=""
                   />
                 </div>
                 <span
@@ -328046,7 +328908,6 @@ Array [
             >
               <div
                 className=""
-                onClick={[Function]}
                 onMouseDown={[Function]}
                 onMouseEnter={[Function]}
                 onMouseLeave={[Function]}
@@ -328056,7 +328917,6 @@ Array [
                     "alignItems": "center",
                     "backgroundColor": "#4C8EFF",
                     "borderRadius": 4,
-                    "cursor": "pointer",
                     "display": "inline-block",
                     "flexDirection": "column",
                     "flexGrow": 1,
@@ -328065,6 +328925,7 @@ Array [
                     "lineHeight": "inherit",
                     "maxWidth": 460,
                     "minWidth": 100,
+                    "opacity": 0.3,
                     "paddingLeft": 24,
                     "paddingRight": 24,
                     "position": "relative",
@@ -328075,9 +328936,6 @@ Array [
                   }
                 }
               >
-                <div
-                  className="button__underlay button__underlay_black10"
-                />
                 <div
                   style={
                     Object {
@@ -328106,6 +328964,539 @@ Array [
                     >
                       Submit
                     </span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div
+      pointerEvents="box-none"
+      style={
+        Object {
+          "position": "absolute",
+        }
+      }
+    />
+    <div
+      id="modal-root"
+    />
+  </div>,
+  <div
+    pointerEvents="box-none"
+    style={
+      Object {
+        "position": "absolute",
+      }
+    }
+  />,
+]
+`;
+
+exports[`Storyshots Profile/WotAuthor Question2 spinning 1`] = `
+Array [
+  .emotion-0::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.emotion-0::-webkit-input-placeholder {
+  color: rgba(0,0,0,0.50);
+}
+
+.emotion-0::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+<div
+    style={
+      Object {
+        "height": "100%",
+        "width": "100%",
+      }
+    }
+  >
+    <div
+      onMouseDown={[Function]}
+      onMouseUp={[Function]}
+      style={
+        Object {
+          "alignItems": "center",
+          "backgroundColor": "rgba(0, 0, 0, 0.50)",
+          "bottom": 0,
+          "display": "flex",
+          "flexDirection": "column",
+          "justifyContent": "center",
+          "left": 0,
+          "paddingBottom": 16,
+          "paddingLeft": 40,
+          "paddingRight": 40,
+          "paddingTop": 40,
+          "position": "absolute",
+          "right": 0,
+          "top": 0,
+        }
+      }
+    >
+      <div
+        onMouseDown={[Function]}
+        onMouseUp={[Function]}
+        style={
+          Object {
+            "display": "flex",
+            "flexDirection": "row",
+            "maxHeight": "100%",
+            "maxWidth": "100%",
+            "position": "relative",
+          }
+        }
+      >
+        <div>
+          <span
+            className="icon color_white_90_on_white hover_color_white_40OrWhite_40 icon-gen-iconfont-close"
+            onClick={[Function]}
+            style={
+              Object {
+                "cursor": "pointer",
+                "padding": 8,
+                "position": "absolute",
+                "right": -32,
+              }
+            }
+          />
+        </div>
+        <div
+          onClick={[Function]}
+          style={
+            Object {
+              "backgroundColor": "#FFFFFF",
+              "borderRadius": 4,
+              "boxShadow": "0 2px 5px 0 rgba(0, 0, 0, 0.20)",
+              "display": "flex",
+              "flex": 1,
+              "flexDirection": "column",
+              "height": 560,
+              "maxWidth": "100%",
+              "overflow": "hidden",
+              "position": "relative",
+              "width": 400,
+            }
+          }
+        >
+          <div
+            className="box2_vertical box2_fullWidth"
+            style={
+              Object {
+                "borderBottomColor": "rgba(0, 0, 0, 0.10)",
+                "borderBottomWidth": 1,
+                "borderStyle": "solid",
+                "minHeight": 48,
+              }
+            }
+          >
+            <div
+              className="box2_horizontal box2_fullHeight box2_alignItems_center"
+              style={
+                Object {
+                  "flex": 1,
+                }
+              }
+            >
+              <div
+                className="box2_horizontal box2_centered"
+                style={
+                  Object {
+                    "flex": 1,
+                    "justifyContent": "flex-start",
+                    "paddingLeft": 12,
+                    "paddingRight": 12,
+                  }
+                }
+              >
+                <div
+                  className="box2_horizontal box2_centered"
+                >
+                  <span
+                    className="text_BodyPrimaryLink clickable hover-underline"
+                    onClick={[Function]}
+                  >
+                    Back
+                  </span>
+                </div>
+              </div>
+              <div>
+                <span
+                  className="text_Header lineClamp1 text_center"
+                >
+                  Web of Trust
+                </span>
+              </div>
+              <div
+                className="box2_horizontal box2_centered"
+                style={
+                  Object {
+                    "flex": 1,
+                    "justifyContent": "flex-end",
+                    "paddingLeft": 12,
+                    "paddingRight": 12,
+                  }
+                }
+              >
+                <div
+                  className="box2_horizontal box2_centered"
+                />
+              </div>
+            </div>
+          </div>
+          <div
+            className=""
+            style={
+              Object {
+                "display": "flex",
+                "flex": 1,
+                "flexDirection": "column",
+                "overflow": "auto",
+                "position": "relative",
+              }
+            }
+          >
+            <div
+              style={
+                Object {
+                  "display": "flex",
+                  "flexDirection": "column",
+                  "flexGrow": 1,
+                  "width": "100%",
+                }
+              }
+            >
+              <div
+                className="box2_vertical box2_centered box2_alignSelf_stretch box2_alignItems_center"
+                style={
+                  Object {
+                    "backgroundColor": "#37BD99",
+                    "overflow": "hidden",
+                  }
+                }
+              >
+                <img
+                  draggable={false}
+                  srcSet="icons/icon-illustration-wot-460-96.png 1x, icons/icon-illustration-wot-460-96@2x.png 2x, icons/icon-illustration-wot-460-96@3x.png 3x"
+                  style={
+                    Object {
+                      "userSelect": "none",
+                    }
+                  }
+                />
+              </div>
+              <div
+                className="box2_vertical box2_centered box2_alignSelf_stretch box2_alignItems_stretch"
+                style={
+                  Object {
+                    "paddingLeft": 16,
+                    "paddingRight": 16,
+                    "paddingTop": 8,
+                  }
+                }
+              >
+                <div
+                  className="box2_horizontal box2_centered box2_alignItems_center"
+                  style={
+                    Object {
+                      "paddingBottom": 16,
+                    }
+                  }
+                >
+                  <div
+                    className="avatar avatar-user-size-48"
+                  >
+                    <div
+                      className="avatar-background avatar-user-size-48"
+                    />
+                    <div
+                      className="avatar-user-image avatar-user-size-48"
+                      style={
+                        Object {
+                          "backgroundImage": "-webkit-image-set(url('icons/icon-placeholder-avatar-192.png') 1x, url('icons/icon-placeholder-avatar-192.png') 2x, url('icons/icon-placeholder-avatar-192.png') 3x)",
+                          "opacity": undefined,
+                        }
+                      }
+                    />
+                  </div>
+                  <span
+                    className="text_BodySemibold"
+                    style={
+                      Object {
+                        "flex": 1,
+                        "paddingLeft": 8,
+                      }
+                    }
+                  >
+                    How do you know
+                     
+                    <span
+                      className="text_BodySemibold"
+                      style={
+                        Object {
+                          "display": "inline",
+                          "overflow": "hidden",
+                          "textOverflow": "ellipsis",
+                          "whiteSpace": "nowrap",
+                        }
+                      }
+                    >
+                      <div
+                        onMouseLeave={[Function]}
+                        onMouseOver={[Function]}
+                        style={
+                          Object {
+                            "display": "inline",
+                            "overflow": "hidden",
+                            "textOverflow": "ellipsis",
+                            "whiteSpace": "nowrap",
+                          }
+                        }
+                      >
+                        <span
+                          className="text_Body noLineHeight"
+                          style={
+                            Object {
+                              "lineHeight": undefined,
+                            }
+                          }
+                        >
+                          <span
+                            className="text_BodySemibold hover-underline"
+                            style={
+                              Object {
+                                "color": "#189e7a",
+                                "display": "inline",
+                                "letterSpacing": 0.2,
+                              }
+                            }
+                          >
+                            weijiekohyalenus
+                          </span>
+                        </span>
+                      </div>
+                    </span>
+                     
+                    outside of Keybase?
+                  </span>
+                </div>
+                <div
+                  className="box2_vertical box2_centered"
+                  style={
+                    Object {
+                      "alignItems": "center",
+                      "backgroundColor": "#FFFFFF",
+                      "borderColor": "rgba(0, 0, 0, 0.10)",
+                      "borderRadius": 4,
+                      "borderStyle": "solid",
+                      "borderWidth": 1,
+                      "height": undefined,
+                      "margin": 0,
+                      "minHeight": 66,
+                      "position": "relative",
+                      "width": "100%",
+                    }
+                  }
+                >
+                  <div
+                    className="box2_vertical box2_fullHeight box2_fullWidth box2_centeredChildren box2_alignItems_flex-start"
+                    style={
+                      Object {
+                        "position": "absolute",
+                      }
+                    }
+                  >
+                    <span
+                      className="text_BodyTinySemibold"
+                      style={
+                        Object {
+                          "alignSelf": "flex-start",
+                          "color": "rgba(0, 0, 0, 0.85)",
+                          "height": "100%",
+                          "paddingLeft": 12,
+                          "paddingRight": 12,
+                          "paddingTop": 6,
+                          "zIndex": 0,
+                        }
+                      }
+                    >
+                      Your claim
+                    </span>
+                  </div>
+                  <div
+                    className="box2_gap_vertical_xsmall"
+                  />
+                  <textarea
+                    autoFocus={true}
+                    className="mousetrap emotion-0"
+                    maxLength={700}
+                    onBlur={[Function]}
+                    onChange={[Function]}
+                    onCompositionEnd={[Function]}
+                    onCompositionStart={[Function]}
+                    onFocus={[Function]}
+                    onKeyDown={[Function]}
+                    onKeyUp={[Function]}
+                    placeholder="Write how you met them and what experiences you shared with them."
+                    rows={9}
+                    style={
+                      Object {
+                        "WebkitFontSmoothing": "antialiased",
+                        "backgroundColor": "rgba(0, 0, 0, 0)",
+                        "borderWidth": 0,
+                        "color": "rgba(0, 0, 0, 0.85)",
+                        "flexGrow": 1,
+                        "fontFamily": "Keybase",
+                        "fontSize": 14,
+                        "fontWeight": 600,
+                        "height": "initial",
+                        "lineHeight": "18px",
+                        "marginTop": 14,
+                        "maxHeight": 14,
+                        "minHeight": 162,
+                        "outline": "none",
+                        "overflowY": "hidden",
+                        "paddingBottom": 3,
+                        "paddingLeft": 12,
+                        "paddingRight": 12,
+                        "paddingTop": 0,
+                        "resize": "none",
+                        "textRendering": "optimizeLegibility",
+                        "width": "100%",
+                        "zIndex": 0,
+                      }
+                    }
+                    value=""
+                  />
+                </div>
+                <span
+                  className="text_BodySmall"
+                  style={
+                    Object {
+                      "paddingTop": 8,
+                    }
+                  }
+                >
+                  weijiekohyalenus
+                   will be able to approve or suggest edits to what you’ve written.
+                </span>
+              </div>
+            </div>
+          </div>
+          <div
+            className="box2_vertical box2_fullWidth box2_centeredChildren"
+            style={
+              Object {
+                "borderBottomLeftRadius": 4,
+                "borderBottomRightRadius": 4,
+                "borderStyle": "solid",
+                "borderTopColor": "rgba(0, 0, 0, 0.10)",
+                "borderTopWidth": 1,
+                "minHeight": 56,
+                "overflow": "hidden",
+                "paddingBottom": 12,
+                "paddingLeft": 16,
+                "paddingRight": 16,
+                "paddingTop": 12,
+              }
+            }
+          >
+            <div
+              style={
+                Object {
+                  "alignItems": "stretch",
+                  "display": "flex",
+                  "flexDirection": "row",
+                  "justifyContent": "center",
+                  "minHeight": undefined,
+                  "width": "100%",
+                }
+              }
+            >
+              <div
+                className=""
+                onMouseDown={[Function]}
+                onMouseEnter={[Function]}
+                onMouseLeave={[Function]}
+                onMouseUp={[Function]}
+                style={
+                  Object {
+                    "alignItems": "center",
+                    "backgroundColor": "#4C8EFF",
+                    "borderRadius": 4,
+                    "display": "inline-block",
+                    "flexDirection": "column",
+                    "flexGrow": 1,
+                    "height": 32,
+                    "justifyContent": "center",
+                    "lineHeight": "inherit",
+                    "maxWidth": 460,
+                    "minWidth": 100,
+                    "opacity": 0.3,
+                    "paddingLeft": 24,
+                    "paddingRight": 24,
+                    "position": "relative",
+                    "textAlign": "left",
+                    "transform": "none",
+                    "transition": "none",
+                    "width": "100%",
+                  }
+                }
+              >
+                <div
+                  style={
+                    Object {
+                      "alignItems": "center",
+                      "display": "flex",
+                      "flexDirection": "row",
+                      "height": "100%",
+                      "justifyContent": "center",
+                      "pointerEvents": "none",
+                      "position": "relative",
+                    }
+                  }
+                >
+                  <div
+                    className="box2_vertical box2_centered box2_centeredChildren"
+                  >
+                    <span
+                      className="text_BodySemibold"
+                      style={
+                        Object {
+                          "color": "#FFFFFF",
+                          "opacity": 0,
+                          "textAlign": "center",
+                          "whiteSpace": "pre",
+                        }
+                      }
+                    >
+                      Submit
+                    </span>
+                  </div>
+                  <div
+                    style={
+                      Object {
+                        "alignItems": "center",
+                        "bottom": 0,
+                        "display": "flex",
+                        "justifyContent": "center",
+                        "left": 0,
+                        "position": "absolute",
+                        "right": 0,
+                        "top": 0,
+                      }
+                    }
+                  >
+                    <div>
+                      {"height":16,"options":{"animationData":{"v":"5.1.1","fr":30,"ip":1,"op":39,"w":48,"h":48,"nm":"setting_loading 100px","ddd":0,"assets":[],"layers":[{"ddd":0,"ind":1,"ty":4,"nm":"loading","sr":1,"ks":{"o":{"a":0,"k":100,"ix":11},"r":{"a":0,"k":0,"ix":10},"p":{"a":0,"k":[24,24,0],"ix":2},"a":{"a":0,"k":[17,17,0],"ix":1},"s":{"a":0,"k":[100,100,100],"ix":6}},"ao":0,"shapes":[{"ty":"gr","it":[{"ind":0,"ty":"sh","ix":1,"ks":{"a":0,"k":{"i":[[-6.627,0],[0,0],[0,-6.627],[6.627,0],[0,6.627]],"o":[[0,0],[6.627,0],[0,6.627],[-6.627,0],[0,-6.627]],"v":[[0,-12],[0,-12],[12,0],[0,12],[-12,0]],"c":true},"ix":2},"nm":"Path 1","mn":"ADBE Vector Shape - Group","hd":false},{"ty":"st","c":{"a":0,"k":[0.996078431372549,0.996078431372549,0.996078431372549,1],"ix":3},"o":{"a":0,"k":100,"ix":4},"w":{"a":0,"k":4,"ix":5},"lc":2,"lj":2,"nm":"Stroke 1","mn":"ADBE Vector Graphic - Stroke","hd":false},{"ty":"tr","p":{"a":0,"k":[17,17],"ix":2},"a":{"a":0,"k":[0,0],"ix":1},"s":{"a":0,"k":[100,100],"ix":3},"r":{"a":0,"k":0,"ix":6},"o":{"a":0,"k":100,"ix":7},"sk":{"a":0,"k":0,"ix":4},"sa":{"a":0,"k":0,"ix":5},"nm":"Transform"}],"nm":"Group 1","np":2,"cix":2,"ix":1,"mn":"ADBE Vector Group","hd":false},{"ty":"tm","s":{"a":1,"k":[{"i":{"x":[0.75],"y":[1]},"o":{"x":[0.25],"y":[0]},"n":["0p75_1_0p25_0"],"t":0,"s":[0],"e":[100]},{"t":23}],"ix":1},"e":{"a":1,"k":[{"i":{"x":[0.75],"y":[1]},"o":{"x":[0.25],"y":[0]},"n":["0p75_1_0p25_0"],"t":17,"s":[0],"e":[100]},{"t":40}],"ix":2},"o":{"a":1,"k":[{"i":{"x":[0.833],"y":[0.833]},"o":{"x":[0.167],"y":[0.167]},"n":["0p833_0p833_0p167_0p167"],"t":0,"s":[0],"e":[382]},{"t":40}],"ix":3},"m":1,"ix":2,"nm":"Trim Paths 1","mn":"ADBE Vector Filter - Trim","hd":false}],"ip":0,"op":260,"st":0,"bm":0}],"markers":[]}},"style":{"height":24,"width":24},"width":16}
+                    </div>
                   </div>
                 </div>
               </div>

@@ -441166,6 +441166,11 @@ Array [
               />
               <div
                 className="box2_vertical box2_fullWidth"
+                style={
+                  Object {
+                    "opacity": 0.4,
+                  }
+                }
               >
                 <span
                   className="text_BodySemibold"
@@ -441176,55 +441181,77 @@ Array [
                   className="box2_gap_vertical_tiny"
                 />
                 <div
-                  className="box2_vertical box2_fullWidth"
+                  className="box2_horizontal box2_fullWidth"
+                  style={
+                    Object {
+                      "height": 40,
+                    }
+                  }
                 >
                   <div
-                    className="box2_horizontal box2_centered"
+                    className="box2_vertical box2_centered"
                     style={
                       Object {
-                        "alignItems": "center",
-                        "backgroundColor": "#FFFFFF",
-                        "borderColor": "rgba(0, 0, 0, 0.10)",
-                        "borderRadius": 4,
-                        "borderStyle": "solid",
-                        "borderWidth": 1,
                         "flexGrow": 1,
-                        "height": 40,
-                        "margin": 0,
-                        "padding": 4,
-                        "paddingLeft": 16,
-                        "paddingRight": 16,
-                        "width": "100%",
+                        "flexShrink": 1,
+                        "overflow": "hidden",
                       }
                     }
                   >
-                    <input
-                      className="mousetrap emotion-0"
-                      onBlur={[Function]}
-                      onChange={[Function]}
-                      onCompositionEnd={[Function]}
-                      onCompositionStart={[Function]}
-                      onFocus={[Function]}
-                      onKeyDown={[Function]}
-                      onKeyUp={[Function]}
-                      style={
-                        Object {
-                          "WebkitFontSmoothing": "antialiased",
-                          "borderWidth": 0,
-                          "color": "rgba(0, 0, 0, 0.85)",
-                          "flex": 1,
-                          "fontFamily": "Keybase",
-                          "fontSize": 14,
-                          "fontWeight": 500,
-                          "lineHeight": "unset",
-                          "minWidth": 0,
-                          "outline": "none",
-                          "textRendering": "optimizeLegibility",
-                          "width": 0,
+                    <div
+                      className="box2_horizontal box2_fullWidth box2_alignItems_center"
+                    >
+                      <div
+                        className="box2_horizontal box2_centered"
+                        style={
+                          Object {
+                            "alignItems": "center",
+                            "backgroundColor": "#FFFFFF",
+                            "borderColor": "rgba(0, 0, 0, 0.10)",
+                            "borderRadius": 4,
+                            "borderStyle": "solid",
+                            "borderWidth": 1,
+                            "flexBasis": 0,
+                            "flexGrow": 1,
+                            "height": 40,
+                            "margin": 0,
+                            "padding": 4,
+                            "paddingLeft": 16,
+                            "paddingRight": 16,
+                            "width": "100%",
+                          }
                         }
-                      }
-                      value="::"
-                    />
+                      >
+                        <input
+                          className="mousetrap emotion-0"
+                          onBlur={[Function]}
+                          onChange={[Function]}
+                          onCompositionEnd={[Function]}
+                          onCompositionStart={[Function]}
+                          onFocus={[Function]}
+                          onKeyDown={[Function]}
+                          onKeyUp={[Function]}
+                          readOnly="readonly"
+                          style={
+                            Object {
+                              "WebkitFontSmoothing": "antialiased",
+                              "borderWidth": 0,
+                              "color": "rgba(0, 0, 0, 0.85)",
+                              "flex": 1,
+                              "fontFamily": "Keybase",
+                              "fontSize": 14,
+                              "fontWeight": 500,
+                              "lineHeight": "unset",
+                              "minWidth": 0,
+                              "outline": "none",
+                              "textRendering": "optimizeLegibility",
+                              "width": 0,
+                            }
+                          }
+                          value="::"
+                        />
+                      </div>
+                    </div>
                   </div>
                 </div>
               </div>

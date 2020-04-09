@@ -447615,11 +447615,15 @@ Array [
                   }
                 }
               >
-                <span
-                  className="text_BodySmallSemibold"
+                <div
+                  className="box2_horizontal box2_centered box2_alignItems_center"
                 >
-                  Add jeff to:
-                </span>
+                  <span
+                    className="text_BodySmallSemibold"
+                  >
+                    alice is in:
+                  </span>
+                </div>
               </div>
             </div>
             <div
@@ -447632,156 +447636,232 @@ Array [
               }
             >
               <div
-                className="box2_vertical box2_fullWidth"
+                onClick={[Function]}
+                onMouseDown={[Function]}
+                onMouseUp={[Function]}
                 style={
                   Object {
-                    "height": 49,
+                    "alignItems": "stretch",
+                    "borderRadius": 0,
+                    "cursor": "pointer",
+                    "display": "flex",
+                    "flexDirection": "column",
+                    "height": undefined,
+                    "lineHeight": 0,
+                    "minWidth": undefined,
+                    "position": "relative",
+                    "textAlign": "left",
+                    "transform": "none",
+                    "transition": "none",
                   }
                 }
               >
                 <div
-                  className="box2_horizontal box2_fullWidth box2_alignItems_stretch"
-                  style={
-                    Object {
-                      "height": 48,
-                      "paddingRight": 16,
-                    }
-                  }
+                  className="box2_vertical box2_fullWidth"
                 >
                   <div
-                    className="box2_horizontal box2_centered box2_alignSelf_flex-start box2_alignItems_center"
+                    className="box2_horizontal box2_fullWidth box2_alignItems_flex-start"
                     style={
                       Object {
-                        "flexGrow": 1,
-                        "height": 48,
-                        "paddingLeft": 16,
+                        "paddingRight": 16,
                       }
                     }
                   >
                     <div
-                      className="avatar avatar-team-size-32"
-                    >
-                      <div
-                        className="avatar-background avatar-team-size-32"
-                      />
-                      <div
-                        className="avatar-user-image avatar-team-size-32"
-                        style={
-                          Object {
-                            "backgroundImage": "-webkit-image-set(url('icons/icon-team-placeholder-avatar-192.png') 1x, url('icons/icon-team-placeholder-avatar-192.png') 2x, url('icons/icon-team-placeholder-avatar-192.png') 3x)",
-                            "opacity": undefined,
-                          }
-                        }
-                      />
-                      <div
-                        className="avatar-border-team avatar-team-size-32"
-                        style={
-                          Object {
-                            "boxShadow": "0px 0px 0px 1px rgba(0, 0, 0, 0.10) inset",
-                          }
-                        }
-                      />
-                    </div>
-                    <div
-                      className="box2_gap_horizontal_tiny"
-                    />
-                    <div
-                      className="box2_vertical box2_centered box2_alignItems_flex-start"
-                      style={
-                        Object {
-                          "flexGrow": 1,
-                          "height": 48,
-                          "justifyContent": "center",
-                        }
-                      }
-                    >
-                      <span
-                        className="text_BodySemiboldLink clickable hover-underline"
-                        onClick={[Function]}
-                        style={
-                          Object {
-                            "color": "rgba(0, 0, 0, 0.85)",
-                          }
-                        }
-                      >
-                        keybase_storybook
-                      </span>
-                      <span
-                        className="text_BodySmall"
-                      >
-                        32
-                         
-                        members
-                      </span>
-                    </div>
-                  </div>
-                  <div
-                    className="box2_horizontal box2_centered box2_alignSelf_center"
-                  >
-                    <div
-                      className=""
-                      onClick={[Function]}
-                      onMouseDown={[Function]}
-                      onMouseEnter={[Function]}
-                      onMouseLeave={[Function]}
-                      onMouseUp={[Function]}
+                      className="box2_horizontal box2_centered"
                       style={
                         Object {
                           "alignItems": "center",
-                          "backgroundColor": "#4C8EFF",
-                          "borderRadius": 4,
-                          "cursor": "pointer",
-                          "display": "inline-block",
-                          "flexDirection": "column",
-                          "height": 28,
+                          "alignSelf": "flex-start",
+                          "display": "flex",
+                          "flexShrink": 0,
+                          "height": 48,
                           "justifyContent": "center",
-                          "lineHeight": "inherit",
-                          "minWidth": 56,
-                          "paddingLeft": 12,
-                          "paddingRight": 12,
-                          "position": "relative",
-                          "textAlign": "left",
-                          "transform": "none",
-                          "transition": "none",
+                          "padding": 8,
+                          "width": 40,
+                        }
+                      }
+                    >
+                      <div>
+                        <span
+                          className="icon color_black_50OrWhite_75 icon-gen-iconfont-caret-down"
+                          style={
+                            Object {
+                              "fontSize": 8,
+                            }
+                          }
+                        />
+                      </div>
+                    </div>
+                    <div
+                      className="box2_horizontal box2_centered"
+                      style={
+                        Object {
+                          "flexGrow": 1,
+                          "paddingBottom": 8,
                         }
                       }
                     >
                       <div
-                        className="button__underlay button__underlay_black10"
-                      />
-                      <div
-                        style={
-                          Object {
-                            "alignItems": "center",
-                            "display": "flex",
-                            "flexDirection": "row",
-                            "height": "100%",
-                            "justifyContent": "center",
-                            "pointerEvents": "none",
-                            "position": "relative",
-                          }
-                        }
+                        className="box2_vertical box2_fullWidth box2_alignItems_flex-start"
                       >
                         <div
-                          className="box2_vertical box2_centered box2_centeredChildren"
+                          className="box2_horizontal box2_centered box2_alignSelf_flex-start box2_alignItems_center"
+                          style={
+                            Object {
+                              "height": 40,
+                              "paddingTop": 8,
+                            }
+                          }
                         >
-                          <span
-                            className="text_BodySemibold"
+                          <div
+                            className="avatar avatar-team-size-32"
+                          >
+                            <div
+                              className="avatar-background avatar-team-size-32"
+                            />
+                            <div
+                              className="avatar-user-image avatar-team-size-32"
+                              style={
+                                Object {
+                                  "backgroundImage": "-webkit-image-set(url('icons/icon-team-placeholder-avatar-192.png') 1x, url('icons/icon-team-placeholder-avatar-192.png') 2x, url('icons/icon-team-placeholder-avatar-192.png') 3x)",
+                                  "opacity": undefined,
+                                }
+                              }
+                            />
+                            <div
+                              className="avatar-border-team avatar-team-size-32"
+                              style={
+                                Object {
+                                  "boxShadow": "0px 0px 0px 1px rgba(0, 0, 0, 0.10) inset",
+                                }
+                              }
+                            />
+                          </div>
+                          <div
+                            className="box2_gap_horizontal_tiny"
+                          />
+                          <div
+                            className="box2_vertical box2_centered box2_alignItems_flex-start"
                             style={
                               Object {
-                                "color": "#FFFFFF",
-                                "textAlign": "center",
-                                "whiteSpace": "pre",
+                                "justifyContent": "center",
                               }
                             }
                           >
-                            Add
+                            <span
+                              className="text_BodySemiboldLink clickable hover-underline"
+                              onClick={[Function]}
+                              style={
+                                Object {
+                                  "color": "rgba(0, 0, 0, 0.85)",
+                                }
+                              }
+                            >
+                              keybase_storybook
+                            </span>
+                          </div>
+                        </div>
+                        <div
+                          className="box2_gap_vertical_tiny"
+                        />
+                        <div
+                          className="box2_horizontal box2_centered box2_alignSelf_flex-start box2_alignItems_center"
+                        >
+                          <div>
+                            <span
+                              className="icon color_black_20OrBlack icon-gen-iconfont-typing"
+                              style={
+                                Object {
+                                  "fontSize": 12,
+                                }
+                              }
+                            />
+                          </div>
+                          <div
+                            className="box2_gap_horizontal_tiny"
+                          />
+                          <span
+                            className="text_BodySmall"
+                          >
+                            No activity
+                          </span>
+                        </div>
+                        <div
+                          className="box2_gap_vertical_tiny"
+                        />
+                        <div
+                          className="box2_horizontal box2_fullWidth box2_alignSelf_flex-start"
+                          style={
+                            Object {
+                              "justifyContent": "center",
+                            }
+                          }
+                        >
+                          <div>
+                            <span
+                              className="icon color_black_20OrBlack icon-gen-iconfont-hash"
+                              style={
+                                Object {
+                                  "flexShrink": 0,
+                                  "fontSize": 12,
+                                }
+                              }
+                            />
+                          </div>
+                          <div
+                            className="box2_gap_horizontal_tiny"
+                          />
+                          <span
+                            className="text_BodySmall lineClamp4"
+                            style={
+                              Object {
+                                "flex": 1,
+                              }
+                            }
+                          >
+                            Loading channels...
                           </span>
                         </div>
                       </div>
                     </div>
-                    <div />
+                    <div
+                      className="box2_horizontal box2_centered box2_alignSelf_flex-start"
+                    />
                   </div>
+                </div>
+              </div>
+            </div>
+            <div
+              className="box2_vertical box2_fullWidth"
+              style={
+                Object {
+                  "alignSelf": "stretch",
+                  "flexShrink": 0,
+                }
+              }
+            >
+              <div
+                className="box2_horizontal box2_fullWidth box2_alignItems_center"
+                style={
+                  Object {
+                    "backgroundColor": "#F7F9FC",
+                    "height": 32,
+                    "paddingBottom": 4,
+                    "paddingLeft": 8,
+                    "paddingRight": 8,
+                    "paddingTop": 4,
+                  }
+                }
+              >
+                <div
+                  className="box2_horizontal box2_centered box2_alignItems_center"
+                >
+                  <span
+                    className="text_BodySmallSemibold"
+                  >
+                    alice is not in:
+                  </span>
                 </div>
               </div>
             </div>
@@ -447802,16 +447882,6 @@ Array [
                   }
                 }
               >
-                <div
-                  style={
-                    Object {
-                      "backgroundColor": "rgba(0, 0, 0, 0.10)",
-                      "flex": 1,
-                      "maxHeight": 1,
-                      "minHeight": 1,
-                    }
-                  }
-                />
                 <div
                   className="box2_horizontal box2_fullWidth box2_alignItems_stretch"
                   style={
@@ -447888,246 +447958,6 @@ Array [
                       </span>
                     </div>
                   </div>
-                  <div
-                    className="box2_horizontal box2_centered box2_alignSelf_center"
-                  >
-                    <div
-                      className=""
-                      onClick={[Function]}
-                      onMouseDown={[Function]}
-                      onMouseEnter={[Function]}
-                      onMouseLeave={[Function]}
-                      onMouseUp={[Function]}
-                      style={
-                        Object {
-                          "alignItems": "center",
-                          "backgroundColor": "#4C8EFF",
-                          "borderRadius": 4,
-                          "cursor": "pointer",
-                          "display": "inline-block",
-                          "flexDirection": "column",
-                          "height": 28,
-                          "justifyContent": "center",
-                          "lineHeight": "inherit",
-                          "minWidth": 56,
-                          "paddingLeft": 12,
-                          "paddingRight": 12,
-                          "position": "relative",
-                          "textAlign": "left",
-                          "transform": "none",
-                          "transition": "none",
-                        }
-                      }
-                    >
-                      <div
-                        className="button__underlay button__underlay_black10"
-                      />
-                      <div
-                        style={
-                          Object {
-                            "alignItems": "center",
-                            "display": "flex",
-                            "flexDirection": "row",
-                            "height": "100%",
-                            "justifyContent": "center",
-                            "pointerEvents": "none",
-                            "position": "relative",
-                          }
-                        }
-                      >
-                        <div
-                          className="box2_vertical box2_centered box2_centeredChildren"
-                        >
-                          <span
-                            className="text_BodySemibold"
-                            style={
-                              Object {
-                                "color": "#FFFFFF",
-                                "textAlign": "center",
-                                "whiteSpace": "pre",
-                              }
-                            }
-                          >
-                            Add
-                          </span>
-                        </div>
-                      </div>
-                    </div>
-                    <div />
-                  </div>
-                </div>
-              </div>
-            </div>
-            <div
-              className="box2_vertical box2_centered"
-              style={
-                Object {
-                  "alignSelf": "stretch",
-                  "flexShrink": 0,
-                }
-              }
-            >
-              <div
-                className="box2_vertical box2_fullWidth"
-                style={
-                  Object {
-                    "height": 49,
-                  }
-                }
-              >
-                <div
-                  style={
-                    Object {
-                      "backgroundColor": "rgba(0, 0, 0, 0.10)",
-                      "flex": 1,
-                      "maxHeight": 1,
-                      "minHeight": 1,
-                    }
-                  }
-                />
-                <div
-                  className="box2_horizontal box2_fullWidth box2_alignItems_stretch"
-                  style={
-                    Object {
-                      "height": 48,
-                      "paddingRight": 16,
-                    }
-                  }
-                >
-                  <div
-                    className="box2_horizontal box2_centered box2_alignSelf_flex-start box2_alignItems_center"
-                    style={
-                      Object {
-                        "flexGrow": 1,
-                        "height": 48,
-                        "paddingLeft": 16,
-                      }
-                    }
-                  >
-                    <div
-                      className="avatar avatar-team-size-32"
-                    >
-                      <div
-                        className="avatar-background avatar-team-size-32"
-                      />
-                      <div
-                        className="avatar-user-image avatar-team-size-32"
-                        style={
-                          Object {
-                            "backgroundImage": "-webkit-image-set(url('icons/icon-team-placeholder-avatar-192.png') 1x, url('icons/icon-team-placeholder-avatar-192.png') 2x, url('icons/icon-team-placeholder-avatar-192.png') 3x)",
-                            "opacity": undefined,
-                          }
-                        }
-                      />
-                      <div
-                        className="avatar-border-team avatar-team-size-32"
-                        style={
-                          Object {
-                            "boxShadow": "0px 0px 0px 1px rgba(0, 0, 0, 0.10) inset",
-                          }
-                        }
-                      />
-                    </div>
-                    <div
-                      className="box2_gap_horizontal_tiny"
-                    />
-                    <div
-                      className="box2_vertical box2_centered box2_alignItems_flex-start"
-                      style={
-                        Object {
-                          "flexGrow": 1,
-                          "height": 48,
-                          "justifyContent": "center",
-                        }
-                      }
-                    >
-                      <span
-                        className="text_BodySemiboldLink clickable hover-underline"
-                        onClick={[Function]}
-                        style={
-                          Object {
-                            "color": "rgba(0, 0, 0, 0.85)",
-                          }
-                        }
-                      >
-                        keybase_storybook.exec
-                      </span>
-                      <span
-                        className="text_BodySmall"
-                      >
-                        7
-                         
-                        members
-                      </span>
-                    </div>
-                  </div>
-                  <div
-                    className="box2_horizontal box2_centered box2_alignSelf_center"
-                  >
-                    <div
-                      className=""
-                      onClick={[Function]}
-                      onMouseDown={[Function]}
-                      onMouseEnter={[Function]}
-                      onMouseLeave={[Function]}
-                      onMouseUp={[Function]}
-                      style={
-                        Object {
-                          "alignItems": "center",
-                          "backgroundColor": "#4C8EFF",
-                          "borderRadius": 4,
-                          "cursor": "pointer",
-                          "display": "inline-block",
-                          "flexDirection": "column",
-                          "height": 28,
-                          "justifyContent": "center",
-                          "lineHeight": "inherit",
-                          "minWidth": 56,
-                          "paddingLeft": 12,
-                          "paddingRight": 12,
-                          "position": "relative",
-                          "textAlign": "left",
-                          "transform": "none",
-                          "transition": "none",
-                        }
-                      }
-                    >
-                      <div
-                        className="button__underlay button__underlay_black10"
-                      />
-                      <div
-                        style={
-                          Object {
-                            "alignItems": "center",
-                            "display": "flex",
-                            "flexDirection": "row",
-                            "height": "100%",
-                            "justifyContent": "center",
-                            "pointerEvents": "none",
-                            "position": "relative",
-                          }
-                        }
-                      >
-                        <div
-                          className="box2_vertical box2_centered box2_centeredChildren"
-                        >
-                          <span
-                            className="text_BodySemibold"
-                            style={
-                              Object {
-                                "color": "#FFFFFF",
-                                "textAlign": "center",
-                                "whiteSpace": "pre",
-                              }
-                            }
-                          >
-                            Add
-                          </span>
-                        </div>
-                      </div>
-                    </div>
-                    <div />
-                  </div>
                 </div>
               </div>
             </div>
@@ -448157,11 +447987,15 @@ Array [
             }
           }
         >
-          <span
-            className="text_BodySmallSemibold"
+          <div
+            className="box2_horizontal box2_centered box2_alignItems_center"
           >
-            Add jeff to:
-          </span>
+            <span
+              className="text_BodySmallSemibold"
+            >
+              alice is in:
+            </span>
+          </div>
         </div>
       </div>
     </div>

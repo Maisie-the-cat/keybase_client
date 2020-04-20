@@ -606215,7 +606215,7 @@ Array [
         "backgroundColor": "#FFFFFF",
         "borderRadius": 3,
         "flexShrink": 0,
-        "minHeight": 72,
+        "minHeight": 56,
         "opacity": 1,
         "width": "100%",
       }
@@ -606238,9 +606238,6 @@ Array [
               "alignItems": "center",
               "minHeight": 56,
               "position": "relative",
-            },
-            Object {
-              "minHeight": 72,
             },
           ],
         ]
@@ -606289,6 +606286,7 @@ Array [
                 "justifyContent": "center",
               },
               Object {
+                "marginTop": 2,
                 "position": "relative",
               },
             ]
@@ -606399,9 +606397,6 @@ Array [
                 "marginLeft": 64,
                 "minHeight": 56,
                 "position": "relative",
-              },
-              Object {
-                "minHeight": 72,
               },
             ],
           ]
@@ -606593,6 +606588,27 @@ Array [
                     </View>
                   </View>
                 </View>
+                <View
+                  style={
+                    Array [
+                      Object {
+                        "alignItems": "stretch",
+                        "flexDirection": "row",
+                        "justifyContent": "flex-start",
+                      },
+                      Object {
+                        "height": "100%",
+                        "maxHeight": "100%",
+                      },
+                      Object {
+                        "alignItems": "center",
+                      },
+                      Object {
+                        "flex": 0.7,
+                      },
+                    ]
+                  }
+                />
               </View>
             </View>
           </View>
@@ -606620,9 +606636,6 @@ Array [
                   "marginRight": 8,
                   "minHeight": 56,
                   "position": "relative",
-                },
-                Object {
-                  "minHeight": 72,
                 },
               ],
             ]
@@ -606769,7 +606782,7 @@ Array [
               style={
                 Object {
                   "flexShrink": 0,
-                  "width": 8,
+                  "width": 4,
                 }
               }
             />
@@ -606872,7 +606885,7 @@ Array [
         "backgroundColor": "#FFFFFF",
         "borderRadius": 3,
         "flexShrink": 0,
-        "minHeight": 72,
+        "minHeight": 56,
         "opacity": 1,
         "width": "100%",
       }
@@ -606895,9 +606908,6 @@ Array [
               "alignItems": "center",
               "minHeight": 56,
               "position": "relative",
-            },
-            Object {
-              "minHeight": 72,
             },
           ],
         ]
@@ -606946,6 +606956,7 @@ Array [
                 "justifyContent": "center",
               },
               Object {
+                "marginTop": 2,
                 "position": "relative",
               },
             ]
@@ -607056,9 +607067,6 @@ Array [
                 "marginLeft": 64,
                 "minHeight": 56,
                 "position": "relative",
-              },
-              Object {
-                "minHeight": 72,
               },
             ],
           ]
@@ -607336,70 +607344,92 @@ Array [
                         members
                       </Text>
                     </View>
-                    <View
+                  </View>
+                </View>
+                <View
+                  style={
+                    Array [
+                      Object {
+                        "alignItems": "stretch",
+                        "flexDirection": "row",
+                        "justifyContent": "flex-start",
+                      },
+                      Object {
+                        "height": "100%",
+                        "maxHeight": "100%",
+                      },
+                      Object {
+                        "alignItems": "center",
+                      },
+                      Object {
+                        "flex": 0.7,
+                      },
+                    ]
+                  }
+                >
+                  <View
+                    style={
+                      Array [
+                        Object {
+                          "alignItems": "stretch",
+                          "flexDirection": "row",
+                          "justifyContent": "flex-start",
+                        },
+                        Object {
+                          "maxWidth": "100%",
+                          "width": "100%",
+                        },
+                        Object {
+                          "alignItems": "center",
+                        },
+                      ]
+                    }
+                  >
+                    <Text
+                      allowFontScaling={false}
                       style={
                         Array [
                           Object {
-                            "alignItems": "stretch",
-                            "flexDirection": "row",
-                            "justifyContent": "flex-start",
+                            "color": "rgba(0, 0, 0, 0.50)",
+                            "fontFamily": "kb",
+                            "fontWeight": "normal",
                           },
-                          Object {
-                            "maxWidth": "100%",
-                            "width": "100%",
-                          },
-                          Object {
-                            "alignItems": "center",
-                          },
-                        ]
-                      }
-                    >
-                      <Text
-                        allowFontScaling={false}
-                        style={
-                          Array [
-                            Object {
-                              "color": "rgba(0, 0, 0, 0.50)",
-                              "fontFamily": "kb",
-                              "fontWeight": "normal",
-                            },
-                            Object {
-                              "color": "rgba(0, 0, 0, 0.50)",
-                              "fontSize": 16,
-                            },
-                            Object {
-                              "fontSize": 16,
-                            },
-                            undefined,
-                          ]
-                        }
-                        suppressHighlighting={true}
-                      >
-                        
-                      </Text>
-                      <View
-                        style={
-                          Object {
-                            "flexShrink": 0,
-                            "width": 4,
-                          }
-                        }
-                      />
-                      <Text
-                        allowFontScaling={false}
-                        style={
                           Object {
                             "color": "rgba(0, 0, 0, 0.50)",
-                            "fontFamily": "Keybase",
-                            "fontSize": 15,
-                            "fontWeight": "500",
-                            "lineHeight": 19,
-                          }
+                            "fontSize": 16,
+                          },
+                          Object {
+                            "fontSize": 16,
+                          },
+                          undefined,
+                        ]
+                      }
+                      suppressHighlighting={true}
+                    >
+                      
+                    </Text>
+                    <View
+                      style={
+                        Object {
+                          "flexShrink": 0,
+                          "width": 4,
                         }
-                      >
-                        Recently active
-                      </Text>
-                    </View>
+                      }
+                    />
+                    <Text
+                      allowFontScaling={false}
+                      style={
+                        Object {
+                          "color": "rgba(0, 0, 0, 0.50)",
+                          "fontFamily": "Keybase",
+                          "fontSize": 15,
+                          "fontWeight": "500",
+                          "lineHeight": 19,
+                        }
+                      }
+                    >
+                      Recently active
+                    </Text>
                   </View>
                 </View>
               </View>
@@ -607429,9 +607459,6 @@ Array [
                   "marginRight": 8,
                   "minHeight": 56,
                   "position": "relative",
-                },
-                Object {
-                  "minHeight": 72,
                 },
               ],
             ]
@@ -607578,7 +607605,7 @@ Array [
               style={
                 Object {
                   "flexShrink": 0,
-                  "width": 8,
+                  "width": 4,
                 }
               }
             />
@@ -607681,7 +607708,7 @@ Array [
         "backgroundColor": "#FFFFFF",
         "borderRadius": 3,
         "flexShrink": 0,
-        "minHeight": 72,
+        "minHeight": 56,
         "opacity": 1,
         "width": "100%",
       }
@@ -607704,9 +607731,6 @@ Array [
               "alignItems": "center",
               "minHeight": 56,
               "position": "relative",
-            },
-            Object {
-              "minHeight": 72,
             },
           ],
         ]
@@ -607755,6 +607779,7 @@ Array [
                 "justifyContent": "center",
               },
               Object {
+                "marginTop": 2,
                 "position": "relative",
               },
             ]
@@ -607865,9 +607890,6 @@ Array [
                 "marginLeft": 64,
                 "minHeight": 56,
                 "position": "relative",
-              },
-              Object {
-                "minHeight": 72,
               },
             ],
           ]
@@ -608077,76 +608099,98 @@ Array [
                         members
                       </Text>
                     </View>
-                    <View
+                  </View>
+                </View>
+                <View
+                  style={
+                    Array [
+                      Object {
+                        "alignItems": "stretch",
+                        "flexDirection": "row",
+                        "justifyContent": "flex-start",
+                      },
+                      Object {
+                        "height": "100%",
+                        "maxHeight": "100%",
+                      },
+                      Object {
+                        "alignItems": "center",
+                      },
+                      Object {
+                        "flex": 0.7,
+                      },
+                    ]
+                  }
+                >
+                  <View
+                    style={
+                      Array [
+                        Object {
+                          "alignItems": "stretch",
+                          "flexDirection": "row",
+                          "justifyContent": "flex-start",
+                        },
+                        Object {
+                          "maxWidth": "100%",
+                          "width": "100%",
+                        },
+                        Object {
+                          "alignItems": "center",
+                        },
+                      ]
+                    }
+                  >
+                    <Text
+                      allowFontScaling={false}
                       style={
                         Array [
                           Object {
-                            "alignItems": "stretch",
-                            "flexDirection": "row",
-                            "justifyContent": "flex-start",
+                            "color": "rgba(0, 0, 0, 0.50)",
+                            "fontFamily": "kb",
+                            "fontWeight": "normal",
                           },
                           Object {
-                            "maxWidth": "100%",
-                            "width": "100%",
+                            "color": "#189e7a",
+                            "fontSize": 16,
                           },
                           Object {
-                            "alignItems": "center",
+                            "fontSize": 16,
+                          },
+                          undefined,
+                        ]
+                      }
+                      suppressHighlighting={true}
+                    >
+                      
+                    </Text>
+                    <View
+                      style={
+                        Object {
+                          "flexShrink": 0,
+                          "width": 4,
+                        }
+                      }
+                    />
+                    <Text
+                      allowFontScaling={false}
+                      style={
+                        Array [
+                          Object {
+                            "color": "rgba(0, 0, 0, 0.50)",
+                            "fontFamily": "Keybase",
+                            "fontSize": 15,
+                            "fontWeight": "500",
+                            "lineHeight": 19,
+                          },
+                          undefined,
+                          Object {
+                            "color": "#189e7a",
                           },
                         ]
                       }
                     >
-                      <Text
-                        allowFontScaling={false}
-                        style={
-                          Array [
-                            Object {
-                              "color": "rgba(0, 0, 0, 0.50)",
-                              "fontFamily": "kb",
-                              "fontWeight": "normal",
-                            },
-                            Object {
-                              "color": "#189e7a",
-                              "fontSize": 16,
-                            },
-                            Object {
-                              "fontSize": 16,
-                            },
-                            undefined,
-                          ]
-                        }
-                        suppressHighlighting={true}
-                      >
-                        
-                      </Text>
-                      <View
-                        style={
-                          Object {
-                            "flexShrink": 0,
-                            "width": 4,
-                          }
-                        }
-                      />
-                      <Text
-                        allowFontScaling={false}
-                        style={
-                          Array [
-                            Object {
-                              "color": "rgba(0, 0, 0, 0.50)",
-                              "fontFamily": "Keybase",
-                              "fontSize": 15,
-                              "fontWeight": "500",
-                              "lineHeight": 19,
-                            },
-                            undefined,
-                            Object {
-                              "color": "#189e7a",
-                            },
-                          ]
-                        }
-                      >
-                        Active
-                      </Text>
-                    </View>
+                      Active
+                    </Text>
                   </View>
                 </View>
               </View>
@@ -608176,9 +608220,6 @@ Array [
                   "marginRight": 8,
                   "minHeight": 56,
                   "position": "relative",
-                },
-                Object {
-                  "minHeight": 72,
                 },
               ],
             ]
@@ -625036,7 +625077,7 @@ Array [
                       "backgroundColor": "#FFFFFF",
                       "borderRadius": 3,
                       "flexShrink": 0,
-                      "minHeight": 72,
+                      "minHeight": 56,
                       "opacity": 1,
                       "width": "100%",
                     }
@@ -625059,9 +625100,6 @@ Array [
                             "alignItems": "center",
                             "minHeight": 56,
                             "position": "relative",
-                          },
-                          Object {
-                            "minHeight": 72,
                           },
                         ],
                       ]
@@ -625110,6 +625148,7 @@ Array [
                               "justifyContent": "center",
                             },
                             Object {
+                              "marginTop": 2,
                               "position": "relative",
                             },
                           ]
@@ -625220,9 +625259,6 @@ Array [
                               "marginLeft": 64,
                               "minHeight": 56,
                               "position": "relative",
-                            },
-                            Object {
-                              "minHeight": 72,
                             },
                           ],
                         ]
@@ -625414,6 +625450,27 @@ Array [
                                   </View>
                                 </View>
                               </View>
+                              <View
+                                style={
+                                  Array [
+                                    Object {
+                                      "alignItems": "stretch",
+                                      "flexDirection": "row",
+                                      "justifyContent": "flex-start",
+                                    },
+                                    Object {
+                                      "height": "100%",
+                                      "maxHeight": "100%",
+                                    },
+                                    Object {
+                                      "alignItems": "center",
+                                    },
+                                    Object {
+                                      "flex": 0.7,
+                                    },
+                                  ]
+                                }
+                              />
                             </View>
                           </View>
                         </View>
@@ -625441,9 +625498,6 @@ Array [
                                 "marginRight": 8,
                                 "minHeight": 56,
                                 "position": "relative",
-                              },
-                              Object {
-                                "minHeight": 72,
                               },
                             ],
                           ]
@@ -625566,7 +625620,7 @@ Array [
                       "backgroundColor": "#FFFFFF",
                       "borderRadius": 3,
                       "flexShrink": 0,
-                      "minHeight": 72,
+                      "minHeight": 56,
                       "opacity": 1,
                       "width": "100%",
                     }
@@ -625589,9 +625643,6 @@ Array [
                             "alignItems": "center",
                             "minHeight": 56,
                             "position": "relative",
-                          },
-                          Object {
-                            "minHeight": 72,
                           },
                         ],
                       ]
@@ -625640,6 +625691,7 @@ Array [
                               "justifyContent": "center",
                             },
                             Object {
+                              "marginTop": 2,
                               "position": "relative",
                             },
                           ]
@@ -625750,9 +625802,6 @@ Array [
                               "marginLeft": 64,
                               "minHeight": 56,
                               "position": "relative",
-                            },
-                            Object {
-                              "minHeight": 72,
                             },
                           ],
                         ]
@@ -625964,6 +626013,27 @@ Array [
                                   </View>
                                 </View>
                               </View>
+                              <View
+                                style={
+                                  Array [
+                                    Object {
+                                      "alignItems": "stretch",
+                                      "flexDirection": "row",
+                                      "justifyContent": "flex-start",
+                                    },
+                                    Object {
+                                      "height": "100%",
+                                      "maxHeight": "100%",
+                                    },
+                                    Object {
+                                      "alignItems": "center",
+                                    },
+                                    Object {
+                                      "flex": 0.7,
+                                    },
+                                  ]
+                                }
+                              />
                             </View>
                           </View>
                         </View>
@@ -625991,9 +626061,6 @@ Array [
                                 "marginRight": 8,
                                 "minHeight": 56,
                                 "position": "relative",
-                              },
-                              Object {
-                                "minHeight": 72,
                               },
                             ],
                           ]
@@ -626116,7 +626183,7 @@ Array [
                       "backgroundColor": "#FFFFFF",
                       "borderRadius": 3,
                       "flexShrink": 0,
-                      "minHeight": 72,
+                      "minHeight": 56,
                       "opacity": 1,
                       "width": "100%",
                     }
@@ -626139,9 +626206,6 @@ Array [
                             "alignItems": "center",
                             "minHeight": 56,
                             "position": "relative",
-                          },
-                          Object {
-                            "minHeight": 72,
                           },
                         ],
                       ]
@@ -626190,6 +626254,7 @@ Array [
                               "justifyContent": "center",
                             },
                             Object {
+                              "marginTop": 2,
                               "position": "relative",
                             },
                           ]
@@ -626300,9 +626365,6 @@ Array [
                               "marginLeft": 64,
                               "minHeight": 56,
                               "position": "relative",
-                            },
-                            Object {
-                              "minHeight": 72,
                             },
                           ],
                         ]
@@ -626514,6 +626576,27 @@ Array [
                                   </View>
                                 </View>
                               </View>
+                              <View
+                                style={
+                                  Array [
+                                    Object {
+                                      "alignItems": "stretch",
+                                      "flexDirection": "row",
+                                      "justifyContent": "flex-start",
+                                    },
+                                    Object {
+                                      "height": "100%",
+                                      "maxHeight": "100%",
+                                    },
+                                    Object {
+                                      "alignItems": "center",
+                                    },
+                                    Object {
+                                      "flex": 0.7,
+                                    },
+                                  ]
+                                }
+                              />
                             </View>
                           </View>
                         </View>
@@ -626541,9 +626624,6 @@ Array [
                                 "marginRight": 8,
                                 "minHeight": 56,
                                 "position": "relative",
-                              },
-                              Object {
-                                "minHeight": 72,
                               },
                             ],
                           ]
@@ -626666,7 +626746,7 @@ Array [
                       "backgroundColor": "#FFFFFF",
                       "borderRadius": 3,
                       "flexShrink": 0,
-                      "minHeight": 72,
+                      "minHeight": 56,
                       "opacity": 1,
                       "width": "100%",
                     }
@@ -626689,9 +626769,6 @@ Array [
                             "alignItems": "center",
                             "minHeight": 56,
                             "position": "relative",
-                          },
-                          Object {
-                            "minHeight": 72,
                           },
                         ],
                       ]
@@ -626740,6 +626817,7 @@ Array [
                               "justifyContent": "center",
                             },
                             Object {
+                              "marginTop": 2,
                               "position": "relative",
                             },
                           ]
@@ -626850,9 +626928,6 @@ Array [
                               "marginLeft": 64,
                               "minHeight": 56,
                               "position": "relative",
-                            },
-                            Object {
-                              "minHeight": 72,
                             },
                           ],
                         ]
@@ -627064,6 +627139,27 @@ Array [
                                   </View>
                                 </View>
                               </View>
+                              <View
+                                style={
+                                  Array [
+                                    Object {
+                                      "alignItems": "stretch",
+                                      "flexDirection": "row",
+                                      "justifyContent": "flex-start",
+                                    },
+                                    Object {
+                                      "height": "100%",
+                                      "maxHeight": "100%",
+                                    },
+                                    Object {
+                                      "alignItems": "center",
+                                    },
+                                    Object {
+                                      "flex": 0.7,
+                                    },
+                                  ]
+                                }
+                              />
                             </View>
                           </View>
                         </View>
@@ -627091,9 +627187,6 @@ Array [
                                 "marginRight": 8,
                                 "minHeight": 56,
                                 "position": "relative",
-                              },
-                              Object {
-                                "minHeight": 72,
                               },
                             ],
                           ]
@@ -634318,7 +634411,6 @@ Array [
         },
         Object {
           "backgroundColor": "#FFFFFF",
-          "paddingTop": 16,
         },
       ]
     }
@@ -634538,7 +634630,7 @@ Array [
             style={
               Object {
                 "flexShrink": 0,
-                "width": 8,
+                "width": 4,
               }
             }
           />
@@ -634547,11 +634639,12 @@ Array [
             onPress={[Function]}
             style={
               Object {
-                "color": "rgba(0, 0, 0, 0.50)",
+                "color": "#3663EA",
                 "fontFamily": "Keybase",
                 "fontSize": 15,
                 "fontWeight": "600",
                 "lineHeight": 19,
+                "textDecorationLine": undefined,
               }
             }
           >
@@ -634581,9 +634674,7 @@ Array [
               Object {
                 "alignItems": "flex-end",
               },
-              Object {
-                "paddingBottom": 8,
-              },
+              Object {},
             ]
           }
         >
@@ -634691,7 +634782,7 @@ Array [
                     "alignItems": "flex-start",
                   },
                   Object {
-                    "flex": 1,
+                    "width": 127,
                   },
                 ]
               }
@@ -634790,293 +634881,293 @@ Array [
               </Text>
             </View>
           </View>
-        </View>
-        <View
-          style={
-            Object {
-              "flexShrink": 0,
-              "height": 8,
-            }
-          }
-        />
-        <View
-          style={
-            Array [
-              Object {
-                "alignItems": "stretch",
-                "flexDirection": "row",
-                "justifyContent": "flex-start",
-              },
-              Object {
-                "alignSelf": "center",
-              },
-              Object {
-                "alignSelf": "flex-start",
-              },
-            ]
-          }
-        >
-          <View
-            focusable={true}
-            style={
-              Object {
-                "alignItems": "center",
-                "backgroundColor": "#4C8EFF",
-                "borderRadius": 6,
-                "flexDirection": "column",
-                "height": 32,
-                "justifyContent": "center",
-                "minWidth": undefined,
-                "opacity": 1,
-                "paddingLeft": 16,
-                "paddingRight": 16,
-              }
-            }
-          >
-            <View
-              style={
-                Array [
-                  Object {
-                    "flexDirection": "row",
-                  },
-                  Object {
-                    "alignItems": "center",
-                    "justifyContent": "center",
-                  },
-                  Object {
-                    "height": "100%",
-                    "position": "relative",
-                  },
-                ]
-              }
-            >
-              <View
-                style={
-                  Array [
-                    Object {
-                      "alignItems": "stretch",
-                      "flexDirection": "column",
-                      "justifyContent": "flex-start",
-                    },
-                    Object {
-                      "alignSelf": "center",
-                    },
-                    Object {
-                      "alignItems": "center",
-                      "justifyContent": "center",
-                    },
-                  ]
-                }
-              >
-                <Text
-                  allowFontScaling={false}
-                  style={
-                    Array [
-                      Object {
-                        "color": "rgba(0, 0, 0, 0.85)",
-                        "fontFamily": "Keybase",
-                        "fontSize": 16,
-                        "fontWeight": "600",
-                        "lineHeight": 20,
-                      },
-                      undefined,
-                      Array [
-                        Object {
-                          "color": "#FFFFFF",
-                          "lineHeight": undefined,
-                          "textAlign": "center",
-                        },
-                      ],
-                    ]
-                  }
-                >
-                  Chat
-                </Text>
-              </View>
-            </View>
-          </View>
           <View
             style={
               Object {
                 "flexShrink": 0,
-                "width": 8,
-              }
-            }
-          />
-          <View
-            focusable={true}
-            style={
-              Object {
-                "alignItems": "center",
-                "backgroundColor": "#FFFFFF",
-                "borderColor": "rgba(0, 0, 0, 0.20)",
-                "borderRadius": 6,
-                "borderStyle": "solid",
-                "borderWidth": 1,
-                "flexDirection": "column",
-                "height": 32,
-                "justifyContent": "center",
-                "minWidth": undefined,
-                "opacity": 1,
-                "paddingLeft": 16,
-                "paddingRight": 16,
-              }
-            }
-          >
-            <View
-              style={
-                Array [
-                  Object {
-                    "flexDirection": "row",
-                  },
-                  Object {
-                    "alignItems": "center",
-                    "justifyContent": "center",
-                  },
-                  Object {
-                    "height": "100%",
-                    "position": "relative",
-                  },
-                ]
-              }
-            >
-              <View
-                style={
-                  Array [
-                    Object {
-                      "alignItems": "stretch",
-                      "flexDirection": "column",
-                      "justifyContent": "flex-start",
-                    },
-                    Object {
-                      "alignSelf": "center",
-                    },
-                    Object {
-                      "alignItems": "center",
-                      "justifyContent": "center",
-                    },
-                  ]
-                }
-              >
-                <Text
-                  allowFontScaling={false}
-                  style={
-                    Array [
-                      Object {
-                        "color": "rgba(0, 0, 0, 0.85)",
-                        "fontFamily": "Keybase",
-                        "fontSize": 16,
-                        "fontWeight": "600",
-                        "lineHeight": 20,
-                      },
-                      undefined,
-                      Array [
-                        Object {
-                          "color": "#3663EA",
-                          "lineHeight": undefined,
-                          "textAlign": "center",
-                        },
-                      ],
-                    ]
-                  }
-                >
-                  View profile
-                </Text>
-              </View>
-            </View>
-          </View>
-          <View
-            style={
-              Object {
-                "flexShrink": 0,
-                "width": 8,
-              }
-            }
-          />
-          <View
-            focusable={true}
-            style={
-              Object {
-                "alignItems": "center",
-                "backgroundColor": "#FFFFFF",
-                "borderColor": "rgba(0, 0, 0, 0.20)",
-                "borderRadius": 6,
-                "borderStyle": "solid",
-                "borderWidth": 1,
-                "flexDirection": "column",
-                "height": 32,
-                "justifyContent": "center",
-                "minWidth": undefined,
-                "opacity": 1,
-                "paddingLeft": 4,
-                "paddingRight": 4,
                 "width": 40,
               }
             }
+          />
+          <View
+            style={
+              Array [
+                Object {
+                  "alignItems": "stretch",
+                  "flexDirection": "row",
+                  "justifyContent": "flex-start",
+                },
+                Object {
+                  "alignSelf": "center",
+                },
+                Object {
+                  "alignSelf": "flex-end",
+                },
+              ]
+            }
           >
             <View
+              focusable={true}
               style={
-                Array [
-                  Object {
-                    "flexDirection": "row",
-                  },
-                  Object {
-                    "alignItems": "center",
-                    "justifyContent": "center",
-                  },
-                  Object {
-                    "height": "100%",
-                    "position": "relative",
-                  },
-                ]
+                Object {
+                  "alignItems": "center",
+                  "backgroundColor": "#4C8EFF",
+                  "borderRadius": 6,
+                  "flexDirection": "column",
+                  "height": 32,
+                  "justifyContent": "center",
+                  "minWidth": undefined,
+                  "opacity": 1,
+                  "paddingLeft": 16,
+                  "paddingRight": 16,
+                }
               }
             >
               <View
                 style={
                   Array [
                     Object {
-                      "alignItems": "stretch",
-                      "flexDirection": "column",
-                      "justifyContent": "flex-start",
-                    },
-                    Object {
-                      "alignSelf": "center",
+                      "flexDirection": "row",
                     },
                     Object {
                       "alignItems": "center",
                       "justifyContent": "center",
                     },
+                    Object {
+                      "height": "100%",
+                      "position": "relative",
+                    },
                   ]
                 }
               >
-                <Text
-                  allowFontScaling={false}
+                <View
                   style={
                     Array [
                       Object {
-                        "color": "rgba(0, 0, 0, 0.50)",
-                        "fontFamily": "kb",
-                        "fontWeight": "normal",
+                        "alignItems": "stretch",
+                        "flexDirection": "column",
+                        "justifyContent": "flex-start",
                       },
                       Object {
-                        "fontSize": 16,
+                        "alignSelf": "center",
                       },
                       Object {
-                        "fontSize": 20,
+                        "alignItems": "center",
+                        "justifyContent": "center",
                       },
-                      Array [
-                        Object {
-                          "color": "#3663EA",
-                          "lineHeight": undefined,
-                          "textAlign": "center",
-                        },
-                      ],
                     ]
                   }
-                  suppressHighlighting={true}
                 >
-                  
-                </Text>
+                  <Text
+                    allowFontScaling={false}
+                    style={
+                      Array [
+                        Object {
+                          "color": "rgba(0, 0, 0, 0.85)",
+                          "fontFamily": "Keybase",
+                          "fontSize": 16,
+                          "fontWeight": "600",
+                          "lineHeight": 20,
+                        },
+                        undefined,
+                        Array [
+                          Object {
+                            "color": "#FFFFFF",
+                            "lineHeight": undefined,
+                            "textAlign": "center",
+                          },
+                        ],
+                      ]
+                    }
+                  >
+                    Chat
+                  </Text>
+                </View>
+              </View>
+            </View>
+            <View
+              style={
+                Object {
+                  "flexShrink": 0,
+                  "width": 8,
+                }
+              }
+            />
+            <View
+              focusable={true}
+              style={
+                Object {
+                  "alignItems": "center",
+                  "backgroundColor": "#FFFFFF",
+                  "borderColor": "rgba(0, 0, 0, 0.20)",
+                  "borderRadius": 6,
+                  "borderStyle": "solid",
+                  "borderWidth": 1,
+                  "flexDirection": "column",
+                  "height": 32,
+                  "justifyContent": "center",
+                  "minWidth": undefined,
+                  "opacity": 1,
+                  "paddingLeft": 16,
+                  "paddingRight": 16,
+                }
+              }
+            >
+              <View
+                style={
+                  Array [
+                    Object {
+                      "flexDirection": "row",
+                    },
+                    Object {
+                      "alignItems": "center",
+                      "justifyContent": "center",
+                    },
+                    Object {
+                      "height": "100%",
+                      "position": "relative",
+                    },
+                  ]
+                }
+              >
+                <View
+                  style={
+                    Array [
+                      Object {
+                        "alignItems": "stretch",
+                        "flexDirection": "column",
+                        "justifyContent": "flex-start",
+                      },
+                      Object {
+                        "alignSelf": "center",
+                      },
+                      Object {
+                        "alignItems": "center",
+                        "justifyContent": "center",
+                      },
+                    ]
+                  }
+                >
+                  <Text
+                    allowFontScaling={false}
+                    style={
+                      Array [
+                        Object {
+                          "color": "rgba(0, 0, 0, 0.85)",
+                          "fontFamily": "Keybase",
+                          "fontSize": 16,
+                          "fontWeight": "600",
+                          "lineHeight": 20,
+                        },
+                        undefined,
+                        Array [
+                          Object {
+                            "color": "#3663EA",
+                            "lineHeight": undefined,
+                            "textAlign": "center",
+                          },
+                        ],
+                      ]
+                    }
+                  >
+                    View profile
+                  </Text>
+                </View>
+              </View>
+            </View>
+            <View
+              style={
+                Object {
+                  "flexShrink": 0,
+                  "width": 8,
+                }
+              }
+            />
+            <View
+              focusable={true}
+              style={
+                Object {
+                  "alignItems": "center",
+                  "backgroundColor": "#FFFFFF",
+                  "borderColor": "rgba(0, 0, 0, 0.20)",
+                  "borderRadius": 6,
+                  "borderStyle": "solid",
+                  "borderWidth": 1,
+                  "flexDirection": "column",
+                  "height": 32,
+                  "justifyContent": "center",
+                  "minWidth": undefined,
+                  "opacity": 1,
+                  "paddingLeft": 4,
+                  "paddingRight": 4,
+                  "width": 40,
+                }
+              }
+            >
+              <View
+                style={
+                  Array [
+                    Object {
+                      "flexDirection": "row",
+                    },
+                    Object {
+                      "alignItems": "center",
+                      "justifyContent": "center",
+                    },
+                    Object {
+                      "height": "100%",
+                      "position": "relative",
+                    },
+                  ]
+                }
+              >
+                <View
+                  style={
+                    Array [
+                      Object {
+                        "alignItems": "stretch",
+                        "flexDirection": "column",
+                        "justifyContent": "flex-start",
+                      },
+                      Object {
+                        "alignSelf": "center",
+                      },
+                      Object {
+                        "alignItems": "center",
+                        "justifyContent": "center",
+                      },
+                    ]
+                  }
+                >
+                  <Text
+                    allowFontScaling={false}
+                    style={
+                      Array [
+                        Object {
+                          "color": "rgba(0, 0, 0, 0.50)",
+                          "fontFamily": "kb",
+                          "fontWeight": "normal",
+                        },
+                        Object {
+                          "fontSize": 16,
+                        },
+                        Object {
+                          "fontSize": 20,
+                        },
+                        Array [
+                          Object {
+                            "color": "#3663EA",
+                            "lineHeight": undefined,
+                            "textAlign": "center",
+                          },
+                        ],
+                      ]
+                    }
+                    suppressHighlighting={true}
+                  >
+                    
+                  </Text>
+                </View>
               </View>
             </View>
           </View>
@@ -635128,7 +635219,6 @@ Array [
         },
         Object {
           "backgroundColor": "#FFFFFF",
-          "paddingTop": 16,
         },
       ]
     }
@@ -635348,7 +635438,7 @@ Array [
             style={
               Object {
                 "flexShrink": 0,
-                "width": 8,
+                "width": 4,
               }
             }
           />
@@ -635357,11 +635447,12 @@ Array [
             onPress={[Function]}
             style={
               Object {
-                "color": "rgba(0, 0, 0, 0.50)",
+                "color": "#3663EA",
                 "fontFamily": "Keybase",
                 "fontSize": 15,
                 "fontWeight": "600",
                 "lineHeight": 19,
+                "textDecorationLine": undefined,
               }
             }
           >
@@ -635391,9 +635482,7 @@ Array [
               Object {
                 "alignItems": "flex-end",
               },
-              Object {
-                "paddingBottom": 8,
-              },
+              Object {},
             ]
           }
         >
@@ -635501,7 +635590,7 @@ Array [
                     "alignItems": "flex-start",
                   },
                   Object {
-                    "flex": 1,
+                    "width": 127,
                   },
                 ]
               }
@@ -635600,293 +635689,293 @@ Array [
               </Text>
             </View>
           </View>
-        </View>
-        <View
-          style={
-            Object {
-              "flexShrink": 0,
-              "height": 8,
-            }
-          }
-        />
-        <View
-          style={
-            Array [
-              Object {
-                "alignItems": "stretch",
-                "flexDirection": "row",
-                "justifyContent": "flex-start",
-              },
-              Object {
-                "alignSelf": "center",
-              },
-              Object {
-                "alignSelf": "flex-start",
-              },
-            ]
-          }
-        >
-          <View
-            focusable={true}
-            style={
-              Object {
-                "alignItems": "center",
-                "backgroundColor": "#4C8EFF",
-                "borderRadius": 6,
-                "flexDirection": "column",
-                "height": 32,
-                "justifyContent": "center",
-                "minWidth": undefined,
-                "opacity": 1,
-                "paddingLeft": 16,
-                "paddingRight": 16,
-              }
-            }
-          >
-            <View
-              style={
-                Array [
-                  Object {
-                    "flexDirection": "row",
-                  },
-                  Object {
-                    "alignItems": "center",
-                    "justifyContent": "center",
-                  },
-                  Object {
-                    "height": "100%",
-                    "position": "relative",
-                  },
-                ]
-              }
-            >
-              <View
-                style={
-                  Array [
-                    Object {
-                      "alignItems": "stretch",
-                      "flexDirection": "column",
-                      "justifyContent": "flex-start",
-                    },
-                    Object {
-                      "alignSelf": "center",
-                    },
-                    Object {
-                      "alignItems": "center",
-                      "justifyContent": "center",
-                    },
-                  ]
-                }
-              >
-                <Text
-                  allowFontScaling={false}
-                  style={
-                    Array [
-                      Object {
-                        "color": "rgba(0, 0, 0, 0.85)",
-                        "fontFamily": "Keybase",
-                        "fontSize": 16,
-                        "fontWeight": "600",
-                        "lineHeight": 20,
-                      },
-                      undefined,
-                      Array [
-                        Object {
-                          "color": "#FFFFFF",
-                          "lineHeight": undefined,
-                          "textAlign": "center",
-                        },
-                      ],
-                    ]
-                  }
-                >
-                  Chat
-                </Text>
-              </View>
-            </View>
-          </View>
           <View
             style={
               Object {
                 "flexShrink": 0,
-                "width": 8,
-              }
-            }
-          />
-          <View
-            focusable={true}
-            style={
-              Object {
-                "alignItems": "center",
-                "backgroundColor": "#FFFFFF",
-                "borderColor": "rgba(0, 0, 0, 0.20)",
-                "borderRadius": 6,
-                "borderStyle": "solid",
-                "borderWidth": 1,
-                "flexDirection": "column",
-                "height": 32,
-                "justifyContent": "center",
-                "minWidth": undefined,
-                "opacity": 1,
-                "paddingLeft": 16,
-                "paddingRight": 16,
-              }
-            }
-          >
-            <View
-              style={
-                Array [
-                  Object {
-                    "flexDirection": "row",
-                  },
-                  Object {
-                    "alignItems": "center",
-                    "justifyContent": "center",
-                  },
-                  Object {
-                    "height": "100%",
-                    "position": "relative",
-                  },
-                ]
-              }
-            >
-              <View
-                style={
-                  Array [
-                    Object {
-                      "alignItems": "stretch",
-                      "flexDirection": "column",
-                      "justifyContent": "flex-start",
-                    },
-                    Object {
-                      "alignSelf": "center",
-                    },
-                    Object {
-                      "alignItems": "center",
-                      "justifyContent": "center",
-                    },
-                  ]
-                }
-              >
-                <Text
-                  allowFontScaling={false}
-                  style={
-                    Array [
-                      Object {
-                        "color": "rgba(0, 0, 0, 0.85)",
-                        "fontFamily": "Keybase",
-                        "fontSize": 16,
-                        "fontWeight": "600",
-                        "lineHeight": 20,
-                      },
-                      undefined,
-                      Array [
-                        Object {
-                          "color": "#3663EA",
-                          "lineHeight": undefined,
-                          "textAlign": "center",
-                        },
-                      ],
-                    ]
-                  }
-                >
-                  View profile
-                </Text>
-              </View>
-            </View>
-          </View>
-          <View
-            style={
-              Object {
-                "flexShrink": 0,
-                "width": 8,
-              }
-            }
-          />
-          <View
-            focusable={true}
-            style={
-              Object {
-                "alignItems": "center",
-                "backgroundColor": "#FFFFFF",
-                "borderColor": "rgba(0, 0, 0, 0.20)",
-                "borderRadius": 6,
-                "borderStyle": "solid",
-                "borderWidth": 1,
-                "flexDirection": "column",
-                "height": 32,
-                "justifyContent": "center",
-                "minWidth": undefined,
-                "opacity": 1,
-                "paddingLeft": 4,
-                "paddingRight": 4,
                 "width": 40,
               }
             }
+          />
+          <View
+            style={
+              Array [
+                Object {
+                  "alignItems": "stretch",
+                  "flexDirection": "row",
+                  "justifyContent": "flex-start",
+                },
+                Object {
+                  "alignSelf": "center",
+                },
+                Object {
+                  "alignSelf": "flex-end",
+                },
+              ]
+            }
           >
             <View
+              focusable={true}
               style={
-                Array [
-                  Object {
-                    "flexDirection": "row",
-                  },
-                  Object {
-                    "alignItems": "center",
-                    "justifyContent": "center",
-                  },
-                  Object {
-                    "height": "100%",
-                    "position": "relative",
-                  },
-                ]
+                Object {
+                  "alignItems": "center",
+                  "backgroundColor": "#4C8EFF",
+                  "borderRadius": 6,
+                  "flexDirection": "column",
+                  "height": 32,
+                  "justifyContent": "center",
+                  "minWidth": undefined,
+                  "opacity": 1,
+                  "paddingLeft": 16,
+                  "paddingRight": 16,
+                }
               }
             >
               <View
                 style={
                   Array [
                     Object {
-                      "alignItems": "stretch",
-                      "flexDirection": "column",
-                      "justifyContent": "flex-start",
-                    },
-                    Object {
-                      "alignSelf": "center",
+                      "flexDirection": "row",
                     },
                     Object {
                       "alignItems": "center",
                       "justifyContent": "center",
                     },
+                    Object {
+                      "height": "100%",
+                      "position": "relative",
+                    },
                   ]
                 }
               >
-                <Text
-                  allowFontScaling={false}
+                <View
                   style={
                     Array [
                       Object {
-                        "color": "rgba(0, 0, 0, 0.50)",
-                        "fontFamily": "kb",
-                        "fontWeight": "normal",
+                        "alignItems": "stretch",
+                        "flexDirection": "column",
+                        "justifyContent": "flex-start",
                       },
                       Object {
-                        "fontSize": 16,
+                        "alignSelf": "center",
                       },
                       Object {
-                        "fontSize": 20,
+                        "alignItems": "center",
+                        "justifyContent": "center",
                       },
-                      Array [
-                        Object {
-                          "color": "#3663EA",
-                          "lineHeight": undefined,
-                          "textAlign": "center",
-                        },
-                      ],
                     ]
                   }
-                  suppressHighlighting={true}
                 >
-                  
-                </Text>
+                  <Text
+                    allowFontScaling={false}
+                    style={
+                      Array [
+                        Object {
+                          "color": "rgba(0, 0, 0, 0.85)",
+                          "fontFamily": "Keybase",
+                          "fontSize": 16,
+                          "fontWeight": "600",
+                          "lineHeight": 20,
+                        },
+                        undefined,
+                        Array [
+                          Object {
+                            "color": "#FFFFFF",
+                            "lineHeight": undefined,
+                            "textAlign": "center",
+                          },
+                        ],
+                      ]
+                    }
+                  >
+                    Chat
+                  </Text>
+                </View>
+              </View>
+            </View>
+            <View
+              style={
+                Object {
+                  "flexShrink": 0,
+                  "width": 8,
+                }
+              }
+            />
+            <View
+              focusable={true}
+              style={
+                Object {
+                  "alignItems": "center",
+                  "backgroundColor": "#FFFFFF",
+                  "borderColor": "rgba(0, 0, 0, 0.20)",
+                  "borderRadius": 6,
+                  "borderStyle": "solid",
+                  "borderWidth": 1,
+                  "flexDirection": "column",
+                  "height": 32,
+                  "justifyContent": "center",
+                  "minWidth": undefined,
+                  "opacity": 1,
+                  "paddingLeft": 16,
+                  "paddingRight": 16,
+                }
+              }
+            >
+              <View
+                style={
+                  Array [
+                    Object {
+                      "flexDirection": "row",
+                    },
+                    Object {
+                      "alignItems": "center",
+                      "justifyContent": "center",
+                    },
+                    Object {
+                      "height": "100%",
+                      "position": "relative",
+                    },
+                  ]
+                }
+              >
+                <View
+                  style={
+                    Array [
+                      Object {
+                        "alignItems": "stretch",
+                        "flexDirection": "column",
+                        "justifyContent": "flex-start",
+                      },
+                      Object {
+                        "alignSelf": "center",
+                      },
+                      Object {
+                        "alignItems": "center",
+                        "justifyContent": "center",
+                      },
+                    ]
+                  }
+                >
+                  <Text
+                    allowFontScaling={false}
+                    style={
+                      Array [
+                        Object {
+                          "color": "rgba(0, 0, 0, 0.85)",
+                          "fontFamily": "Keybase",
+                          "fontSize": 16,
+                          "fontWeight": "600",
+                          "lineHeight": 20,
+                        },
+                        undefined,
+                        Array [
+                          Object {
+                            "color": "#3663EA",
+                            "lineHeight": undefined,
+                            "textAlign": "center",
+                          },
+                        ],
+                      ]
+                    }
+                  >
+                    View profile
+                  </Text>
+                </View>
+              </View>
+            </View>
+            <View
+              style={
+                Object {
+                  "flexShrink": 0,
+                  "width": 8,
+                }
+              }
+            />
+            <View
+              focusable={true}
+              style={
+                Object {
+                  "alignItems": "center",
+                  "backgroundColor": "#FFFFFF",
+                  "borderColor": "rgba(0, 0, 0, 0.20)",
+                  "borderRadius": 6,
+                  "borderStyle": "solid",
+                  "borderWidth": 1,
+                  "flexDirection": "column",
+                  "height": 32,
+                  "justifyContent": "center",
+                  "minWidth": undefined,
+                  "opacity": 1,
+                  "paddingLeft": 4,
+                  "paddingRight": 4,
+                  "width": 40,
+                }
+              }
+            >
+              <View
+                style={
+                  Array [
+                    Object {
+                      "flexDirection": "row",
+                    },
+                    Object {
+                      "alignItems": "center",
+                      "justifyContent": "center",
+                    },
+                    Object {
+                      "height": "100%",
+                      "position": "relative",
+                    },
+                  ]
+                }
+              >
+                <View
+                  style={
+                    Array [
+                      Object {
+                        "alignItems": "stretch",
+                        "flexDirection": "column",
+                        "justifyContent": "flex-start",
+                      },
+                      Object {
+                        "alignSelf": "center",
+                      },
+                      Object {
+                        "alignItems": "center",
+                        "justifyContent": "center",
+                      },
+                    ]
+                  }
+                >
+                  <Text
+                    allowFontScaling={false}
+                    style={
+                      Array [
+                        Object {
+                          "color": "rgba(0, 0, 0, 0.50)",
+                          "fontFamily": "kb",
+                          "fontWeight": "normal",
+                        },
+                        Object {
+                          "fontSize": 16,
+                        },
+                        Object {
+                          "fontSize": 20,
+                        },
+                        Array [
+                          Object {
+                            "color": "#3663EA",
+                            "lineHeight": undefined,
+                            "textAlign": "center",
+                          },
+                        ],
+                      ]
+                    }
+                    suppressHighlighting={true}
+                  >
+                    
+                  </Text>
+                </View>
               </View>
             </View>
           </View>
@@ -635938,7 +636027,6 @@ Array [
         },
         Object {
           "backgroundColor": "#FFFFFF",
-          "paddingTop": 16,
         },
       ]
     }
@@ -636158,7 +636246,7 @@ Array [
             style={
               Object {
                 "flexShrink": 0,
-                "width": 8,
+                "width": 4,
               }
             }
           />
@@ -636167,11 +636255,12 @@ Array [
             onPress={[Function]}
             style={
               Object {
-                "color": "rgba(0, 0, 0, 0.50)",
+                "color": "#3663EA",
                 "fontFamily": "Keybase",
                 "fontSize": 15,
                 "fontWeight": "600",
                 "lineHeight": 19,
+                "textDecorationLine": undefined,
               }
             }
           >
@@ -636201,9 +636290,7 @@ Array [
               Object {
                 "alignItems": "flex-end",
               },
-              Object {
-                "paddingBottom": 8,
-              },
+              Object {},
             ]
           }
         >
@@ -636311,7 +636398,7 @@ Array [
                     "alignItems": "flex-start",
                   },
                   Object {
-                    "flex": 1,
+                    "width": 127,
                   },
                 ]
               }
@@ -636394,198 +636481,198 @@ Array [
               </Text>
             </View>
           </View>
-        </View>
-        <View
-          style={
-            Object {
-              "flexShrink": 0,
-              "height": 8,
-            }
-          }
-        />
-        <View
-          style={
-            Array [
-              Object {
-                "alignItems": "stretch",
-                "flexDirection": "row",
-                "justifyContent": "flex-start",
-              },
-              Object {
-                "alignSelf": "center",
-              },
-              Object {
-                "alignSelf": "flex-start",
-              },
-            ]
-          }
-        >
-          <View
-            focusable={true}
-            style={
-              Object {
-                "alignItems": "center",
-                "backgroundColor": "#4C8EFF",
-                "borderRadius": 6,
-                "flexDirection": "column",
-                "height": 32,
-                "justifyContent": "center",
-                "minWidth": undefined,
-                "opacity": 1,
-                "paddingLeft": 16,
-                "paddingRight": 16,
-              }
-            }
-          >
-            <View
-              style={
-                Array [
-                  Object {
-                    "flexDirection": "row",
-                  },
-                  Object {
-                    "alignItems": "center",
-                    "justifyContent": "center",
-                  },
-                  Object {
-                    "height": "100%",
-                    "position": "relative",
-                  },
-                ]
-              }
-            >
-              <View
-                style={
-                  Array [
-                    Object {
-                      "alignItems": "stretch",
-                      "flexDirection": "column",
-                      "justifyContent": "flex-start",
-                    },
-                    Object {
-                      "alignSelf": "center",
-                    },
-                    Object {
-                      "alignItems": "center",
-                      "justifyContent": "center",
-                    },
-                  ]
-                }
-              >
-                <Text
-                  allowFontScaling={false}
-                  style={
-                    Array [
-                      Object {
-                        "color": "rgba(0, 0, 0, 0.85)",
-                        "fontFamily": "Keybase",
-                        "fontSize": 16,
-                        "fontWeight": "600",
-                        "lineHeight": 20,
-                      },
-                      undefined,
-                      Array [
-                        Object {
-                          "color": "#FFFFFF",
-                          "lineHeight": undefined,
-                          "textAlign": "center",
-                        },
-                      ],
-                    ]
-                  }
-                >
-                  Chat
-                </Text>
-              </View>
-            </View>
-          </View>
           <View
             style={
               Object {
                 "flexShrink": 0,
-                "width": 8,
+                "width": 40,
               }
             }
           />
           <View
-            focusable={true}
             style={
-              Object {
-                "alignItems": "center",
-                "backgroundColor": "#FFFFFF",
-                "borderColor": "rgba(0, 0, 0, 0.20)",
-                "borderRadius": 6,
-                "borderStyle": "solid",
-                "borderWidth": 1,
-                "flexDirection": "column",
-                "height": 32,
-                "justifyContent": "center",
-                "minWidth": undefined,
-                "opacity": 1,
-                "paddingLeft": 16,
-                "paddingRight": 16,
-              }
+              Array [
+                Object {
+                  "alignItems": "stretch",
+                  "flexDirection": "row",
+                  "justifyContent": "flex-start",
+                },
+                Object {
+                  "alignSelf": "center",
+                },
+                Object {
+                  "alignSelf": "flex-end",
+                },
+              ]
             }
           >
             <View
+              focusable={true}
               style={
-                Array [
-                  Object {
-                    "flexDirection": "row",
-                  },
-                  Object {
-                    "alignItems": "center",
-                    "justifyContent": "center",
-                  },
-                  Object {
-                    "height": "100%",
-                    "position": "relative",
-                  },
-                ]
+                Object {
+                  "alignItems": "center",
+                  "backgroundColor": "#4C8EFF",
+                  "borderRadius": 6,
+                  "flexDirection": "column",
+                  "height": 32,
+                  "justifyContent": "center",
+                  "minWidth": undefined,
+                  "opacity": 1,
+                  "paddingLeft": 16,
+                  "paddingRight": 16,
+                }
               }
             >
               <View
                 style={
                   Array [
                     Object {
-                      "alignItems": "stretch",
-                      "flexDirection": "column",
-                      "justifyContent": "flex-start",
-                    },
-                    Object {
-                      "alignSelf": "center",
+                      "flexDirection": "row",
                     },
                     Object {
                       "alignItems": "center",
                       "justifyContent": "center",
                     },
+                    Object {
+                      "height": "100%",
+                      "position": "relative",
+                    },
                   ]
                 }
               >
-                <Text
-                  allowFontScaling={false}
+                <View
                   style={
                     Array [
                       Object {
-                        "color": "rgba(0, 0, 0, 0.85)",
-                        "fontFamily": "Keybase",
-                        "fontSize": 16,
-                        "fontWeight": "600",
-                        "lineHeight": 20,
+                        "alignItems": "stretch",
+                        "flexDirection": "column",
+                        "justifyContent": "flex-start",
                       },
-                      undefined,
-                      Array [
-                        Object {
-                          "color": "#3663EA",
-                          "lineHeight": undefined,
-                          "textAlign": "center",
-                        },
-                      ],
+                      Object {
+                        "alignSelf": "center",
+                      },
+                      Object {
+                        "alignItems": "center",
+                        "justifyContent": "center",
+                      },
                     ]
                   }
                 >
-                  View profile
-                </Text>
+                  <Text
+                    allowFontScaling={false}
+                    style={
+                      Array [
+                        Object {
+                          "color": "rgba(0, 0, 0, 0.85)",
+                          "fontFamily": "Keybase",
+                          "fontSize": 16,
+                          "fontWeight": "600",
+                          "lineHeight": 20,
+                        },
+                        undefined,
+                        Array [
+                          Object {
+                            "color": "#FFFFFF",
+                            "lineHeight": undefined,
+                            "textAlign": "center",
+                          },
+                        ],
+                      ]
+                    }
+                  >
+                    Chat
+                  </Text>
+                </View>
+              </View>
+            </View>
+            <View
+              style={
+                Object {
+                  "flexShrink": 0,
+                  "width": 8,
+                }
+              }
+            />
+            <View
+              focusable={true}
+              style={
+                Object {
+                  "alignItems": "center",
+                  "backgroundColor": "#FFFFFF",
+                  "borderColor": "rgba(0, 0, 0, 0.20)",
+                  "borderRadius": 6,
+                  "borderStyle": "solid",
+                  "borderWidth": 1,
+                  "flexDirection": "column",
+                  "height": 32,
+                  "justifyContent": "center",
+                  "minWidth": undefined,
+                  "opacity": 1,
+                  "paddingLeft": 16,
+                  "paddingRight": 16,
+                }
+              }
+            >
+              <View
+                style={
+                  Array [
+                    Object {
+                      "flexDirection": "row",
+                    },
+                    Object {
+                      "alignItems": "center",
+                      "justifyContent": "center",
+                    },
+                    Object {
+                      "height": "100%",
+                      "position": "relative",
+                    },
+                  ]
+                }
+              >
+                <View
+                  style={
+                    Array [
+                      Object {
+                        "alignItems": "stretch",
+                        "flexDirection": "column",
+                        "justifyContent": "flex-start",
+                      },
+                      Object {
+                        "alignSelf": "center",
+                      },
+                      Object {
+                        "alignItems": "center",
+                        "justifyContent": "center",
+                      },
+                    ]
+                  }
+                >
+                  <Text
+                    allowFontScaling={false}
+                    style={
+                      Array [
+                        Object {
+                          "color": "rgba(0, 0, 0, 0.85)",
+                          "fontFamily": "Keybase",
+                          "fontSize": 16,
+                          "fontWeight": "600",
+                          "lineHeight": 20,
+                        },
+                        undefined,
+                        Array [
+                          Object {
+                            "color": "#3663EA",
+                            "lineHeight": undefined,
+                            "textAlign": "center",
+                          },
+                        ],
+                      ]
+                    }
+                  >
+                    View profile
+                  </Text>
+                </View>
               </View>
             </View>
           </View>
@@ -636757,9 +636844,10 @@ Array [
                         "alignSelf": "flex-start",
                         "display": "flex",
                         "flexShrink": 0,
-                        "height": 64,
+                        "height": 48,
                         "justifyContent": "center",
-                        "width": 42,
+                        "padding": 8,
+                        "width": 40,
                       },
                     ],
                   ]
@@ -636845,8 +636933,8 @@ Array [
                         },
                         Array [
                           Object {
-                            "height": 48,
-                            "paddingTop": 16,
+                            "height": 40,
+                            "paddingTop": 8,
                           },
                         ],
                       ]
@@ -637021,34 +637109,6 @@ Array [
                         },
                       ]
                     }
-                  />
-                  <View
-                    style={
-                      Object {
-                        "flexShrink": 0,
-                        "height": 8,
-                      }
-                    }
-                  />
-                  <View
-                    style={
-                      Array [
-                        Object {
-                          "alignItems": "stretch",
-                          "flexDirection": "row",
-                          "justifyContent": "flex-start",
-                        },
-                        Object {
-                          "alignSelf": "center",
-                        },
-                        Object {
-                          "alignSelf": "flex-start",
-                        },
-                        Object {
-                          "alignItems": "center",
-                        },
-                      ]
-                    }
                   >
                     <Text
                       allowFontScaling={false}
@@ -637181,33 +637241,25 @@ Array [
                       Member of #general, #random, #hellos, #NY_MemorialDay, #sandwiches, #soups, #stir-fry, #ice-cream, #salad, #veg, #plate-presentation, #team-sqawk, #team-birbs, #team-beasts, #team-dogs-of-the-sea-and-other-creatures
                     </Text>
                   </View>
-                  <View
-                    style={
-                      Object {
-                        "flexShrink": 0,
-                        "height": 8,
-                      }
-                    }
-                  />
-                  <View
-                    style={
-                      Array [
-                        Object {
-                          "alignItems": "stretch",
-                          "flexDirection": "row",
-                          "justifyContent": "flex-start",
-                        },
-                        Object {
-                          "alignSelf": "center",
-                        },
-                        Object {
-                          "height": 8,
-                        },
-                      ]
-                    }
-                  />
                 </View>
               </View>
+              <View
+                style={
+                  Array [
+                    Object {
+                      "alignItems": "stretch",
+                      "flexDirection": "row",
+                      "justifyContent": "flex-start",
+                    },
+                    Object {
+                      "alignSelf": "center",
+                    },
+                    Object {
+                      "alignSelf": "flex-start",
+                    },
+                  ]
+                }
+              />
             </View>
           </View>
         </View>
@@ -637294,8 +637346,7 @@ Array [
                 "width": "100%",
               },
               Object {
-                "flexShrink": 0,
-                "height": 65,
+                "height": 49,
               },
             ]
           }
@@ -637320,7 +637371,7 @@ Array [
                     "paddingRight": 16,
                   },
                   Object {
-                    "height": 64,
+                    "height": 48,
                   },
                 ],
               ]
@@ -637351,7 +637402,7 @@ Array [
                       "paddingLeft": 16,
                     },
                     Object {
-                      "height": 64,
+                      "height": 48,
                     },
                   ],
                 ]
@@ -637473,7 +637524,7 @@ Array [
                         "justifyContent": "center",
                       },
                       Object {
-                        "height": 64,
+                        "height": 48,
                       },
                     ],
                   ]
@@ -639700,6 +639751,9 @@ Array [
       style={
         Array [
           Object {},
+          Object {
+            "backgroundColor": "#F2F4F7",
+          },
         ]
       }
     >
@@ -639755,7 +639809,6 @@ Array [
                 "width": "100%",
               },
               Object {
-                "backgroundColor": "#F2F4F7",
                 "flex": 1,
                 "paddingBottom": 16,
                 "paddingLeft": 16,
@@ -661058,6 +661111,7 @@ Array [
               },
               Object {
                 "alignSelf": "stretch",
+                "backgroundColor": "#FFFFFF",
                 "flexBasis": 0,
                 "flexGrow": 1,
                 "justifyContent": "flex-start",
@@ -670853,6 +670907,7 @@ Array [
     style={
       Object {
         "alignItems": "stretch",
+        "backgroundColor": "#F2F4F7",
         "flex": 1,
         "flexDirection": "column",
         "height": "100%",
@@ -670877,6 +670932,7 @@ Array [
             "alignItems": "flex-start",
           },
           Object {
+            "backgroundColor": "#FFFFFF",
             "height": 40,
             "left": 0,
             "position": "absolute",
@@ -671117,6 +671173,9 @@ Array [
                 },
                 Object {
                   "alignItems": "center",
+                },
+                Object {
+                  "backgroundColor": "#FFFFFF",
                 },
               ]
             }
@@ -672376,6 +672435,7 @@ Array [
             focusable={true}
             style={
               Object {
+                "backgroundColor": "#FFFFFF",
                 "borderRadius": 3,
                 "flexShrink": 0,
                 "minHeight": 90,
@@ -672509,6 +672569,21 @@ Array [
                           #
                           general
                         </Text>
+                        <Text
+                          allowFontScaling={false}
+                          numberOfLines={1}
+                          style={
+                            Object {
+                              "color": "rgba(0, 0, 0, 0.50)",
+                              "fontFamily": "Keybase",
+                              "fontSize": 15,
+                              "fontWeight": "500",
+                              "lineHeight": 19,
+                            }
+                          }
+                        >
+                          
+                        </Text>
                         <View
                           style={
                             Array [
@@ -672595,6 +672670,7 @@ Array [
             focusable={true}
             style={
               Object {
+                "backgroundColor": "#FFFFFF",
                 "borderRadius": 3,
                 "flexShrink": 0,
                 "minHeight": 90,
@@ -672748,6 +672824,21 @@ Array [
                           #
                           hellos
                         </Text>
+                        <Text
+                          allowFontScaling={false}
+                          numberOfLines={1}
+                          style={
+                            Object {
+                              "color": "rgba(0, 0, 0, 0.50)",
+                              "fontFamily": "Keybase",
+                              "fontSize": 15,
+                              "fontWeight": "500",
+                              "lineHeight": 19,
+                            }
+                          }
+                        >
+                          
+                        </Text>
                         <View
                           style={
                             Array [
@@ -672834,6 +672925,7 @@ Array [
             focusable={true}
             style={
               Object {
+                "backgroundColor": "#FFFFFF",
                 "borderRadius": 3,
                 "flexShrink": 0,
                 "minHeight": 90,
@@ -672987,6 +673079,21 @@ Array [
                           #
                           ice-cream
                         </Text>
+                        <Text
+                          allowFontScaling={false}
+                          numberOfLines={1}
+                          style={
+                            Object {
+                              "color": "rgba(0, 0, 0, 0.50)",
+                              "fontFamily": "Keybase",
+                              "fontSize": 15,
+                              "fontWeight": "500",
+                              "lineHeight": 19,
+                            }
+                          }
+                        >
+                          
+                        </Text>
                         <View
                           style={
                             Array [
@@ -673073,6 +673180,7 @@ Array [
             focusable={true}
             style={
               Object {
+                "backgroundColor": "#FFFFFF",
                 "borderRadius": 3,
                 "flexShrink": 0,
                 "minHeight": 90,
@@ -673240,7 +673348,6 @@ Array [
                           }
                         >
                           zapu is in town
-                           
                         </Text>
                         <View
                           style={
@@ -673328,6 +673435,7 @@ Array [
             focusable={true}
             style={
               Object {
+                "backgroundColor": "#FFFFFF",
                 "borderRadius": 3,
                 "flexShrink": 0,
                 "minHeight": 90,
@@ -673480,6 +673588,21 @@ Array [
                         >
                           #
                           plate-presentation
+                        </Text>
+                        <Text
+                          allowFontScaling={false}
+                          numberOfLines={1}
+                          style={
+                            Object {
+                              "color": "rgba(0, 0, 0, 0.50)",
+                              "fontFamily": "Keybase",
+                              "fontSize": 15,
+                              "fontWeight": "500",
+                              "lineHeight": 19,
+                            }
+                          }
+                        >
+                          
                         </Text>
                         <View
                           style={
@@ -673604,6 +673727,7 @@ Array [
     style={
       Object {
         "alignItems": "stretch",
+        "backgroundColor": "#F2F4F7",
         "flex": 1,
         "flexDirection": "column",
         "height": "100%",
@@ -673628,6 +673752,7 @@ Array [
             "alignItems": "flex-start",
           },
           Object {
+            "backgroundColor": "#FFFFFF",
             "height": 40,
             "left": 0,
             "position": "absolute",
@@ -673868,6 +673993,9 @@ Array [
                 },
                 Object {
                   "alignItems": "center",
+                },
+                Object {
+                  "backgroundColor": "#FFFFFF",
                 },
               ]
             }
@@ -675127,6 +675255,7 @@ Array [
             focusable={true}
             style={
               Object {
+                "backgroundColor": "#FFFFFF",
                 "borderRadius": 3,
                 "flexShrink": 0,
                 "minHeight": 90,
@@ -675260,6 +675389,21 @@ Array [
                           #
                           general
                         </Text>
+                        <Text
+                          allowFontScaling={false}
+                          numberOfLines={1}
+                          style={
+                            Object {
+                              "color": "rgba(0, 0, 0, 0.50)",
+                              "fontFamily": "Keybase",
+                              "fontSize": 15,
+                              "fontWeight": "500",
+                              "lineHeight": 19,
+                            }
+                          }
+                        >
+                          
+                        </Text>
                         <View
                           style={
                             Array [
@@ -675346,6 +675490,7 @@ Array [
             focusable={true}
             style={
               Object {
+                "backgroundColor": "#FFFFFF",
                 "borderRadius": 3,
                 "flexShrink": 0,
                 "minHeight": 90,
@@ -675499,6 +675644,21 @@ Array [
                           #
                           hellos
                         </Text>
+                        <Text
+                          allowFontScaling={false}
+                          numberOfLines={1}
+                          style={
+                            Object {
+                              "color": "rgba(0, 0, 0, 0.50)",
+                              "fontFamily": "Keybase",
+                              "fontSize": 15,
+                              "fontWeight": "500",
+                              "lineHeight": 19,
+                            }
+                          }
+                        >
+                          
+                        </Text>
                         <View
                           style={
                             Array [
@@ -675585,6 +675745,7 @@ Array [
             focusable={true}
             style={
               Object {
+                "backgroundColor": "#FFFFFF",
                 "borderRadius": 3,
                 "flexShrink": 0,
                 "minHeight": 90,
@@ -675738,6 +675899,21 @@ Array [
                           #
                           ice-cream
                         </Text>
+                        <Text
+                          allowFontScaling={false}
+                          numberOfLines={1}
+                          style={
+                            Object {
+                              "color": "rgba(0, 0, 0, 0.50)",
+                              "fontFamily": "Keybase",
+                              "fontSize": 15,
+                              "fontWeight": "500",
+                              "lineHeight": 19,
+                            }
+                          }
+                        >
+                          
+                        </Text>
                         <View
                           style={
                             Array [
@@ -675824,6 +676000,7 @@ Array [
             focusable={true}
             style={
               Object {
+                "backgroundColor": "#FFFFFF",
                 "borderRadius": 3,
                 "flexShrink": 0,
                 "minHeight": 90,
@@ -675991,7 +676168,6 @@ Array [
                           }
                         >
                           zapu is in town
-                           
                         </Text>
                         <View
                           style={
@@ -676079,6 +676255,7 @@ Array [
             focusable={true}
             style={
               Object {
+                "backgroundColor": "#FFFFFF",
                 "borderRadius": 3,
                 "flexShrink": 0,
                 "minHeight": 90,
@@ -676231,6 +676408,21 @@ Array [
                         >
                           #
                           plate-presentation
+                        </Text>
+                        <Text
+                          allowFontScaling={false}
+                          numberOfLines={1}
+                          style={
+                            Object {
+                              "color": "rgba(0, 0, 0, 0.50)",
+                              "fontFamily": "Keybase",
+                              "fontSize": 15,
+                              "fontWeight": "500",
+                              "lineHeight": 19,
+                            }
+                          }
+                        >
+                          
                         </Text>
                         <View
                           style={
@@ -676362,6 +676554,7 @@ Array [
     style={
       Object {
         "alignItems": "stretch",
+        "backgroundColor": "#F2F4F7",
         "flex": 1,
         "flexDirection": "column",
         "height": "100%",
@@ -676386,6 +676579,7 @@ Array [
             "alignItems": "flex-start",
           },
           Object {
+            "backgroundColor": "#FFFFFF",
             "height": 40,
             "left": 0,
             "position": "absolute",
@@ -676626,6 +676820,9 @@ Array [
                 },
                 Object {
                   "alignItems": "center",
+                },
+                Object {
+                  "backgroundColor": "#FFFFFF",
                 },
               ]
             }
@@ -677885,6 +678082,7 @@ Array [
             focusable={true}
             style={
               Object {
+                "backgroundColor": "#FFFFFF",
                 "borderRadius": 3,
                 "flexShrink": 0,
                 "minHeight": 90,
@@ -678018,6 +678216,21 @@ Array [
                           #
                           general
                         </Text>
+                        <Text
+                          allowFontScaling={false}
+                          numberOfLines={1}
+                          style={
+                            Object {
+                              "color": "rgba(0, 0, 0, 0.50)",
+                              "fontFamily": "Keybase",
+                              "fontSize": 15,
+                              "fontWeight": "500",
+                              "lineHeight": 19,
+                            }
+                          }
+                        >
+                          
+                        </Text>
                         <View
                           style={
                             Array [
@@ -678104,6 +678317,7 @@ Array [
             focusable={true}
             style={
               Object {
+                "backgroundColor": "#FFFFFF",
                 "borderRadius": 3,
                 "flexShrink": 0,
                 "minHeight": 90,
@@ -678257,6 +678471,21 @@ Array [
                           #
                           hellos
                         </Text>
+                        <Text
+                          allowFontScaling={false}
+                          numberOfLines={1}
+                          style={
+                            Object {
+                              "color": "rgba(0, 0, 0, 0.50)",
+                              "fontFamily": "Keybase",
+                              "fontSize": 15,
+                              "fontWeight": "500",
+                              "lineHeight": 19,
+                            }
+                          }
+                        >
+                          
+                        </Text>
                         <View
                           style={
                             Array [
@@ -678343,6 +678572,7 @@ Array [
             focusable={true}
             style={
               Object {
+                "backgroundColor": "#FFFFFF",
                 "borderRadius": 3,
                 "flexShrink": 0,
                 "minHeight": 90,
@@ -678496,6 +678726,21 @@ Array [
                           #
                           ice-cream
                         </Text>
+                        <Text
+                          allowFontScaling={false}
+                          numberOfLines={1}
+                          style={
+                            Object {
+                              "color": "rgba(0, 0, 0, 0.50)",
+                              "fontFamily": "Keybase",
+                              "fontSize": 15,
+                              "fontWeight": "500",
+                              "lineHeight": 19,
+                            }
+                          }
+                        >
+                          
+                        </Text>
                         <View
                           style={
                             Array [
@@ -678582,6 +678827,7 @@ Array [
             focusable={true}
             style={
               Object {
+                "backgroundColor": "#FFFFFF",
                 "borderRadius": 3,
                 "flexShrink": 0,
                 "minHeight": 90,
@@ -678749,7 +678995,6 @@ Array [
                           }
                         >
                           zapu is in town
-                           
                         </Text>
                         <View
                           style={
@@ -678837,6 +679082,7 @@ Array [
             focusable={true}
             style={
               Object {
+                "backgroundColor": "#FFFFFF",
                 "borderRadius": 3,
                 "flexShrink": 0,
                 "minHeight": 90,
@@ -678989,6 +679235,21 @@ Array [
                         >
                           #
                           plate-presentation
+                        </Text>
+                        <Text
+                          allowFontScaling={false}
+                          numberOfLines={1}
+                          style={
+                            Object {
+                              "color": "rgba(0, 0, 0, 0.50)",
+                              "fontFamily": "Keybase",
+                              "fontSize": 15,
+                              "fontWeight": "500",
+                              "lineHeight": 19,
+                            }
+                          }
+                        >
+                          
                         </Text>
                         <View
                           style={
@@ -679113,6 +679374,7 @@ Array [
     style={
       Object {
         "alignItems": "stretch",
+        "backgroundColor": "#F2F4F7",
         "flex": 1,
         "flexDirection": "column",
         "height": "100%",
@@ -679137,6 +679399,7 @@ Array [
             "alignItems": "flex-start",
           },
           Object {
+            "backgroundColor": "#FFFFFF",
             "height": 40,
             "left": 0,
             "position": "absolute",
@@ -679377,6 +679640,9 @@ Array [
                 },
                 Object {
                   "alignItems": "center",
+                },
+                Object {
+                  "backgroundColor": "#FFFFFF",
                 },
               ]
             }
@@ -680636,6 +680902,7 @@ Array [
             focusable={true}
             style={
               Object {
+                "backgroundColor": "#FFFFFF",
                 "borderRadius": 3,
                 "flexShrink": 0,
                 "minHeight": 90,
@@ -680769,6 +681036,21 @@ Array [
                           #
                           general
                         </Text>
+                        <Text
+                          allowFontScaling={false}
+                          numberOfLines={1}
+                          style={
+                            Object {
+                              "color": "rgba(0, 0, 0, 0.50)",
+                              "fontFamily": "Keybase",
+                              "fontSize": 15,
+                              "fontWeight": "500",
+                              "lineHeight": 19,
+                            }
+                          }
+                        >
+                          
+                        </Text>
                         <View
                           style={
                             Array [
@@ -680855,6 +681137,7 @@ Array [
             focusable={true}
             style={
               Object {
+                "backgroundColor": "#FFFFFF",
                 "borderRadius": 3,
                 "flexShrink": 0,
                 "minHeight": 90,
@@ -681008,6 +681291,21 @@ Array [
                           #
                           hellos
                         </Text>
+                        <Text
+                          allowFontScaling={false}
+                          numberOfLines={1}
+                          style={
+                            Object {
+                              "color": "rgba(0, 0, 0, 0.50)",
+                              "fontFamily": "Keybase",
+                              "fontSize": 15,
+                              "fontWeight": "500",
+                              "lineHeight": 19,
+                            }
+                          }
+                        >
+                          
+                        </Text>
                         <View
                           style={
                             Array [
@@ -681094,6 +681392,7 @@ Array [
             focusable={true}
             style={
               Object {
+                "backgroundColor": "#FFFFFF",
                 "borderRadius": 3,
                 "flexShrink": 0,
                 "minHeight": 90,
@@ -681247,6 +681546,21 @@ Array [
                           #
                           ice-cream
                         </Text>
+                        <Text
+                          allowFontScaling={false}
+                          numberOfLines={1}
+                          style={
+                            Object {
+                              "color": "rgba(0, 0, 0, 0.50)",
+                              "fontFamily": "Keybase",
+                              "fontSize": 15,
+                              "fontWeight": "500",
+                              "lineHeight": 19,
+                            }
+                          }
+                        >
+                          
+                        </Text>
                         <View
                           style={
                             Array [
@@ -681333,6 +681647,7 @@ Array [
             focusable={true}
             style={
               Object {
+                "backgroundColor": "#FFFFFF",
                 "borderRadius": 3,
                 "flexShrink": 0,
                 "minHeight": 90,
@@ -681500,7 +681815,6 @@ Array [
                           }
                         >
                           zapu is in town
-                           
                         </Text>
                         <View
                           style={
@@ -681588,6 +681902,7 @@ Array [
             focusable={true}
             style={
               Object {
+                "backgroundColor": "#FFFFFF",
                 "borderRadius": 3,
                 "flexShrink": 0,
                 "minHeight": 90,
@@ -681740,6 +682055,21 @@ Array [
                         >
                           #
                           plate-presentation
+                        </Text>
+                        <Text
+                          allowFontScaling={false}
+                          numberOfLines={1}
+                          style={
+                            Object {
+                              "color": "rgba(0, 0, 0, 0.50)",
+                              "fontFamily": "Keybase",
+                              "fontSize": 15,
+                              "fontWeight": "500",
+                              "lineHeight": 19,
+                            }
+                          }
+                        >
+                          
                         </Text>
                         <View
                           style={

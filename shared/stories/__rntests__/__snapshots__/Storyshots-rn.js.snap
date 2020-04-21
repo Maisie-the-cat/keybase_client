@@ -609752,7 +609752,7 @@ Array [
                 Array [
                   Object {
                     "alignItems": "stretch",
-                    "flexDirection": "row",
+                    "flexDirection": "column",
                     "justifyContent": "flex-start",
                   },
                   Object {
@@ -609760,12 +609760,6 @@ Array [
                   },
                   Array [
                     Object {
-                      "backgroundColor": "#FFFFFF",
-                      "borderColor": "rgba(0, 0, 0, 0.10)",
-                      "borderRadius": 6,
-                      "borderStyle": "solid",
-                      "borderWidth": 1,
-                      "height": 38,
                       "width": "100%",
                     },
                   ],
@@ -609786,6 +609780,19 @@ Array [
                     Object {
                       "alignItems": "center",
                     },
+                    Array [
+                      Object {
+                        "marginBottom": 8,
+                      },
+                      Object {
+                        "backgroundColor": "#FFFFFF",
+                        "borderColor": "rgba(0, 0, 0, 0.10)",
+                        "borderRadius": 6,
+                        "borderStyle": "solid",
+                        "borderWidth": 1,
+                        "height": 48,
+                      },
+                    ],
                   ]
                 }
               >
@@ -609795,6 +609802,7 @@ Array [
                     Object {
                       "borderRadius": 3,
                       "opacity": 1,
+                      "width": "100%",
                     }
                   }
                 >
@@ -609833,57 +609841,22 @@ Array [
                             "color": "rgba(0, 0, 0, 0.85)",
                             "fontFamily": "Keybase",
                             "fontSize": 16,
-                            "fontWeight": "500",
-                            "lineHeight": 20,
-                          },
-                          undefined,
-                          Object {
-                            "marginRight": 4,
-                          },
-                        ]
-                      }
-                    >
-                      <Text
-                        allowFontScaling={false}
-                        style={
-                          Array [
-                            Object {
-                              "color": "rgba(0, 0, 0, 0.85)",
-                              "fontFamily": "Keybase",
-                              "fontSize": 16,
-                              "fontWeight": "500",
-                              "lineHeight": 20,
-                            },
-                            undefined,
-                            Object {
-                              "fontSize": 14,
-                              "lineHeight": undefined,
-                            },
-                          ]
-                        }
-                      >
-                        🇫🇷️
-                      </Text>
-                    </Text>
-                    <Text
-                      allowFontScaling={false}
-                      style={
-                        Array [
-                          Object {
-                            "color": "rgba(0, 0, 0, 0.85)",
-                            "fontFamily": "Keybase",
-                            "fontSize": 16,
                             "fontWeight": "600",
                             "lineHeight": 20,
                           },
                           undefined,
-                          Object {
-                            "marginRight": 4,
-                          },
+                          Array [
+                            Object {
+                              "marginRight": 4,
+                            },
+                            Object {
+                              "flexGrow": 1,
+                            },
+                          ],
                         ]
                       }
                     >
-                      +33
+                      🇫🇷 France
                     </Text>
                     <View
                       style={
@@ -609930,9 +609903,6 @@ Array [
                       "maxWidth": "100%",
                       "width": "100%",
                     },
-                    Object {
-                      "flex": 1,
-                    },
                   ]
                 }
               >
@@ -609952,7 +609922,133 @@ Array [
                       },
                       Array [
                         Object {
+                          "flexGrow": 0,
+                        },
+                        Object {
+                          "backgroundColor": "#FFFFFF",
+                          "borderColor": "rgba(0, 0, 0, 0.10)",
+                          "borderRadius": 6,
+                          "borderStyle": "solid",
+                          "borderWidth": 1,
+                          "height": 48,
+                        },
+                      ],
+                    ]
+                  }
+                >
+                  <Text
+                    allowFontScaling={false}
+                    style={
+                      Array [
+                        Object {
+                          "color": "rgba(0, 0, 0, 0.85)",
+                          "fontFamily": "Keybase",
+                          "fontSize": 16,
+                          "fontWeight": "600",
+                          "lineHeight": 20,
+                        },
+                        undefined,
+                        Object {
+                          "paddingLeft": 16,
+                        },
+                      ]
+                    }
+                  >
+                    +
+                  </Text>
+                  <TextInput
+                    allowFontScaling={true}
+                    autoCapitalize="none"
+                    autoCorrect={false}
+                    editable={true}
+                    keyboardAppearance="light"
+                    keyboardType="number-pad"
+                    maxLength={3}
+                    multiline={false}
+                    onBlur={[Function]}
+                    onChangeText={[Function]}
+                    onFocus={[Function]}
+                    onSelectionChange={[Function]}
+                    onSubmitEditing={[Function]}
+                    placeholderTextColor="rgba(0, 0, 0, 0.35)"
+                    rejectResponderTermination={true}
+                    returnKeyType="next"
+                    style={
+                      Array [
+                        Array [
+                          Object {
+                            "backgroundColor": "#FFFFFF",
+                            "borderWidth": 0,
+                            "flexGrow": 1,
+                          },
+                          Object {
+                            "color": "rgba(0, 0, 0, 0.85)",
+                            "fontFamily": "Keybase",
+                            "fontSize": 16,
+                            "fontWeight": "500",
+                          },
+                        ],
+                        Array [
+                          Object {
+                            "padding": 0,
+                          },
+                          Object {
+                            "maxHeight": 20,
+                            "minHeight": 20,
+                          },
+                        ],
+                        Array [
+                          Object {
+                            "backgroundColor": "rgba(0, 0, 0, 0)",
+                            "height": 48,
+                            "paddingBottom": 0,
+                            "paddingLeft": 16,
+                            "paddingRight": 16,
+                            "paddingTop": 0,
+                          },
+                          Object {
+                            "textAlign": "right",
+                          },
+                        ],
+                      ]
+                    }
+                    underlineColorAndroid="transparent"
+                    value="33"
+                  />
+                </View>
+                <View
+                  style={
+                    Object {
+                      "flexShrink": 0,
+                      "width": 8,
+                    }
+                  }
+                />
+                <View
+                  style={
+                    Array [
+                      Object {
+                        "alignItems": "stretch",
+                        "flexDirection": "row",
+                        "justifyContent": "flex-start",
+                      },
+                      Object {
+                        "alignSelf": "center",
+                      },
+                      Object {
+                        "alignItems": "center",
+                      },
+                      Array [
+                        Object {
                           "flexGrow": 1,
+                        },
+                        Object {
+                          "backgroundColor": "#FFFFFF",
+                          "borderColor": "rgba(0, 0, 0, 0.10)",
+                          "borderRadius": 6,
+                          "borderStyle": "solid",
+                          "borderWidth": 1,
+                          "height": 48,
                         },
                       ],
                     ]
@@ -610002,10 +610098,10 @@ Array [
                         ],
                         Object {
                           "backgroundColor": "rgba(0, 0, 0, 0)",
-                          "height": 36,
+                          "height": 48,
                           "paddingBottom": 0,
-                          "paddingLeft": 12,
-                          "paddingRight": 12,
+                          "paddingLeft": 16,
+                          "paddingRight": 16,
                           "paddingTop": 0,
                         },
                       ]
@@ -610021,7 +610117,7 @@ Array [
               style={
                 Object {
                   "flexShrink": 0,
-                  "height": 12,
+                  "height": 24,
                 }
               }
             />

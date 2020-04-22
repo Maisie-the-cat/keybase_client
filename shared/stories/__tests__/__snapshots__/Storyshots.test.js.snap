@@ -535960,77 +535960,124 @@ Array [
         </div>
       </div>
       <div
-        className="box2_horizontal box2_centered"
+        className="box2_horizontal box2_fullWidth"
         style={
           Object {
-            "width": 270,
+            "alignItems": "center",
+            "maxWidth": "100%",
+            "paddingBottom": 8,
+            "paddingLeft": 16,
+            "paddingRight": 8,
+            "paddingTop": 8,
           }
         }
       >
-        <div
-          className=""
-          onClick={[Function]}
-          onMouseDown={[Function]}
-          onMouseEnter={[Function]}
-          onMouseLeave={[Function]}
-          onMouseUp={[Function]}
+        <span
+          className="text_BodyTinySemibold"
           style={
             Object {
-              "alignItems": "center",
-              "backgroundColor": "#8852ff",
-              "borderRadius": 4,
-              "cursor": "pointer",
-              "display": "inline-block",
-              "flexDirection": "column",
-              "height": 28,
-              "justifyContent": "center",
-              "lineHeight": "inherit",
-              "minWidth": undefined,
-              "paddingLeft": 12,
-              "paddingRight": 12,
-              "position": "relative",
-              "textAlign": "left",
-              "transform": "none",
-              "transition": "none",
-              "width": 194,
+              "color": "#3663EA",
+              "marginRight": 8,
+              "textAlign": "right",
+              "width": 40,
             }
           }
         >
-          <div
-            className="button__underlay button__underlay_black10"
-          />
+          To
+          :
+        </span>
+        <div
+          style={
+            Object {
+              "width": "100%",
+            }
+          }
+        >
           <div
             style={
               Object {
                 "alignItems": "center",
                 "display": "flex",
                 "flexDirection": "row",
-                "height": "100%",
-                "justifyContent": "center",
-                "pointerEvents": "none",
-                "position": "relative",
               }
             }
           >
             <div
-              className="box2_vertical box2_centered box2_centeredChildren"
+              className=""
+              onClick={[Function]}
+              onMouseDown={[Function]}
+              onMouseEnter={[Function]}
+              onMouseLeave={[Function]}
+              onMouseUp={[Function]}
+              style={
+                Object {
+                  "alignItems": "center",
+                  "backgroundColor": "#8852ff",
+                  "borderRadius": 4,
+                  "cursor": "pointer",
+                  "display": "inline-block",
+                  "flexDirection": "column",
+                  "height": 28,
+                  "justifyContent": "center",
+                  "lineHeight": "inherit",
+                  "minWidth": undefined,
+                  "paddingLeft": 12,
+                  "paddingRight": 12,
+                  "position": "relative",
+                  "textAlign": "left",
+                  "transform": "none",
+                  "transition": "none",
+                  "width": 194,
+                }
+              }
             >
-              <span
-                className="text_BodySemibold"
+              <div
+                className="button__underlay button__underlay_black10"
+              />
+              <div
                 style={
                   Object {
-                    "color": "#FFFFFF",
-                    "textAlign": "center",
-                    "whiteSpace": "pre",
+                    "alignItems": "center",
+                    "display": "flex",
+                    "flexDirection": "row",
+                    "height": "100%",
+                    "justifyContent": "center",
+                    "pointerEvents": "none",
+                    "position": "relative",
                   }
                 }
               >
-                Create a new account
-              </span>
+                <div
+                  className="box2_vertical box2_centered box2_centeredChildren"
+                >
+                  <span
+                    className="text_BodySemibold"
+                    style={
+                      Object {
+                        "color": "#FFFFFF",
+                        "textAlign": "center",
+                        "whiteSpace": "pre",
+                      }
+                    }
+                  >
+                    Create a new account
+                  </span>
+                </div>
+              </div>
             </div>
           </div>
         </div>
       </div>
+      <div
+        style={
+          Object {
+            "backgroundColor": "rgba(0, 0, 0, 0.10)",
+            "flex": 1,
+            "maxHeight": 1,
+            "minHeight": 1,
+          }
+        }
+      />
     </div>
     <div
       id="modal-root"

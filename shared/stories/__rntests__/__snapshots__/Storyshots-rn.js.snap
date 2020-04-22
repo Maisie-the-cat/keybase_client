@@ -726527,94 +726527,169 @@ Array [
             "justifyContent": "flex-start",
           },
           Object {
-            "alignSelf": "center",
+            "maxWidth": "100%",
+            "width": "100%",
           },
-          Object {
-            "width": 270,
-          },
+          Array [
+            Object {
+              "alignItems": "center",
+              "maxWidth": "100%",
+              "paddingBottom": 8,
+              "paddingLeft": 16,
+              "paddingRight": 8,
+              "paddingTop": 8,
+            },
+            Object {
+              "height": 40,
+              "paddingBottom": 4,
+              "paddingTop": 4,
+            },
+          ],
         ]
       }
     >
+      <Text
+        allowFontScaling={false}
+        style={
+          Array [
+            Object {
+              "color": "rgba(0, 0, 0, 0.50)",
+              "fontFamily": "Keybase",
+              "fontSize": 13,
+              "fontWeight": "600",
+              "lineHeight": 17,
+            },
+            undefined,
+            Array [
+              Object {
+                "color": "#3663EA",
+                "marginRight": 8,
+              },
+              Object {
+                "textAlign": "right",
+                "width": 40,
+              },
+            ],
+          ]
+        }
+      >
+        To
+        :
+      </Text>
       <View
-        focusable={true}
         style={
           Object {
-            "alignItems": "center",
-            "backgroundColor": "#8852ff",
-            "borderRadius": 6,
-            "flexDirection": "column",
-            "height": 32,
-            "justifyContent": "center",
-            "minWidth": undefined,
-            "opacity": 1,
-            "paddingLeft": 16,
-            "paddingRight": 16,
+            "flex": 1,
+            "height": "100%",
+            "position": "relative",
           }
         }
       >
         <View
           style={
-            Array [
-              Object {
-                "flexDirection": "row",
-              },
-              Object {
-                "alignItems": "center",
-                "justifyContent": "center",
-              },
-              Object {
-                "height": "100%",
-                "position": "relative",
-              },
-            ]
+            Object {
+              "flex": 1,
+              "flexDirection": "row",
+            }
           }
         >
           <View
+            focusable={true}
             style={
-              Array [
-                Object {
-                  "alignItems": "stretch",
-                  "flexDirection": "column",
-                  "justifyContent": "flex-start",
-                },
-                Object {
-                  "alignSelf": "center",
-                },
-                Object {
-                  "alignItems": "center",
-                  "justifyContent": "center",
-                },
-              ]
+              Object {
+                "alignItems": "center",
+                "backgroundColor": "#8852ff",
+                "borderRadius": 6,
+                "flexDirection": "column",
+                "height": 32,
+                "justifyContent": "center",
+                "minWidth": undefined,
+                "opacity": 1,
+                "paddingLeft": 16,
+                "paddingRight": 16,
+              }
             }
           >
-            <Text
-              allowFontScaling={false}
+            <View
               style={
                 Array [
                   Object {
-                    "color": "rgba(0, 0, 0, 0.85)",
-                    "fontFamily": "Keybase",
-                    "fontSize": 16,
-                    "fontWeight": "600",
-                    "lineHeight": 20,
+                    "flexDirection": "row",
                   },
-                  undefined,
-                  Array [
-                    Object {
-                      "color": "#FFFFFF",
-                      "lineHeight": undefined,
-                      "textAlign": "center",
-                    },
-                  ],
+                  Object {
+                    "alignItems": "center",
+                    "justifyContent": "center",
+                  },
+                  Object {
+                    "height": "100%",
+                    "position": "relative",
+                  },
                 ]
               }
             >
-              Create a new account
-            </Text>
+              <View
+                style={
+                  Array [
+                    Object {
+                      "alignItems": "stretch",
+                      "flexDirection": "column",
+                      "justifyContent": "flex-start",
+                    },
+                    Object {
+                      "alignSelf": "center",
+                    },
+                    Object {
+                      "alignItems": "center",
+                      "justifyContent": "center",
+                    },
+                  ]
+                }
+              >
+                <Text
+                  allowFontScaling={false}
+                  style={
+                    Array [
+                      Object {
+                        "color": "rgba(0, 0, 0, 0.85)",
+                        "fontFamily": "Keybase",
+                        "fontSize": 16,
+                        "fontWeight": "600",
+                        "lineHeight": 20,
+                      },
+                      undefined,
+                      Array [
+                        Object {
+                          "color": "#FFFFFF",
+                          "lineHeight": undefined,
+                          "textAlign": "center",
+                        },
+                      ],
+                    ]
+                  }
+                >
+                  Create a new account
+                </Text>
+              </View>
+            </View>
           </View>
         </View>
       </View>
     </View>
+    <View
+      style={
+        Array [
+          Object {
+            "backgroundColor": "rgba(0, 0, 0, 0.10)",
+            "flex": 1,
+          },
+          Object {
+            "maxHeight": 1,
+            "minHeight": 1,
+          },
+          Object {},
+        ]
+      }
+    />
   </View>,
   <View />,
   <View

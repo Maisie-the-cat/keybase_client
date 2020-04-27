@@ -221945,20 +221945,6 @@ Array [
           }
         }
       >
-        <div>
-          <span
-            className="icon color_white_90_on_white hover_color_white_40OrWhite_40 icon-gen-iconfont-close"
-            onClick={[Function]}
-            style={
-              Object {
-                "cursor": "pointer",
-                "padding": 8,
-                "position": "absolute",
-                "right": -32,
-              }
-            }
-          />
-        </div>
         <div
           onClick={[Function]}
           style={
@@ -221969,86 +221955,141 @@ Array [
               "display": "flex",
               "flex": 1,
               "flexDirection": "column",
+              "height": 400,
               "maxWidth": "100%",
+              "overflow": "hidden",
               "position": "relative",
+              "width": 560,
             }
           }
         >
           <div
-            className="box2_vertical box2_fullHeight box2_fullWidth"
+            className="box2_vertical box2_fullWidth"
             style={
               Object {
-                "height": 480,
-                "width": 560,
+                "borderBottomColor": "rgba(0, 0, 0, 0.10)",
+                "borderBottomWidth": 0,
+                "borderStyle": "solid",
+                "minHeight": 48,
               }
             }
           >
             <div
-              className="box2_horizontal box2_centered box2_centeredChildren"
+              className="box2_horizontal box2_fullHeight box2_alignItems_center"
               style={
                 Object {
-                  "marginBottom": 10,
-                  "marginTop": 24,
-                  "paddingLeft": 24,
-                  "paddingRight": 24,
+                  "flex": 1,
                 }
               }
             >
-              <span
-                className="text_Header"
+              <div
+                className="box2_horizontal box2_centered"
                 style={
                   Object {
-                    "flexShrink": 0,
+                    "flex": 1,
+                    "justifyContent": "flex-start",
+                    "paddingLeft": 12,
+                    "paddingRight": 12,
                   }
                 }
               >
-                Move or Copy “
-              </span>
-              <div
-                className="box2_gap_horizontal_xtiny"
-              />
-              <div>
-                <img
-                  draggable={false}
-                  srcSet="icons/icon-file-16.png 1x, icons/icon-file-16@2x.png 2x, icons/icon-file-16@3x.png 3x"
-                  style={
-                    Object {
-                      "userSelect": "none",
-                    }
-                  }
+                <div
+                  className="box2_horizontal box2_centered"
                 />
               </div>
-              <div
-                className="box2_gap_horizontal_xtiny"
-              />
-              <div
-                className="box2_horizontal box2_centered"
-              >
-                <span
-                  className="text_Header hover-underline-child lineClamp1"
+              <div>
+                <div
+                  className="box2_horizontal box2_centered box2_centeredChildren"
                   style={
                     Object {
-                      "wordBreak": "break-all",
+                      "paddingBottom": 10,
+                      "paddingLeft": 24,
+                      "paddingRight": 24,
+                      "paddingTop": 24,
                     }
                   }
                 >
-                  Secret treat spot blasjeiofjawiefjksadjflaj long name blahblah
-                </span>
+                  <span
+                    className="text_Header"
+                    style={
+                      Object {
+                        "flexShrink": 0,
+                      }
+                    }
+                  >
+                    Move or Copy “
+                  </span>
+                  <div
+                    className="box2_gap_horizontal_xtiny"
+                  />
+                  <div>
+                    <img
+                      draggable={false}
+                      srcSet="icons/icon-file-16.png 1x, icons/icon-file-16@2x.png 2x, icons/icon-file-16@3x.png 3x"
+                      style={
+                        Object {
+                          "userSelect": "none",
+                        }
+                      }
+                    />
+                  </div>
+                  <div
+                    className="box2_gap_horizontal_xtiny"
+                  />
+                  <div
+                    className="box2_horizontal box2_centered"
+                  >
+                    <span
+                      className="text_Header hover-underline-child lineClamp1"
+                      style={
+                        Object {
+                          "wordBreak": "break-all",
+                        }
+                      }
+                    >
+                      Secret treat spot blasjeiofjawiefjksadjflaj long name blahblah
+                    </span>
+                  </div>
+                  <div
+                    className="box2_gap_horizontal_xtiny"
+                  />
+                  <span
+                    className="text_Header"
+                    style={
+                      Object {
+                        "flexShrink": 0,
+                      }
+                    }
+                  >
+                    ”
+                  </span>
+                </div>
               </div>
               <div
-                className="box2_gap_horizontal_xtiny"
-              />
-              <span
-                className="text_Header"
+                className="box2_horizontal box2_centered"
                 style={
                   Object {
-                    "flexShrink": 0,
+                    "flex": 1,
+                    "justifyContent": "flex-end",
+                    "paddingLeft": 12,
+                    "paddingRight": 12,
                   }
                 }
               >
-                ”
-              </span>
+                <div
+                  className="box2_horizontal box2_centered"
+                />
+              </div>
             </div>
+          </div>
+          <div
+            className="box2_vertical box2_fullHeight box2_fullWidth"
+            style={
+              Object {
+                "flex": 1,
+              }
+            }
+          >
             <div
               className="box2_horizontal box2_fullWidth box2_centeredChildren"
               style={

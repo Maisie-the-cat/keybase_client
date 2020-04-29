@@ -625414,13 +625414,18 @@ Array [
                 "justifyContent": "flex-start",
               },
               Object {
-                "alignSelf": "center",
+                "height": "100%",
+                "maxHeight": "100%",
+              },
+              Object {
+                "alignItems": "center",
+                "justifyContent": "center",
               },
               Object {
                 "alignItems": "center",
               },
               Object {
-                "paddingBottom": 0,
+                "paddingBottom": 64,
                 "paddingLeft": 16,
                 "paddingRight": 16,
                 "paddingTop": 0,
@@ -625437,10 +625442,12 @@ Array [
                   "justifyContent": "flex-start",
                 },
                 Object {
-                  "alignSelf": "center",
+                  "maxWidth": "100%",
+                  "width": "100%",
                 },
                 Object {
-                  "position": "relative",
+                  "alignItems": "center",
+                  "justifyContent": "center",
                 },
               ]
             }
@@ -625449,9 +625456,15 @@ Array [
               style={
                 Array [
                   Object {
-                    "height": 64,
+                    "alignItems": "stretch",
+                    "flexDirection": "column",
+                    "justifyContent": "flex-start",
+                  },
+                  Object {
+                    "alignSelf": "center",
+                  },
+                  Object {
                     "position": "relative",
-                    "width": 64,
                   },
                 ]
               }
@@ -625460,9 +625473,9 @@ Array [
                 style={
                   Array [
                     Object {
-                      "height": 64,
+                      "height": 96,
                       "position": "relative",
-                      "width": 64,
+                      "width": 96,
                     },
                   ]
                 }
@@ -625471,164 +625484,201 @@ Array [
                   style={
                     Array [
                       Object {
-                        "bottom": 1,
-                        "left": 1,
-                        "position": "absolute",
-                        "right": 1,
-                        "top": 1,
-                      },
-                      Object {
-                        "backgroundColor": "#FFFFFF",
-                        "borderRadius": 8,
+                        "height": 96,
+                        "position": "relative",
+                        "width": 96,
                       },
                     ]
                   }
-                />
-                <Image
-                  fadeDuration={0}
-                  source={
-                    Object {
-                      "default": Object {},
+                >
+                  <View
+                    style={
+                      Array [
+                        Object {
+                          "bottom": 1,
+                          "left": 1,
+                          "position": "absolute",
+                          "right": 1,
+                          "top": 1,
+                        },
+                        Object {
+                          "backgroundColor": "#FFFFFF",
+                          "borderRadius": 10,
+                        },
+                      ]
                     }
-                  }
-                  style={
-                    Array [
+                  />
+                  <Image
+                    fadeDuration={0}
+                    source={
                       Object {
-                        "backgroundColor": "#FFFFFF",
-                        "bottom": 0,
-                        "height": 64,
-                        "left": 0,
-                        "position": "absolute",
-                        "right": 0,
-                        "top": 0,
-                        "width": 64,
-                      },
-                      Object {
-                        "borderRadius": 8,
-                        "opacity": 1,
-                      },
-                    ]
-                  }
-                />
-                <View
-                  style={
-                    Array [
-                      Object {
-                        "borderWidth": 1,
-                        "bottom": -1,
-                        "left": -1,
-                        "margin": 0.5,
-                        "position": "absolute",
-                        "right": -1,
-                        "top": -1,
-                      },
-                      Object {
-                        "borderColor": "rgba(0, 0, 0, 0.10)",
-                        "borderRadius": 8,
-                      },
-                    ]
-                  }
-                />
+                        "default": Object {},
+                      }
+                    }
+                    style={
+                      Array [
+                        Object {
+                          "backgroundColor": "#FFFFFF",
+                          "bottom": 0,
+                          "height": 96,
+                          "left": 0,
+                          "position": "absolute",
+                          "right": 0,
+                          "top": 0,
+                          "width": 96,
+                        },
+                        Object {
+                          "borderRadius": 10,
+                          "opacity": 1,
+                        },
+                      ]
+                    }
+                  />
+                  <View
+                    style={
+                      Array [
+                        Object {
+                          "borderWidth": 1,
+                          "bottom": -1,
+                          "left": -1,
+                          "margin": 0.5,
+                          "position": "absolute",
+                          "right": -1,
+                          "top": -1,
+                        },
+                        Object {
+                          "borderColor": "rgba(0, 0, 0, 0.10)",
+                          "borderRadius": 10,
+                        },
+                      ]
+                    }
+                  />
+                </View>
               </View>
+              <Text
+                allowFontScaling={false}
+                style={
+                  Array [
+                    Object {
+                      "color": "rgba(0, 0, 0, 0.50)",
+                      "fontFamily": "kb",
+                      "fontWeight": "normal",
+                    },
+                    Object {
+                      "backgroundColor": "#ff4d61",
+                      "color": "#FFFFFF",
+                      "fontSize": 16,
+                      "width": 34,
+                    },
+                    Object {
+                      "fontSize": 20,
+                    },
+                    Object {
+                      "alignItems": "center",
+                      "backgroundColor": "#ff4d61",
+                      "borderColor": "#FFFFFF",
+                      "borderRadius": 16,
+                      "borderStyle": "solid",
+                      "borderWidth": 3.5,
+                      "bottom": -10,
+                      "color": "#FFFFFF",
+                      "display": "flex",
+                      "flexDirection": "column",
+                      "height": 34,
+                      "justifyContent": "center",
+                      "lineHeight": 34,
+                      "position": "absolute",
+                      "right": -10,
+                      "textAlign": "center",
+                      "width": 34,
+                    },
+                  ]
+                }
+                suppressHighlighting={true}
+              >
+                
+              </Text>
             </View>
-            <Image
-              fadeDuration={0}
-              source={
+            <View
+              style={
                 Object {
-                  "default": Object {},
+                  "flexShrink": 0,
+                  "height": 24,
                 }
               }
+            />
+            <Text
+              allowFontScaling={false}
               style={
                 Array [
-                  Object {},
                   Object {
-                    "bottom": -10,
-                    "position": "absolute",
-                    "right": -10,
+                    "color": "rgba(0, 0, 0, 0.85)",
+                    "fontFamily": "Keybase",
+                    "fontSize": 20,
+                    "fontWeight": "700",
+                    "lineHeight": 24,
+                  },
+                  Object {
+                    "textAlign": "center",
+                  },
+                  Object {
+                    "maxWidth": 380,
                   },
                 ]
               }
-            />
-          </View>
-          <View
-            style={
-              Object {
-                "flexShrink": 0,
-                "height": 24,
-              }
-            }
-          />
-          <Text
-            allowFontScaling={false}
-            style={
-              Array [
-                Object {
-                  "color": "rgba(0, 0, 0, 0.85)",
-                  "fontFamily": "Keybase",
-                  "fontSize": 20,
-                  "fontWeight": "700",
-                  "lineHeight": 24,
-                },
-                Object {
-                  "textAlign": "center",
-                },
-                Object {
-                  "maxWidth": 380,
-                },
-              ]
-            }
-          >
-            You can't leave the 
-            keybase
-             team because you're the only owner.
-          </Text>
-          <View
-            style={
-              Object {
-                "flexShrink": 0,
-                "height": 24,
-              }
-            }
-          />
-          <Text
-            allowFontScaling={false}
-            style={
-              Array [
-                Object {
-                  "color": "rgba(0, 0, 0, 0.85)",
-                  "fontFamily": "Keybase",
-                  "fontSize": 16,
-                  "fontWeight": "500",
-                  "lineHeight": 20,
-                },
-                Object {
-                  "textAlign": "center",
-                },
-                Object {},
-              ]
-            }
-          >
-            You'll have to add another user as an owner before you can leave 
-            keybase
-            , or
-             
-            <Text
-              allowFontScaling={false}
-              onPress={[Function]}
+            >
+              You can't leave the 
+              keybase
+               team because you're the only owner.
+            </Text>
+            <View
               style={
                 Object {
-                  "color": "#3663EA",
-                  "fontFamily": "Keybase",
-                  "fontSize": 16,
-                  "fontWeight": "500",
-                  "lineHeight": 20,
+                  "flexShrink": 0,
+                  "height": 24,
                 }
               }
+            />
+            <Text
+              allowFontScaling={false}
+              style={
+                Array [
+                  Object {
+                    "color": "rgba(0, 0, 0, 0.85)",
+                    "fontFamily": "Keybase",
+                    "fontSize": 16,
+                    "fontWeight": "500",
+                    "lineHeight": 20,
+                  },
+                  Object {
+                    "textAlign": "center",
+                  },
+                  Object {},
+                ]
+              }
             >
-              delete the team
+              You'll have to add another user as an owner before you can leave 
+              keybase
+              . Or, you can
+               
+              <Text
+                allowFontScaling={false}
+                onPress={[Function]}
+                style={
+                  Object {
+                    "color": "#3663EA",
+                    "fontFamily": "Keybase",
+                    "fontSize": 16,
+                    "fontWeight": "500",
+                    "lineHeight": 20,
+                  }
+                }
+              >
+                delete the team
+              </Text>
+              .
             </Text>
-            .
-          </Text>
+          </View>
         </View>
       </View>
     </RCTScrollView>
@@ -625657,6 +625707,12 @@ Array [
               "paddingTop": 12,
             },
             Object {},
+            Object {
+              "borderStyle": "solid",
+              "borderTopColor": "rgba(0, 0, 0, 0.10)",
+              "borderTopWidth": 1,
+              "padding": 0,
+            },
           ],
         ]
       }
@@ -625682,7 +625738,7 @@ Array [
           style={
             Object {
               "alignItems": "center",
-              "backgroundColor": "#4C8EFF",
+              "backgroundColor": "#e6e6e6",
               "borderRadius": 6,
               "flexDirection": "column",
               "flexGrow": 1,
@@ -625746,7 +625802,7 @@ Array [
                     undefined,
                     Array [
                       Object {
-                        "color": "#FFFFFF",
+                        "color": "rgba(0, 0, 0, 0.85)",
                         "lineHeight": undefined,
                         "textAlign": "center",
                       },

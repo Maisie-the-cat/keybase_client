@@ -433076,92 +433076,123 @@ Array [
               }
             >
               <div
-                className="box2_vertical box2_centered box2_alignItems_center"
-                style={Object {}}
+                className="box2_vertical box2_fullHeight box2_centeredChildren box2_alignItems_center"
+                style={
+                  Object {
+                    "height": "100%",
+                    "marginBottom": 48,
+                    "width": "100%",
+                  }
+                }
               >
                 <div
-                  className="box2_vertical box2_centered"
+                  className="box2_vertical box2_fullWidth"
                   style={
                     Object {
-                      "position": "relative",
+                      "alignItems": "center",
+                      "display": "flex",
+                      "justifyContent": "center",
                     }
                   }
                 >
                   <div
-                    className="avatar avatar-team-size-64"
-                  >
-                    <div
-                      className="avatar-background avatar-team-size-64"
-                    />
-                    <div
-                      className="avatar-user-image avatar-team-size-64"
-                      style={
-                        Object {
-                          "backgroundImage": "-webkit-image-set(url('icons/icon-team-placeholder-avatar-192.png') 1x, url('icons/icon-team-placeholder-avatar-256.png') 2x, url('icons/icon-team-placeholder-avatar-192.png') 3x)",
-                          "opacity": undefined,
-                        }
-                      }
-                    />
-                    <div
-                      className="avatar-border-team avatar-team-size-64"
-                      style={
-                        Object {
-                          "boxShadow": "0px 0px 0px 1px rgba(0, 0, 0, 0.10) inset",
-                        }
-                      }
-                    />
-                  </div>
-                  <img
-                    draggable={false}
-                    srcSet="icons/icon-team-leave-28.png 1x, icons/icon-team-leave-28@2x.png 2x, icons/icon-team-leave-28@3x.png 3x"
+                    className="box2_vertical box2_centered"
                     style={
                       Object {
-                        "bottom": -10,
-                        "position": "absolute",
-                        "right": -10,
-                        "userSelect": "none",
+                        "position": "relative",
                       }
                     }
-                  />
-                </div>
-                <div
-                  className="box2_gap_vertical_medium"
-                />
-                <span
-                  className="text_Header text_center"
-                  style={
-                    Object {
-                      "maxWidth": 380,
-                    }
-                  }
-                >
-                  You can't leave the 
-                  keybase
-                   team because you're the only owner.
-                </span>
-                <div
-                  className="box2_gap_vertical_medium"
-                />
-                <span
-                  className="text_Body text_center"
-                  style={
-                    Object {
-                      "maxWidth": 430,
-                    }
-                  }
-                >
-                  You'll have to add another user as an owner before you can leave 
-                  keybase
-                  , or
-                   
-                  <span
-                    className="text_BodyPrimaryLink clickable hover-underline"
-                    onClick={[Function]}
                   >
-                    delete the team
+                    <div
+                      className="avatar avatar-team-size-64"
+                    >
+                      <div
+                        className="avatar-background avatar-team-size-64"
+                      />
+                      <div
+                        className="avatar-user-image avatar-team-size-64"
+                        style={
+                          Object {
+                            "backgroundImage": "-webkit-image-set(url('icons/icon-team-placeholder-avatar-192.png') 1x, url('icons/icon-team-placeholder-avatar-256.png') 2x, url('icons/icon-team-placeholder-avatar-192.png') 3x)",
+                            "opacity": undefined,
+                          }
+                        }
+                      />
+                      <div
+                        className="avatar-border-team avatar-team-size-64"
+                        style={
+                          Object {
+                            "boxShadow": "0px 0px 0px 1px rgba(0, 0, 0, 0.10) inset",
+                          }
+                        }
+                      />
+                    </div>
+                    <div>
+                      <span
+                        className="icon color_black_50OrWhite_75 icon-gen-iconfont-leave"
+                        style={
+                          Object {
+                            "alignItems": "center",
+                            "backgroundColor": "#ff4d61",
+                            "borderColor": "#FFFFFF",
+                            "borderRadius": 12,
+                            "borderStyle": "solid",
+                            "borderWidth": 2,
+                            "bottom": -10,
+                            "color": "#FFFFFF",
+                            "display": "flex",
+                            "flexDirection": "column",
+                            "height": 26,
+                            "justifyContent": "center",
+                            "lineHeight": "26px",
+                            "position": "absolute",
+                            "right": -10,
+                            "textAlign": "center",
+                            "width": 26,
+                          }
+                        }
+                      />
+                    </div>
+                  </div>
+                  <div
+                    className="box2_gap_vertical_medium"
+                  />
+                  <span
+                    className="text_Header text_center"
+                    style={
+                      Object {
+                        "maxWidth": 380,
+                      }
+                    }
+                  >
+                    You can't leave the 
+                    keybase
+                     team because you're the only owner.
                   </span>
-                  .
-                </span>
+                  <div
+                    className="box2_gap_vertical_medium"
+                  />
+                  <span
+                    className="text_Body text_center"
+                    style={
+                      Object {
+                        "maxWidth": 430,
+                      }
+                    }
+                  >
+                    You'll have to add another user as an owner before you can leave 
+                    keybase
+                    . Or, you can
+                     
+                    <span
+                      className="text_BodyPrimaryLink clickable hover-underline"
+                      onClick={[Function]}
+                    >
+                      delete the team
+                    </span>
+                    .
+                  </span>
+                </div>
               </div>
             </div>
           </div>
@@ -433171,8 +433202,12 @@ Array [
               Object {
                 "borderBottomLeftRadius": 4,
                 "borderBottomRightRadius": 4,
+                "borderStyle": "solid",
+                "borderTopColor": "rgba(0, 0, 0, 0.10)",
+                "borderTopWidth": 1,
                 "minHeight": 56,
                 "overflow": "hidden",
+                "padding": 0,
                 "paddingBottom": 12,
                 "paddingLeft": 24,
                 "paddingRight": 24,
@@ -433202,7 +433237,7 @@ Array [
                 style={
                   Object {
                     "alignItems": "center",
-                    "backgroundColor": "#4C8EFF",
+                    "backgroundColor": "#e6e6e6",
                     "borderRadius": 4,
                     "cursor": "pointer",
                     "display": "inline-block",
@@ -433246,7 +433281,7 @@ Array [
                       className="text_BodySemibold"
                       style={
                         Object {
-                          "color": "#FFFFFF",
+                          "color": "rgba(0, 0, 0, 0.85)",
                           "textAlign": "center",
                           "whiteSpace": "pre",
                         }

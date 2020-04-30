@@ -671411,7 +671411,7 @@ Array [
             Array [
               Object {
                 "alignItems": "stretch",
-                "flexDirection": "column",
+                "flexDirection": "row",
                 "justifyContent": "flex-start",
               },
               Object {
@@ -671419,15 +671419,7 @@ Array [
                 "width": "100%",
               },
               Object {
-                "alignItems": "flex-start",
-              },
-              Object {
-                "alignSelf": "stretch",
                 "backgroundColor": "#FFFFFF",
-                "flexBasis": 0,
-                "flexGrow": 1,
-                "justifyContent": "flex-start",
-                "padding": 16,
               },
             ]
           }
@@ -671444,11 +671436,16 @@ Array [
                   "alignSelf": "center",
                 },
                 Object {
-                  "alignSelf": "flex-start",
-                },
-                Object {
                   "alignItems": "flex-start",
-                  "paddingRight": 16,
+                },
+                Object {
+                  "alignSelf": "flex-start",
+                  "backgroundColor": "#FFFFFF",
+                  "flexBasis": 0,
+                  "flexGrow": 1,
+                  "justifyContent": "flex-start",
+                  "maxWidth": 600,
+                  "padding": 16,
                 },
               ]
             }
@@ -671457,526 +671454,82 @@ Array [
               style={
                 Array [
                   Object {
-                    "alignItems": "flex-start",
-                    "flexShrink": 1,
-                    "minHeight": 32,
+                    "alignItems": "stretch",
+                    "flexDirection": "column",
+                    "justifyContent": "flex-start",
                   },
                   Object {
-                    "flexDirection": "row",
+                    "alignSelf": "center",
                   },
-                  Array [
-                    Object {
-                      "paddingBottom": 4,
-                      "paddingTop": 4,
-                    },
-                    Object {
-                      "paddingRight": 4,
-                    },
-                  ],
+                  Object {
+                    "alignSelf": "flex-start",
+                  },
+                  Object {
+                    "alignItems": "flex-start",
+                    "paddingRight": 16,
+                  },
                 ]
               }
             >
               <View
-                focusable={true}
                 style={
-                  Object {
-                    "borderRadius": 3,
-                    "opacity": 1,
-                  }
+                  Array [
+                    Object {
+                      "alignItems": "flex-start",
+                      "flexShrink": 1,
+                      "minHeight": 32,
+                    },
+                    Object {
+                      "flexDirection": "row",
+                    },
+                    Array [
+                      Object {
+                        "paddingBottom": 4,
+                        "paddingTop": 4,
+                      },
+                      Object {
+                        "paddingRight": 4,
+                      },
+                    ],
+                  ]
                 }
               >
                 <View
+                  focusable={true}
                   style={
                     Object {
-                      "alignItems": "center",
-                      "backgroundColor": "rgba(76, 142, 255, 1)",
-                      "borderRadius": 14,
-                      "flexDirection": "row",
-                      "flexShrink": 0,
-                      "height": 28,
-                      "marginRight": 12,
-                      "width": 48,
+                      "borderRadius": 3,
+                      "opacity": 1,
                     }
                   }
                 >
                   <View
                     style={
                       Object {
-                        "backgroundColor": "#FFFFFF",
-                        "borderRadius": 12,
-                        "height": 24,
-                        "marginLeft": 22,
-                        "width": 24,
-                      }
-                    }
-                  />
-                </View>
-              </View>
-              <View
-                style={
-                  Array [
-                    Object {
-                      "alignItems": "stretch",
-                      "flexDirection": "column",
-                      "justifyContent": "flex-start",
-                    },
-                    Object {
-                      "maxWidth": "100%",
-                      "width": "100%",
-                    },
-                    Object {
-                      "flex": 1,
-                    },
-                  ]
-                }
-              >
-                <Text
-                  allowFontScaling={false}
-                  style={
-                    Object {
-                      "color": "rgba(0, 0, 0, 0.85)",
-                      "fontFamily": "Keybase",
-                      "fontSize": 16,
-                      "fontWeight": "500",
-                      "lineHeight": 20,
-                    }
-                  }
-                >
-                  Feature team on your own profile
-                </Text>
-                <Text
-                  allowFontScaling={false}
-                  style={
-                    Object {
-                      "color": "rgba(0, 0, 0, 0.50)",
-                      "fontFamily": "Keybase",
-                      "fontSize": 15,
-                      "fontWeight": "500",
-                      "lineHeight": 19,
-                    }
-                  }
-                >
-                  Your profile will mention this team. Team description and number of members will be public.
-                </Text>
-              </View>
-            </View>
-          </View>
-          <View
-            style={
-              Array [
-                Object {
-                  "alignItems": "stretch",
-                  "flexDirection": "row",
-                  "justifyContent": "flex-start",
-                },
-                Object {
-                  "alignSelf": "center",
-                },
-                Object {
-                  "alignSelf": "flex-start",
-                },
-                Object {
-                  "paddingTop": 16,
-                },
-              ]
-            }
-          >
-            <Text
-              allowFontScaling={false}
-              style={
-                Object {
-                  "color": "rgba(0, 0, 0, 0.85)",
-                  "fontFamily": "Keybase",
-                  "fontSize": 20,
-                  "fontWeight": "700",
-                  "lineHeight": 24,
-                }
-              }
-            >
-              Team
-            </Text>
-          </View>
-          <View
-            style={
-              Array [
-                Object {
-                  "alignItems": "stretch",
-                  "flexDirection": "column",
-                  "justifyContent": "flex-start",
-                },
-                Object {
-                  "maxWidth": "100%",
-                  "width": "100%",
-                },
-                Object {
-                  "alignSelf": "flex-start",
-                },
-                Object {
-                  "paddingRight": 16,
-                  "paddingTop": 16,
-                },
-              ]
-            }
-          >
-            <View
-              style={
-                Array [
-                  Object {
-                    "alignItems": "flex-start",
-                    "flexShrink": 1,
-                    "minHeight": 32,
-                  },
-                  Object {
-                    "flexDirection": "row",
-                  },
-                  Array [
-                    Object {
-                      "paddingBottom": 4,
-                      "paddingTop": 4,
-                    },
-                  ],
-                ]
-              }
-            >
-              <View
-                focusable={true}
-                style={
-                  Object {
-                    "borderRadius": 3,
-                    "opacity": 1,
-                  }
-                }
-              >
-                <View
-                  style={
-                    Object {
-                      "alignItems": "center",
-                      "backgroundColor": "rgba(76, 142, 255, 1)",
-                      "borderRadius": 14,
-                      "flexDirection": "row",
-                      "flexShrink": 0,
-                      "height": 28,
-                      "marginRight": 12,
-                      "width": 48,
-                    }
-                  }
-                >
-                  <View
-                    style={
-                      Object {
-                        "backgroundColor": "#FFFFFF",
-                        "borderRadius": 12,
-                        "height": 24,
-                        "marginLeft": 22,
-                        "width": 24,
-                      }
-                    }
-                  />
-                </View>
-              </View>
-              <View
-                style={
-                  Array [
-                    Object {
-                      "alignItems": "stretch",
-                      "flexDirection": "column",
-                      "justifyContent": "flex-start",
-                    },
-                    Object {
-                      "maxWidth": "100%",
-                      "width": "100%",
-                    },
-                    Object {
-                      "flex": 1,
-                    },
-                  ]
-                }
-              >
-                <Text
-                  allowFontScaling={false}
-                  style={
-                    Object {
-                      "color": "rgba(0, 0, 0, 0.85)",
-                      "fontFamily": "Keybase",
-                      "fontSize": 16,
-                      "fontWeight": "500",
-                      "lineHeight": 20,
-                    }
-                  }
-                >
-                  Allow non-admin members to feature the team on their profile
-                </Text>
-                <Text
-                  allowFontScaling={false}
-                  style={
-                    Object {
-                      "color": "rgba(0, 0, 0, 0.50)",
-                      "fontFamily": "Keybase",
-                      "fontSize": 15,
-                      "fontWeight": "500",
-                      "lineHeight": 19,
-                    }
-                  }
-                >
-                  Team descriptions and number of members will be public.
-                </Text>
-              </View>
-            </View>
-          </View>
-          <View
-            style={
-              Array [
-                Object {
-                  "alignItems": "stretch",
-                  "flexDirection": "column",
-                  "justifyContent": "flex-start",
-                },
-                Object {
-                  "maxWidth": "100%",
-                  "width": "100%",
-                },
-                Object {
-                  "alignSelf": "flex-start",
-                },
-                Object {
-                  "paddingRight": 16,
-                  "paddingTop": 16,
-                },
-              ]
-            }
-          >
-            <View
-              style={
-                Array [
-                  Object {
-                    "alignItems": "flex-start",
-                    "flexShrink": 1,
-                    "minHeight": 32,
-                  },
-                  Object {
-                    "flexDirection": "row",
-                  },
-                  Array [
-                    Object {
-                      "paddingBottom": 4,
-                      "paddingTop": 4,
-                    },
-                  ],
-                ]
-              }
-            >
-              <View
-                focusable={true}
-                style={
-                  Object {
-                    "borderRadius": 3,
-                    "opacity": 1,
-                  }
-                }
-              >
-                <View
-                  style={
-                    Object {
-                      "alignItems": "center",
-                      "backgroundColor": "rgba(76, 142, 255, 1)",
-                      "borderRadius": 14,
-                      "flexDirection": "row",
-                      "flexShrink": 0,
-                      "height": 28,
-                      "marginRight": 12,
-                      "width": 48,
-                    }
-                  }
-                >
-                  <View
-                    style={
-                      Object {
-                        "backgroundColor": "#FFFFFF",
-                        "borderRadius": 12,
-                        "height": 24,
-                        "marginLeft": 22,
-                        "width": 24,
-                      }
-                    }
-                  />
-                </View>
-              </View>
-              <View
-                style={
-                  Array [
-                    Object {
-                      "alignItems": "stretch",
-                      "flexDirection": "column",
-                      "justifyContent": "flex-start",
-                    },
-                    Object {
-                      "maxWidth": "100%",
-                      "width": "100%",
-                    },
-                    Object {
-                      "flex": 1,
-                    },
-                  ]
-                }
-              >
-                <Text
-                  allowFontScaling={false}
-                  style={
-                    Object {
-                      "color": "rgba(0, 0, 0, 0.85)",
-                      "fontFamily": "Keybase",
-                      "fontSize": 16,
-                      "fontWeight": "500",
-                      "lineHeight": 20,
-                    }
-                  }
-                >
-                  Publicize this team on
-                   
-                  <Text
-                    allowFontScaling={false}
-                    onPress={[Function]}
-                    style={
-                      Object {
-                        "color": "#3663EA",
-                        "fontFamily": "Keybase",
-                        "fontSize": 16,
-                        "fontWeight": "500",
-                        "lineHeight": 20,
+                        "alignItems": "center",
+                        "backgroundColor": "rgba(76, 142, 255, 1)",
+                        "borderRadius": 14,
+                        "flexDirection": "row",
+                        "flexShrink": 0,
+                        "height": 28,
+                        "marginRight": 12,
+                        "width": 48,
                       }
                     }
                   >
-                    keybase.io/popular-teams
-                  </Text>
-                </Text>
-                <Text
-                  allowFontScaling={false}
-                  style={
-                    Object {
-                      "color": "rgba(0, 0, 0, 0.50)",
-                      "fontFamily": "Keybase",
-                      "fontSize": 15,
-                      "fontWeight": "500",
-                      "lineHeight": 19,
-                    }
-                  }
-                >
-                  Team descriptions and number of members will be public.
-                </Text>
-              </View>
-            </View>
-          </View>
-          <View
-            style={
-              Array [
-                Object {
-                  "alignItems": "stretch",
-                  "flexDirection": "column",
-                  "justifyContent": "flex-start",
-                },
-                Object {
-                  "maxWidth": "100%",
-                  "width": "100%",
-                },
-                Object {
-                  "alignSelf": "flex-start",
-                },
-                Object {
-                  "paddingRight": 16,
-                  "paddingTop": 16,
-                },
-              ]
-            }
-          >
-            <View
-              style={
-                Array [
-                  Object {
-                    "alignItems": "flex-start",
-                    "flexShrink": 1,
-                    "minHeight": 32,
-                  },
-                  Object {
-                    "flexDirection": "row",
-                  },
-                  Array [
-                    Object {
-                      "paddingBottom": 4,
-                      "paddingTop": 4,
-                    },
-                  ],
-                ]
-              }
-            >
-              <View
-                focusable={true}
-                style={
-                  Object {
-                    "borderRadius": 3,
-                    "opacity": 1,
-                  }
-                }
-              >
-                <View
-                  style={
-                    Object {
-                      "alignItems": "center",
-                      "backgroundColor": "rgba(76, 142, 255, 1)",
-                      "borderRadius": 14,
-                      "flexDirection": "row",
-                      "flexShrink": 0,
-                      "height": 28,
-                      "marginRight": 12,
-                      "width": 48,
-                    }
-                  }
-                >
-                  <View
-                    style={
-                      Object {
-                        "backgroundColor": "#FFFFFF",
-                        "borderRadius": 12,
-                        "height": 24,
-                        "marginLeft": 22,
-                        "width": 24,
+                    <View
+                      style={
+                        Object {
+                          "backgroundColor": "#FFFFFF",
+                          "borderRadius": 12,
+                          "height": 24,
+                          "marginLeft": 22,
+                          "width": 24,
+                        }
                       }
-                    }
-                  />
+                    />
+                  </View>
                 </View>
-              </View>
-              <View
-                style={
-                  Array [
-                    Object {
-                      "alignItems": "stretch",
-                      "flexDirection": "column",
-                      "justifyContent": "flex-start",
-                    },
-                    Object {
-                      "maxWidth": "100%",
-                      "width": "100%",
-                    },
-                    Object {
-                      "flexShrink": 1,
-                      "paddingRight": 16,
-                    },
-                  ]
-                }
-              >
-                <Text
-                  allowFontScaling={false}
-                  style={
-                    Object {
-                      "color": "rgba(0, 0, 0, 0.85)",
-                      "fontFamily": "Keybase",
-                      "fontSize": 16,
-                      "fontWeight": "500",
-                      "lineHeight": 20,
-                    }
-                  }
-                >
-                  Make this an open team
-                </Text>
                 <View
                   style={
                     Array [
@@ -671986,13 +671539,11 @@ Array [
                         "justifyContent": "flex-start",
                       },
                       Object {
-                        "alignSelf": "center",
+                        "maxWidth": "100%",
+                        "width": "100%",
                       },
                       Object {
-                        "alignSelf": "flex-start",
-                      },
-                      Object {
-                        "alignItems": "flex-start",
+                        "flex": 1,
                       },
                     ]
                   }
@@ -672000,177 +671551,621 @@ Array [
                   <Text
                     allowFontScaling={false}
                     style={
-                      Array [
-                        Object {
-                          "color": "rgba(0, 0, 0, 0.50)",
-                          "fontFamily": "Keybase",
-                          "fontSize": 15,
-                          "fontWeight": "500",
-                          "lineHeight": 19,
-                        },
-                        undefined,
-                        Object {},
-                      ]
+                      Object {
+                        "color": "rgba(0, 0, 0, 0.85)",
+                        "fontFamily": "Keybase",
+                        "fontSize": 16,
+                        "fontWeight": "500",
+                        "lineHeight": 20,
+                      }
                     }
                   >
-                    Anyone will be able to join immediately. Users will join as
+                    Feature team on your own profile
                   </Text>
-                  <View
-                    focusable={true}
+                  <Text
+                    allowFontScaling={false}
                     style={
                       Object {
-                        "borderRadius": 3,
-                        "opacity": 1,
-                        "paddingRight": 8,
+                        "color": "rgba(0, 0, 0, 0.50)",
+                        "fontFamily": "Keybase",
+                        "fontSize": 15,
+                        "fontWeight": "500",
+                        "lineHeight": 19,
+                      }
+                    }
+                  >
+                    Your profile will mention this team. Team description and number of members will be public.
+                  </Text>
+                </View>
+              </View>
+            </View>
+            <View
+              style={
+                Array [
+                  Object {
+                    "alignItems": "stretch",
+                    "flexDirection": "row",
+                    "justifyContent": "flex-start",
+                  },
+                  Object {
+                    "alignSelf": "center",
+                  },
+                  Object {
+                    "alignSelf": "flex-start",
+                  },
+                  Object {
+                    "paddingTop": 16,
+                  },
+                ]
+              }
+            >
+              <Text
+                allowFontScaling={false}
+                style={
+                  Object {
+                    "color": "rgba(0, 0, 0, 0.85)",
+                    "fontFamily": "Keybase",
+                    "fontSize": 20,
+                    "fontWeight": "700",
+                    "lineHeight": 24,
+                  }
+                }
+              >
+                Team
+              </Text>
+            </View>
+            <View
+              style={
+                Array [
+                  Object {
+                    "alignItems": "stretch",
+                    "flexDirection": "column",
+                    "justifyContent": "flex-start",
+                  },
+                  Object {
+                    "maxWidth": "100%",
+                    "width": "100%",
+                  },
+                  Object {
+                    "alignSelf": "flex-start",
+                  },
+                  Object {
+                    "paddingRight": 16,
+                    "paddingTop": 16,
+                  },
+                ]
+              }
+            >
+              <View
+                style={
+                  Array [
+                    Object {
+                      "alignItems": "flex-start",
+                      "flexShrink": 1,
+                      "minHeight": 32,
+                    },
+                    Object {
+                      "flexDirection": "row",
+                    },
+                    Array [
+                      Object {
+                        "paddingBottom": 4,
+                        "paddingTop": 4,
+                      },
+                    ],
+                  ]
+                }
+              >
+                <View
+                  focusable={true}
+                  style={
+                    Object {
+                      "borderRadius": 3,
+                      "opacity": 1,
+                    }
+                  }
+                >
+                  <View
+                    style={
+                      Object {
+                        "alignItems": "center",
+                        "backgroundColor": "rgba(76, 142, 255, 1)",
+                        "borderRadius": 14,
+                        "flexDirection": "row",
+                        "flexShrink": 0,
+                        "height": 28,
+                        "marginRight": 12,
+                        "width": 48,
                       }
                     }
                   >
                     <View
-                      inline={true}
                       style={
                         Object {
-                          "alignItems": "center",
-                          "borderColor": "rgba(0, 0, 0, 0.10)",
-                          "borderRadius": 6,
-                          "borderStyle": "solid",
-                          "borderWidth": 1,
-                          "color": "rgba(0, 0, 0, 0.50)",
-                          "flexDirection": "row",
+                          "backgroundColor": "#FFFFFF",
+                          "borderRadius": 12,
+                          "height": 24,
+                          "marginLeft": 22,
+                          "width": 24,
+                        }
+                      }
+                    />
+                  </View>
+                </View>
+                <View
+                  style={
+                    Array [
+                      Object {
+                        "alignItems": "stretch",
+                        "flexDirection": "column",
+                        "justifyContent": "flex-start",
+                      },
+                      Object {
+                        "maxWidth": "100%",
+                        "width": "100%",
+                      },
+                      Object {
+                        "flex": 1,
+                      },
+                    ]
+                  }
+                >
+                  <Text
+                    allowFontScaling={false}
+                    style={
+                      Object {
+                        "color": "rgba(0, 0, 0, 0.85)",
+                        "fontFamily": "Keybase",
+                        "fontSize": 16,
+                        "fontWeight": "500",
+                        "lineHeight": 20,
+                      }
+                    }
+                  >
+                    Allow non-admin members to feature the team on their profile
+                  </Text>
+                  <Text
+                    allowFontScaling={false}
+                    style={
+                      Object {
+                        "color": "rgba(0, 0, 0, 0.50)",
+                        "fontFamily": "Keybase",
+                        "fontSize": 15,
+                        "fontWeight": "500",
+                        "lineHeight": 19,
+                      }
+                    }
+                  >
+                    Team descriptions and number of members will be public.
+                  </Text>
+                </View>
+              </View>
+            </View>
+            <View
+              style={
+                Array [
+                  Object {
+                    "alignItems": "stretch",
+                    "flexDirection": "column",
+                    "justifyContent": "flex-start",
+                  },
+                  Object {
+                    "maxWidth": "100%",
+                    "width": "100%",
+                  },
+                  Object {
+                    "alignSelf": "flex-start",
+                  },
+                  Object {
+                    "paddingRight": 16,
+                    "paddingTop": 16,
+                  },
+                ]
+              }
+            >
+              <View
+                style={
+                  Array [
+                    Object {
+                      "alignItems": "flex-start",
+                      "flexShrink": 1,
+                      "minHeight": 32,
+                    },
+                    Object {
+                      "flexDirection": "row",
+                    },
+                    Array [
+                      Object {
+                        "paddingBottom": 4,
+                        "paddingTop": 4,
+                      },
+                    ],
+                  ]
+                }
+              >
+                <View
+                  focusable={true}
+                  style={
+                    Object {
+                      "borderRadius": 3,
+                      "opacity": 1,
+                    }
+                  }
+                >
+                  <View
+                    style={
+                      Object {
+                        "alignItems": "center",
+                        "backgroundColor": "rgba(76, 142, 255, 1)",
+                        "borderRadius": 14,
+                        "flexDirection": "row",
+                        "flexShrink": 0,
+                        "height": 28,
+                        "marginRight": 12,
+                        "width": 48,
+                      }
+                    }
+                  >
+                    <View
+                      style={
+                        Object {
+                          "backgroundColor": "#FFFFFF",
+                          "borderRadius": 12,
+                          "height": 24,
+                          "marginLeft": 22,
+                          "width": 24,
+                        }
+                      }
+                    />
+                  </View>
+                </View>
+                <View
+                  style={
+                    Array [
+                      Object {
+                        "alignItems": "stretch",
+                        "flexDirection": "column",
+                        "justifyContent": "flex-start",
+                      },
+                      Object {
+                        "maxWidth": "100%",
+                        "width": "100%",
+                      },
+                      Object {
+                        "flex": 1,
+                      },
+                    ]
+                  }
+                >
+                  <Text
+                    allowFontScaling={false}
+                    style={
+                      Object {
+                        "color": "rgba(0, 0, 0, 0.85)",
+                        "fontFamily": "Keybase",
+                        "fontSize": 16,
+                        "fontWeight": "500",
+                        "lineHeight": 20,
+                      }
+                    }
+                  >
+                    Publicize this team on
+                     
+                    <Text
+                      allowFontScaling={false}
+                      onPress={[Function]}
+                      style={
+                        Object {
+                          "color": "#3663EA",
+                          "fontFamily": "Keybase",
+                          "fontSize": 16,
+                          "fontWeight": "500",
+                          "lineHeight": 20,
+                        }
+                      }
+                    >
+                      keybase.io/popular-teams
+                    </Text>
+                  </Text>
+                  <Text
+                    allowFontScaling={false}
+                    style={
+                      Object {
+                        "color": "rgba(0, 0, 0, 0.50)",
+                        "fontFamily": "Keybase",
+                        "fontSize": 15,
+                        "fontWeight": "500",
+                        "lineHeight": 19,
+                      }
+                    }
+                  >
+                    Team descriptions and number of members will be public.
+                  </Text>
+                </View>
+              </View>
+            </View>
+            <View
+              style={
+                Array [
+                  Object {
+                    "alignItems": "stretch",
+                    "flexDirection": "column",
+                    "justifyContent": "flex-start",
+                  },
+                  Object {
+                    "maxWidth": "100%",
+                    "width": "100%",
+                  },
+                  Object {
+                    "alignSelf": "flex-start",
+                  },
+                  Object {
+                    "paddingRight": 16,
+                    "paddingTop": 16,
+                  },
+                ]
+              }
+            >
+              <View
+                style={
+                  Array [
+                    Object {
+                      "alignItems": "flex-start",
+                      "flexShrink": 1,
+                      "minHeight": 32,
+                    },
+                    Object {
+                      "flexDirection": "row",
+                    },
+                    Array [
+                      Object {
+                        "paddingBottom": 4,
+                        "paddingTop": 4,
+                      },
+                    ],
+                  ]
+                }
+              >
+                <View
+                  focusable={true}
+                  style={
+                    Object {
+                      "borderRadius": 3,
+                      "opacity": 1,
+                    }
+                  }
+                >
+                  <View
+                    style={
+                      Object {
+                        "alignItems": "center",
+                        "backgroundColor": "rgba(76, 142, 255, 1)",
+                        "borderRadius": 14,
+                        "flexDirection": "row",
+                        "flexShrink": 0,
+                        "height": 28,
+                        "marginRight": 12,
+                        "width": 48,
+                      }
+                    }
+                  >
+                    <View
+                      style={
+                        Object {
+                          "backgroundColor": "#FFFFFF",
+                          "borderRadius": 12,
+                          "height": 24,
+                          "marginLeft": 22,
+                          "width": 24,
+                        }
+                      }
+                    />
+                  </View>
+                </View>
+                <View
+                  style={
+                    Array [
+                      Object {
+                        "alignItems": "stretch",
+                        "flexDirection": "column",
+                        "justifyContent": "flex-start",
+                      },
+                      Object {
+                        "maxWidth": "100%",
+                        "width": "100%",
+                      },
+                      Object {
+                        "flexShrink": 1,
+                        "paddingRight": 16,
+                      },
+                    ]
+                  }
+                >
+                  <Text
+                    allowFontScaling={false}
+                    style={
+                      Object {
+                        "color": "rgba(0, 0, 0, 0.85)",
+                        "fontFamily": "Keybase",
+                        "fontSize": 16,
+                        "fontWeight": "500",
+                        "lineHeight": 20,
+                      }
+                    }
+                  >
+                    Make this an open team
+                  </Text>
+                  <View
+                    style={
+                      Array [
+                        Object {
+                          "alignItems": "stretch",
+                          "flexDirection": "column",
+                          "justifyContent": "flex-start",
+                        },
+                        Object {
+                          "alignSelf": "center",
+                        },
+                        Object {
+                          "alignSelf": "flex-start",
+                        },
+                        Object {
+                          "alignItems": "flex-start",
+                        },
+                      ]
+                    }
+                  >
+                    <Text
+                      allowFontScaling={false}
+                      style={
+                        Array [
+                          Object {
+                            "color": "rgba(0, 0, 0, 0.50)",
+                            "fontFamily": "Keybase",
+                            "fontSize": 15,
+                            "fontWeight": "500",
+                            "lineHeight": 19,
+                          },
+                          undefined,
+                          Object {},
+                        ]
+                      }
+                    >
+                      Anyone will be able to join immediately. Users will join as
+                    </Text>
+                    <View
+                      focusable={true}
+                      style={
+                        Object {
+                          "borderRadius": 3,
+                          "opacity": 1,
                           "paddingRight": 8,
-                          "width": undefined,
                         }
                       }
                     >
                       <View
+                        inline={true}
                         style={
-                          Array [
-                            Object {
-                              "alignItems": "center",
-                              "justifyContent": "center",
-                              "minHeight": 40,
-                              "width": "100%",
-                            },
-                            Array [
-                              Object {
-                                "minHeight": 32,
-                                "width": undefined,
-                              },
-                              Object {
-                                "width": 70,
-                              },
-                            ],
-                          ]
+                          Object {
+                            "alignItems": "center",
+                            "borderColor": "rgba(0, 0, 0, 0.10)",
+                            "borderRadius": 6,
+                            "borderStyle": "solid",
+                            "borderWidth": 1,
+                            "color": "rgba(0, 0, 0, 0.50)",
+                            "flexDirection": "row",
+                            "paddingRight": 8,
+                            "width": undefined,
+                          }
                         }
                       >
                         <View
                           style={
                             Array [
                               Object {
-                                "alignItems": "stretch",
-                                "flexDirection": "row",
-                                "justifyContent": "flex-start",
-                              },
-                              Object {
-                                "alignSelf": "center",
+                                "alignItems": "center",
+                                "justifyContent": "center",
+                                "minHeight": 40,
+                                "width": "100%",
                               },
                               Array [
                                 Object {
-                                  "alignItems": "center",
-                                  "flexShrink": 0,
-                                  "paddingLeft": 8,
-                                  "paddingRight": 8,
+                                  "minHeight": 32,
+                                  "width": undefined,
+                                },
+                                Object {
+                                  "width": 70,
                                 },
                               ],
                             ]
                           }
                         >
-                          <Text
-                            allowFontScaling={false}
+                          <View
                             style={
-                              Object {
-                                "color": "rgba(0, 0, 0, 0.50)",
-                                "fontFamily": "Keybase",
-                                "fontSize": 15,
-                                "fontWeight": "500",
-                                "lineHeight": 19,
-                              }
+                              Array [
+                                Object {
+                                  "alignItems": "stretch",
+                                  "flexDirection": "row",
+                                  "justifyContent": "flex-start",
+                                },
+                                Object {
+                                  "alignSelf": "center",
+                                },
+                                Array [
+                                  Object {
+                                    "alignItems": "center",
+                                    "flexShrink": 0,
+                                    "paddingLeft": 8,
+                                    "paddingRight": 8,
+                                  },
+                                ],
+                              ]
                             }
                           >
-                            admins
-                          </Text>
+                            <Text
+                              allowFontScaling={false}
+                              style={
+                                Object {
+                                  "color": "rgba(0, 0, 0, 0.50)",
+                                  "fontFamily": "Keybase",
+                                  "fontSize": 15,
+                                  "fontWeight": "500",
+                                  "lineHeight": 19,
+                                }
+                              }
+                            >
+                              admins
+                            </Text>
+                          </View>
                         </View>
+                        <Text
+                          allowFontScaling={false}
+                          style={
+                            Array [
+                              Object {
+                                "color": "rgba(0, 0, 0, 0.50)",
+                                "fontFamily": "kb",
+                                "fontWeight": "normal",
+                              },
+                              Object {
+                                "fontSize": 8,
+                              },
+                              Object {
+                                "fontSize": 10,
+                              },
+                              Object {
+                                "marginTop": 2,
+                              },
+                            ]
+                          }
+                          suppressHighlighting={true}
+                        >
+                          
+                        </Text>
                       </View>
-                      <Text
-                        allowFontScaling={false}
-                        style={
-                          Array [
-                            Object {
-                              "color": "rgba(0, 0, 0, 0.50)",
-                              "fontFamily": "kb",
-                              "fontWeight": "normal",
-                            },
-                            Object {
-                              "fontSize": 8,
-                            },
-                            Object {
-                              "fontSize": 10,
-                            },
-                            Object {
-                              "marginTop": 2,
-                            },
-                          ]
-                        }
-                        suppressHighlighting={true}
-                      >
-                        
-                      </Text>
                     </View>
+                    <View />
                   </View>
-                  <View />
                 </View>
               </View>
             </View>
-          </View>
-          <ActivityIndicator
-            animating={true}
-            color="rgba(0, 0, 0, 0.85)"
-            hidesWhenStopped={true}
-            size="small"
-            style={
-              Array [
-                Object {
-                  "alignItems": "center",
-                  "justifyContent": "center",
-                },
-                Object {
-                  "height": 30,
-                  "marginTop": 16,
-                  "width": 30,
-                },
-              ]
-            }
-          />
-          <View
-            style={
-              Array [
-                Object {
-                  "alignItems": "stretch",
-                  "flexDirection": "column",
-                  "justifyContent": "flex-start",
-                },
-                Object {
-                  "maxWidth": "100%",
-                  "width": "100%",
-                },
-              ]
-            }
-          >
-            <View
+            <ActivityIndicator
+              animating={true}
+              color="rgba(0, 0, 0, 0.85)"
+              hidesWhenStopped={true}
+              size="small"
               style={
-                Object {
-                  "flexShrink": 0,
-                  "height": 24,
-                }
+                Array [
+                  Object {
+                    "alignItems": "center",
+                    "justifyContent": "center",
+                  },
+                  Object {
+                    "height": 30,
+                    "marginTop": 16,
+                    "width": 30,
+                  },
+                ]
               }
             />
             <View
@@ -672190,6 +672185,14 @@ Array [
             >
               <View
                 style={
+                  Object {
+                    "flexShrink": 0,
+                    "height": 24,
+                  }
+                }
+              />
+              <View
+                style={
                   Array [
                     Object {
                       "alignItems": "stretch",
@@ -672200,9 +672203,6 @@ Array [
                       "maxWidth": "100%",
                       "width": "100%",
                     },
-                    Object {
-                      "alignItems": "flex-start",
-                    },
                   ]
                 }
               >
@@ -672211,16 +672211,79 @@ Array [
                     Array [
                       Object {
                         "alignItems": "stretch",
-                        "flexDirection": "row",
+                        "flexDirection": "column",
                         "justifyContent": "flex-start",
                       },
                       Object {
                         "maxWidth": "100%",
                         "width": "100%",
                       },
+                      Object {
+                        "alignItems": "flex-start",
+                      },
                     ]
                   }
                 >
+                  <View
+                    style={
+                      Array [
+                        Object {
+                          "alignItems": "stretch",
+                          "flexDirection": "row",
+                          "justifyContent": "flex-start",
+                        },
+                        Object {
+                          "maxWidth": "100%",
+                          "width": "100%",
+                        },
+                      ]
+                    }
+                  >
+                    <Text
+                      allowFontScaling={false}
+                      style={
+                        Object {
+                          "color": "rgba(0, 0, 0, 0.50)",
+                          "fontFamily": "Keybase",
+                          "fontSize": 15,
+                          "fontWeight": "600",
+                          "lineHeight": 19,
+                        }
+                      }
+                    >
+                      Default join channels
+                    </Text>
+                    <View
+                      style={
+                        Object {
+                          "flexShrink": 0,
+                          "width": 8,
+                        }
+                      }
+                    />
+                    <ActivityIndicator
+                      animating={true}
+                      color="rgba(0, 0, 0, 0.85)"
+                      hidesWhenStopped={true}
+                      size="small"
+                      style={
+                        Array [
+                          Object {
+                            "alignItems": "center",
+                            "justifyContent": "center",
+                          },
+                        ]
+                      }
+                    />
+                  </View>
+                  <View
+                    style={
+                      Object {
+                        "flexShrink": 0,
+                        "height": 4,
+                      }
+                    }
+                  />
                   <Text
                     allowFontScaling={false}
                     style={
@@ -672228,60 +672291,16 @@ Array [
                         "color": "rgba(0, 0, 0, 0.50)",
                         "fontFamily": "Keybase",
                         "fontSize": 15,
-                        "fontWeight": "600",
+                        "fontWeight": "500",
                         "lineHeight": 19,
                       }
                     }
                   >
-                    Default join channels
+                    New members will be added to
+                     
+                    .
                   </Text>
-                  <View
-                    style={
-                      Object {
-                        "flexShrink": 0,
-                        "width": 8,
-                      }
-                    }
-                  />
-                  <ActivityIndicator
-                    animating={true}
-                    color="rgba(0, 0, 0, 0.85)"
-                    hidesWhenStopped={true}
-                    size="small"
-                    style={
-                      Array [
-                        Object {
-                          "alignItems": "center",
-                          "justifyContent": "center",
-                        },
-                      ]
-                    }
-                  />
                 </View>
-                <View
-                  style={
-                    Object {
-                      "flexShrink": 0,
-                      "height": 4,
-                    }
-                  }
-                />
-                <Text
-                  allowFontScaling={false}
-                  style={
-                    Object {
-                      "color": "rgba(0, 0, 0, 0.50)",
-                      "fontFamily": "Keybase",
-                      "fontSize": 15,
-                      "fontWeight": "500",
-                      "lineHeight": 19,
-                    }
-                  }
-                >
-                  New members will be added to
-                   
-                  .
-                </Text>
               </View>
             </View>
           </View>
@@ -681189,7 +681208,7 @@ Array [
                   style={
                     Object {
                       "flexShrink": 0,
-                      "height": 4,
+                      "height": 2,
                     }
                   }
                 />
@@ -681265,6 +681284,14 @@ Array [
                   ]
                 }
               >
+                <View
+                  style={
+                    Object {
+                      "flexShrink": 0,
+                      "height": 2,
+                    }
+                  }
+                />
                 <Text
                   allowFontScaling={false}
                   numberOfLines={3}
@@ -681288,7 +681315,7 @@ Array [
                   style={
                     Object {
                       "flexShrink": 0,
-                      "height": 8,
+                      "height": 2,
                     }
                   }
                 />
@@ -681312,7 +681339,7 @@ Array [
                   style={
                     Object {
                       "flexShrink": 0,
-                      "height": 8,
+                      "height": 2,
                     }
                   }
                 />
@@ -681320,7 +681347,7 @@ Array [
                   style={
                     Object {
                       "flexShrink": 0,
-                      "height": 8,
+                      "height": 2,
                     }
                   }
                 />
@@ -684186,7 +684213,7 @@ Array [
                   style={
                     Object {
                       "flexShrink": 0,
-                      "height": 4,
+                      "height": 2,
                     }
                   }
                 />
@@ -684262,6 +684289,14 @@ Array [
                   ]
                 }
               >
+                <View
+                  style={
+                    Object {
+                      "flexShrink": 0,
+                      "height": 2,
+                    }
+                  }
+                />
                 <Text
                   allowFontScaling={false}
                   numberOfLines={3}
@@ -684285,7 +684320,7 @@ Array [
                   style={
                     Object {
                       "flexShrink": 0,
-                      "height": 8,
+                      "height": 2,
                     }
                   }
                 />
@@ -684309,7 +684344,7 @@ Array [
                   style={
                     Object {
                       "flexShrink": 0,
-                      "height": 8,
+                      "height": 2,
                     }
                   }
                 />
@@ -684317,7 +684352,7 @@ Array [
                   style={
                     Object {
                       "flexShrink": 0,
-                      "height": 8,
+                      "height": 2,
                     }
                   }
                 />
@@ -687190,7 +687225,7 @@ Array [
                   style={
                     Object {
                       "flexShrink": 0,
-                      "height": 4,
+                      "height": 2,
                     }
                   }
                 />
@@ -687266,6 +687301,14 @@ Array [
                   ]
                 }
               >
+                <View
+                  style={
+                    Object {
+                      "flexShrink": 0,
+                      "height": 2,
+                    }
+                  }
+                />
                 <Text
                   allowFontScaling={false}
                   numberOfLines={3}
@@ -687289,7 +687332,7 @@ Array [
                   style={
                     Object {
                       "flexShrink": 0,
-                      "height": 8,
+                      "height": 2,
                     }
                   }
                 />
@@ -687313,7 +687356,7 @@ Array [
                   style={
                     Object {
                       "flexShrink": 0,
-                      "height": 8,
+                      "height": 2,
                     }
                   }
                 />
@@ -687321,7 +687364,7 @@ Array [
                   style={
                     Object {
                       "flexShrink": 0,
-                      "height": 8,
+                      "height": 2,
                     }
                   }
                 />
@@ -690187,7 +690230,7 @@ Array [
                   style={
                     Object {
                       "flexShrink": 0,
-                      "height": 4,
+                      "height": 2,
                     }
                   }
                 />
@@ -690263,6 +690306,14 @@ Array [
                   ]
                 }
               >
+                <View
+                  style={
+                    Object {
+                      "flexShrink": 0,
+                      "height": 2,
+                    }
+                  }
+                />
                 <Text
                   allowFontScaling={false}
                   numberOfLines={3}
@@ -690286,7 +690337,7 @@ Array [
                   style={
                     Object {
                       "flexShrink": 0,
-                      "height": 8,
+                      "height": 2,
                     }
                   }
                 />
@@ -690310,7 +690361,7 @@ Array [
                   style={
                     Object {
                       "flexShrink": 0,
-                      "height": 8,
+                      "height": 2,
                     }
                   }
                 />
@@ -690318,7 +690369,7 @@ Array [
                   style={
                     Object {
                       "flexShrink": 0,
-                      "height": 8,
+                      "height": 2,
                     }
                   }
                 />

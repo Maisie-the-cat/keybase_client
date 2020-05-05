@@ -85599,6 +85599,24 @@ Array [
               </div>
               <div>
                 <span
+                  className="icon color_black_50OrWhite_75 hover_color_blackOrWhite icon-gen-iconfont-bomb-solid"
+                  onClick={[Function]}
+                  onMouseEnter={[Function]}
+                  onMouseLeave={[Function]}
+                  style={
+                    Object {
+                      "borderColor": "rgba(0, 0, 0, 0.10)",
+                      "borderStyle": "solid",
+                      "borderWidth": 1,
+                      "cursor": "pointer",
+                      "display": "inline-block",
+                      "margin": 5,
+                    }
+                  }
+                />
+              </div>
+              <div>
+                <span
                   className="icon color_black_50OrWhite_75 hover_color_blackOrWhite icon-gen-iconfont-boom"
                   onClick={[Function]}
                   onMouseEnter={[Function]}
@@ -88030,6 +88048,24 @@ Array [
               <div>
                 <span
                   className="icon color_black_50OrWhite_75 hover_color_blackOrWhite icon-gen-iconfont-timer"
+                  onClick={[Function]}
+                  onMouseEnter={[Function]}
+                  onMouseLeave={[Function]}
+                  style={
+                    Object {
+                      "borderColor": "rgba(0, 0, 0, 0.10)",
+                      "borderStyle": "solid",
+                      "borderWidth": 1,
+                      "cursor": "pointer",
+                      "display": "inline-block",
+                      "margin": 5,
+                    }
+                  }
+                />
+              </div>
+              <div>
+                <span
+                  className="icon color_black_50OrWhite_75 hover_color_blackOrWhite icon-gen-iconfont-timer-solid"
                   onClick={[Function]}
                   onMouseEnter={[Function]}
                   onMouseLeave={[Function]}
@@ -465810,16 +465846,24 @@ Array [
                 }
               }
             >
-              <img
-                draggable={false}
-                srcSet="icons/icon-message-retention-48.png 1x, icons/icon-message-retention-48@2x.png 2x, icons/icon-message-retention-48@3x.png 3x"
+              <div
                 style={
                   Object {
                     "marginBottom": 20,
-                    "userSelect": "none",
                   }
                 }
-              />
+              >
+                <div>
+                  <span
+                    className="icon color_black_20OrWhite_35 icon-gen-iconfont-timer-solid"
+                    style={
+                      Object {
+                        "fontSize": 48,
+                      }
+                    }
+                  />
+                </div>
+              </div>
               <span
                 className="text_Header text_center"
                 style={
@@ -465828,7 +465872,7 @@ Array [
                   }
                 }
               >
-                Destroy
+                Auto-delete
                  chat messages after 
                 5 days
                 ?
@@ -465845,9 +465889,9 @@ Array [
                 conversation
                  to
                  
-                be deleted after 
+                be automatically deleted after 
                 <span
-                  className="text_BodySemibold"
+                  className="text_BodyBold"
                 >
                   5 days
                   .
@@ -465918,9 +465962,9 @@ Array [
                       <span
                         className="text_Body"
                       >
-                        I understand that messages older than 
+                        I understand that existing messages older than 
                         5 days
-                         will be deleted for everyone.
+                         will be deleted now, for everyone.
                       </span>
                     </div>
                   </span>
@@ -466175,16 +466219,24 @@ Array [
                 }
               }
             >
-              <img
-                draggable={false}
-                srcSet="icons/icon-message-retention-48.png 1x, icons/icon-message-retention-48@2x.png 2x, icons/icon-message-retention-48@3x.png 3x"
+              <div
                 style={
                   Object {
                     "marginBottom": 20,
-                    "userSelect": "none",
                   }
                 }
-              />
+              >
+                <div>
+                  <span
+                    className="icon color_black_20OrWhite_35 icon-gen-iconfont-timer-solid"
+                    style={
+                      Object {
+                        "fontSize": 48,
+                      }
+                    }
+                  />
+                </div>
+              </div>
               <span
                 className="text_Header text_center"
                 style={
@@ -466193,7 +466245,7 @@ Array [
                   }
                 }
               >
-                Destroy
+                Auto-delete
                  chat messages after 
                 5 days
                 ?
@@ -466210,9 +466262,9 @@ Array [
                 team's chat
                  to
                  
-                be deleted after 
+                be automatically deleted after 
                 <span
-                  className="text_BodySemibold"
+                  className="text_BodyBold"
                 >
                   5 days
                   .
@@ -466284,9 +466336,9 @@ Array [
                       <span
                         className="text_Body"
                       >
-                        I understand that messages older than 
+                        I understand that existing messages older than 
                         5 days
-                         will be deleted for everyone.
+                         will be deleted now, for everyone.
                       </span>
                       <span
                         className="text_BodySmall"
@@ -466546,16 +466598,24 @@ Array [
                 }
               }
             >
-              <img
-                draggable={false}
-                srcSet="icons/icon-message-retention-48.png 1x, icons/icon-message-retention-48@2x.png 2x, icons/icon-message-retention-48@3x.png 3x"
+              <div
                 style={
                   Object {
                     "marginBottom": 20,
-                    "userSelect": "none",
                   }
                 }
-              />
+              >
+                <div>
+                  <span
+                    className="icon color_black_20OrWhite_35 icon-gen-iconfont-timer-solid"
+                    style={
+                      Object {
+                        "fontSize": 48,
+                      }
+                    }
+                  />
+                </div>
+              </div>
               <span
                 className="text_Header text_center"
                 style={
@@ -466564,7 +466624,7 @@ Array [
                   }
                 }
               >
-                Destroy
+                Auto-delete
                  chat messages after 
                 5 days
                 ?
@@ -466581,9 +466641,9 @@ Array [
                 channel
                  to
                  
-                be deleted after 
+                be automatically deleted after 
                 <span
-                  className="text_BodySemibold"
+                  className="text_BodyBold"
                 >
                   5 days
                   .
@@ -466654,9 +466714,9 @@ Array [
                       <span
                         className="text_Body"
                       >
-                        I understand that messages older than 
+                        I understand that existing messages older than 
                         5 days
-                         will be deleted for everyone.
+                         will be deleted now, for everyone.
                       </span>
                     </div>
                   </span>
@@ -466911,16 +466971,24 @@ Array [
                 }
               }
             >
-              <img
-                draggable={false}
-                srcSet="icons/icon-message-retention-48.png 1x, icons/icon-message-retention-48@2x.png 2x, icons/icon-message-retention-48@3x.png 3x"
+              <div
                 style={
                   Object {
                     "marginBottom": 20,
-                    "userSelect": "none",
                   }
                 }
-              />
+              >
+                <div>
+                  <span
+                    className="icon color_black_20OrWhite_35 icon-gen-iconfont-timer-solid"
+                    style={
+                      Object {
+                        "fontSize": 48,
+                      }
+                    }
+                  />
+                </div>
+              </div>
               <span
                 className="text_Header text_center"
                 style={
@@ -466929,7 +466997,7 @@ Array [
                   }
                 }
               >
-                Destroy
+                Auto-delete
                  chat messages after 
                 5 days
                 ?
@@ -466946,9 +467014,9 @@ Array [
                 channel
                  to
                  
-                be deleted after 
+                be automatically deleted after 
                 <span
-                  className="text_BodySemibold"
+                  className="text_BodyBold"
                 >
                   5 days
                   .
@@ -467019,9 +467087,9 @@ Array [
                       <span
                         className="text_Body"
                       >
-                        I understand that messages older than 
+                        I understand that existing messages older than 
                         5 days
-                         will be deleted for everyone.
+                         will be deleted now, for everyone.
                       </span>
                     </div>
                   </span>
@@ -467276,16 +467344,24 @@ Array [
                 }
               }
             >
-              <img
-                draggable={false}
-                srcSet="icons/icon-illustration-exploding-messages-240.png 1x, icons/icon-illustration-exploding-messages-240@2x.png 2x, icons/icon-illustration-exploding-messages-240@3x.png 3x"
+              <div
                 style={
                   Object {
                     "marginBottom": 20,
-                    "userSelect": "none",
                   }
                 }
-              />
+              >
+                <div>
+                  <span
+                    className="icon color_blackOrWhite icon-gen-iconfont-bomb-solid"
+                    style={
+                      Object {
+                        "fontSize": 48,
+                      }
+                    }
+                  />
+                </div>
+              </div>
               <span
                 className="text_Header text_center"
                 style={
@@ -467313,7 +467389,7 @@ Array [
                  
                 explode after 
                 <span
-                  className="text_BodySemibold"
+                  className="text_BodyBold"
                 >
                   30 seconds
                   .
@@ -467384,9 +467460,9 @@ Array [
                       <span
                         className="text_Body"
                       >
-                        I understand that messages older than 
+                        I understand that existing messages older than 
                         30 seconds
-                         will be deleted for everyone.
+                         will be deleted now, for everyone.
                       </span>
                     </div>
                   </span>
@@ -467641,16 +467717,24 @@ Array [
                 }
               }
             >
-              <img
-                draggable={false}
-                srcSet="icons/icon-message-retention-48.png 1x, icons/icon-message-retention-48@2x.png 2x, icons/icon-message-retention-48@3x.png 3x"
+              <div
                 style={
                   Object {
                     "marginBottom": 20,
-                    "userSelect": "none",
                   }
                 }
-              />
+              >
+                <div>
+                  <span
+                    className="icon color_black_20OrWhite_35 icon-gen-iconfont-timer-solid"
+                    style={
+                      Object {
+                        "fontSize": 48,
+                      }
+                    }
+                  />
+                </div>
+              </div>
               <span
                 className="text_Header text_center"
                 style={
@@ -467659,7 +467743,7 @@ Array [
                   }
                 }
               >
-                Destroy
+                Auto-delete
                  chat messages after 
                 5 days
                 ?
@@ -467676,9 +467760,9 @@ Array [
                 team's chat
                  to
                  
-                be deleted after 
+                be automatically deleted after 
                 <span
-                  className="text_BodySemibold"
+                  className="text_BodyBold"
                 >
                   5 days
                   .
@@ -467749,9 +467833,9 @@ Array [
                       <span
                         className="text_Body"
                       >
-                        I understand that messages older than 
+                        I understand that existing messages older than 
                         5 days
-                         will be deleted for everyone.
+                         will be deleted now, for everyone.
                       </span>
                     </div>
                   </span>

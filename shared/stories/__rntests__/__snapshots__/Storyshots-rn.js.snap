@@ -1547,28 +1547,54 @@ Array [
         }
       }
     >
-      <RCTScrollView
-        alwaysBounceHorizontal={false}
-        contentContainerStyle={
+      <View
+        style={
           Array [
             Object {
-              "minWidth": "100%",
+              "alignItems": "stretch",
+              "flexDirection": "row",
+              "justifyContent": "flex-start",
             },
             Object {
-              "borderBottomColor": "rgba(0, 0, 0, 0.10)",
-              "borderBottomWidth": 1,
+              "maxWidth": "100%",
+              "width": "100%",
             },
+            Object {
+              "alignItems": "flex-start",
+            },
+            Array [
+              Object {
+                "borderBottomColor": "rgba(0, 0, 0, 0.10)",
+                "borderBottomWidth": 1,
+                "borderStyle": "solid",
+                "flex": 1,
+                "maxHeight": 48,
+              },
+              Object {
+                "backgroundColor": "#FFFFFF",
+                "flexBasis": "100%",
+                "marginTop": 0,
+              },
+            ],
           ]
         }
-        showsHorizontalScrollIndicator={false}
       >
-        <View>
+        <View
+          focusable={true}
+          style={
+            Object {
+              "borderRadius": 3,
+              "flexGrow": 1,
+              "opacity": 1,
+            }
+          }
+        >
           <View
             style={
               Array [
                 Object {
                   "alignItems": "stretch",
-                  "flexDirection": "row",
+                  "flexDirection": "column",
                   "justifyContent": "flex-start",
                 },
                 Object {
@@ -1576,27 +1602,29 @@ Array [
                   "width": "100%",
                 },
                 Object {
-                  "alignItems": "flex-start",
+                  "height": 48,
                 },
-                Array [
-                  Object {
-                    "backgroundColor": "#FFFFFF",
-                    "borderStyle": "solid",
-                    "marginTop": 8,
-                  },
-                ],
               ]
             }
           >
             <View
-              focusable={true}
               style={
-                Object {
-                  "borderRadius": 3,
-                  "height": 48,
-                  "opacity": 1,
-                  "width": 120,
-                }
+                Array [
+                  Object {
+                    "flex": 1,
+                    "paddingBottom": 4,
+                    "paddingLeft": 16,
+                    "paddingRight": 16,
+                    "paddingTop": 16,
+                  },
+                  Object {
+                    "color": "rgba(0, 0, 0, 0.85)",
+                  },
+                  Object {
+                    "paddingLeft": 8,
+                    "paddingRight": 8,
+                  },
+                ]
               }
             >
               <View
@@ -1604,430 +1632,359 @@ Array [
                   Array [
                     Object {
                       "alignItems": "stretch",
-                      "flexDirection": "column",
+                      "flexDirection": "row",
                       "justifyContent": "flex-start",
                     },
                     Object {
-                      "height": "100%",
-                      "maxHeight": "100%",
+                      "alignSelf": "center",
                     },
                     Object {
-                      "maxWidth": "100%",
-                      "width": "100%",
+                      "justifyContent": "center",
                     },
                   ]
                 }
               >
-                <View
+                <Text
+                  allowFontScaling={false}
                   style={
                     Array [
                       Object {
-                        "alignItems": "stretch",
-                        "flexDirection": "row",
-                        "justifyContent": "flex-start",
+                        "color": "rgba(0, 0, 0, 0.50)",
+                        "fontFamily": "Keybase",
+                        "fontSize": 15,
+                        "fontWeight": "600",
+                        "lineHeight": 19,
                       },
+                      undefined,
                       Object {
-                        "alignSelf": "center",
+                        "color": "rgba(0, 0, 0, 0.85)",
                       },
-                      Object {
-                        "alignItems": "center",
-                        "justifyContent": "center",
-                      },
-                      Array [
-                        Object {
-                          "flex": 1,
-                        },
-                        Object {
-                          "color": "rgba(0, 0, 0, 0.85)",
-                        },
-                      ],
                     ]
                   }
                 >
-                  <View
-                    style={
-                      Array [
-                        Object {
-                          "alignItems": "stretch",
-                          "flexDirection": "row",
-                          "justifyContent": "flex-start",
-                        },
-                        Object {
-                          "alignSelf": "center",
-                        },
-                        Object {
-                          "justifyContent": "center",
-                        },
-                      ]
-                    }
-                  >
-                    <Text
-                      allowFontScaling={false}
-                      style={
-                        Array [
-                          Object {
-                            "color": "rgba(0, 0, 0, 0.50)",
-                            "fontFamily": "Keybase",
-                            "fontSize": 15,
-                            "fontWeight": "600",
-                            "lineHeight": 19,
-                          },
-                          undefined,
-                          Object {
-                            "color": "rgba(0, 0, 0, 0.85)",
-                          },
-                        ]
-                      }
-                    >
-                      Members
-                    </Text>
-                  </View>
-                </View>
-                <View
-                  style={
-                    Array [
-                      Object {
-                        "backgroundColor": "rgba(0, 0, 0, 0.10)",
-                        "flex": 1,
-                      },
-                      Object {
-                        "maxHeight": 1,
-                        "minHeight": 1,
-                      },
-                      Object {
-                        "backgroundColor": "#4C8EFF",
-                        "flexDirection": "row",
-                        "minHeight": 3,
-                      },
-                    ]
-                  }
-                />
+                  Members
+                </Text>
               </View>
             </View>
             <View
-              focusable={true}
               style={
-                Object {
-                  "borderRadius": 3,
-                  "height": 48,
-                  "opacity": 1,
-                  "width": 120,
-                }
+                Array [
+                  Object {
+                    "backgroundColor": "rgba(0, 0, 0, 0.10)",
+                    "flex": 1,
+                  },
+                  Object {
+                    "maxHeight": 1,
+                    "minHeight": 1,
+                  },
+                  Object {
+                    "backgroundColor": "#4C8EFF",
+                    "flexDirection": "row",
+                    "minHeight": 2,
+                  },
+                ]
               }
-            >
-              <View
-                style={
-                  Array [
-                    Object {
-                      "alignItems": "stretch",
-                      "flexDirection": "column",
-                      "justifyContent": "flex-start",
-                    },
-                    Object {
-                      "height": "100%",
-                      "maxHeight": "100%",
-                    },
-                    Object {
-                      "maxWidth": "100%",
-                      "width": "100%",
-                    },
-                  ]
-                }
-              >
-                <View
-                  style={
-                    Array [
-                      Object {
-                        "alignItems": "stretch",
-                        "flexDirection": "row",
-                        "justifyContent": "flex-start",
-                      },
-                      Object {
-                        "alignSelf": "center",
-                      },
-                      Object {
-                        "alignItems": "center",
-                        "justifyContent": "center",
-                      },
-                      Array [
-                        Object {
-                          "flex": 1,
-                        },
-                      ],
-                    ]
-                  }
-                >
-                  <View
-                    style={
-                      Array [
-                        Object {
-                          "alignItems": "stretch",
-                          "flexDirection": "row",
-                          "justifyContent": "flex-start",
-                        },
-                        Object {
-                          "alignSelf": "center",
-                        },
-                        Object {
-                          "justifyContent": "center",
-                        },
-                      ]
-                    }
-                  >
-                    <Text
-                      allowFontScaling={false}
-                      style={
-                        Object {
-                          "color": "rgba(0, 0, 0, 0.50)",
-                          "fontFamily": "Keybase",
-                          "fontSize": 15,
-                          "fontWeight": "600",
-                          "lineHeight": 19,
-                        }
-                      }
-                    >
-                      Attachments
-                    </Text>
-                  </View>
-                </View>
-                <View
-                  style={
-                    Array [
-                      Object {
-                        "backgroundColor": "rgba(0, 0, 0, 0.10)",
-                        "flex": 1,
-                      },
-                      Object {
-                        "maxHeight": 1,
-                        "minHeight": 1,
-                      },
-                      Object {
-                        "backgroundColor": "rgba(0, 0, 0, 0)",
-                        "flexDirection": "row",
-                        "minHeight": 2,
-                      },
-                    ]
-                  }
-                />
-              </View>
-            </View>
-            <View
-              focusable={true}
-              style={
-                Object {
-                  "borderRadius": 3,
-                  "height": 48,
-                  "opacity": 1,
-                  "width": 120,
-                }
-              }
-            >
-              <View
-                style={
-                  Array [
-                    Object {
-                      "alignItems": "stretch",
-                      "flexDirection": "column",
-                      "justifyContent": "flex-start",
-                    },
-                    Object {
-                      "height": "100%",
-                      "maxHeight": "100%",
-                    },
-                    Object {
-                      "maxWidth": "100%",
-                      "width": "100%",
-                    },
-                  ]
-                }
-              >
-                <View
-                  style={
-                    Array [
-                      Object {
-                        "alignItems": "stretch",
-                        "flexDirection": "row",
-                        "justifyContent": "flex-start",
-                      },
-                      Object {
-                        "alignSelf": "center",
-                      },
-                      Object {
-                        "alignItems": "center",
-                        "justifyContent": "center",
-                      },
-                      Array [
-                        Object {
-                          "flex": 1,
-                        },
-                      ],
-                    ]
-                  }
-                >
-                  <View
-                    style={
-                      Array [
-                        Object {
-                          "alignItems": "stretch",
-                          "flexDirection": "row",
-                          "justifyContent": "flex-start",
-                        },
-                        Object {
-                          "alignSelf": "center",
-                        },
-                        Object {
-                          "justifyContent": "center",
-                        },
-                      ]
-                    }
-                  >
-                    <Text
-                      allowFontScaling={false}
-                      style={
-                        Object {
-                          "color": "rgba(0, 0, 0, 0.50)",
-                          "fontFamily": "Keybase",
-                          "fontSize": 15,
-                          "fontWeight": "600",
-                          "lineHeight": 19,
-                        }
-                      }
-                    >
-                      Bots
-                    </Text>
-                  </View>
-                </View>
-                <View
-                  style={
-                    Array [
-                      Object {
-                        "backgroundColor": "rgba(0, 0, 0, 0.10)",
-                        "flex": 1,
-                      },
-                      Object {
-                        "maxHeight": 1,
-                        "minHeight": 1,
-                      },
-                      Object {
-                        "backgroundColor": "rgba(0, 0, 0, 0)",
-                        "flexDirection": "row",
-                        "minHeight": 2,
-                      },
-                    ]
-                  }
-                />
-              </View>
-            </View>
-            <View
-              focusable={true}
-              style={
-                Object {
-                  "borderRadius": 3,
-                  "height": 48,
-                  "opacity": 1,
-                  "width": 120,
-                }
-              }
-            >
-              <View
-                style={
-                  Array [
-                    Object {
-                      "alignItems": "stretch",
-                      "flexDirection": "column",
-                      "justifyContent": "flex-start",
-                    },
-                    Object {
-                      "height": "100%",
-                      "maxHeight": "100%",
-                    },
-                    Object {
-                      "maxWidth": "100%",
-                      "width": "100%",
-                    },
-                  ]
-                }
-              >
-                <View
-                  style={
-                    Array [
-                      Object {
-                        "alignItems": "stretch",
-                        "flexDirection": "row",
-                        "justifyContent": "flex-start",
-                      },
-                      Object {
-                        "alignSelf": "center",
-                      },
-                      Object {
-                        "alignItems": "center",
-                        "justifyContent": "center",
-                      },
-                      Array [
-                        Object {
-                          "flex": 1,
-                        },
-                      ],
-                    ]
-                  }
-                >
-                  <View
-                    style={
-                      Array [
-                        Object {
-                          "alignItems": "stretch",
-                          "flexDirection": "row",
-                          "justifyContent": "flex-start",
-                        },
-                        Object {
-                          "alignSelf": "center",
-                        },
-                        Object {
-                          "justifyContent": "center",
-                        },
-                      ]
-                    }
-                  >
-                    <Text
-                      allowFontScaling={false}
-                      style={
-                        Object {
-                          "color": "rgba(0, 0, 0, 0.50)",
-                          "fontFamily": "Keybase",
-                          "fontSize": 15,
-                          "fontWeight": "600",
-                          "lineHeight": 19,
-                        }
-                      }
-                    >
-                      Settings
-                    </Text>
-                  </View>
-                </View>
-                <View
-                  style={
-                    Array [
-                      Object {
-                        "backgroundColor": "rgba(0, 0, 0, 0.10)",
-                        "flex": 1,
-                      },
-                      Object {
-                        "maxHeight": 1,
-                        "minHeight": 1,
-                      },
-                      Object {
-                        "backgroundColor": "rgba(0, 0, 0, 0)",
-                        "flexDirection": "row",
-                        "minHeight": 2,
-                      },
-                    ]
-                  }
-                />
-              </View>
-            </View>
+            />
           </View>
         </View>
-      </RCTScrollView>
+        <View
+          focusable={true}
+          style={
+            Object {
+              "borderRadius": 3,
+              "flexGrow": 1,
+              "opacity": 1,
+            }
+          }
+        >
+          <View
+            style={
+              Array [
+                Object {
+                  "alignItems": "stretch",
+                  "flexDirection": "column",
+                  "justifyContent": "flex-start",
+                },
+                Object {
+                  "maxWidth": "100%",
+                  "width": "100%",
+                },
+                Object {
+                  "height": 48,
+                },
+              ]
+            }
+          >
+            <View
+              style={
+                Array [
+                  Object {
+                    "flex": 1,
+                    "paddingBottom": 4,
+                    "paddingLeft": 16,
+                    "paddingRight": 16,
+                    "paddingTop": 16,
+                  },
+                  Object {
+                    "paddingLeft": 8,
+                    "paddingRight": 8,
+                  },
+                ]
+              }
+            >
+              <View
+                style={
+                  Array [
+                    Object {
+                      "alignItems": "stretch",
+                      "flexDirection": "row",
+                      "justifyContent": "flex-start",
+                    },
+                    Object {
+                      "alignSelf": "center",
+                    },
+                    Object {
+                      "justifyContent": "center",
+                    },
+                  ]
+                }
+              >
+                <Text
+                  allowFontScaling={false}
+                  style={
+                    Object {
+                      "color": "rgba(0, 0, 0, 0.50)",
+                      "fontFamily": "Keybase",
+                      "fontSize": 15,
+                      "fontWeight": "600",
+                      "lineHeight": 19,
+                    }
+                  }
+                >
+                  Attachments
+                </Text>
+              </View>
+            </View>
+            <View
+              style={
+                Array [
+                  Object {
+                    "backgroundColor": "rgba(0, 0, 0, 0.10)",
+                    "flex": 1,
+                  },
+                  Object {
+                    "maxHeight": 1,
+                    "minHeight": 1,
+                  },
+                  Object {
+                    "backgroundColor": "rgba(0, 0, 0, 0)",
+                    "flexDirection": "row",
+                    "minHeight": 2,
+                  },
+                ]
+              }
+            />
+          </View>
+        </View>
+        <View
+          focusable={true}
+          style={
+            Object {
+              "borderRadius": 3,
+              "flexGrow": 1,
+              "opacity": 1,
+            }
+          }
+        >
+          <View
+            style={
+              Array [
+                Object {
+                  "alignItems": "stretch",
+                  "flexDirection": "column",
+                  "justifyContent": "flex-start",
+                },
+                Object {
+                  "maxWidth": "100%",
+                  "width": "100%",
+                },
+                Object {
+                  "height": 48,
+                },
+              ]
+            }
+          >
+            <View
+              style={
+                Array [
+                  Object {
+                    "flex": 1,
+                    "paddingBottom": 4,
+                    "paddingLeft": 16,
+                    "paddingRight": 16,
+                    "paddingTop": 16,
+                  },
+                  Object {
+                    "paddingLeft": 8,
+                    "paddingRight": 8,
+                  },
+                ]
+              }
+            >
+              <View
+                style={
+                  Array [
+                    Object {
+                      "alignItems": "stretch",
+                      "flexDirection": "row",
+                      "justifyContent": "flex-start",
+                    },
+                    Object {
+                      "alignSelf": "center",
+                    },
+                    Object {
+                      "justifyContent": "center",
+                    },
+                  ]
+                }
+              >
+                <Text
+                  allowFontScaling={false}
+                  style={
+                    Object {
+                      "color": "rgba(0, 0, 0, 0.50)",
+                      "fontFamily": "Keybase",
+                      "fontSize": 15,
+                      "fontWeight": "600",
+                      "lineHeight": 19,
+                    }
+                  }
+                >
+                  Bots
+                </Text>
+              </View>
+            </View>
+            <View
+              style={
+                Array [
+                  Object {
+                    "backgroundColor": "rgba(0, 0, 0, 0.10)",
+                    "flex": 1,
+                  },
+                  Object {
+                    "maxHeight": 1,
+                    "minHeight": 1,
+                  },
+                  Object {
+                    "backgroundColor": "rgba(0, 0, 0, 0)",
+                    "flexDirection": "row",
+                    "minHeight": 2,
+                  },
+                ]
+              }
+            />
+          </View>
+        </View>
+        <View
+          focusable={true}
+          style={
+            Object {
+              "borderRadius": 3,
+              "flexGrow": 1,
+              "opacity": 1,
+            }
+          }
+        >
+          <View
+            style={
+              Array [
+                Object {
+                  "alignItems": "stretch",
+                  "flexDirection": "column",
+                  "justifyContent": "flex-start",
+                },
+                Object {
+                  "maxWidth": "100%",
+                  "width": "100%",
+                },
+                Object {
+                  "height": 48,
+                },
+              ]
+            }
+          >
+            <View
+              style={
+                Array [
+                  Object {
+                    "flex": 1,
+                    "paddingBottom": 4,
+                    "paddingLeft": 16,
+                    "paddingRight": 16,
+                    "paddingTop": 16,
+                  },
+                  Object {
+                    "paddingLeft": 8,
+                    "paddingRight": 8,
+                  },
+                ]
+              }
+            >
+              <View
+                style={
+                  Array [
+                    Object {
+                      "alignItems": "stretch",
+                      "flexDirection": "row",
+                      "justifyContent": "flex-start",
+                    },
+                    Object {
+                      "alignSelf": "center",
+                    },
+                    Object {
+                      "justifyContent": "center",
+                    },
+                  ]
+                }
+              >
+                <Text
+                  allowFontScaling={false}
+                  style={
+                    Object {
+                      "color": "rgba(0, 0, 0, 0.50)",
+                      "fontFamily": "Keybase",
+                      "fontSize": 15,
+                      "fontWeight": "600",
+                      "lineHeight": 19,
+                    }
+                  }
+                >
+                  Settings
+                </Text>
+              </View>
+            </View>
+            <View
+              style={
+                Array [
+                  Object {
+                    "backgroundColor": "rgba(0, 0, 0, 0.10)",
+                    "flex": 1,
+                  },
+                  Object {
+                    "maxHeight": 1,
+                    "minHeight": 1,
+                  },
+                  Object {
+                    "backgroundColor": "rgba(0, 0, 0, 0)",
+                    "flexDirection": "row",
+                    "minHeight": 2,
+                  },
+                ]
+              }
+            />
+          </View>
+        </View>
+      </View>
     </View>
   </View>,
   <View
@@ -2100,16 +2057,16 @@ Array [
             },
             Array [
               Object {
-                "backgroundColor": "#FFFFFF",
-                "borderStyle": "solid",
-                "marginTop": 8,
-              },
-              Object {
-                "flex": 1,
-              },
-              Object {
                 "borderBottomColor": "rgba(0, 0, 0, 0.10)",
                 "borderBottomWidth": 1,
+                "borderStyle": "solid",
+                "flex": 1,
+                "maxHeight": 48,
+              },
+              Object {
+                "backgroundColor": "#FFFFFF",
+                "flexBasis": "100%",
+                "marginTop": 0,
               },
             ],
           ]
@@ -2120,8 +2077,7 @@ Array [
           style={
             Object {
               "borderRadius": 3,
-              "flex": 1,
-              "height": 48,
+              "flexGrow": 1,
               "opacity": 1,
             }
           }
@@ -2135,12 +2091,11 @@ Array [
                   "justifyContent": "flex-start",
                 },
                 Object {
-                  "height": "100%",
-                  "maxHeight": "100%",
-                },
-                Object {
                   "maxWidth": "100%",
                   "width": "100%",
+                },
+                Object {
+                  "height": 48,
                 },
               ]
             }
@@ -2149,25 +2104,19 @@ Array [
               style={
                 Array [
                   Object {
-                    "alignItems": "stretch",
-                    "flexDirection": "row",
-                    "justifyContent": "flex-start",
+                    "flex": 1,
+                    "paddingBottom": 4,
+                    "paddingLeft": 16,
+                    "paddingRight": 16,
+                    "paddingTop": 16,
                   },
                   Object {
-                    "alignSelf": "center",
+                    "color": "rgba(0, 0, 0, 0.85)",
                   },
                   Object {
-                    "alignItems": "center",
-                    "justifyContent": "center",
+                    "paddingLeft": 8,
+                    "paddingRight": 8,
                   },
-                  Array [
-                    Object {
-                      "flex": 1,
-                    },
-                    Object {
-                      "color": "rgba(0, 0, 0, 0.85)",
-                    },
-                  ],
                 ]
               }
             >
@@ -2224,7 +2173,7 @@ Array [
                   Object {
                     "backgroundColor": "#4C8EFF",
                     "flexDirection": "row",
-                    "minHeight": 3,
+                    "minHeight": 2,
                   },
                 ]
               }
@@ -2236,8 +2185,7 @@ Array [
           style={
             Object {
               "borderRadius": 3,
-              "flex": 1,
-              "height": 48,
+              "flexGrow": 1,
               "opacity": 1,
             }
           }
@@ -2251,12 +2199,11 @@ Array [
                   "justifyContent": "flex-start",
                 },
                 Object {
-                  "height": "100%",
-                  "maxHeight": "100%",
-                },
-                Object {
                   "maxWidth": "100%",
                   "width": "100%",
+                },
+                Object {
+                  "height": 48,
                 },
               ]
             }
@@ -2265,22 +2212,16 @@ Array [
               style={
                 Array [
                   Object {
-                    "alignItems": "stretch",
-                    "flexDirection": "row",
-                    "justifyContent": "flex-start",
+                    "flex": 1,
+                    "paddingBottom": 4,
+                    "paddingLeft": 16,
+                    "paddingRight": 16,
+                    "paddingTop": 16,
                   },
                   Object {
-                    "alignSelf": "center",
+                    "paddingLeft": 8,
+                    "paddingRight": 8,
                   },
-                  Object {
-                    "alignItems": "center",
-                    "justifyContent": "center",
-                  },
-                  Array [
-                    Object {
-                      "flex": 1,
-                    },
-                  ],
                 ]
               }
             >
@@ -2343,8 +2284,7 @@ Array [
           style={
             Object {
               "borderRadius": 3,
-              "flex": 1,
-              "height": 48,
+              "flexGrow": 1,
               "opacity": 1,
             }
           }
@@ -2358,12 +2298,11 @@ Array [
                   "justifyContent": "flex-start",
                 },
                 Object {
-                  "height": "100%",
-                  "maxHeight": "100%",
-                },
-                Object {
                   "maxWidth": "100%",
                   "width": "100%",
+                },
+                Object {
+                  "height": 48,
                 },
               ]
             }
@@ -2372,22 +2311,16 @@ Array [
               style={
                 Array [
                   Object {
-                    "alignItems": "stretch",
-                    "flexDirection": "row",
-                    "justifyContent": "flex-start",
+                    "flex": 1,
+                    "paddingBottom": 4,
+                    "paddingLeft": 16,
+                    "paddingRight": 16,
+                    "paddingTop": 16,
                   },
                   Object {
-                    "alignSelf": "center",
+                    "paddingLeft": 8,
+                    "paddingRight": 8,
                   },
-                  Object {
-                    "alignItems": "center",
-                    "justifyContent": "center",
-                  },
-                  Array [
-                    Object {
-                      "flex": 1,
-                    },
-                  ],
                 ]
               }
             >
@@ -2518,16 +2451,16 @@ Array [
             },
             Array [
               Object {
-                "backgroundColor": "#FFFFFF",
-                "borderStyle": "solid",
-                "marginTop": 8,
-              },
-              Object {
-                "flex": 1,
-              },
-              Object {
                 "borderBottomColor": "rgba(0, 0, 0, 0.10)",
                 "borderBottomWidth": 1,
+                "borderStyle": "solid",
+                "flex": 1,
+                "maxHeight": 48,
+              },
+              Object {
+                "backgroundColor": "#FFFFFF",
+                "flexBasis": "100%",
+                "marginTop": 0,
               },
             ],
           ]
@@ -2538,8 +2471,7 @@ Array [
           style={
             Object {
               "borderRadius": 3,
-              "flex": 1,
-              "height": 48,
+              "flexGrow": 1,
               "opacity": 1,
             }
           }
@@ -2553,12 +2485,11 @@ Array [
                   "justifyContent": "flex-start",
                 },
                 Object {
-                  "height": "100%",
-                  "maxHeight": "100%",
-                },
-                Object {
                   "maxWidth": "100%",
                   "width": "100%",
+                },
+                Object {
+                  "height": 48,
                 },
               ]
             }
@@ -2567,25 +2498,19 @@ Array [
               style={
                 Array [
                   Object {
-                    "alignItems": "stretch",
-                    "flexDirection": "row",
-                    "justifyContent": "flex-start",
+                    "flex": 1,
+                    "paddingBottom": 4,
+                    "paddingLeft": 16,
+                    "paddingRight": 16,
+                    "paddingTop": 16,
                   },
                   Object {
-                    "alignSelf": "center",
+                    "color": "rgba(0, 0, 0, 0.85)",
                   },
                   Object {
-                    "alignItems": "center",
-                    "justifyContent": "center",
+                    "paddingLeft": 8,
+                    "paddingRight": 8,
                   },
-                  Array [
-                    Object {
-                      "flex": 1,
-                    },
-                    Object {
-                      "color": "rgba(0, 0, 0, 0.85)",
-                    },
-                  ],
                 ]
               }
             >
@@ -2642,7 +2567,7 @@ Array [
                   Object {
                     "backgroundColor": "#4C8EFF",
                     "flexDirection": "row",
-                    "minHeight": 3,
+                    "minHeight": 2,
                   },
                 ]
               }
@@ -2654,8 +2579,7 @@ Array [
           style={
             Object {
               "borderRadius": 3,
-              "flex": 1,
-              "height": 48,
+              "flexGrow": 1,
               "opacity": 1,
             }
           }
@@ -2669,12 +2593,11 @@ Array [
                   "justifyContent": "flex-start",
                 },
                 Object {
-                  "height": "100%",
-                  "maxHeight": "100%",
-                },
-                Object {
                   "maxWidth": "100%",
                   "width": "100%",
+                },
+                Object {
+                  "height": 48,
                 },
               ]
             }
@@ -2683,22 +2606,16 @@ Array [
               style={
                 Array [
                   Object {
-                    "alignItems": "stretch",
-                    "flexDirection": "row",
-                    "justifyContent": "flex-start",
+                    "flex": 1,
+                    "paddingBottom": 4,
+                    "paddingLeft": 16,
+                    "paddingRight": 16,
+                    "paddingTop": 16,
                   },
                   Object {
-                    "alignSelf": "center",
+                    "paddingLeft": 8,
+                    "paddingRight": 8,
                   },
-                  Object {
-                    "alignItems": "center",
-                    "justifyContent": "center",
-                  },
-                  Array [
-                    Object {
-                      "flex": 1,
-                    },
-                  ],
                 ]
               }
             >
@@ -2761,8 +2678,7 @@ Array [
           style={
             Object {
               "borderRadius": 3,
-              "flex": 1,
-              "height": 48,
+              "flexGrow": 1,
               "opacity": 1,
             }
           }
@@ -2776,12 +2692,11 @@ Array [
                   "justifyContent": "flex-start",
                 },
                 Object {
-                  "height": "100%",
-                  "maxHeight": "100%",
-                },
-                Object {
                   "maxWidth": "100%",
                   "width": "100%",
+                },
+                Object {
+                  "height": 48,
                 },
               ]
             }
@@ -2790,22 +2705,16 @@ Array [
               style={
                 Array [
                   Object {
-                    "alignItems": "stretch",
-                    "flexDirection": "row",
-                    "justifyContent": "flex-start",
+                    "flex": 1,
+                    "paddingBottom": 4,
+                    "paddingLeft": 16,
+                    "paddingRight": 16,
+                    "paddingTop": 16,
                   },
                   Object {
-                    "alignSelf": "center",
+                    "paddingLeft": 8,
+                    "paddingRight": 8,
                   },
-                  Object {
-                    "alignItems": "center",
-                    "justifyContent": "center",
-                  },
-                  Array [
-                    Object {
-                      "flex": 1,
-                    },
-                  ],
                 ]
               }
             >
@@ -683936,17 +683845,10 @@ Array [
       <RCTScrollView
         alwaysBounceHorizontal={false}
         contentContainerStyle={
-          Array [
-            Object {
-              "minWidth": "100%",
-            },
-            Object {
-              "borderBottomColor": "rgba(0, 0, 0, 0.10)",
-              "borderBottomWidth": 1,
-            },
-          ]
+          Object {
+            "minWidth": "100%",
+          }
         }
-        showsHorizontalScrollIndicator={false}
       >
         <View>
           <View
@@ -683966,9 +683868,16 @@ Array [
                 },
                 Array [
                   Object {
-                    "backgroundColor": "#FFFFFF",
+                    "borderBottomColor": "rgba(0, 0, 0, 0.10)",
+                    "borderBottomWidth": 1,
                     "borderStyle": "solid",
-                    "marginTop": 8,
+                    "flex": 1,
+                    "maxHeight": 48,
+                  },
+                  Object {
+                    "backgroundColor": "#FFFFFF",
+                    "flexBasis": "100%",
+                    "marginTop": 0,
                   },
                 ],
               ]
@@ -683979,9 +683888,8 @@ Array [
               style={
                 Object {
                   "borderRadius": 3,
-                  "height": 48,
+                  "flexGrow": 1,
                   "opacity": 1,
-                  "width": 120,
                 }
               }
             >
@@ -683994,12 +683902,11 @@ Array [
                       "justifyContent": "flex-start",
                     },
                     Object {
-                      "height": "100%",
-                      "maxHeight": "100%",
-                    },
-                    Object {
                       "maxWidth": "100%",
                       "width": "100%",
+                    },
+                    Object {
+                      "height": 48,
                     },
                   ]
                 }
@@ -684008,25 +683915,19 @@ Array [
                   style={
                     Array [
                       Object {
-                        "alignItems": "stretch",
-                        "flexDirection": "row",
-                        "justifyContent": "flex-start",
+                        "flex": 1,
+                        "paddingBottom": 4,
+                        "paddingLeft": 16,
+                        "paddingRight": 16,
+                        "paddingTop": 16,
                       },
                       Object {
-                        "alignSelf": "center",
+                        "color": "rgba(0, 0, 0, 0.85)",
                       },
                       Object {
-                        "alignItems": "center",
-                        "justifyContent": "center",
+                        "paddingLeft": 8,
+                        "paddingRight": 8,
                       },
-                      Array [
-                        Object {
-                          "flex": 1,
-                        },
-                        Object {
-                          "color": "rgba(0, 0, 0, 0.85)",
-                        },
-                      ],
                     ]
                   }
                 >
@@ -684083,7 +683984,7 @@ Array [
                       Object {
                         "backgroundColor": "#4C8EFF",
                         "flexDirection": "row",
-                        "minHeight": 3,
+                        "minHeight": 2,
                       },
                     ]
                   }
@@ -684095,9 +683996,8 @@ Array [
               style={
                 Object {
                   "borderRadius": 3,
-                  "height": 48,
+                  "flexGrow": 1,
                   "opacity": 1,
-                  "width": 120,
                 }
               }
             >
@@ -684110,12 +684010,11 @@ Array [
                       "justifyContent": "flex-start",
                     },
                     Object {
-                      "height": "100%",
-                      "maxHeight": "100%",
-                    },
-                    Object {
                       "maxWidth": "100%",
                       "width": "100%",
+                    },
+                    Object {
+                      "height": 48,
                     },
                   ]
                 }
@@ -684124,22 +684023,16 @@ Array [
                   style={
                     Array [
                       Object {
-                        "alignItems": "stretch",
-                        "flexDirection": "row",
-                        "justifyContent": "flex-start",
+                        "flex": 1,
+                        "paddingBottom": 4,
+                        "paddingLeft": 16,
+                        "paddingRight": 16,
+                        "paddingTop": 16,
                       },
                       Object {
-                        "alignSelf": "center",
+                        "paddingLeft": 8,
+                        "paddingRight": 8,
                       },
-                      Object {
-                        "alignItems": "center",
-                        "justifyContent": "center",
-                      },
-                      Array [
-                        Object {
-                          "flex": 1,
-                        },
-                      ],
                     ]
                   }
                 >
@@ -684202,9 +684095,8 @@ Array [
               style={
                 Object {
                   "borderRadius": 3,
-                  "height": 48,
+                  "flexGrow": 1,
                   "opacity": 1,
-                  "width": 120,
                 }
               }
             >
@@ -684217,12 +684109,11 @@ Array [
                       "justifyContent": "flex-start",
                     },
                     Object {
-                      "height": "100%",
-                      "maxHeight": "100%",
-                    },
-                    Object {
                       "maxWidth": "100%",
                       "width": "100%",
+                    },
+                    Object {
+                      "height": 48,
                     },
                   ]
                 }
@@ -684231,22 +684122,16 @@ Array [
                   style={
                     Array [
                       Object {
-                        "alignItems": "stretch",
-                        "flexDirection": "row",
-                        "justifyContent": "flex-start",
+                        "flex": 1,
+                        "paddingBottom": 4,
+                        "paddingLeft": 16,
+                        "paddingRight": 16,
+                        "paddingTop": 16,
                       },
                       Object {
-                        "alignSelf": "center",
+                        "paddingLeft": 8,
+                        "paddingRight": 8,
                       },
-                      Object {
-                        "alignItems": "center",
-                        "justifyContent": "center",
-                      },
-                      Array [
-                        Object {
-                          "flex": 1,
-                        },
-                      ],
                     ]
                   }
                 >
@@ -684309,9 +684194,8 @@ Array [
               style={
                 Object {
                   "borderRadius": 3,
-                  "height": 48,
+                  "flexGrow": 1,
                   "opacity": 1,
-                  "width": 120,
                 }
               }
             >
@@ -684324,12 +684208,11 @@ Array [
                       "justifyContent": "flex-start",
                     },
                     Object {
-                      "height": "100%",
-                      "maxHeight": "100%",
-                    },
-                    Object {
                       "maxWidth": "100%",
                       "width": "100%",
+                    },
+                    Object {
+                      "height": 48,
                     },
                   ]
                 }
@@ -684338,22 +684221,16 @@ Array [
                   style={
                     Array [
                       Object {
-                        "alignItems": "stretch",
-                        "flexDirection": "row",
-                        "justifyContent": "flex-start",
+                        "flex": 1,
+                        "paddingBottom": 4,
+                        "paddingLeft": 16,
+                        "paddingRight": 16,
+                        "paddingTop": 16,
                       },
                       Object {
-                        "alignSelf": "center",
+                        "paddingLeft": 8,
+                        "paddingRight": 8,
                       },
-                      Object {
-                        "alignItems": "center",
-                        "justifyContent": "center",
-                      },
-                      Array [
-                        Object {
-                          "flex": 1,
-                        },
-                      ],
                     ]
                   }
                 >
@@ -684416,9 +684293,8 @@ Array [
               style={
                 Object {
                   "borderRadius": 3,
-                  "height": 48,
+                  "flexGrow": 1,
                   "opacity": 1,
-                  "width": 120,
                 }
               }
             >
@@ -684431,12 +684307,11 @@ Array [
                       "justifyContent": "flex-start",
                     },
                     Object {
-                      "height": "100%",
-                      "maxHeight": "100%",
-                    },
-                    Object {
                       "maxWidth": "100%",
                       "width": "100%",
+                    },
+                    Object {
+                      "height": 48,
                     },
                   ]
                 }
@@ -684445,22 +684320,16 @@ Array [
                   style={
                     Array [
                       Object {
-                        "alignItems": "stretch",
-                        "flexDirection": "row",
-                        "justifyContent": "flex-start",
+                        "flex": 1,
+                        "paddingBottom": 4,
+                        "paddingLeft": 16,
+                        "paddingRight": 16,
+                        "paddingTop": 16,
                       },
                       Object {
-                        "alignSelf": "center",
+                        "paddingLeft": 8,
+                        "paddingRight": 8,
                       },
-                      Object {
-                        "alignItems": "center",
-                        "justifyContent": "center",
-                      },
-                      Array [
-                        Object {
-                          "flex": 1,
-                        },
-                      ],
                     ]
                   }
                 >
@@ -684566,17 +684435,10 @@ Array [
       <RCTScrollView
         alwaysBounceHorizontal={false}
         contentContainerStyle={
-          Array [
-            Object {
-              "minWidth": "100%",
-            },
-            Object {
-              "borderBottomColor": "rgba(0, 0, 0, 0.10)",
-              "borderBottomWidth": 1,
-            },
-          ]
+          Object {
+            "minWidth": "100%",
+          }
         }
-        showsHorizontalScrollIndicator={false}
       >
         <View>
           <View
@@ -684596,9 +684458,16 @@ Array [
                 },
                 Array [
                   Object {
-                    "backgroundColor": "#FFFFFF",
+                    "borderBottomColor": "rgba(0, 0, 0, 0.10)",
+                    "borderBottomWidth": 1,
                     "borderStyle": "solid",
-                    "marginTop": 8,
+                    "flex": 1,
+                    "maxHeight": 48,
+                  },
+                  Object {
+                    "backgroundColor": "#FFFFFF",
+                    "flexBasis": "100%",
+                    "marginTop": 0,
                   },
                 ],
               ]
@@ -684609,9 +684478,8 @@ Array [
               style={
                 Object {
                   "borderRadius": 3,
-                  "height": 48,
+                  "flexGrow": 1,
                   "opacity": 1,
-                  "width": 120,
                 }
               }
             >
@@ -684624,12 +684492,11 @@ Array [
                       "justifyContent": "flex-start",
                     },
                     Object {
-                      "height": "100%",
-                      "maxHeight": "100%",
-                    },
-                    Object {
                       "maxWidth": "100%",
                       "width": "100%",
+                    },
+                    Object {
+                      "height": 48,
                     },
                   ]
                 }
@@ -684638,25 +684505,19 @@ Array [
                   style={
                     Array [
                       Object {
-                        "alignItems": "stretch",
-                        "flexDirection": "row",
-                        "justifyContent": "flex-start",
+                        "flex": 1,
+                        "paddingBottom": 4,
+                        "paddingLeft": 16,
+                        "paddingRight": 16,
+                        "paddingTop": 16,
                       },
                       Object {
-                        "alignSelf": "center",
+                        "color": "rgba(0, 0, 0, 0.85)",
                       },
                       Object {
-                        "alignItems": "center",
-                        "justifyContent": "center",
+                        "paddingLeft": 8,
+                        "paddingRight": 8,
                       },
-                      Array [
-                        Object {
-                          "flex": 1,
-                        },
-                        Object {
-                          "color": "rgba(0, 0, 0, 0.85)",
-                        },
-                      ],
                     ]
                   }
                 >
@@ -684713,7 +684574,7 @@ Array [
                       Object {
                         "backgroundColor": "#4C8EFF",
                         "flexDirection": "row",
-                        "minHeight": 3,
+                        "minHeight": 2,
                       },
                     ]
                   }
@@ -684725,9 +684586,8 @@ Array [
               style={
                 Object {
                   "borderRadius": 3,
-                  "height": 48,
+                  "flexGrow": 1,
                   "opacity": 1,
-                  "width": 120,
                 }
               }
             >
@@ -684740,12 +684600,11 @@ Array [
                       "justifyContent": "flex-start",
                     },
                     Object {
-                      "height": "100%",
-                      "maxHeight": "100%",
-                    },
-                    Object {
                       "maxWidth": "100%",
                       "width": "100%",
+                    },
+                    Object {
+                      "height": 48,
                     },
                   ]
                 }
@@ -684754,22 +684613,16 @@ Array [
                   style={
                     Array [
                       Object {
-                        "alignItems": "stretch",
-                        "flexDirection": "row",
-                        "justifyContent": "flex-start",
+                        "flex": 1,
+                        "paddingBottom": 4,
+                        "paddingLeft": 16,
+                        "paddingRight": 16,
+                        "paddingTop": 16,
                       },
                       Object {
-                        "alignSelf": "center",
+                        "paddingLeft": 8,
+                        "paddingRight": 8,
                       },
-                      Object {
-                        "alignItems": "center",
-                        "justifyContent": "center",
-                      },
-                      Array [
-                        Object {
-                          "flex": 1,
-                        },
-                      ],
                     ]
                   }
                 >
@@ -684832,9 +684685,8 @@ Array [
               style={
                 Object {
                   "borderRadius": 3,
-                  "height": 48,
+                  "flexGrow": 1,
                   "opacity": 1,
-                  "width": 120,
                 }
               }
             >
@@ -684847,12 +684699,11 @@ Array [
                       "justifyContent": "flex-start",
                     },
                     Object {
-                      "height": "100%",
-                      "maxHeight": "100%",
-                    },
-                    Object {
                       "maxWidth": "100%",
                       "width": "100%",
+                    },
+                    Object {
+                      "height": 48,
                     },
                   ]
                 }
@@ -684861,22 +684712,16 @@ Array [
                   style={
                     Array [
                       Object {
-                        "alignItems": "stretch",
-                        "flexDirection": "row",
-                        "justifyContent": "flex-start",
+                        "flex": 1,
+                        "paddingBottom": 4,
+                        "paddingLeft": 16,
+                        "paddingRight": 16,
+                        "paddingTop": 16,
                       },
                       Object {
-                        "alignSelf": "center",
+                        "paddingLeft": 8,
+                        "paddingRight": 8,
                       },
-                      Object {
-                        "alignItems": "center",
-                        "justifyContent": "center",
-                      },
-                      Array [
-                        Object {
-                          "flex": 1,
-                        },
-                      ],
                     ]
                   }
                 >
@@ -684939,9 +684784,8 @@ Array [
               style={
                 Object {
                   "borderRadius": 3,
-                  "height": 48,
+                  "flexGrow": 1,
                   "opacity": 1,
-                  "width": 120,
                 }
               }
             >
@@ -684954,12 +684798,11 @@ Array [
                       "justifyContent": "flex-start",
                     },
                     Object {
-                      "height": "100%",
-                      "maxHeight": "100%",
-                    },
-                    Object {
                       "maxWidth": "100%",
                       "width": "100%",
+                    },
+                    Object {
+                      "height": 48,
                     },
                   ]
                 }
@@ -684968,22 +684811,16 @@ Array [
                   style={
                     Array [
                       Object {
-                        "alignItems": "stretch",
-                        "flexDirection": "row",
-                        "justifyContent": "flex-start",
+                        "flex": 1,
+                        "paddingBottom": 4,
+                        "paddingLeft": 16,
+                        "paddingRight": 16,
+                        "paddingTop": 16,
                       },
                       Object {
-                        "alignSelf": "center",
+                        "paddingLeft": 8,
+                        "paddingRight": 8,
                       },
-                      Object {
-                        "alignItems": "center",
-                        "justifyContent": "center",
-                      },
-                      Array [
-                        Object {
-                          "flex": 1,
-                        },
-                      ],
                     ]
                   }
                 >
@@ -685046,9 +684883,8 @@ Array [
               style={
                 Object {
                   "borderRadius": 3,
-                  "height": 48,
+                  "flexGrow": 1,
                   "opacity": 1,
-                  "width": 120,
                 }
               }
             >
@@ -685061,12 +684897,11 @@ Array [
                       "justifyContent": "flex-start",
                     },
                     Object {
-                      "height": "100%",
-                      "maxHeight": "100%",
-                    },
-                    Object {
                       "maxWidth": "100%",
                       "width": "100%",
+                    },
+                    Object {
+                      "height": 48,
                     },
                   ]
                 }
@@ -685075,22 +684910,16 @@ Array [
                   style={
                     Array [
                       Object {
-                        "alignItems": "stretch",
-                        "flexDirection": "row",
-                        "justifyContent": "flex-start",
+                        "flex": 1,
+                        "paddingBottom": 4,
+                        "paddingLeft": 16,
+                        "paddingRight": 16,
+                        "paddingTop": 16,
                       },
                       Object {
-                        "alignSelf": "center",
+                        "paddingLeft": 8,
+                        "paddingRight": 8,
                       },
-                      Object {
-                        "alignItems": "center",
-                        "justifyContent": "center",
-                      },
-                      Array [
-                        Object {
-                          "flex": 1,
-                        },
-                      ],
                     ]
                   }
                 >
@@ -685196,17 +685025,10 @@ Array [
       <RCTScrollView
         alwaysBounceHorizontal={false}
         contentContainerStyle={
-          Array [
-            Object {
-              "minWidth": "100%",
-            },
-            Object {
-              "borderBottomColor": "rgba(0, 0, 0, 0.10)",
-              "borderBottomWidth": 1,
-            },
-          ]
+          Object {
+            "minWidth": "100%",
+          }
         }
-        showsHorizontalScrollIndicator={false}
       >
         <View>
           <View
@@ -685226,9 +685048,16 @@ Array [
                 },
                 Array [
                   Object {
-                    "backgroundColor": "#FFFFFF",
+                    "borderBottomColor": "rgba(0, 0, 0, 0.10)",
+                    "borderBottomWidth": 1,
                     "borderStyle": "solid",
-                    "marginTop": 8,
+                    "flex": 1,
+                    "maxHeight": 48,
+                  },
+                  Object {
+                    "backgroundColor": "#FFFFFF",
+                    "flexBasis": "100%",
+                    "marginTop": 0,
                   },
                 ],
               ]
@@ -685239,9 +685068,8 @@ Array [
               style={
                 Object {
                   "borderRadius": 3,
-                  "height": 48,
+                  "flexGrow": 1,
                   "opacity": 1,
-                  "width": 120,
                 }
               }
             >
@@ -685254,12 +685082,11 @@ Array [
                       "justifyContent": "flex-start",
                     },
                     Object {
-                      "height": "100%",
-                      "maxHeight": "100%",
-                    },
-                    Object {
                       "maxWidth": "100%",
                       "width": "100%",
+                    },
+                    Object {
+                      "height": 48,
                     },
                   ]
                 }
@@ -685268,25 +685095,19 @@ Array [
                   style={
                     Array [
                       Object {
-                        "alignItems": "stretch",
-                        "flexDirection": "row",
-                        "justifyContent": "flex-start",
+                        "flex": 1,
+                        "paddingBottom": 4,
+                        "paddingLeft": 16,
+                        "paddingRight": 16,
+                        "paddingTop": 16,
                       },
                       Object {
-                        "alignSelf": "center",
+                        "color": "rgba(0, 0, 0, 0.85)",
                       },
                       Object {
-                        "alignItems": "center",
-                        "justifyContent": "center",
+                        "paddingLeft": 8,
+                        "paddingRight": 8,
                       },
-                      Array [
-                        Object {
-                          "flex": 1,
-                        },
-                        Object {
-                          "color": "rgba(0, 0, 0, 0.85)",
-                        },
-                      ],
                     ]
                   }
                 >
@@ -685396,7 +685217,7 @@ Array [
                       Object {
                         "backgroundColor": "#4C8EFF",
                         "flexDirection": "row",
-                        "minHeight": 3,
+                        "minHeight": 2,
                       },
                     ]
                   }
@@ -685408,9 +685229,8 @@ Array [
               style={
                 Object {
                   "borderRadius": 3,
-                  "height": 48,
+                  "flexGrow": 1,
                   "opacity": 1,
-                  "width": 120,
                 }
               }
             >
@@ -685423,12 +685243,11 @@ Array [
                       "justifyContent": "flex-start",
                     },
                     Object {
-                      "height": "100%",
-                      "maxHeight": "100%",
-                    },
-                    Object {
                       "maxWidth": "100%",
                       "width": "100%",
+                    },
+                    Object {
+                      "height": 48,
                     },
                   ]
                 }
@@ -685437,22 +685256,16 @@ Array [
                   style={
                     Array [
                       Object {
-                        "alignItems": "stretch",
-                        "flexDirection": "row",
-                        "justifyContent": "flex-start",
+                        "flex": 1,
+                        "paddingBottom": 4,
+                        "paddingLeft": 16,
+                        "paddingRight": 16,
+                        "paddingTop": 16,
                       },
                       Object {
-                        "alignSelf": "center",
+                        "paddingLeft": 8,
+                        "paddingRight": 8,
                       },
-                      Object {
-                        "alignItems": "center",
-                        "justifyContent": "center",
-                      },
-                      Array [
-                        Object {
-                          "flex": 1,
-                        },
-                      ],
                     ]
                   }
                 >
@@ -685515,9 +685328,8 @@ Array [
               style={
                 Object {
                   "borderRadius": 3,
-                  "height": 48,
+                  "flexGrow": 1,
                   "opacity": 1,
-                  "width": 120,
                 }
               }
             >
@@ -685530,12 +685342,11 @@ Array [
                       "justifyContent": "flex-start",
                     },
                     Object {
-                      "height": "100%",
-                      "maxHeight": "100%",
-                    },
-                    Object {
                       "maxWidth": "100%",
                       "width": "100%",
+                    },
+                    Object {
+                      "height": 48,
                     },
                   ]
                 }
@@ -685544,22 +685355,16 @@ Array [
                   style={
                     Array [
                       Object {
-                        "alignItems": "stretch",
-                        "flexDirection": "row",
-                        "justifyContent": "flex-start",
+                        "flex": 1,
+                        "paddingBottom": 4,
+                        "paddingLeft": 16,
+                        "paddingRight": 16,
+                        "paddingTop": 16,
                       },
                       Object {
-                        "alignSelf": "center",
+                        "paddingLeft": 8,
+                        "paddingRight": 8,
                       },
-                      Object {
-                        "alignItems": "center",
-                        "justifyContent": "center",
-                      },
-                      Array [
-                        Object {
-                          "flex": 1,
-                        },
-                      ],
                     ]
                   }
                 >
@@ -685622,9 +685427,8 @@ Array [
               style={
                 Object {
                   "borderRadius": 3,
-                  "height": 48,
+                  "flexGrow": 1,
                   "opacity": 1,
-                  "width": 120,
                 }
               }
             >
@@ -685637,12 +685441,11 @@ Array [
                       "justifyContent": "flex-start",
                     },
                     Object {
-                      "height": "100%",
-                      "maxHeight": "100%",
-                    },
-                    Object {
                       "maxWidth": "100%",
                       "width": "100%",
+                    },
+                    Object {
+                      "height": 48,
                     },
                   ]
                 }
@@ -685651,22 +685454,16 @@ Array [
                   style={
                     Array [
                       Object {
-                        "alignItems": "stretch",
-                        "flexDirection": "row",
-                        "justifyContent": "flex-start",
+                        "flex": 1,
+                        "paddingBottom": 4,
+                        "paddingLeft": 16,
+                        "paddingRight": 16,
+                        "paddingTop": 16,
                       },
                       Object {
-                        "alignSelf": "center",
+                        "paddingLeft": 8,
+                        "paddingRight": 8,
                       },
-                      Object {
-                        "alignItems": "center",
-                        "justifyContent": "center",
-                      },
-                      Array [
-                        Object {
-                          "flex": 1,
-                        },
-                      ],
                     ]
                   }
                 >
@@ -685729,9 +685526,8 @@ Array [
               style={
                 Object {
                   "borderRadius": 3,
-                  "height": 48,
+                  "flexGrow": 1,
                   "opacity": 1,
-                  "width": 120,
                 }
               }
             >
@@ -685744,12 +685540,11 @@ Array [
                       "justifyContent": "flex-start",
                     },
                     Object {
-                      "height": "100%",
-                      "maxHeight": "100%",
-                    },
-                    Object {
                       "maxWidth": "100%",
                       "width": "100%",
+                    },
+                    Object {
+                      "height": 48,
                     },
                   ]
                 }
@@ -685758,22 +685553,16 @@ Array [
                   style={
                     Array [
                       Object {
-                        "alignItems": "stretch",
-                        "flexDirection": "row",
-                        "justifyContent": "flex-start",
+                        "flex": 1,
+                        "paddingBottom": 4,
+                        "paddingLeft": 16,
+                        "paddingRight": 16,
+                        "paddingTop": 16,
                       },
                       Object {
-                        "alignSelf": "center",
+                        "paddingLeft": 8,
+                        "paddingRight": 8,
                       },
-                      Object {
-                        "alignItems": "center",
-                        "justifyContent": "center",
-                      },
-                      Array [
-                        Object {
-                          "flex": 1,
-                        },
-                      ],
                     ]
                   }
                 >
@@ -685879,17 +685668,10 @@ Array [
       <RCTScrollView
         alwaysBounceHorizontal={false}
         contentContainerStyle={
-          Array [
-            Object {
-              "minWidth": "100%",
-            },
-            Object {
-              "borderBottomColor": "rgba(0, 0, 0, 0.10)",
-              "borderBottomWidth": 1,
-            },
-          ]
+          Object {
+            "minWidth": "100%",
+          }
         }
-        showsHorizontalScrollIndicator={false}
       >
         <View>
           <View
@@ -685909,9 +685691,16 @@ Array [
                 },
                 Array [
                   Object {
-                    "backgroundColor": "#FFFFFF",
+                    "borderBottomColor": "rgba(0, 0, 0, 0.10)",
+                    "borderBottomWidth": 1,
                     "borderStyle": "solid",
-                    "marginTop": 8,
+                    "flex": 1,
+                    "maxHeight": 48,
+                  },
+                  Object {
+                    "backgroundColor": "#FFFFFF",
+                    "flexBasis": "100%",
+                    "marginTop": 0,
                   },
                 ],
               ]
@@ -685922,9 +685711,8 @@ Array [
               style={
                 Object {
                   "borderRadius": 3,
-                  "height": 48,
+                  "flexGrow": 1,
                   "opacity": 1,
-                  "width": 120,
                 }
               }
             >
@@ -685937,12 +685725,11 @@ Array [
                       "justifyContent": "flex-start",
                     },
                     Object {
-                      "height": "100%",
-                      "maxHeight": "100%",
-                    },
-                    Object {
                       "maxWidth": "100%",
                       "width": "100%",
+                    },
+                    Object {
+                      "height": 48,
                     },
                   ]
                 }
@@ -685951,25 +685738,19 @@ Array [
                   style={
                     Array [
                       Object {
-                        "alignItems": "stretch",
-                        "flexDirection": "row",
-                        "justifyContent": "flex-start",
+                        "flex": 1,
+                        "paddingBottom": 4,
+                        "paddingLeft": 16,
+                        "paddingRight": 16,
+                        "paddingTop": 16,
                       },
                       Object {
-                        "alignSelf": "center",
+                        "color": "rgba(0, 0, 0, 0.85)",
                       },
                       Object {
-                        "alignItems": "center",
-                        "justifyContent": "center",
+                        "paddingLeft": 8,
+                        "paddingRight": 8,
                       },
-                      Array [
-                        Object {
-                          "flex": 1,
-                        },
-                        Object {
-                          "color": "rgba(0, 0, 0, 0.85)",
-                        },
-                      ],
                     ]
                   }
                 >
@@ -686026,7 +685807,7 @@ Array [
                       Object {
                         "backgroundColor": "#4C8EFF",
                         "flexDirection": "row",
-                        "minHeight": 3,
+                        "minHeight": 2,
                       },
                     ]
                   }
@@ -686038,9 +685819,8 @@ Array [
               style={
                 Object {
                   "borderRadius": 3,
-                  "height": 48,
+                  "flexGrow": 1,
                   "opacity": 1,
-                  "width": 120,
                 }
               }
             >
@@ -686053,12 +685833,11 @@ Array [
                       "justifyContent": "flex-start",
                     },
                     Object {
-                      "height": "100%",
-                      "maxHeight": "100%",
-                    },
-                    Object {
                       "maxWidth": "100%",
                       "width": "100%",
+                    },
+                    Object {
+                      "height": 48,
                     },
                   ]
                 }
@@ -686067,22 +685846,16 @@ Array [
                   style={
                     Array [
                       Object {
-                        "alignItems": "stretch",
-                        "flexDirection": "row",
-                        "justifyContent": "flex-start",
+                        "flex": 1,
+                        "paddingBottom": 4,
+                        "paddingLeft": 16,
+                        "paddingRight": 16,
+                        "paddingTop": 16,
                       },
                       Object {
-                        "alignSelf": "center",
+                        "paddingLeft": 8,
+                        "paddingRight": 8,
                       },
-                      Object {
-                        "alignItems": "center",
-                        "justifyContent": "center",
-                      },
-                      Array [
-                        Object {
-                          "flex": 1,
-                        },
-                      ],
                     ]
                   }
                 >
@@ -686145,9 +685918,8 @@ Array [
               style={
                 Object {
                   "borderRadius": 3,
-                  "height": 48,
+                  "flexGrow": 1,
                   "opacity": 1,
-                  "width": 120,
                 }
               }
             >
@@ -686160,12 +685932,11 @@ Array [
                       "justifyContent": "flex-start",
                     },
                     Object {
-                      "height": "100%",
-                      "maxHeight": "100%",
-                    },
-                    Object {
                       "maxWidth": "100%",
                       "width": "100%",
+                    },
+                    Object {
+                      "height": 48,
                     },
                   ]
                 }
@@ -686174,22 +685945,16 @@ Array [
                   style={
                     Array [
                       Object {
-                        "alignItems": "stretch",
-                        "flexDirection": "row",
-                        "justifyContent": "flex-start",
+                        "flex": 1,
+                        "paddingBottom": 4,
+                        "paddingLeft": 16,
+                        "paddingRight": 16,
+                        "paddingTop": 16,
                       },
                       Object {
-                        "alignSelf": "center",
+                        "paddingLeft": 8,
+                        "paddingRight": 8,
                       },
-                      Object {
-                        "alignItems": "center",
-                        "justifyContent": "center",
-                      },
-                      Array [
-                        Object {
-                          "flex": 1,
-                        },
-                      ],
                     ]
                   }
                 >
@@ -686252,9 +686017,8 @@ Array [
               style={
                 Object {
                   "borderRadius": 3,
-                  "height": 48,
+                  "flexGrow": 1,
                   "opacity": 1,
-                  "width": 120,
                 }
               }
             >
@@ -686267,12 +686031,11 @@ Array [
                       "justifyContent": "flex-start",
                     },
                     Object {
-                      "height": "100%",
-                      "maxHeight": "100%",
-                    },
-                    Object {
                       "maxWidth": "100%",
                       "width": "100%",
+                    },
+                    Object {
+                      "height": 48,
                     },
                   ]
                 }
@@ -686281,22 +686044,16 @@ Array [
                   style={
                     Array [
                       Object {
-                        "alignItems": "stretch",
-                        "flexDirection": "row",
-                        "justifyContent": "flex-start",
+                        "flex": 1,
+                        "paddingBottom": 4,
+                        "paddingLeft": 16,
+                        "paddingRight": 16,
+                        "paddingTop": 16,
                       },
                       Object {
-                        "alignSelf": "center",
+                        "paddingLeft": 8,
+                        "paddingRight": 8,
                       },
-                      Object {
-                        "alignItems": "center",
-                        "justifyContent": "center",
-                      },
-                      Array [
-                        Object {
-                          "flex": 1,
-                        },
-                      ],
                     ]
                   }
                 >
@@ -686359,9 +686116,8 @@ Array [
               style={
                 Object {
                   "borderRadius": 3,
-                  "height": 48,
+                  "flexGrow": 1,
                   "opacity": 1,
-                  "width": 120,
                 }
               }
             >
@@ -686374,12 +686130,11 @@ Array [
                       "justifyContent": "flex-start",
                     },
                     Object {
-                      "height": "100%",
-                      "maxHeight": "100%",
-                    },
-                    Object {
                       "maxWidth": "100%",
                       "width": "100%",
+                    },
+                    Object {
+                      "height": 48,
                     },
                   ]
                 }
@@ -686388,22 +686143,16 @@ Array [
                   style={
                     Array [
                       Object {
-                        "alignItems": "stretch",
-                        "flexDirection": "row",
-                        "justifyContent": "flex-start",
+                        "flex": 1,
+                        "paddingBottom": 4,
+                        "paddingLeft": 16,
+                        "paddingRight": 16,
+                        "paddingTop": 16,
                       },
                       Object {
-                        "alignSelf": "center",
+                        "paddingLeft": 8,
+                        "paddingRight": 8,
                       },
-                      Object {
-                        "alignItems": "center",
-                        "justifyContent": "center",
-                      },
-                      Array [
-                        Object {
-                          "flex": 1,
-                        },
-                      ],
                     ]
                   }
                 >
@@ -686509,17 +686258,10 @@ Array [
       <RCTScrollView
         alwaysBounceHorizontal={false}
         contentContainerStyle={
-          Array [
-            Object {
-              "minWidth": "100%",
-            },
-            Object {
-              "borderBottomColor": "rgba(0, 0, 0, 0.10)",
-              "borderBottomWidth": 1,
-            },
-          ]
+          Object {
+            "minWidth": "100%",
+          }
         }
-        showsHorizontalScrollIndicator={false}
       >
         <View>
           <View
@@ -686539,9 +686281,16 @@ Array [
                 },
                 Array [
                   Object {
-                    "backgroundColor": "#FFFFFF",
+                    "borderBottomColor": "rgba(0, 0, 0, 0.10)",
+                    "borderBottomWidth": 1,
                     "borderStyle": "solid",
-                    "marginTop": 8,
+                    "flex": 1,
+                    "maxHeight": 48,
+                  },
+                  Object {
+                    "backgroundColor": "#FFFFFF",
+                    "flexBasis": "100%",
+                    "marginTop": 0,
                   },
                 ],
               ]
@@ -686552,9 +686301,8 @@ Array [
               style={
                 Object {
                   "borderRadius": 3,
-                  "height": 48,
+                  "flexGrow": 1,
                   "opacity": 1,
-                  "width": 120,
                 }
               }
             >
@@ -686567,12 +686315,11 @@ Array [
                       "justifyContent": "flex-start",
                     },
                     Object {
-                      "height": "100%",
-                      "maxHeight": "100%",
-                    },
-                    Object {
                       "maxWidth": "100%",
                       "width": "100%",
+                    },
+                    Object {
+                      "height": 48,
                     },
                   ]
                 }
@@ -686581,25 +686328,19 @@ Array [
                   style={
                     Array [
                       Object {
-                        "alignItems": "stretch",
-                        "flexDirection": "row",
-                        "justifyContent": "flex-start",
+                        "flex": 1,
+                        "paddingBottom": 4,
+                        "paddingLeft": 16,
+                        "paddingRight": 16,
+                        "paddingTop": 16,
                       },
                       Object {
-                        "alignSelf": "center",
+                        "color": "rgba(0, 0, 0, 0.85)",
                       },
                       Object {
-                        "alignItems": "center",
-                        "justifyContent": "center",
+                        "paddingLeft": 8,
+                        "paddingRight": 8,
                       },
-                      Array [
-                        Object {
-                          "flex": 1,
-                        },
-                        Object {
-                          "color": "rgba(0, 0, 0, 0.85)",
-                        },
-                      ],
                     ]
                   }
                 >
@@ -686656,7 +686397,7 @@ Array [
                       Object {
                         "backgroundColor": "#4C8EFF",
                         "flexDirection": "row",
-                        "minHeight": 3,
+                        "minHeight": 2,
                       },
                     ]
                   }
@@ -686668,9 +686409,8 @@ Array [
               style={
                 Object {
                   "borderRadius": 3,
-                  "height": 48,
+                  "flexGrow": 1,
                   "opacity": 1,
-                  "width": 120,
                 }
               }
             >
@@ -686683,12 +686423,11 @@ Array [
                       "justifyContent": "flex-start",
                     },
                     Object {
-                      "height": "100%",
-                      "maxHeight": "100%",
-                    },
-                    Object {
                       "maxWidth": "100%",
                       "width": "100%",
+                    },
+                    Object {
+                      "height": 48,
                     },
                   ]
                 }
@@ -686697,22 +686436,16 @@ Array [
                   style={
                     Array [
                       Object {
-                        "alignItems": "stretch",
-                        "flexDirection": "row",
-                        "justifyContent": "flex-start",
+                        "flex": 1,
+                        "paddingBottom": 4,
+                        "paddingLeft": 16,
+                        "paddingRight": 16,
+                        "paddingTop": 16,
                       },
                       Object {
-                        "alignSelf": "center",
+                        "paddingLeft": 8,
+                        "paddingRight": 8,
                       },
-                      Object {
-                        "alignItems": "center",
-                        "justifyContent": "center",
-                      },
-                      Array [
-                        Object {
-                          "flex": 1,
-                        },
-                      ],
                     ]
                   }
                 >
@@ -686775,9 +686508,8 @@ Array [
               style={
                 Object {
                   "borderRadius": 3,
-                  "height": 48,
+                  "flexGrow": 1,
                   "opacity": 1,
-                  "width": 120,
                 }
               }
             >
@@ -686790,12 +686522,11 @@ Array [
                       "justifyContent": "flex-start",
                     },
                     Object {
-                      "height": "100%",
-                      "maxHeight": "100%",
-                    },
-                    Object {
                       "maxWidth": "100%",
                       "width": "100%",
+                    },
+                    Object {
+                      "height": 48,
                     },
                   ]
                 }
@@ -686804,22 +686535,16 @@ Array [
                   style={
                     Array [
                       Object {
-                        "alignItems": "stretch",
-                        "flexDirection": "row",
-                        "justifyContent": "flex-start",
+                        "flex": 1,
+                        "paddingBottom": 4,
+                        "paddingLeft": 16,
+                        "paddingRight": 16,
+                        "paddingTop": 16,
                       },
                       Object {
-                        "alignSelf": "center",
+                        "paddingLeft": 8,
+                        "paddingRight": 8,
                       },
-                      Object {
-                        "alignItems": "center",
-                        "justifyContent": "center",
-                      },
-                      Array [
-                        Object {
-                          "flex": 1,
-                        },
-                      ],
                     ]
                   }
                 >
@@ -686882,9 +686607,8 @@ Array [
               style={
                 Object {
                   "borderRadius": 3,
-                  "height": 48,
+                  "flexGrow": 1,
                   "opacity": 1,
-                  "width": 120,
                 }
               }
             >
@@ -686897,12 +686621,11 @@ Array [
                       "justifyContent": "flex-start",
                     },
                     Object {
-                      "height": "100%",
-                      "maxHeight": "100%",
-                    },
-                    Object {
                       "maxWidth": "100%",
                       "width": "100%",
+                    },
+                    Object {
+                      "height": 48,
                     },
                   ]
                 }
@@ -686911,22 +686634,16 @@ Array [
                   style={
                     Array [
                       Object {
-                        "alignItems": "stretch",
-                        "flexDirection": "row",
-                        "justifyContent": "flex-start",
+                        "flex": 1,
+                        "paddingBottom": 4,
+                        "paddingLeft": 16,
+                        "paddingRight": 16,
+                        "paddingTop": 16,
                       },
                       Object {
-                        "alignSelf": "center",
+                        "paddingLeft": 8,
+                        "paddingRight": 8,
                       },
-                      Object {
-                        "alignItems": "center",
-                        "justifyContent": "center",
-                      },
-                      Array [
-                        Object {
-                          "flex": 1,
-                        },
-                      ],
                     ]
                   }
                 >
@@ -686989,9 +686706,8 @@ Array [
               style={
                 Object {
                   "borderRadius": 3,
-                  "height": 48,
+                  "flexGrow": 1,
                   "opacity": 1,
-                  "width": 120,
                 }
               }
             >
@@ -687004,12 +686720,11 @@ Array [
                       "justifyContent": "flex-start",
                     },
                     Object {
-                      "height": "100%",
-                      "maxHeight": "100%",
-                    },
-                    Object {
                       "maxWidth": "100%",
                       "width": "100%",
+                    },
+                    Object {
+                      "height": 48,
                     },
                   ]
                 }
@@ -687018,22 +686733,16 @@ Array [
                   style={
                     Array [
                       Object {
-                        "alignItems": "stretch",
-                        "flexDirection": "row",
-                        "justifyContent": "flex-start",
+                        "flex": 1,
+                        "paddingBottom": 4,
+                        "paddingLeft": 16,
+                        "paddingRight": 16,
+                        "paddingTop": 16,
                       },
                       Object {
-                        "alignSelf": "center",
+                        "paddingLeft": 8,
+                        "paddingRight": 8,
                       },
-                      Object {
-                        "alignItems": "center",
-                        "justifyContent": "center",
-                      },
-                      Array [
-                        Object {
-                          "flex": 1,
-                        },
-                      ],
                     ]
                   }
                 >
@@ -687139,17 +686848,10 @@ Array [
       <RCTScrollView
         alwaysBounceHorizontal={false}
         contentContainerStyle={
-          Array [
-            Object {
-              "minWidth": "100%",
-            },
-            Object {
-              "borderBottomColor": "rgba(0, 0, 0, 0.10)",
-              "borderBottomWidth": 1,
-            },
-          ]
+          Object {
+            "minWidth": "100%",
+          }
         }
-        showsHorizontalScrollIndicator={false}
       >
         <View>
           <View
@@ -687169,9 +686871,16 @@ Array [
                 },
                 Array [
                   Object {
-                    "backgroundColor": "#FFFFFF",
+                    "borderBottomColor": "rgba(0, 0, 0, 0.10)",
+                    "borderBottomWidth": 1,
                     "borderStyle": "solid",
-                    "marginTop": 8,
+                    "flex": 1,
+                    "maxHeight": 48,
+                  },
+                  Object {
+                    "backgroundColor": "#FFFFFF",
+                    "flexBasis": "100%",
+                    "marginTop": 0,
                   },
                 ],
               ]
@@ -687182,9 +686891,8 @@ Array [
               style={
                 Object {
                   "borderRadius": 3,
-                  "height": 48,
+                  "flexGrow": 1,
                   "opacity": 1,
-                  "width": 120,
                 }
               }
             >
@@ -687197,12 +686905,11 @@ Array [
                       "justifyContent": "flex-start",
                     },
                     Object {
-                      "height": "100%",
-                      "maxHeight": "100%",
-                    },
-                    Object {
                       "maxWidth": "100%",
                       "width": "100%",
+                    },
+                    Object {
+                      "height": 48,
                     },
                   ]
                 }
@@ -687211,25 +686918,19 @@ Array [
                   style={
                     Array [
                       Object {
-                        "alignItems": "stretch",
-                        "flexDirection": "row",
-                        "justifyContent": "flex-start",
+                        "flex": 1,
+                        "paddingBottom": 4,
+                        "paddingLeft": 16,
+                        "paddingRight": 16,
+                        "paddingTop": 16,
                       },
                       Object {
-                        "alignSelf": "center",
+                        "color": "rgba(0, 0, 0, 0.85)",
                       },
                       Object {
-                        "alignItems": "center",
-                        "justifyContent": "center",
+                        "paddingLeft": 8,
+                        "paddingRight": 8,
                       },
-                      Array [
-                        Object {
-                          "flex": 1,
-                        },
-                        Object {
-                          "color": "rgba(0, 0, 0, 0.85)",
-                        },
-                      ],
                     ]
                   }
                 >
@@ -687286,7 +686987,7 @@ Array [
                       Object {
                         "backgroundColor": "#4C8EFF",
                         "flexDirection": "row",
-                        "minHeight": 3,
+                        "minHeight": 2,
                       },
                     ]
                   }
@@ -687298,9 +686999,8 @@ Array [
               style={
                 Object {
                   "borderRadius": 3,
-                  "height": 48,
+                  "flexGrow": 1,
                   "opacity": 1,
-                  "width": 120,
                 }
               }
             >
@@ -687313,12 +687013,11 @@ Array [
                       "justifyContent": "flex-start",
                     },
                     Object {
-                      "height": "100%",
-                      "maxHeight": "100%",
-                    },
-                    Object {
                       "maxWidth": "100%",
                       "width": "100%",
+                    },
+                    Object {
+                      "height": 48,
                     },
                   ]
                 }
@@ -687327,22 +687026,16 @@ Array [
                   style={
                     Array [
                       Object {
-                        "alignItems": "stretch",
-                        "flexDirection": "row",
-                        "justifyContent": "flex-start",
+                        "flex": 1,
+                        "paddingBottom": 4,
+                        "paddingLeft": 16,
+                        "paddingRight": 16,
+                        "paddingTop": 16,
                       },
                       Object {
-                        "alignSelf": "center",
+                        "paddingLeft": 8,
+                        "paddingRight": 8,
                       },
-                      Object {
-                        "alignItems": "center",
-                        "justifyContent": "center",
-                      },
-                      Array [
-                        Object {
-                          "flex": 1,
-                        },
-                      ],
                     ]
                   }
                 >
@@ -687405,9 +687098,8 @@ Array [
               style={
                 Object {
                   "borderRadius": 3,
-                  "height": 48,
+                  "flexGrow": 1,
                   "opacity": 1,
-                  "width": 120,
                 }
               }
             >
@@ -687420,12 +687112,11 @@ Array [
                       "justifyContent": "flex-start",
                     },
                     Object {
-                      "height": "100%",
-                      "maxHeight": "100%",
-                    },
-                    Object {
                       "maxWidth": "100%",
                       "width": "100%",
+                    },
+                    Object {
+                      "height": 48,
                     },
                   ]
                 }
@@ -687434,22 +687125,16 @@ Array [
                   style={
                     Array [
                       Object {
-                        "alignItems": "stretch",
-                        "flexDirection": "row",
-                        "justifyContent": "flex-start",
+                        "flex": 1,
+                        "paddingBottom": 4,
+                        "paddingLeft": 16,
+                        "paddingRight": 16,
+                        "paddingTop": 16,
                       },
                       Object {
-                        "alignSelf": "center",
+                        "paddingLeft": 8,
+                        "paddingRight": 8,
                       },
-                      Object {
-                        "alignItems": "center",
-                        "justifyContent": "center",
-                      },
-                      Array [
-                        Object {
-                          "flex": 1,
-                        },
-                      ],
                     ]
                   }
                 >
@@ -687512,9 +687197,8 @@ Array [
               style={
                 Object {
                   "borderRadius": 3,
-                  "height": 48,
+                  "flexGrow": 1,
                   "opacity": 1,
-                  "width": 120,
                 }
               }
             >
@@ -687527,12 +687211,11 @@ Array [
                       "justifyContent": "flex-start",
                     },
                     Object {
-                      "height": "100%",
-                      "maxHeight": "100%",
-                    },
-                    Object {
                       "maxWidth": "100%",
                       "width": "100%",
+                    },
+                    Object {
+                      "height": 48,
                     },
                   ]
                 }
@@ -687541,22 +687224,16 @@ Array [
                   style={
                     Array [
                       Object {
-                        "alignItems": "stretch",
-                        "flexDirection": "row",
-                        "justifyContent": "flex-start",
+                        "flex": 1,
+                        "paddingBottom": 4,
+                        "paddingLeft": 16,
+                        "paddingRight": 16,
+                        "paddingTop": 16,
                       },
                       Object {
-                        "alignSelf": "center",
+                        "paddingLeft": 8,
+                        "paddingRight": 8,
                       },
-                      Object {
-                        "alignItems": "center",
-                        "justifyContent": "center",
-                      },
-                      Array [
-                        Object {
-                          "flex": 1,
-                        },
-                      ],
                     ]
                   }
                 >
@@ -687619,9 +687296,8 @@ Array [
               style={
                 Object {
                   "borderRadius": 3,
-                  "height": 48,
+                  "flexGrow": 1,
                   "opacity": 1,
-                  "width": 120,
                 }
               }
             >
@@ -687634,12 +687310,11 @@ Array [
                       "justifyContent": "flex-start",
                     },
                     Object {
-                      "height": "100%",
-                      "maxHeight": "100%",
-                    },
-                    Object {
                       "maxWidth": "100%",
                       "width": "100%",
+                    },
+                    Object {
+                      "height": 48,
                     },
                   ]
                 }
@@ -687648,22 +687323,16 @@ Array [
                   style={
                     Array [
                       Object {
-                        "alignItems": "stretch",
-                        "flexDirection": "row",
-                        "justifyContent": "flex-start",
+                        "flex": 1,
+                        "paddingBottom": 4,
+                        "paddingLeft": 16,
+                        "paddingRight": 16,
+                        "paddingTop": 16,
                       },
                       Object {
-                        "alignSelf": "center",
+                        "paddingLeft": 8,
+                        "paddingRight": 8,
                       },
-                      Object {
-                        "alignItems": "center",
-                        "justifyContent": "center",
-                      },
-                      Array [
-                        Object {
-                          "flex": 1,
-                        },
-                      ],
                     ]
                   }
                 >
@@ -687769,17 +687438,10 @@ Array [
       <RCTScrollView
         alwaysBounceHorizontal={false}
         contentContainerStyle={
-          Array [
-            Object {
-              "minWidth": "100%",
-            },
-            Object {
-              "borderBottomColor": "rgba(0, 0, 0, 0.10)",
-              "borderBottomWidth": 1,
-            },
-          ]
+          Object {
+            "minWidth": "100%",
+          }
         }
-        showsHorizontalScrollIndicator={false}
       >
         <View>
           <View
@@ -687799,9 +687461,16 @@ Array [
                 },
                 Array [
                   Object {
-                    "backgroundColor": "#FFFFFF",
+                    "borderBottomColor": "rgba(0, 0, 0, 0.10)",
+                    "borderBottomWidth": 1,
                     "borderStyle": "solid",
-                    "marginTop": 8,
+                    "flex": 1,
+                    "maxHeight": 48,
+                  },
+                  Object {
+                    "backgroundColor": "#FFFFFF",
+                    "flexBasis": "100%",
+                    "marginTop": 0,
                   },
                 ],
               ]
@@ -687812,9 +687481,8 @@ Array [
               style={
                 Object {
                   "borderRadius": 3,
-                  "height": 48,
+                  "flexGrow": 1,
                   "opacity": 1,
-                  "width": 120,
                 }
               }
             >
@@ -687827,12 +687495,11 @@ Array [
                       "justifyContent": "flex-start",
                     },
                     Object {
-                      "height": "100%",
-                      "maxHeight": "100%",
-                    },
-                    Object {
                       "maxWidth": "100%",
                       "width": "100%",
+                    },
+                    Object {
+                      "height": 48,
                     },
                   ]
                 }
@@ -687841,25 +687508,19 @@ Array [
                   style={
                     Array [
                       Object {
-                        "alignItems": "stretch",
-                        "flexDirection": "row",
-                        "justifyContent": "flex-start",
+                        "flex": 1,
+                        "paddingBottom": 4,
+                        "paddingLeft": 16,
+                        "paddingRight": 16,
+                        "paddingTop": 16,
                       },
                       Object {
-                        "alignSelf": "center",
+                        "color": "rgba(0, 0, 0, 0.85)",
                       },
                       Object {
-                        "alignItems": "center",
-                        "justifyContent": "center",
+                        "paddingLeft": 8,
+                        "paddingRight": 8,
                       },
-                      Array [
-                        Object {
-                          "flex": 1,
-                        },
-                        Object {
-                          "color": "rgba(0, 0, 0, 0.85)",
-                        },
-                      ],
                     ]
                   }
                 >
@@ -687916,7 +687577,7 @@ Array [
                       Object {
                         "backgroundColor": "#4C8EFF",
                         "flexDirection": "row",
-                        "minHeight": 3,
+                        "minHeight": 2,
                       },
                     ]
                   }
@@ -687928,9 +687589,8 @@ Array [
               style={
                 Object {
                   "borderRadius": 3,
-                  "height": 48,
+                  "flexGrow": 1,
                   "opacity": 1,
-                  "width": 120,
                 }
               }
             >
@@ -687943,12 +687603,11 @@ Array [
                       "justifyContent": "flex-start",
                     },
                     Object {
-                      "height": "100%",
-                      "maxHeight": "100%",
-                    },
-                    Object {
                       "maxWidth": "100%",
                       "width": "100%",
+                    },
+                    Object {
+                      "height": 48,
                     },
                   ]
                 }
@@ -687957,22 +687616,16 @@ Array [
                   style={
                     Array [
                       Object {
-                        "alignItems": "stretch",
-                        "flexDirection": "row",
-                        "justifyContent": "flex-start",
+                        "flex": 1,
+                        "paddingBottom": 4,
+                        "paddingLeft": 16,
+                        "paddingRight": 16,
+                        "paddingTop": 16,
                       },
                       Object {
-                        "alignSelf": "center",
+                        "paddingLeft": 8,
+                        "paddingRight": 8,
                       },
-                      Object {
-                        "alignItems": "center",
-                        "justifyContent": "center",
-                      },
-                      Array [
-                        Object {
-                          "flex": 1,
-                        },
-                      ],
                     ]
                   }
                 >
@@ -688035,9 +687688,8 @@ Array [
               style={
                 Object {
                   "borderRadius": 3,
-                  "height": 48,
+                  "flexGrow": 1,
                   "opacity": 1,
-                  "width": 120,
                 }
               }
             >
@@ -688050,12 +687702,11 @@ Array [
                       "justifyContent": "flex-start",
                     },
                     Object {
-                      "height": "100%",
-                      "maxHeight": "100%",
-                    },
-                    Object {
                       "maxWidth": "100%",
                       "width": "100%",
+                    },
+                    Object {
+                      "height": 48,
                     },
                   ]
                 }
@@ -688064,22 +687715,16 @@ Array [
                   style={
                     Array [
                       Object {
-                        "alignItems": "stretch",
-                        "flexDirection": "row",
-                        "justifyContent": "flex-start",
+                        "flex": 1,
+                        "paddingBottom": 4,
+                        "paddingLeft": 16,
+                        "paddingRight": 16,
+                        "paddingTop": 16,
                       },
                       Object {
-                        "alignSelf": "center",
+                        "paddingLeft": 8,
+                        "paddingRight": 8,
                       },
-                      Object {
-                        "alignItems": "center",
-                        "justifyContent": "center",
-                      },
-                      Array [
-                        Object {
-                          "flex": 1,
-                        },
-                      ],
                     ]
                   }
                 >
@@ -688142,9 +687787,8 @@ Array [
               style={
                 Object {
                   "borderRadius": 3,
-                  "height": 48,
+                  "flexGrow": 1,
                   "opacity": 1,
-                  "width": 120,
                 }
               }
             >
@@ -688157,12 +687801,11 @@ Array [
                       "justifyContent": "flex-start",
                     },
                     Object {
-                      "height": "100%",
-                      "maxHeight": "100%",
-                    },
-                    Object {
                       "maxWidth": "100%",
                       "width": "100%",
+                    },
+                    Object {
+                      "height": 48,
                     },
                   ]
                 }
@@ -688171,22 +687814,16 @@ Array [
                   style={
                     Array [
                       Object {
-                        "alignItems": "stretch",
-                        "flexDirection": "row",
-                        "justifyContent": "flex-start",
+                        "flex": 1,
+                        "paddingBottom": 4,
+                        "paddingLeft": 16,
+                        "paddingRight": 16,
+                        "paddingTop": 16,
                       },
                       Object {
-                        "alignSelf": "center",
+                        "paddingLeft": 8,
+                        "paddingRight": 8,
                       },
-                      Object {
-                        "alignItems": "center",
-                        "justifyContent": "center",
-                      },
-                      Array [
-                        Object {
-                          "flex": 1,
-                        },
-                      ],
                     ]
                   }
                 >
@@ -688249,9 +687886,8 @@ Array [
               style={
                 Object {
                   "borderRadius": 3,
-                  "height": 48,
+                  "flexGrow": 1,
                   "opacity": 1,
-                  "width": 120,
                 }
               }
             >
@@ -688264,12 +687900,11 @@ Array [
                       "justifyContent": "flex-start",
                     },
                     Object {
-                      "height": "100%",
-                      "maxHeight": "100%",
-                    },
-                    Object {
                       "maxWidth": "100%",
                       "width": "100%",
+                    },
+                    Object {
+                      "height": 48,
                     },
                   ]
                 }
@@ -688278,22 +687913,16 @@ Array [
                   style={
                     Array [
                       Object {
-                        "alignItems": "stretch",
-                        "flexDirection": "row",
-                        "justifyContent": "flex-start",
+                        "flex": 1,
+                        "paddingBottom": 4,
+                        "paddingLeft": 16,
+                        "paddingRight": 16,
+                        "paddingTop": 16,
                       },
                       Object {
-                        "alignSelf": "center",
+                        "paddingLeft": 8,
+                        "paddingRight": 8,
                       },
-                      Object {
-                        "alignItems": "center",
-                        "justifyContent": "center",
-                      },
-                      Array [
-                        Object {
-                          "flex": 1,
-                        },
-                      ],
                     ]
                   }
                 >
@@ -688356,9 +687985,8 @@ Array [
               style={
                 Object {
                   "borderRadius": 3,
-                  "height": 48,
+                  "flexGrow": 1,
                   "opacity": 1,
-                  "width": 120,
                 }
               }
             >
@@ -688371,12 +687999,11 @@ Array [
                       "justifyContent": "flex-start",
                     },
                     Object {
-                      "height": "100%",
-                      "maxHeight": "100%",
-                    },
-                    Object {
                       "maxWidth": "100%",
                       "width": "100%",
+                    },
+                    Object {
+                      "height": 48,
                     },
                   ]
                 }
@@ -688385,22 +688012,16 @@ Array [
                   style={
                     Array [
                       Object {
-                        "alignItems": "stretch",
-                        "flexDirection": "row",
-                        "justifyContent": "flex-start",
+                        "flex": 1,
+                        "paddingBottom": 4,
+                        "paddingLeft": 16,
+                        "paddingRight": 16,
+                        "paddingTop": 16,
                       },
                       Object {
-                        "alignSelf": "center",
+                        "paddingLeft": 8,
+                        "paddingRight": 8,
                       },
-                      Object {
-                        "alignItems": "center",
-                        "justifyContent": "center",
-                      },
-                      Array [
-                        Object {
-                          "flex": 1,
-                        },
-                      ],
                     ]
                   }
                 >
@@ -689374,17 +688995,10 @@ Array [
               <RCTScrollView
                 alwaysBounceHorizontal={false}
                 contentContainerStyle={
-                  Array [
-                    Object {
-                      "minWidth": "100%",
-                    },
-                    Object {
-                      "borderBottomColor": "rgba(0, 0, 0, 0.10)",
-                      "borderBottomWidth": 1,
-                    },
-                  ]
+                  Object {
+                    "minWidth": "100%",
+                  }
                 }
-                showsHorizontalScrollIndicator={false}
               >
                 <View>
                   <View
@@ -689404,9 +689018,16 @@ Array [
                         },
                         Array [
                           Object {
-                            "backgroundColor": "#FFFFFF",
+                            "borderBottomColor": "rgba(0, 0, 0, 0.10)",
+                            "borderBottomWidth": 1,
                             "borderStyle": "solid",
-                            "marginTop": 8,
+                            "flex": 1,
+                            "maxHeight": 48,
+                          },
+                          Object {
+                            "backgroundColor": "#FFFFFF",
+                            "flexBasis": "100%",
+                            "marginTop": 0,
                           },
                         ],
                       ]
@@ -689417,9 +689038,8 @@ Array [
                       style={
                         Object {
                           "borderRadius": 3,
-                          "height": 48,
+                          "flexGrow": 1,
                           "opacity": 1,
-                          "width": 120,
                         }
                       }
                     >
@@ -689432,12 +689052,11 @@ Array [
                               "justifyContent": "flex-start",
                             },
                             Object {
-                              "height": "100%",
-                              "maxHeight": "100%",
-                            },
-                            Object {
                               "maxWidth": "100%",
                               "width": "100%",
+                            },
+                            Object {
+                              "height": 48,
                             },
                           ]
                         }
@@ -689446,22 +689065,16 @@ Array [
                           style={
                             Array [
                               Object {
-                                "alignItems": "stretch",
-                                "flexDirection": "row",
-                                "justifyContent": "flex-start",
+                                "flex": 1,
+                                "paddingBottom": 4,
+                                "paddingLeft": 16,
+                                "paddingRight": 16,
+                                "paddingTop": 16,
                               },
                               Object {
-                                "alignSelf": "center",
+                                "paddingLeft": 8,
+                                "paddingRight": 8,
                               },
-                              Object {
-                                "alignItems": "center",
-                                "justifyContent": "center",
-                              },
-                              Array [
-                                Object {
-                                  "flex": 1,
-                                },
-                              ],
                             ]
                           }
                         >
@@ -689524,9 +689137,8 @@ Array [
                       style={
                         Object {
                           "borderRadius": 3,
-                          "height": 48,
+                          "flexGrow": 1,
                           "opacity": 1,
-                          "width": 120,
                         }
                       }
                     >
@@ -689539,12 +689151,11 @@ Array [
                               "justifyContent": "flex-start",
                             },
                             Object {
-                              "height": "100%",
-                              "maxHeight": "100%",
-                            },
-                            Object {
                               "maxWidth": "100%",
                               "width": "100%",
+                            },
+                            Object {
+                              "height": 48,
                             },
                           ]
                         }
@@ -689553,25 +689164,19 @@ Array [
                           style={
                             Array [
                               Object {
-                                "alignItems": "stretch",
-                                "flexDirection": "row",
-                                "justifyContent": "flex-start",
+                                "flex": 1,
+                                "paddingBottom": 4,
+                                "paddingLeft": 16,
+                                "paddingRight": 16,
+                                "paddingTop": 16,
                               },
                               Object {
-                                "alignSelf": "center",
+                                "color": "rgba(0, 0, 0, 0.85)",
                               },
                               Object {
-                                "alignItems": "center",
-                                "justifyContent": "center",
+                                "paddingLeft": 8,
+                                "paddingRight": 8,
                               },
-                              Array [
-                                Object {
-                                  "flex": 1,
-                                },
-                                Object {
-                                  "color": "rgba(0, 0, 0, 0.85)",
-                                },
-                              ],
                             ]
                           }
                         >
@@ -689628,7 +689233,7 @@ Array [
                               Object {
                                 "backgroundColor": "#4C8EFF",
                                 "flexDirection": "row",
-                                "minHeight": 3,
+                                "minHeight": 2,
                               },
                             ]
                           }
@@ -689640,9 +689245,8 @@ Array [
                       style={
                         Object {
                           "borderRadius": 3,
-                          "height": 48,
+                          "flexGrow": 1,
                           "opacity": 1,
-                          "width": 120,
                         }
                       }
                     >
@@ -689655,12 +689259,11 @@ Array [
                               "justifyContent": "flex-start",
                             },
                             Object {
-                              "height": "100%",
-                              "maxHeight": "100%",
-                            },
-                            Object {
                               "maxWidth": "100%",
                               "width": "100%",
+                            },
+                            Object {
+                              "height": 48,
                             },
                           ]
                         }
@@ -689669,22 +689272,16 @@ Array [
                           style={
                             Array [
                               Object {
-                                "alignItems": "stretch",
-                                "flexDirection": "row",
-                                "justifyContent": "flex-start",
+                                "flex": 1,
+                                "paddingBottom": 4,
+                                "paddingLeft": 16,
+                                "paddingRight": 16,
+                                "paddingTop": 16,
                               },
                               Object {
-                                "alignSelf": "center",
+                                "paddingLeft": 8,
+                                "paddingRight": 8,
                               },
-                              Object {
-                                "alignItems": "center",
-                                "justifyContent": "center",
-                              },
-                              Array [
-                                Object {
-                                  "flex": 1,
-                                },
-                              ],
                             ]
                           }
                         >
@@ -689747,9 +689344,8 @@ Array [
                       style={
                         Object {
                           "borderRadius": 3,
-                          "height": 48,
+                          "flexGrow": 1,
                           "opacity": 1,
-                          "width": 120,
                         }
                       }
                     >
@@ -689762,12 +689358,11 @@ Array [
                               "justifyContent": "flex-start",
                             },
                             Object {
-                              "height": "100%",
-                              "maxHeight": "100%",
-                            },
-                            Object {
                               "maxWidth": "100%",
                               "width": "100%",
+                            },
+                            Object {
+                              "height": 48,
                             },
                           ]
                         }
@@ -689776,22 +689371,16 @@ Array [
                           style={
                             Array [
                               Object {
-                                "alignItems": "stretch",
-                                "flexDirection": "row",
-                                "justifyContent": "flex-start",
+                                "flex": 1,
+                                "paddingBottom": 4,
+                                "paddingLeft": 16,
+                                "paddingRight": 16,
+                                "paddingTop": 16,
                               },
                               Object {
-                                "alignSelf": "center",
+                                "paddingLeft": 8,
+                                "paddingRight": 8,
                               },
-                              Object {
-                                "alignItems": "center",
-                                "justifyContent": "center",
-                              },
-                              Array [
-                                Object {
-                                  "flex": 1,
-                                },
-                              ],
                             ]
                           }
                         >
@@ -689854,9 +689443,8 @@ Array [
                       style={
                         Object {
                           "borderRadius": 3,
-                          "height": 48,
+                          "flexGrow": 1,
                           "opacity": 1,
-                          "width": 120,
                         }
                       }
                     >
@@ -689869,12 +689457,11 @@ Array [
                               "justifyContent": "flex-start",
                             },
                             Object {
-                              "height": "100%",
-                              "maxHeight": "100%",
-                            },
-                            Object {
                               "maxWidth": "100%",
                               "width": "100%",
+                            },
+                            Object {
+                              "height": 48,
                             },
                           ]
                         }
@@ -689883,22 +689470,16 @@ Array [
                           style={
                             Array [
                               Object {
-                                "alignItems": "stretch",
-                                "flexDirection": "row",
-                                "justifyContent": "flex-start",
+                                "flex": 1,
+                                "paddingBottom": 4,
+                                "paddingLeft": 16,
+                                "paddingRight": 16,
+                                "paddingTop": 16,
                               },
                               Object {
-                                "alignSelf": "center",
+                                "paddingLeft": 8,
+                                "paddingRight": 8,
                               },
-                              Object {
-                                "alignItems": "center",
-                                "justifyContent": "center",
-                              },
-                              Array [
-                                Object {
-                                  "flex": 1,
-                                },
-                              ],
                             ]
                           }
                         >
@@ -689961,9 +689542,8 @@ Array [
                       style={
                         Object {
                           "borderRadius": 3,
-                          "height": 48,
+                          "flexGrow": 1,
                           "opacity": 1,
-                          "width": 120,
                         }
                       }
                     >
@@ -689976,12 +689556,11 @@ Array [
                               "justifyContent": "flex-start",
                             },
                             Object {
-                              "height": "100%",
-                              "maxHeight": "100%",
-                            },
-                            Object {
                               "maxWidth": "100%",
                               "width": "100%",
+                            },
+                            Object {
+                              "height": 48,
                             },
                           ]
                         }
@@ -689990,22 +689569,16 @@ Array [
                           style={
                             Array [
                               Object {
-                                "alignItems": "stretch",
-                                "flexDirection": "row",
-                                "justifyContent": "flex-start",
+                                "flex": 1,
+                                "paddingBottom": 4,
+                                "paddingLeft": 16,
+                                "paddingRight": 16,
+                                "paddingTop": 16,
                               },
                               Object {
-                                "alignSelf": "center",
+                                "paddingLeft": 8,
+                                "paddingRight": 8,
                               },
-                              Object {
-                                "alignItems": "center",
-                                "justifyContent": "center",
-                              },
-                              Array [
-                                Object {
-                                  "flex": 1,
-                                },
-                              ],
                             ]
                           }
                         >
@@ -692427,17 +692000,10 @@ Array [
               <RCTScrollView
                 alwaysBounceHorizontal={false}
                 contentContainerStyle={
-                  Array [
-                    Object {
-                      "minWidth": "100%",
-                    },
-                    Object {
-                      "borderBottomColor": "rgba(0, 0, 0, 0.10)",
-                      "borderBottomWidth": 1,
-                    },
-                  ]
+                  Object {
+                    "minWidth": "100%",
+                  }
                 }
-                showsHorizontalScrollIndicator={false}
               >
                 <View>
                   <View
@@ -692457,9 +692023,16 @@ Array [
                         },
                         Array [
                           Object {
-                            "backgroundColor": "#FFFFFF",
+                            "borderBottomColor": "rgba(0, 0, 0, 0.10)",
+                            "borderBottomWidth": 1,
                             "borderStyle": "solid",
-                            "marginTop": 8,
+                            "flex": 1,
+                            "maxHeight": 48,
+                          },
+                          Object {
+                            "backgroundColor": "#FFFFFF",
+                            "flexBasis": "100%",
+                            "marginTop": 0,
                           },
                         ],
                       ]
@@ -692470,9 +692043,8 @@ Array [
                       style={
                         Object {
                           "borderRadius": 3,
-                          "height": 48,
+                          "flexGrow": 1,
                           "opacity": 1,
-                          "width": 120,
                         }
                       }
                     >
@@ -692485,12 +692057,11 @@ Array [
                               "justifyContent": "flex-start",
                             },
                             Object {
-                              "height": "100%",
-                              "maxHeight": "100%",
-                            },
-                            Object {
                               "maxWidth": "100%",
                               "width": "100%",
+                            },
+                            Object {
+                              "height": 48,
                             },
                           ]
                         }
@@ -692499,22 +692070,16 @@ Array [
                           style={
                             Array [
                               Object {
-                                "alignItems": "stretch",
-                                "flexDirection": "row",
-                                "justifyContent": "flex-start",
+                                "flex": 1,
+                                "paddingBottom": 4,
+                                "paddingLeft": 16,
+                                "paddingRight": 16,
+                                "paddingTop": 16,
                               },
                               Object {
-                                "alignSelf": "center",
+                                "paddingLeft": 8,
+                                "paddingRight": 8,
                               },
-                              Object {
-                                "alignItems": "center",
-                                "justifyContent": "center",
-                              },
-                              Array [
-                                Object {
-                                  "flex": 1,
-                                },
-                              ],
                             ]
                           }
                         >
@@ -692577,9 +692142,8 @@ Array [
                       style={
                         Object {
                           "borderRadius": 3,
-                          "height": 48,
+                          "flexGrow": 1,
                           "opacity": 1,
-                          "width": 120,
                         }
                       }
                     >
@@ -692592,12 +692156,11 @@ Array [
                               "justifyContent": "flex-start",
                             },
                             Object {
-                              "height": "100%",
-                              "maxHeight": "100%",
-                            },
-                            Object {
                               "maxWidth": "100%",
                               "width": "100%",
+                            },
+                            Object {
+                              "height": 48,
                             },
                           ]
                         }
@@ -692606,25 +692169,19 @@ Array [
                           style={
                             Array [
                               Object {
-                                "alignItems": "stretch",
-                                "flexDirection": "row",
-                                "justifyContent": "flex-start",
+                                "flex": 1,
+                                "paddingBottom": 4,
+                                "paddingLeft": 16,
+                                "paddingRight": 16,
+                                "paddingTop": 16,
                               },
                               Object {
-                                "alignSelf": "center",
+                                "color": "rgba(0, 0, 0, 0.85)",
                               },
                               Object {
-                                "alignItems": "center",
-                                "justifyContent": "center",
+                                "paddingLeft": 8,
+                                "paddingRight": 8,
                               },
-                              Array [
-                                Object {
-                                  "flex": 1,
-                                },
-                                Object {
-                                  "color": "rgba(0, 0, 0, 0.85)",
-                                },
-                              ],
                             ]
                           }
                         >
@@ -692681,7 +692238,7 @@ Array [
                               Object {
                                 "backgroundColor": "#4C8EFF",
                                 "flexDirection": "row",
-                                "minHeight": 3,
+                                "minHeight": 2,
                               },
                             ]
                           }
@@ -692693,9 +692250,8 @@ Array [
                       style={
                         Object {
                           "borderRadius": 3,
-                          "height": 48,
+                          "flexGrow": 1,
                           "opacity": 1,
-                          "width": 120,
                         }
                       }
                     >
@@ -692708,12 +692264,11 @@ Array [
                               "justifyContent": "flex-start",
                             },
                             Object {
-                              "height": "100%",
-                              "maxHeight": "100%",
-                            },
-                            Object {
                               "maxWidth": "100%",
                               "width": "100%",
+                            },
+                            Object {
+                              "height": 48,
                             },
                           ]
                         }
@@ -692722,22 +692277,16 @@ Array [
                           style={
                             Array [
                               Object {
-                                "alignItems": "stretch",
-                                "flexDirection": "row",
-                                "justifyContent": "flex-start",
+                                "flex": 1,
+                                "paddingBottom": 4,
+                                "paddingLeft": 16,
+                                "paddingRight": 16,
+                                "paddingTop": 16,
                               },
                               Object {
-                                "alignSelf": "center",
+                                "paddingLeft": 8,
+                                "paddingRight": 8,
                               },
-                              Object {
-                                "alignItems": "center",
-                                "justifyContent": "center",
-                              },
-                              Array [
-                                Object {
-                                  "flex": 1,
-                                },
-                              ],
                             ]
                           }
                         >
@@ -692800,9 +692349,8 @@ Array [
                       style={
                         Object {
                           "borderRadius": 3,
-                          "height": 48,
+                          "flexGrow": 1,
                           "opacity": 1,
-                          "width": 120,
                         }
                       }
                     >
@@ -692815,12 +692363,11 @@ Array [
                               "justifyContent": "flex-start",
                             },
                             Object {
-                              "height": "100%",
-                              "maxHeight": "100%",
-                            },
-                            Object {
                               "maxWidth": "100%",
                               "width": "100%",
+                            },
+                            Object {
+                              "height": 48,
                             },
                           ]
                         }
@@ -692829,22 +692376,16 @@ Array [
                           style={
                             Array [
                               Object {
-                                "alignItems": "stretch",
-                                "flexDirection": "row",
-                                "justifyContent": "flex-start",
+                                "flex": 1,
+                                "paddingBottom": 4,
+                                "paddingLeft": 16,
+                                "paddingRight": 16,
+                                "paddingTop": 16,
                               },
                               Object {
-                                "alignSelf": "center",
+                                "paddingLeft": 8,
+                                "paddingRight": 8,
                               },
-                              Object {
-                                "alignItems": "center",
-                                "justifyContent": "center",
-                              },
-                              Array [
-                                Object {
-                                  "flex": 1,
-                                },
-                              ],
                             ]
                           }
                         >
@@ -692907,9 +692448,8 @@ Array [
                       style={
                         Object {
                           "borderRadius": 3,
-                          "height": 48,
+                          "flexGrow": 1,
                           "opacity": 1,
-                          "width": 120,
                         }
                       }
                     >
@@ -692922,12 +692462,11 @@ Array [
                               "justifyContent": "flex-start",
                             },
                             Object {
-                              "height": "100%",
-                              "maxHeight": "100%",
-                            },
-                            Object {
                               "maxWidth": "100%",
                               "width": "100%",
+                            },
+                            Object {
+                              "height": 48,
                             },
                           ]
                         }
@@ -692936,22 +692475,16 @@ Array [
                           style={
                             Array [
                               Object {
-                                "alignItems": "stretch",
-                                "flexDirection": "row",
-                                "justifyContent": "flex-start",
+                                "flex": 1,
+                                "paddingBottom": 4,
+                                "paddingLeft": 16,
+                                "paddingRight": 16,
+                                "paddingTop": 16,
                               },
                               Object {
-                                "alignSelf": "center",
+                                "paddingLeft": 8,
+                                "paddingRight": 8,
                               },
-                              Object {
-                                "alignItems": "center",
-                                "justifyContent": "center",
-                              },
-                              Array [
-                                Object {
-                                  "flex": 1,
-                                },
-                              ],
                             ]
                           }
                         >
@@ -693014,9 +692547,8 @@ Array [
                       style={
                         Object {
                           "borderRadius": 3,
-                          "height": 48,
+                          "flexGrow": 1,
                           "opacity": 1,
-                          "width": 120,
                         }
                       }
                     >
@@ -693029,12 +692561,11 @@ Array [
                               "justifyContent": "flex-start",
                             },
                             Object {
-                              "height": "100%",
-                              "maxHeight": "100%",
-                            },
-                            Object {
                               "maxWidth": "100%",
                               "width": "100%",
+                            },
+                            Object {
+                              "height": 48,
                             },
                           ]
                         }
@@ -693043,22 +692574,16 @@ Array [
                           style={
                             Array [
                               Object {
-                                "alignItems": "stretch",
-                                "flexDirection": "row",
-                                "justifyContent": "flex-start",
+                                "flex": 1,
+                                "paddingBottom": 4,
+                                "paddingLeft": 16,
+                                "paddingRight": 16,
+                                "paddingTop": 16,
                               },
                               Object {
-                                "alignSelf": "center",
+                                "paddingLeft": 8,
+                                "paddingRight": 8,
                               },
-                              Object {
-                                "alignItems": "center",
-                                "justifyContent": "center",
-                              },
-                              Array [
-                                Object {
-                                  "flex": 1,
-                                },
-                              ],
                             ]
                           }
                         >
@@ -695487,17 +695012,10 @@ Array [
               <RCTScrollView
                 alwaysBounceHorizontal={false}
                 contentContainerStyle={
-                  Array [
-                    Object {
-                      "minWidth": "100%",
-                    },
-                    Object {
-                      "borderBottomColor": "rgba(0, 0, 0, 0.10)",
-                      "borderBottomWidth": 1,
-                    },
-                  ]
+                  Object {
+                    "minWidth": "100%",
+                  }
                 }
-                showsHorizontalScrollIndicator={false}
               >
                 <View>
                   <View
@@ -695517,9 +695035,16 @@ Array [
                         },
                         Array [
                           Object {
-                            "backgroundColor": "#FFFFFF",
+                            "borderBottomColor": "rgba(0, 0, 0, 0.10)",
+                            "borderBottomWidth": 1,
                             "borderStyle": "solid",
-                            "marginTop": 8,
+                            "flex": 1,
+                            "maxHeight": 48,
+                          },
+                          Object {
+                            "backgroundColor": "#FFFFFF",
+                            "flexBasis": "100%",
+                            "marginTop": 0,
                           },
                         ],
                       ]
@@ -695530,9 +695055,8 @@ Array [
                       style={
                         Object {
                           "borderRadius": 3,
-                          "height": 48,
+                          "flexGrow": 1,
                           "opacity": 1,
-                          "width": 120,
                         }
                       }
                     >
@@ -695545,12 +695069,11 @@ Array [
                               "justifyContent": "flex-start",
                             },
                             Object {
-                              "height": "100%",
-                              "maxHeight": "100%",
-                            },
-                            Object {
                               "maxWidth": "100%",
                               "width": "100%",
+                            },
+                            Object {
+                              "height": 48,
                             },
                           ]
                         }
@@ -695559,22 +695082,16 @@ Array [
                           style={
                             Array [
                               Object {
-                                "alignItems": "stretch",
-                                "flexDirection": "row",
-                                "justifyContent": "flex-start",
+                                "flex": 1,
+                                "paddingBottom": 4,
+                                "paddingLeft": 16,
+                                "paddingRight": 16,
+                                "paddingTop": 16,
                               },
                               Object {
-                                "alignSelf": "center",
+                                "paddingLeft": 8,
+                                "paddingRight": 8,
                               },
-                              Object {
-                                "alignItems": "center",
-                                "justifyContent": "center",
-                              },
-                              Array [
-                                Object {
-                                  "flex": 1,
-                                },
-                              ],
                             ]
                           }
                         >
@@ -695637,9 +695154,8 @@ Array [
                       style={
                         Object {
                           "borderRadius": 3,
-                          "height": 48,
+                          "flexGrow": 1,
                           "opacity": 1,
-                          "width": 120,
                         }
                       }
                     >
@@ -695652,12 +695168,11 @@ Array [
                               "justifyContent": "flex-start",
                             },
                             Object {
-                              "height": "100%",
-                              "maxHeight": "100%",
-                            },
-                            Object {
                               "maxWidth": "100%",
                               "width": "100%",
+                            },
+                            Object {
+                              "height": 48,
                             },
                           ]
                         }
@@ -695666,25 +695181,19 @@ Array [
                           style={
                             Array [
                               Object {
-                                "alignItems": "stretch",
-                                "flexDirection": "row",
-                                "justifyContent": "flex-start",
+                                "flex": 1,
+                                "paddingBottom": 4,
+                                "paddingLeft": 16,
+                                "paddingRight": 16,
+                                "paddingTop": 16,
                               },
                               Object {
-                                "alignSelf": "center",
+                                "color": "rgba(0, 0, 0, 0.85)",
                               },
                               Object {
-                                "alignItems": "center",
-                                "justifyContent": "center",
+                                "paddingLeft": 8,
+                                "paddingRight": 8,
                               },
-                              Array [
-                                Object {
-                                  "flex": 1,
-                                },
-                                Object {
-                                  "color": "rgba(0, 0, 0, 0.85)",
-                                },
-                              ],
                             ]
                           }
                         >
@@ -695741,7 +695250,7 @@ Array [
                               Object {
                                 "backgroundColor": "#4C8EFF",
                                 "flexDirection": "row",
-                                "minHeight": 3,
+                                "minHeight": 2,
                               },
                             ]
                           }
@@ -695753,9 +695262,8 @@ Array [
                       style={
                         Object {
                           "borderRadius": 3,
-                          "height": 48,
+                          "flexGrow": 1,
                           "opacity": 1,
-                          "width": 120,
                         }
                       }
                     >
@@ -695768,12 +695276,11 @@ Array [
                               "justifyContent": "flex-start",
                             },
                             Object {
-                              "height": "100%",
-                              "maxHeight": "100%",
-                            },
-                            Object {
                               "maxWidth": "100%",
                               "width": "100%",
+                            },
+                            Object {
+                              "height": 48,
                             },
                           ]
                         }
@@ -695782,22 +695289,16 @@ Array [
                           style={
                             Array [
                               Object {
-                                "alignItems": "stretch",
-                                "flexDirection": "row",
-                                "justifyContent": "flex-start",
+                                "flex": 1,
+                                "paddingBottom": 4,
+                                "paddingLeft": 16,
+                                "paddingRight": 16,
+                                "paddingTop": 16,
                               },
                               Object {
-                                "alignSelf": "center",
+                                "paddingLeft": 8,
+                                "paddingRight": 8,
                               },
-                              Object {
-                                "alignItems": "center",
-                                "justifyContent": "center",
-                              },
-                              Array [
-                                Object {
-                                  "flex": 1,
-                                },
-                              ],
                             ]
                           }
                         >
@@ -695860,9 +695361,8 @@ Array [
                       style={
                         Object {
                           "borderRadius": 3,
-                          "height": 48,
+                          "flexGrow": 1,
                           "opacity": 1,
-                          "width": 120,
                         }
                       }
                     >
@@ -695875,12 +695375,11 @@ Array [
                               "justifyContent": "flex-start",
                             },
                             Object {
-                              "height": "100%",
-                              "maxHeight": "100%",
-                            },
-                            Object {
                               "maxWidth": "100%",
                               "width": "100%",
+                            },
+                            Object {
+                              "height": 48,
                             },
                           ]
                         }
@@ -695889,22 +695388,16 @@ Array [
                           style={
                             Array [
                               Object {
-                                "alignItems": "stretch",
-                                "flexDirection": "row",
-                                "justifyContent": "flex-start",
+                                "flex": 1,
+                                "paddingBottom": 4,
+                                "paddingLeft": 16,
+                                "paddingRight": 16,
+                                "paddingTop": 16,
                               },
                               Object {
-                                "alignSelf": "center",
+                                "paddingLeft": 8,
+                                "paddingRight": 8,
                               },
-                              Object {
-                                "alignItems": "center",
-                                "justifyContent": "center",
-                              },
-                              Array [
-                                Object {
-                                  "flex": 1,
-                                },
-                              ],
                             ]
                           }
                         >
@@ -695967,9 +695460,8 @@ Array [
                       style={
                         Object {
                           "borderRadius": 3,
-                          "height": 48,
+                          "flexGrow": 1,
                           "opacity": 1,
-                          "width": 120,
                         }
                       }
                     >
@@ -695982,12 +695474,11 @@ Array [
                               "justifyContent": "flex-start",
                             },
                             Object {
-                              "height": "100%",
-                              "maxHeight": "100%",
-                            },
-                            Object {
                               "maxWidth": "100%",
                               "width": "100%",
+                            },
+                            Object {
+                              "height": 48,
                             },
                           ]
                         }
@@ -695996,22 +695487,16 @@ Array [
                           style={
                             Array [
                               Object {
-                                "alignItems": "stretch",
-                                "flexDirection": "row",
-                                "justifyContent": "flex-start",
+                                "flex": 1,
+                                "paddingBottom": 4,
+                                "paddingLeft": 16,
+                                "paddingRight": 16,
+                                "paddingTop": 16,
                               },
                               Object {
-                                "alignSelf": "center",
+                                "paddingLeft": 8,
+                                "paddingRight": 8,
                               },
-                              Object {
-                                "alignItems": "center",
-                                "justifyContent": "center",
-                              },
-                              Array [
-                                Object {
-                                  "flex": 1,
-                                },
-                              ],
                             ]
                           }
                         >
@@ -696074,9 +695559,8 @@ Array [
                       style={
                         Object {
                           "borderRadius": 3,
-                          "height": 48,
+                          "flexGrow": 1,
                           "opacity": 1,
-                          "width": 120,
                         }
                       }
                     >
@@ -696089,12 +695573,11 @@ Array [
                               "justifyContent": "flex-start",
                             },
                             Object {
-                              "height": "100%",
-                              "maxHeight": "100%",
-                            },
-                            Object {
                               "maxWidth": "100%",
                               "width": "100%",
+                            },
+                            Object {
+                              "height": 48,
                             },
                           ]
                         }
@@ -696103,22 +695586,16 @@ Array [
                           style={
                             Array [
                               Object {
-                                "alignItems": "stretch",
-                                "flexDirection": "row",
-                                "justifyContent": "flex-start",
+                                "flex": 1,
+                                "paddingBottom": 4,
+                                "paddingLeft": 16,
+                                "paddingRight": 16,
+                                "paddingTop": 16,
                               },
                               Object {
-                                "alignSelf": "center",
+                                "paddingLeft": 8,
+                                "paddingRight": 8,
                               },
-                              Object {
-                                "alignItems": "center",
-                                "justifyContent": "center",
-                              },
-                              Array [
-                                Object {
-                                  "flex": 1,
-                                },
-                              ],
                             ]
                           }
                         >
@@ -698540,17 +698017,10 @@ Array [
               <RCTScrollView
                 alwaysBounceHorizontal={false}
                 contentContainerStyle={
-                  Array [
-                    Object {
-                      "minWidth": "100%",
-                    },
-                    Object {
-                      "borderBottomColor": "rgba(0, 0, 0, 0.10)",
-                      "borderBottomWidth": 1,
-                    },
-                  ]
+                  Object {
+                    "minWidth": "100%",
+                  }
                 }
-                showsHorizontalScrollIndicator={false}
               >
                 <View>
                   <View
@@ -698570,9 +698040,16 @@ Array [
                         },
                         Array [
                           Object {
-                            "backgroundColor": "#FFFFFF",
+                            "borderBottomColor": "rgba(0, 0, 0, 0.10)",
+                            "borderBottomWidth": 1,
                             "borderStyle": "solid",
-                            "marginTop": 8,
+                            "flex": 1,
+                            "maxHeight": 48,
+                          },
+                          Object {
+                            "backgroundColor": "#FFFFFF",
+                            "flexBasis": "100%",
+                            "marginTop": 0,
                           },
                         ],
                       ]
@@ -698583,9 +698060,8 @@ Array [
                       style={
                         Object {
                           "borderRadius": 3,
-                          "height": 48,
+                          "flexGrow": 1,
                           "opacity": 1,
-                          "width": 120,
                         }
                       }
                     >
@@ -698598,12 +698074,11 @@ Array [
                               "justifyContent": "flex-start",
                             },
                             Object {
-                              "height": "100%",
-                              "maxHeight": "100%",
-                            },
-                            Object {
                               "maxWidth": "100%",
                               "width": "100%",
+                            },
+                            Object {
+                              "height": 48,
                             },
                           ]
                         }
@@ -698612,22 +698087,16 @@ Array [
                           style={
                             Array [
                               Object {
-                                "alignItems": "stretch",
-                                "flexDirection": "row",
-                                "justifyContent": "flex-start",
+                                "flex": 1,
+                                "paddingBottom": 4,
+                                "paddingLeft": 16,
+                                "paddingRight": 16,
+                                "paddingTop": 16,
                               },
                               Object {
-                                "alignSelf": "center",
+                                "paddingLeft": 8,
+                                "paddingRight": 8,
                               },
-                              Object {
-                                "alignItems": "center",
-                                "justifyContent": "center",
-                              },
-                              Array [
-                                Object {
-                                  "flex": 1,
-                                },
-                              ],
                             ]
                           }
                         >
@@ -698690,9 +698159,8 @@ Array [
                       style={
                         Object {
                           "borderRadius": 3,
-                          "height": 48,
+                          "flexGrow": 1,
                           "opacity": 1,
-                          "width": 120,
                         }
                       }
                     >
@@ -698705,12 +698173,11 @@ Array [
                               "justifyContent": "flex-start",
                             },
                             Object {
-                              "height": "100%",
-                              "maxHeight": "100%",
-                            },
-                            Object {
                               "maxWidth": "100%",
                               "width": "100%",
+                            },
+                            Object {
+                              "height": 48,
                             },
                           ]
                         }
@@ -698719,25 +698186,19 @@ Array [
                           style={
                             Array [
                               Object {
-                                "alignItems": "stretch",
-                                "flexDirection": "row",
-                                "justifyContent": "flex-start",
+                                "flex": 1,
+                                "paddingBottom": 4,
+                                "paddingLeft": 16,
+                                "paddingRight": 16,
+                                "paddingTop": 16,
                               },
                               Object {
-                                "alignSelf": "center",
+                                "color": "rgba(0, 0, 0, 0.85)",
                               },
                               Object {
-                                "alignItems": "center",
-                                "justifyContent": "center",
+                                "paddingLeft": 8,
+                                "paddingRight": 8,
                               },
-                              Array [
-                                Object {
-                                  "flex": 1,
-                                },
-                                Object {
-                                  "color": "rgba(0, 0, 0, 0.85)",
-                                },
-                              ],
                             ]
                           }
                         >
@@ -698794,7 +698255,7 @@ Array [
                               Object {
                                 "backgroundColor": "#4C8EFF",
                                 "flexDirection": "row",
-                                "minHeight": 3,
+                                "minHeight": 2,
                               },
                             ]
                           }
@@ -698806,9 +698267,8 @@ Array [
                       style={
                         Object {
                           "borderRadius": 3,
-                          "height": 48,
+                          "flexGrow": 1,
                           "opacity": 1,
-                          "width": 120,
                         }
                       }
                     >
@@ -698821,12 +698281,11 @@ Array [
                               "justifyContent": "flex-start",
                             },
                             Object {
-                              "height": "100%",
-                              "maxHeight": "100%",
-                            },
-                            Object {
                               "maxWidth": "100%",
                               "width": "100%",
+                            },
+                            Object {
+                              "height": 48,
                             },
                           ]
                         }
@@ -698835,22 +698294,16 @@ Array [
                           style={
                             Array [
                               Object {
-                                "alignItems": "stretch",
-                                "flexDirection": "row",
-                                "justifyContent": "flex-start",
+                                "flex": 1,
+                                "paddingBottom": 4,
+                                "paddingLeft": 16,
+                                "paddingRight": 16,
+                                "paddingTop": 16,
                               },
                               Object {
-                                "alignSelf": "center",
+                                "paddingLeft": 8,
+                                "paddingRight": 8,
                               },
-                              Object {
-                                "alignItems": "center",
-                                "justifyContent": "center",
-                              },
-                              Array [
-                                Object {
-                                  "flex": 1,
-                                },
-                              ],
                             ]
                           }
                         >
@@ -698913,9 +698366,8 @@ Array [
                       style={
                         Object {
                           "borderRadius": 3,
-                          "height": 48,
+                          "flexGrow": 1,
                           "opacity": 1,
-                          "width": 120,
                         }
                       }
                     >
@@ -698928,12 +698380,11 @@ Array [
                               "justifyContent": "flex-start",
                             },
                             Object {
-                              "height": "100%",
-                              "maxHeight": "100%",
-                            },
-                            Object {
                               "maxWidth": "100%",
                               "width": "100%",
+                            },
+                            Object {
+                              "height": 48,
                             },
                           ]
                         }
@@ -698942,22 +698393,16 @@ Array [
                           style={
                             Array [
                               Object {
-                                "alignItems": "stretch",
-                                "flexDirection": "row",
-                                "justifyContent": "flex-start",
+                                "flex": 1,
+                                "paddingBottom": 4,
+                                "paddingLeft": 16,
+                                "paddingRight": 16,
+                                "paddingTop": 16,
                               },
                               Object {
-                                "alignSelf": "center",
+                                "paddingLeft": 8,
+                                "paddingRight": 8,
                               },
-                              Object {
-                                "alignItems": "center",
-                                "justifyContent": "center",
-                              },
-                              Array [
-                                Object {
-                                  "flex": 1,
-                                },
-                              ],
                             ]
                           }
                         >
@@ -699020,9 +698465,8 @@ Array [
                       style={
                         Object {
                           "borderRadius": 3,
-                          "height": 48,
+                          "flexGrow": 1,
                           "opacity": 1,
-                          "width": 120,
                         }
                       }
                     >
@@ -699035,12 +698479,11 @@ Array [
                               "justifyContent": "flex-start",
                             },
                             Object {
-                              "height": "100%",
-                              "maxHeight": "100%",
-                            },
-                            Object {
                               "maxWidth": "100%",
                               "width": "100%",
+                            },
+                            Object {
+                              "height": 48,
                             },
                           ]
                         }
@@ -699049,22 +698492,16 @@ Array [
                           style={
                             Array [
                               Object {
-                                "alignItems": "stretch",
-                                "flexDirection": "row",
-                                "justifyContent": "flex-start",
+                                "flex": 1,
+                                "paddingBottom": 4,
+                                "paddingLeft": 16,
+                                "paddingRight": 16,
+                                "paddingTop": 16,
                               },
                               Object {
-                                "alignSelf": "center",
+                                "paddingLeft": 8,
+                                "paddingRight": 8,
                               },
-                              Object {
-                                "alignItems": "center",
-                                "justifyContent": "center",
-                              },
-                              Array [
-                                Object {
-                                  "flex": 1,
-                                },
-                              ],
                             ]
                           }
                         >
@@ -699127,9 +698564,8 @@ Array [
                       style={
                         Object {
                           "borderRadius": 3,
-                          "height": 48,
+                          "flexGrow": 1,
                           "opacity": 1,
-                          "width": 120,
                         }
                       }
                     >
@@ -699142,12 +698578,11 @@ Array [
                               "justifyContent": "flex-start",
                             },
                             Object {
-                              "height": "100%",
-                              "maxHeight": "100%",
-                            },
-                            Object {
                               "maxWidth": "100%",
                               "width": "100%",
+                            },
+                            Object {
+                              "height": 48,
                             },
                           ]
                         }
@@ -699156,22 +698591,16 @@ Array [
                           style={
                             Array [
                               Object {
-                                "alignItems": "stretch",
-                                "flexDirection": "row",
-                                "justifyContent": "flex-start",
+                                "flex": 1,
+                                "paddingBottom": 4,
+                                "paddingLeft": 16,
+                                "paddingRight": 16,
+                                "paddingTop": 16,
                               },
                               Object {
-                                "alignSelf": "center",
+                                "paddingLeft": 8,
+                                "paddingRight": 8,
                               },
-                              Object {
-                                "alignItems": "center",
-                                "justifyContent": "center",
-                              },
-                              Array [
-                                Object {
-                                  "flex": 1,
-                                },
-                              ],
                             ]
                           }
                         >

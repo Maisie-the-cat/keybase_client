@@ -622066,7 +622066,40 @@ Array [
                         },
                       ]
                     }
-                  />
+                  >
+                    <View
+                      focusable={true}
+                      style={
+                        Object {
+                          "opacity": 1,
+                        }
+                      }
+                    >
+                      <Text
+                        allowFontScaling={false}
+                        onPress={[Function]}
+                        style={
+                          Array [
+                            Object {
+                              "color": "rgba(0, 0, 0, 0.50)",
+                              "fontFamily": "kb",
+                              "fontWeight": "normal",
+                            },
+                            Object {
+                              "fontSize": 16,
+                            },
+                            Object {
+                              "fontSize": 16,
+                            },
+                            undefined,
+                          ]
+                        }
+                        suppressHighlighting={true}
+                      >
+                        
+                      </Text>
+                    </View>
+                  </View>
                 </View>
               </View>
             </View>
@@ -625476,7 +625509,40 @@ Array [
                         },
                       ]
                     }
-                  />
+                  >
+                    <View
+                      focusable={true}
+                      style={
+                        Object {
+                          "opacity": 1,
+                        }
+                      }
+                    >
+                      <Text
+                        allowFontScaling={false}
+                        onPress={[Function]}
+                        style={
+                          Array [
+                            Object {
+                              "color": "rgba(0, 0, 0, 0.50)",
+                              "fontFamily": "kb",
+                              "fontWeight": "normal",
+                            },
+                            Object {
+                              "fontSize": 16,
+                            },
+                            Object {
+                              "fontSize": 16,
+                            },
+                            undefined,
+                          ]
+                        }
+                        suppressHighlighting={true}
+                      >
+                        
+                      </Text>
+                    </View>
+                  </View>
                 </View>
               </View>
             </View>
@@ -653403,6 +653469,19 @@ Array [
         style={
           Array [
             Object {
+              "paddingTop": 0,
+            },
+            Object {
+              "backgroundColor": "#FFFFFF",
+              "flexGrow": 0,
+            },
+          ]
+        }
+      />
+      <View
+        style={
+          Array [
+            Object {
               "alignItems": "stretch",
               "flexDirection": "row",
               "justifyContent": "flex-start",
@@ -656203,20 +656282,39 @@ Array [
               }
             }
           />
-          <Text
-            allowFontScaling={false}
+          <View
             style={
-              Object {
-                "color": "rgba(0, 0, 0, 0.50)",
-                "fontFamily": "Keybase",
-                "fontSize": 15,
-                "fontWeight": "500",
-                "lineHeight": 19,
-              }
+              Array [
+                Object {
+                  "alignItems": "stretch",
+                  "flexDirection": "column",
+                  "justifyContent": "flex-start",
+                },
+                Object {
+                  "maxWidth": "100%",
+                  "width": "100%",
+                },
+                Object {
+                  "height": 36,
+                },
+              ]
             }
           >
-            Choose wisely. Team names are unique and can't be changed in the future.
-          </Text>
+            <Text
+              allowFontScaling={false}
+              style={
+                Object {
+                  "color": "rgba(0, 0, 0, 0.50)",
+                  "fontFamily": "Keybase",
+                  "fontSize": 15,
+                  "fontWeight": "500",
+                  "lineHeight": 19,
+                }
+              }
+            >
+              Choose wisely. Team names are unique and can't be changed in the future.
+            </Text>
+          </View>
           <View
             style={
               Object {

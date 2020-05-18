@@ -658412,21 +658412,40 @@ Array [
               ]
             }
           >
-            <Text
-              allowFontScaling={false}
-              onPress={[Function]}
+            <View
               style={
-                Object {
-                  "color": "#3663EA",
-                  "fontFamily": "Keybase",
-                  "fontSize": 17,
-                  "fontWeight": "600",
-                  "lineHeight": 21,
-                }
+                Array [
+                  Object {
+                    "alignItems": "stretch",
+                    "flexDirection": "row",
+                    "justifyContent": "flex-start",
+                  },
+                  Object {
+                    "alignSelf": "center",
+                  },
+                  Object {
+                    "justifyContent": "flex-end",
+                    "width": 48,
+                  },
+                ]
               }
             >
-              Skip
-            </Text>
+              <Text
+                allowFontScaling={false}
+                onPress={[Function]}
+                style={
+                  Object {
+                    "color": "#3663EA",
+                    "fontFamily": "Keybase",
+                    "fontSize": 17,
+                    "fontWeight": "600",
+                    "lineHeight": 21,
+                  }
+                }
+              >
+                Skip
+              </Text>
+            </View>
           </View>
         </View>
       </View>

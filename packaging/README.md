@@ -51,6 +51,5 @@ don't run a Metro server.
 
 The `Shellcheck packaging scripts` GitHub workflow
 (`.github/workflows/shellcheck.yml`) runs `shellcheck -S warning -x` over every
-`.sh` file here plus `shared/react-native/gobuild.sh` and
-`shared/react-native/packageAndBuild.sh`. Run it from the repo root so the
+`.sh` file here plus `shared/react-native/gobuild.sh`. Run it from the repo root so the
 `# shellcheck source=` directives resolve.
